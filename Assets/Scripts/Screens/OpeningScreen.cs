@@ -23,6 +23,7 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
     [SerializeField] JuicyButton continueBtn, againBtn;
     [SerializeField] PackView packPrefab;
     [SerializeField] CardView cardPrefab;
+    [SerializeField] Card3DDisplay card3D;   // Supernova : la carte se retourne et s'affiche en vraie 3D
 
     State state = State.Busy;
     List<Pull> pulls;
@@ -46,6 +47,7 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
 
         // Remise à zéro (l'écran peut être rouvert avec "ENCORE !")
         state = State.Busy;
+        if (card3D != null) card3D.Detach();   // avant de détruire les cartes (elle peut être accrochée à l'une d'elles)
         foreach (Transform child in stage) if (child != rays.transform) Destroy(child.gameObject);
         cards.Clear();
         index = 0;
@@ -213,7 +215,18 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
         {
             cv.rt.anchoredPosition = basePos;
             cv.rt.localEulerAngles = Vector3.zero;
-            cv.Flip(0.34f, () => Impact(cv, p), () => { state = State.Shown; ShowLabel(p, cv); });
+            if (p.card.Is3D && card3D != null)
+            {
+                // Supernova : la carte passe en 3D et se retourne pour de vrai ; ensuite on peut la tourner au doigt
+                card3D.AttachTo(cv, false);
+                card3D.Flip(0.6f, () => Impact(cv, p), () =>
+                {
+                    state = State.Shown;
+                    ShowLabel(p, cv);
+                    card3D.onTap = () => { if (state == State.Shown) DismissCurrent(); };
+                });
+            }
+            else cv.Flip(0.34f, () => Impact(cv, p), () => { state = State.Shown; ShowLabel(p, cv); });
         });
     }
 
@@ -268,6 +281,7 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
         state = State.Busy;
         SetHint("");
         var cv = cards[index];
+        if (card3D != null && card3D.transform.parent == cv.transform) card3D.Detach(); // la petite carte rangée redevient 2D
         Sfx.Whoosh(1.6f);
 
         // La carte révélée va se ranger en bas de l'écran

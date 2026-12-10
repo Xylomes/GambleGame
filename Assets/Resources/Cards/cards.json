@@ -1,0 +1,875 @@
+{
+ "set": "SYSTÈME SOLAIRE",
+ "cards": [
+  {
+   "key": "star:sun",
+   "name": "Soleil",
+   "family": "Étoile",
+   "rarity": "Supernova",
+   "visual": "Star",
+   "c1": "FFB347",
+   "c2": "FF5A1F",
+   "size": 1.0,
+   "flavor": "Chaque seconde, il transforme 4 millions de tonnes de matière en lumière.",
+   "stats": [
+    {
+     "label": "Diamètre",
+     "value": "1 392 700 km"
+    },
+    {
+     "label": "Surface",
+     "value": "5 500 °C"
+    },
+    {
+     "label": "Âge",
+     "value": "4,6 milliards d'années"
+    }
+   ],
+   "photo": "star_sun",
+   "credit": "NASA / SDO (AIA)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg"
+  },
+  {
+   "key": "planet:mercury",
+   "name": "Mercure",
+   "family": "Planète",
+   "rarity": "Stellaire",
+   "visual": "Planet",
+   "c1": "9E9A96",
+   "c2": "5E5A57",
+   "size": 0.45,
+   "flavor": "Le jour, on y cuit. La nuit, on y gèle. Aucun manteau n'est prévu pour ça.",
+   "stats": [
+    {
+     "label": "Distance au Soleil",
+     "value": "58 millions de km"
+    },
+    {
+     "label": "Diamètre",
+     "value": "4 879 km"
+    },
+    {
+     "label": "Une année",
+     "value": "88 jours"
+    }
+   ],
+   "photo": "planet_mercury",
+   "credit": "NASA / JHU APL / Carnegie Institution",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Mercury_in_true_color.jpg"
+  },
+  {
+   "key": "planet:venus",
+   "name": "Vénus",
+   "family": "Planète",
+   "rarity": "Stellaire",
+   "visual": "Planet",
+   "c1": "F1DDB0",
+   "c2": "C9A36B",
+   "size": 0.7,
+   "flavor": "Sous ses nuages d'acide, il fait plus chaud que dans un four à pizza.",
+   "stats": [
+    {
+     "label": "Distance au Soleil",
+     "value": "108 millions de km"
+    },
+    {
+     "label": "Diamètre",
+     "value": "12 104 km"
+    },
+    {
+     "label": "Surface",
+     "value": "465 °C"
+    }
+   ],
+   "photo": "planet_venus",
+   "credit": "NASA / JPL-Caltech (Mariner 10)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Venus_from_Mariner_10.jpg"
+  },
+  {
+   "key": "planet:earth",
+   "name": "Terre",
+   "family": "Planète",
+   "rarity": "Supernova",
+   "visual": "Ocean",
+   "c1": "2E7FD6",
+   "c2": "3FA35B",
+   "size": 0.75,
+   "flavor": "La seule planète connue où quelqu'un collectionne des cartes de planètes.",
+   "stats": [
+    {
+     "label": "Distance au Soleil",
+     "value": "150 millions de km"
+    },
+    {
+     "label": "Diamètre",
+     "value": "12 742 km"
+    },
+    {
+     "label": "Lunes",
+     "value": "1"
+    }
+   ],
+   "photo": "planet_earth",
+   "credit": "NASA / équipage d'Apollo 17",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg"
+  },
+  {
+   "key": "moon:moon",
+   "name": "Lune",
+   "family": "Lune de la Terre",
+   "rarity": "Supernova",
+   "visual": "Moon",
+   "c1": "C8C8C8",
+   "c2": "7A7A7A",
+   "size": 0.6,
+   "flavor": "Douze humains ont marché sur elle. Leurs traces de pas y sont toujours.",
+   "stats": [
+    {
+     "label": "Distance à la Terre",
+     "value": "384 400 km"
+    },
+    {
+     "label": "Diamètre",
+     "value": "3 474 km"
+    },
+    {
+     "label": "Premiers pas",
+     "value": "1969"
+    }
+   ],
+   "photo": "moon_moon",
+   "credit": "NASA / GSFC / Arizona State University (LRO)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Moon_nearside_LRO_5000.jpg"
+  },
+  {
+   "key": "planet:mars",
+   "name": "Mars",
+   "family": "Planète",
+   "rarity": "Nébuleuse",
+   "visual": "Planet",
+   "c1": "C1440E",
+   "c2": "7A2A10",
+   "size": 0.6,
+   "flavor": "Sa poussière rouge cache le plus haut volcan du système solaire.",
+   "stats": [
+    {
+     "label": "Distance au Soleil",
+     "value": "228 millions de km"
+    },
+    {
+     "label": "Diamètre",
+     "value": "6 779 km"
+    },
+    {
+     "label": "Lunes",
+     "value": "2"
+    }
+   ],
+   "photo": "planet_mars",
+   "credit": "NASA / USGS (Viking)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Mars_Valles_Marineris.jpeg"
+  },
+  {
+   "key": "moon:phobos",
+   "name": "Phobos",
+   "family": "Lune de Mars",
+   "rarity": "Poussière",
+   "visual": "Asteroid",
+   "c1": "8A7564",
+   "c2": "4A3D33",
+   "size": 0.5,
+   "flavor": "Elle se rapproche de Mars un peu chaque année. Un jour, elle se brisera.",
+   "stats": [
+    {
+     "label": "Diamètre",
+     "value": "22 km"
+    },
+    {
+     "label": "Tour de Mars",
+     "value": "7 h 39"
+    },
+    {
+     "label": "Découverte",
+     "value": "1877"
+    }
+   ],
+   "photo": "moon_phobos",
+   "credit": "NASA / JPL-Caltech / University of Arizona (HiRISE)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Phobos_colour_2008.jpg"
+  },
+  {
+   "key": "moon:deimos",
+   "name": "Déimos",
+   "family": "Lune de Mars",
+   "rarity": "Poussière",
+   "visual": "Asteroid",
+   "c1": "B09A85",
+   "c2": "5E4F42",
+   "size": 0.4,
+   "flavor": "Si petite qu'on pourrait en faire le tour à vélo dans la journée.",
+   "stats": [
+    {
+     "label": "Diamètre",
+     "value": "12 km"
+    },
+    {
+     "label": "Tour de Mars",
+     "value": "30 h"
+    },
+    {
+     "label": "Découverte",
+     "value": "1877"
+    }
+   ],
+   "photo": "moon_deimos",
+   "credit": "NASA / JPL / University of Arizona (HiRISE)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NASA-Deimos-MarsMoon-20090221.jpg"
+  },
+  {
+   "key": "dwarf:ceres",
+   "name": "Cérès",
+   "family": "Planète naine",
+   "rarity": "Lunaire",
+   "visual": "Moon",
+   "c1": "8E8A85",
+   "c2": "4E4B48",
+   "size": 0.5,
+   "flavor": "La reine de la ceinture d'astéroïdes porte des taches de sel brillantes.",
+   "stats": [
+    {
+     "label": "Distance au Soleil",
+     "value": "414 millions de km"
+    },
+    {
+     "label": "Diamètre",
+     "value": "940 km"
+    },
+    {
+     "label": "Découverte",
+     "value": "1801"
+    }
+   ],
+   "photo": "dwarf_ceres",
+   "credit": "NASA / JPL-Caltech / UCLA / MPS / DLR / IDA (Dawn)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Ceres_-_RC3_-_Haulani_Crater_(22381131691)_(cropped).jpg"
+  },
+  {
+   "key": "planet:jupiter",
+   "name": "Jupiter",
+   "family": "Planète",
+   "rarity": "Nébuleuse",
+   "visual": "GasGiant",
+   "c1": "D8B48A",
+   "c2": "A0623A",
+   "size": 1.0,
+   "flavor": "Sa Grande Tache rouge est une tempête plus large que la Terre.",
+   "stats": [
+    {
+     "label": "Distance au Soleil",
+     "value": "778 millions de km"
+    },
+    {
+     "label": "Diamètre",
+     "value": "139 820 km"
+    },
+    {
+     "label": "Lunes connues",
+     "value": "plus de 90"
+    }
+   ],
+   "photo": "planet_jupiter",
+   "credit": "NASA / ESA / STScI (Hubble, OPAL)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Jupiter_OPAL_2024.png"
+  },
+  {
+   "key": "moon:io",
+   "name": "Io",
+   "family": "Lune de Jupiter",
+   "rarity": "Lunaire",
+   "visual": "Lava",
+   "c1": "E8D36A",
+   "c2": "C2702E",
+   "size": 0.6,
+   "flavor": "Le monde le plus volcanique connu : ses volcans ne s'arrêtent jamais.",
+   "stats": [
+    {
+     "label": "Diamètre",
+     "value": "3 643 km"
+    },
+    {
+     "label": "Volcans actifs",
+     "value": "plus de 400"
+    },
+    {
+     "label": "Découverte",
+     "value": "1610"
+    }
+   ],
+   "photo": "moon_io",
+   "credit": "NASA / JPL / University of Arizona (Galileo)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Io_highest_resolution_natural_color.png"
+  },
+  {
+   "key": "moon:europa",
+   "name": "Europe",
+   "family": "Lune de Jupiter",
+   "rarity": "Lunaire",
+   "visual": "Moon",
+   "c1": "D9C7A8",
+   "c2": "8B5A3C",
+   "size": 0.55,
+   "flavor": "Sous sa glace dort un océan plus grand que tous ceux de la Terre.",
+   "stats": [
+    {
+     "label": "Diamètre",
+     "value": "3 122 km"
+    },
+    {
+     "label": "Surface",
+     "value": "-160 °C"
+    },
+    {
+     "label": "Découverte",
+     "value": "1610"
+    }
+   ],
+   "photo": "moon_europa",
+   "credit": "NASA / JPL / DLR (Galileo)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Europa-moon.jpg"
+  },
+  {
+   "key": "moon:ganymede",
+   "name": "Ganymède",
+   "family": "Lune de Jupiter",
+   "rarity": "Lunaire",
+   "visual": "Moon",
+   "c1": "9A8F86",
+   "c2": "5C534D",
+   "size": 0.7,
+   "flavor": "La plus grande lune du système solaire. Plus grande que Mercure !",
+   "stats": [
+    {
+     "label": "Diamètre",
+     "value": "5 268 km"
+    },
+    {
+     "label": "Rang",
+     "value": "plus grande lune"
+    },
+    {
+     "label": "Découverte",
+     "value": "1610"
+    }
+   ],
+   "photo": "moon_ganymede",
+   "credit": "NASA / JPL (Galileo)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Ganymede_g1_true-edit1.jpg"
+  },
+  {
+   "key": "moon:callisto",
+   "name": "Callisto",
+   "family": "Lune de Jupiter",
+   "rarity": "Lunaire",
+   "visual": "Moon",
+   "c1": "6E625A",
+   "c2": "3A332F",
+   "size": 0.65,
+   "flavor": "Couverte de cratères du sol au plafond : rien n'a effacé son passé.",
+   "stats": [
+    {
+     "label": "Diamètre",
+     "value": "4 821 km"
+    },
+    {
+     "label": "Âge de sa surface",
+     "value": "4 milliards d'années"
+    },
+    {
+     "label": "Découverte",
+     "value": "1610"
+    }
+   ],
+   "photo": "moon_callisto",
+   "credit": "NASA / JPL / DLR (Galileo)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Callisto.jpg"
+  },
+  {
+   "key": "planet:saturn",
+   "name": "Saturne",
+   "family": "Planète",
+   "rarity": "Nébuleuse",
+   "visual": "Ringed",
+   "c1": "E3CB8F",
+   "c2": "A98550",
+   "size": 0.9,
+   "flavor": "Ses anneaux sont faits de milliards de glaçons qui dansent en rond.",
+   "stats": [
+    {
+     "label": "Distance au Soleil",
+     "value": "1,43 milliard de km"
+    },
+    {
+     "label": "Diamètre",
+     "value": "116 460 km"
+    },
+    {
+     "label": "Lunes connues",
+     "value": "plus de 270"
+    }
+   ],
+   "photo": "planet_saturn",
+   "credit": "NASA / JPL-Caltech / SSI (Cassini), couleurs G. Ugarkovic",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png"
+  },
+  {
+   "key": "moon:mimas",
+   "name": "Mimas",
+   "family": "Lune de Saturne",
+   "rarity": "Poussière",
+   "visual": "Moon",
+   "c1": "BDBDBD",
+   "c2": "6E6E6E",
+   "size": 0.45,
+   "flavor": "Un cratère géant lui donne un air de station spatiale de film.",
+   "stats": [
+    {
+     "label": "Diamètre",
+     "value": "396 km"
+    },
+    {
+     "label": "Cratère Herschel",
+     "value": "130 km"
+    },
+    {
+     "label": "Découverte",
+     "value": "1789"
+    }
+   ],
+   "photo": "moon_mimas",
+   "credit": "NASA / JPL / Space Science Institute (Cassini)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Mimas_Masked.jpg"
+  },
+  {
+   "key": "moon:enceladus",
+   "name": "Encelade",
+   "family": "Lune de Saturne",
+   "rarity": "Lunaire",
+   "visual": "Moon",
+   "c1": "F2F6FA",
+   "c2": "A9C4D8",
+   "size": 0.5,
+   "flavor": "Ses geysers crachent de l'eau salée jusque dans l'espace.",
+   "stats": [
+    {
+     "label": "Diamètre",
+     "value": "504 km"
+    },
+    {
+     "label": "Surface",
+     "value": "-200 °C"
+    },
+    {
+     "label": "Découverte",
+     "value": "1789"
+    }
+   ],
+   "photo": "moon_enceladus",
+   "credit": "NASA / JPL / Space Science Institute (Cassini)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:PIA17202_-_Approaching_Enceladus.jpg"
+  },
+  {
+   "key": "moon:rhea",
+   "name": "Rhéa",
+   "family": "Lune de Saturne",
+   "rarity": "Poussière",
+   "visual": "Moon",
+   "c1": "C9C9C9",
+   "c2": "7A7A7A",
+   "size": 0.55,
+   "flavor": "Une boule de glace et de roche, aussi froide qu'un congélateur géant.",
+   "stats": [
+    {
+     "label": "Diamètre",
+     "value": "1 527 km"
+    },
+    {
+     "label": "Surface",
+     "value": "-200 °C"
+    },
+    {
+     "label": "Découverte",
+     "value": "1672"
+    }
+   ],
+   "photo": "moon_rhea",
+   "credit": "NASA / JPL / Space Science Institute (Cassini)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:PIA07763_Rhea_full_globe5.jpg"
+  },
+  {
+   "key": "moon:titan",
+   "name": "Titan",
+   "family": "Lune de Saturne",
+   "rarity": "Stellaire",
+   "visual": "Ocean",
+   "c1": "E0A848",
+   "c2": "9A6A22",
+   "size": 0.7,
+   "flavor": "Il y pleut du méthane sur des lacs de méthane. Ambiance garantie.",
+   "stats": [
+    {
+     "label": "Diamètre",
+     "value": "5 150 km"
+    },
+    {
+     "label": "Atmosphère",
+     "value": "plus épaisse que la nôtre"
+    },
+    {
+     "label": "Découverte",
+     "value": "1655"
+    }
+   ],
+   "photo": "moon_titan",
+   "credit": "NASA / JPL-Caltech / Space Science Institute (Cassini)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Titan_in_true_color.jpg"
+  },
+  {
+   "key": "moon:iapetus",
+   "name": "Japet",
+   "family": "Lune de Saturne",
+   "rarity": "Poussière",
+   "visual": "Moon",
+   "c1": "D8D2C8",
+   "c2": "3A2E26",
+   "size": 0.55,
+   "flavor": "Une face blanche comme la neige, l'autre noire comme le charbon.",
+   "stats": [
+    {
+     "label": "Diamètre",
+     "value": "1 469 km"
+    },
+    {
+     "label": "Particularité",
+     "value": "deux couleurs"
+    },
+    {
+     "label": "Découverte",
+     "value": "1671"
+    }
+   ],
+   "photo": "moon_iapetus",
+   "credit": "NASA / JPL / Space Science Institute (Cassini)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Iapetus_as_seen_by_Cassini_True_Color.png"
+  },
+  {
+   "key": "planet:uranus",
+   "name": "Uranus",
+   "family": "Planète",
+   "rarity": "Stellaire",
+   "visual": "GasGiant",
+   "c1": "A8DDE3",
+   "c2": "6FB3BE",
+   "size": 0.8,
+   "flavor": "Elle roule couchée sur le côté autour du Soleil, comme une bille.",
+   "stats": [
+    {
+     "label": "Distance au Soleil",
+     "value": "2,87 milliards de km"
+    },
+    {
+     "label": "Diamètre",
+     "value": "50 724 km"
+    },
+    {
+     "label": "Inclinaison",
+     "value": "98°"
+    }
+   ],
+   "photo": "planet_uranus",
+   "credit": "NASA / JPL (Voyager 2), couleurs Ardenau4",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Uranus_Voyager2_color_calibrated.png"
+  },
+  {
+   "key": "moon:miranda",
+   "name": "Miranda",
+   "family": "Lune d'Uranus",
+   "rarity": "Poussière",
+   "visual": "Moon",
+   "c1": "B5B5B5",
+   "c2": "6A6A6A",
+   "size": 0.45,
+   "flavor": "Elle abrite une falaise de 20 km de haut. Attention à la marche.",
+   "stats": [
+    {
+     "label": "Diamètre",
+     "value": "472 km"
+    },
+    {
+     "label": "Plus haute falaise",
+     "value": "environ 20 km"
+    },
+    {
+     "label": "Découverte",
+     "value": "1948"
+    }
+   ],
+   "photo": "moon_miranda",
+   "credit": "NASA / JPL (Voyager 2), traitement T. Stryk",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Voyager_2%27s_best_image_of_Miranda.jpg"
+  },
+  {
+   "key": "moon:titania",
+   "name": "Titania",
+   "family": "Lune d'Uranus",
+   "rarity": "Poussière",
+   "visual": "Moon",
+   "c1": "BFB3A8",
+   "c2": "6E655D",
+   "size": 0.5,
+   "flavor": "La plus grande lune d'Uranus porte le nom d'une reine des fées.",
+   "stats": [
+    {
+     "label": "Diamètre",
+     "value": "1 577 km"
+    },
+    {
+     "label": "Rang",
+     "value": "plus grande lune d'Uranus"
+    },
+    {
+     "label": "Découverte",
+     "value": "1787"
+    }
+   ],
+   "photo": "moon_titania",
+   "credit": "NASA / JPL (Voyager 2)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Titania_(moon)_color.jpg"
+  },
+  {
+   "key": "planet:neptune",
+   "name": "Neptune",
+   "family": "Planète",
+   "rarity": "Stellaire",
+   "visual": "GasGiant",
+   "c1": "4B70DD",
+   "c2": "2A3F9A",
+   "size": 0.8,
+   "flavor": "Les vents les plus rapides du système solaire soufflent ici.",
+   "stats": [
+    {
+     "label": "Distance au Soleil",
+     "value": "4,5 milliards de km"
+    },
+    {
+     "label": "Diamètre",
+     "value": "49 244 km"
+    },
+    {
+     "label": "Vents",
+     "value": "jusqu'à 2 100 km/h"
+    }
+   ],
+   "photo": "planet_neptune",
+   "credit": "NASA / JPL (Voyager 2), couleurs Ardenau4",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Neptune_Voyager2_color_calibrated.png"
+  },
+  {
+   "key": "moon:triton",
+   "name": "Triton",
+   "family": "Lune de Neptune",
+   "rarity": "Lunaire",
+   "visual": "Moon",
+   "c1": "D9C9C0",
+   "c2": "9A8580",
+   "size": 0.6,
+   "flavor": "Elle tourne à l'envers autour de Neptune. Une rebelle venue d'ailleurs.",
+   "stats": [
+    {
+     "label": "Diamètre",
+     "value": "2 707 km"
+    },
+    {
+     "label": "Surface",
+     "value": "-235 °C"
+    },
+    {
+     "label": "Découverte",
+     "value": "1846"
+    }
+   ],
+   "photo": "moon_triton",
+   "credit": "NASA / JPL / USGS (Voyager 2)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Triton_moon_mosaic_Voyager_2_(large).jpg"
+  },
+  {
+   "key": "dwarf:pluto",
+   "name": "Pluton",
+   "family": "Planète naine",
+   "rarity": "Stellaire",
+   "visual": "Moon",
+   "c1": "E8D5BE",
+   "c2": "A0705A",
+   "size": 0.55,
+   "flavor": "Elle n'est plus une planète, mais elle a un cœur de glace bien visible.",
+   "stats": [
+    {
+     "label": "Distance au Soleil",
+     "value": "5,9 milliards de km"
+    },
+    {
+     "label": "Diamètre",
+     "value": "2 377 km"
+    },
+    {
+     "label": "Découverte",
+     "value": "1930"
+    }
+   ],
+   "photo": "dwarf_pluto",
+   "credit": "NASA / JHU APL / SwRI (New Horizons)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.png"
+  },
+  {
+   "key": "moon:charon",
+   "name": "Charon",
+   "family": "Lune de Pluton",
+   "rarity": "Lunaire",
+   "visual": "Moon",
+   "c1": "B0A8A2",
+   "c2": "6B5A55",
+   "size": 0.5,
+   "flavor": "Si grande à côté de Pluton qu'elles tournent toutes les deux en duo.",
+   "stats": [
+    {
+     "label": "Diamètre",
+     "value": "1 212 km"
+    },
+    {
+     "label": "Distance à Pluton",
+     "value": "19 600 km"
+    },
+    {
+     "label": "Découverte",
+     "value": "1978"
+    }
+   ],
+   "photo": "moon_charon",
+   "credit": "NASA / JHU APL / SwRI (New Horizons)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Charon_in_True_Color_-_High-Res.png"
+  },
+  {
+   "key": "dwarf:haumea",
+   "name": "Hauméa",
+   "family": "Planète naine",
+   "rarity": "Poussière",
+   "visual": "Asteroid",
+   "c1": "E6E6E6",
+   "c2": "8A8A8A",
+   "size": 0.4,
+   "flavor": "Elle tourne si vite sur elle-même qu'elle s'est étirée comme un ballon de rugby.",
+   "stats": [
+    {
+     "label": "Distance au Soleil",
+     "value": "6,5 milliards de km"
+    },
+    {
+     "label": "Une journée",
+     "value": "3 h 55"
+    },
+    {
+     "label": "Découverte",
+     "value": "2004"
+    }
+   ],
+   "photo": "dwarf_haumea",
+   "credit": "NASA / ESA (Hubble)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Haumea_Hubble.png"
+  },
+  {
+   "key": "dwarf:makemake",
+   "name": "Makémaké",
+   "family": "Planète naine",
+   "rarity": "Poussière",
+   "visual": "Moon",
+   "c1": "D9A27A",
+   "c2": "8A5A3A",
+   "size": 0.4,
+   "flavor": "Découverte juste après Pâques, elle porte le nom d'un dieu de l'île de Pâques.",
+   "stats": [
+    {
+     "label": "Distance au Soleil",
+     "value": "6,8 milliards de km"
+    },
+    {
+     "label": "Diamètre",
+     "value": "environ 1 430 km"
+    },
+    {
+     "label": "Découverte",
+     "value": "2005"
+    }
+   ],
+   "photo": "dwarf_makemake",
+   "credit": "NASA / ESA / A. Parker et M. Buie, SwRI (Hubble)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Makemake_moon_Hubble_image_only.jpg"
+  },
+  {
+   "key": "dwarf:eris",
+   "name": "Éris",
+   "family": "Planète naine",
+   "rarity": "Poussière",
+   "visual": "Moon",
+   "c1": "EDEDED",
+   "c2": "9A9A9A",
+   "size": 0.4,
+   "flavor": "C'est à cause d'elle que Pluton a perdu son titre de planète.",
+   "stats": [
+    {
+     "label": "Distance au Soleil",
+     "value": "10 milliards de km"
+    },
+    {
+     "label": "Diamètre",
+     "value": "2 326 km"
+    },
+    {
+     "label": "Découverte",
+     "value": "2005"
+    }
+   ],
+   "photo": "dwarf_eris",
+   "credit": "NASA / ESA / M. Brown, Caltech (Hubble)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Eris_and_Dysnomia_(captured_by_the_Hubble_Space_Telescope).jpg"
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+using UnityEngine;
+
+// "Studio photo" de la carte 3D (objet Card3DStudio de la scène Main, placé loin de l'écran).
+// - FrontCamera / BackCamera filment le vrai prefab Card (recto / verso) dans CardFront / CardBack.renderTexture ;
+// - ces deux images sont collées sur le modèle 3D (Card3D.asset), éclairé par les lumières du studio ;
+// - ViewCamera filme la carte 3D dans Card3DView.renderTexture, affichée dans l'interface par Card3DDisplay.
+// Les caméras ne tournent que pendant qu'une carte 3D est affichée.
+public class Card3DStudio : MonoBehaviour
+{
+    [Header("Faces (prefab Card filmé)")]
+    [SerializeField] CardView frontView;
+    [SerializeField] CardView backView;
+
+    [Header("Caméras")]
+    [SerializeField] Camera frontCamera;
+    [SerializeField] Camera backCamera;
+    [SerializeField] Camera viewCamera;
+
+    [Header("Carte 3D")]
+    [SerializeField] Transform card;
+    [SerializeField] MeshRenderer cardRenderer;       // matériau n°2 = la tranche
+    [SerializeField] float edgeGlow = 0.45f;          // la tranche brille un peu de sa couleur (bloom)
+    [Tooltip("Cache le faux reflet blanc de la carte 2D : en 3D, ce sont les vraies lumières qui font les reflets")]
+    [SerializeField] bool hideFlatShine = true;
+
+    [Header("Effets Supernova (couronne, braises…)")]
+    [SerializeField] SupernovaFX fx;
+
+    MaterialPropertyBlock edgeBlock;
+    bool prismatic;
+
+    public Texture Output => viewCamera.targetTexture;
+
+    void Awake() => SetCameras(false);
+
+    public void Show(CardDef c, bool prism)
+    {
+        prismatic = prism;
+        frontView.useInputTilt = false;
+        backView.useInputTilt = false;
+        frontView.Setup(c, prism, true);
+        backView.Setup(c, prism, false);
+        if (hideFlatShine)
+        {
+            var shine = frontView.transform.Find("Flipper/Front/Shine");
+            if (shine != null) shine.gameObject.SetActive(false);
+        }
+        SetEdgeColor(RarityInfo.GetColor(c.rarity));
+        if (fx != null) fx.SetCard(c, prism);
+        SetCameras(true);
+    }
+
+    public void Hide()
+    {
+        if (fx != null) fx.SetCard(null, false);
+        SetCameras(false);
+    }
+
+    // Étincelles au retournement (Supernova)
+    public void Burst()
+    {
+        if (fx != null) fx.Burst();
+    }
+
+    // Position de la carte : inclinaison (degrés) + angle de retournement (0 = recto, 180 = verso)
+    public void SetPose(Vector2 tilt, float flipAngle, float bob)
+    {
+        card.localRotation = Quaternion.Euler(tilt.y, flipAngle + tilt.x, 0f);
+        card.localPosition = new Vector3(0f, bob, 0f);
+        Vector2 holo = new Vector2(-tilt.x, tilt.y) / 40f;   // le holo suit l'inclinaison
+        frontView.extraTilt = holo;
+        backView.extraTilt = holo;
+        if (prismatic) SetEdgeColor(Color.HSVToRGB(Mathf.Repeat(Time.time * 0.12f, 1f), 0.5f, 1f));
+    }
+
+    void SetCameras(bool on)
+    {
+        frontCamera.enabled = on;
+        backCamera.enabled = on;
+        viewCamera.enabled = on;
+    }
+
+    // Couleur de la tranche = couleur de la rareté (seulement le matériau n°2, sans copier le matériau)
+    void SetEdgeColor(Color c)
+    {
+        if (edgeBlock == null) edgeBlock = new MaterialPropertyBlock();
+        cardRenderer.GetPropertyBlock(edgeBlock, 2);
+        edgeBlock.SetColor("_BaseColor", c);
+        edgeBlock.SetColor("_EmissionColor", c * edgeGlow);
+        cardRenderer.SetPropertyBlock(edgeBlock, 2);
+    }
+}

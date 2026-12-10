@@ -12,8 +12,10 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
     [SerializeField] Text info, dustText;
     [SerializeField] JuicyButton craftBtn;
     [SerializeField] CardView cardPrefab;
+    [SerializeField] Card3DDisplay card3D;   // Supernova : la carte s'affiche en vraie 3D
 
     CardDef card;
+    bool is3D;
     System.Action onChanged;
     bool changed, busy, dragging, closing;
     CanvasGroup cg;
@@ -32,10 +34,13 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
 
         var d = Save.Data;
         bool owned = Save.Owned(card.id) > 0;
+        if (card3D != null) card3D.Detach();   // avant de détruire l'ancienne carte
         if (cv != null) Destroy(cv.gameObject);
         cv = CardView.Spawn(cardPrefab, tiltRoot, card, d.prismCounts[card.id] > 0, false);
         tiltRoot.localScale = Vector3.one;
         tiltRoot.localEulerAngles = Vector3.zero;
+        is3D = card.Is3D && card3D != null;
+        if (is3D) card3D.AttachTo(cv, false);   // face cachée ; se retourne juste après si on la possède
 
         craftBtn.gameObject.SetActive(!owned);
         if (!owned)
@@ -55,8 +60,9 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
         if (owned)
         {
             var view = cv;
-            Tween.Delay(view, 0.12f, () => view.Flip(0.35f,
-                () => Juice.Burst(view.rt.position, RarityInfo.GetColor(card.rarity), 14, 600f, 0.5f, 28f, -300f)));
+            System.Action burst = () => Juice.Burst(view.rt.position, RarityInfo.GetColor(card.rarity), 14, 600f, 0.5f, 28f, -300f);
+            if (is3D) Tween.Delay(view, 0.12f, () => card3D.Flip(0.6f, burst, () => card3D.tapToFlip = true));
+            else Tween.Delay(view, 0.12f, () => view.Flip(0.35f, burst));
         }
     }
 
@@ -94,7 +100,8 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
         busy = true;
         changed = true;
         dustText.text = Save.Data.dust.ToString();
-        Tween.Scale(craftBtn.RT, 0f, 0.25f, Ease.InBack, 0f, () => craftBtn.gameObject.SetActive(false));
+        Tween.Scale(craftBtn.RT, 0f, 0.25f, Ease.InBack);
+        Tween.Delay(this, 0.25f, () => craftBtn.gameObject.SetActive(false)); // à part : un appui sur le bouton ne peut pas l'annuler
 
         // Même anticipation que dans un booster, puis révélation
         int r = (int)card.rarity;
@@ -112,7 +119,7 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
         }, () =>
         {
             cv.rt.anchoredPosition = Vector2.zero;
-            cv.Flip(0.34f, () =>
+            System.Action reveal = () =>
             {
                 cv.SetBackTint(rc, 0f);
                 Sfx.StopRiser();
@@ -120,7 +127,9 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
                 cv.newBadge.SetActive(true);
                 cv.newBadge.transform.localScale = Vector3.zero;
                 Tween.Scale(cv.newBadge.transform, 1f, 0.6f, Ease.OutElastic, 0.1f);
-            }, () => { busy = false; UpdateInfo(); });
+            };
+            if (is3D) card3D.Flip(0.6f, reveal, () => { busy = false; card3D.tapToFlip = true; UpdateInfo(); });
+            else cv.Flip(0.34f, reveal, () => { busy = false; UpdateInfo(); });
         });
     }
 
@@ -144,7 +153,7 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
 
     void Update()
     {
-        if (cv == null) return;
+        if (cv == null || is3D) return;   // la carte 3D gère elle-même sa rotation au doigt
         if (!dragging) tilt = Vector2.Lerp(tilt, Vector2.zero, 1f - Mathf.Exp(-5f * Time.deltaTime));
         cv.extraTilt = tilt * 1.5f;
         // Faux effet 3D : on écrase la carte horizontalement selon l'angle
@@ -161,6 +170,7 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
         Tween.Fade(cg, 0f, 0.2f, null, 0f, () =>
         {
             if (changed) onChanged?.Invoke();
+            if (card3D != null) card3D.Detach();   // avant de détruire la carte
             if (cv != null) { Destroy(cv.gameObject); cv = null; }
             gameObject.SetActive(false);
         });

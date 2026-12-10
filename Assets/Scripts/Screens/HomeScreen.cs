@@ -87,7 +87,10 @@ public class HomeScreen : GameScreen
         Sfx.Whoosh(0.8f);
         Juice.Flash(new Color(1f, 1f, 1f, 0.6f), 0.4f);
         Juice.Burst(pack.rt.position, new Color(0.8f, 0.6f, 1f), 40, 1200f, 0.8f, 40f, -600f);
-        Tween.Scale(pack.rt, 1.3f, 0.3f, Ease.InBack, 0f, () => GameManager.I.Show<OpeningScreen>());
+        Tween.Scale(pack.rt, 1.3f, 0.3f, Ease.InBack);
+        // Changement d'écran sur un minuteur à part : si on touche le booster pendant l'animation,
+        // l'animation du bouton remplace celle-ci, et l'écran ne changeait jamais (bug du 10/12/2026).
+        Tween.Delay(this, 0.3f, () => GameManager.I.Show<OpeningScreen>());
     }
 
     public void ShowCollection() => GameManager.I.Show<CollectionScreen>();

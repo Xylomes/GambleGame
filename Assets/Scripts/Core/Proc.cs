@@ -284,7 +284,7 @@ public static class Proc
     static readonly List<(CardDef card, UnityEngine.UI.RawImage target)> pending = new List<(CardDef, UnityEngine.UI.RawImage)>();
     static ArtLoader loader;
 
-    public static bool HasArt(CardDef c) => artCache.TryGetValue(c.id, out var t) && t != null;
+    public static bool HasArt(CardDef c) => Photo(c) != null || (artCache.TryGetValue(c.id, out var t) && t != null);
 
     // Affiche l'illustration sur "target" : tout de suite si elle est prête, sinon dès qu'elle est générée
     public static void RequestArt(CardDef c, UnityEngine.UI.RawImage target)
@@ -337,8 +337,23 @@ public static class Proc
         }
     }
 
+    // Vraie photo de la carte (Resources/Cards/Photos), ou null si elle n'en a pas
+    static readonly Dictionary<int, Texture2D> photoCache = new Dictionary<int, Texture2D>();
+    public static Texture2D Photo(CardDef c)
+    {
+        if (!c.HasPhoto) return null;
+        if (photoCache.TryGetValue(c.id, out var t) && t != null) return t;
+        t = Resources.Load<Texture2D>(CardDatabase.PhotoFolder + c.photo);
+        if (t == null) Debug.LogWarning("[Proc] Photo introuvable : Resources/" + CardDatabase.PhotoFolder + c.photo);
+        else t.wrapMode = TextureWrapMode.Clamp;
+        photoCache[c.id] = t;
+        return t;
+    }
+
     public static Texture2D Art(CardDef c)
     {
+        var photo = Photo(c);
+        if (photo != null) return photo;
         if (artCache.TryGetValue(c.id, out var cached) && cached != null) { TouchArt(c.id); return cached; }
 
         var px = new Color[S * S];

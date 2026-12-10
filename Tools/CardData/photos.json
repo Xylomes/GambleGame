@@ -1,0 +1,302 @@
+{
+ "star:sun": {
+  "file": "The_Sun_in_white_light.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:MotloAstro&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:MotloAstro (page does not exist)\">Matúš Motlo</a>",
+  "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/The_Sun_in_white_light.jpg/1280px-The_Sun_in_white_light.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3648,
+  "h": 3648,
+  "page": "https://commons.wikimedia.org/wiki/File:The_Sun_in_white_light.jpg"
+ },
+ "planet:mercury": {
+  "file": "Mercury_in_true_color.jpg",
+  "license": "Public domain",
+  "artist": "NASA/Johns Hopkins University Applied Physics Laboratory/Arizona State University/Carnegie Institution of Washington",
+  "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://photojournal.jpl.nasa.gov/catalog/PIA11364\">https://photojournal.jpl.nasa.gov/catalog/PIA11364</a>",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Mercury_in_true_color.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 1040,
+  "h": 1040,
+  "page": "https://commons.wikimedia.org/wiki/File:Mercury_in_true_color.jpg"
+ },
+ "planet:venus": {
+  "file": "Venus_from_Mariner_10.jpg",
+  "license": "Public domain",
+  "artist": "NASA/JPL-Caltech",
+  "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://solarsystem.nasa.gov/resources/2524/newly-processed-views-of-venus-from-mariner-10/\">https://solarsystem.nasa.gov/resources/2524/newly-processed-views-of-venus-from-mariner-10/</a>",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Venus_from_Mariner_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 1000,
+  "h": 1000,
+  "page": "https://commons.wikimedia.org/wiki/File:Venus_from_Mariner_10.jpg"
+ },
+ "planet:earth": {
+  "file": "Meteosat-12-fci-march-equinox-2025-noon.jpg",
+  "license": "Attribution",
+  "artist": "EUMETSAT",
+  "credit": "eumetsat.int",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Meteosat-12-fci-march-equinox-2025-noon.jpg/1280px-Meteosat-12-fci-march-equinox-2025-noon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 12261,
+  "h": 12261,
+  "page": "https://commons.wikimedia.org/wiki/File:Meteosat-12-fci-march-equinox-2025-noon.jpg"
+ },
+ "moon:moon": {
+  "file": "FullMoon2010.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Gregory H. Revera",
+  "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/FullMoon2010.jpg/1280px-FullMoon2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2580,
+  "h": 2452,
+  "page": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg"
+ },
+ "planet:mars": {
+  "file": "Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png",
+  "license": "CC BY 2.0",
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/53460575@N03\">Kevin Gill</a> from Los Angeles, CA, United States",
+  "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/kevinmgill/51831155718/\">Mars - August 30 2021</a>",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png/1280px-Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1558,
+  "h": 1558,
+  "page": "https://commons.wikimedia.org/wiki/File:Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png"
+ },
+ "moon:phobos": {
+  "file": "Phobos_colour_2008.jpg",
+  "license": "Public domain",
+  "artist": "NASA / JPL-Caltech / University of Arizona",
+  "credit": "<a rel=\"nofollow\" class=\"external free\" data-mw-original-href=\"http://photojournal.jpl.nasa.gov/catalog/PIA10368\" href=\"https://photojournal.jpl.nasa.gov/catalog/PIA10368\">http://photojournal.jpl.nasa.gov/catalog/PIA10368</a>",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Phobos_colour_2008.jpg/1280px-Phobos_colour_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3500,
+  "h": 3300,
+  "page": "https://commons.wikimedia.org/wiki/File:Phobos_colour_2008.jpg"
+ },
+ "moon:deimos": {
+  "file": "NASA-Deimos-MarsMoon-20090221.jpg",
+  "license": "Public domain",
+  "artist": "NASA/JPL/University of Arizona",
+  "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://hirise.lpl.arizona.edu/images/2009/deimos/ESP_012068_9000_COLOR5.tif\">http://hirise.lpl.arizona.edu/images/2009/deimos/ESP_012068_9000_COLOR5.tif</a>",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/NASA-Deimos-MarsMoon-20090221.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 630,
+  "h": 630,
+  "page": "https://commons.wikimedia.org/wiki/File:NASA-Deimos-MarsMoon-20090221.jpg"
+ },
+ "dwarf:ceres": {
+  "file": "Ceres_-_RC3_-_Haulani_Crater_(22381131691)_(cropped).jpg",
+  "license": "Public domain",
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/132160802@N06\">Justin Cowart</a>",
+  "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/132160802@N06/22381131691/\">Ceres - RC3 - Haulani Crater</a>",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Ceres_-_RC3_-_Haulani_Crater_%2822381131691%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 852,
+  "h": 836,
+  "page": "https://commons.wikimedia.org/wiki/File:Ceres_-_RC3_-_Haulani_Crater_(22381131691)_(cropped).jpg"
+ },
+ "planet:jupiter": {
+  "file": "Jupiter_OPAL_2024.png",
+  "license": "Public domain",
+  "artist": "NASA/STSCI (S.T.A.R.S)",
+  "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://hubblesite.org/contents/media/images/2024/009/01HPMN3ZGXFN1E0M1W5Y8AVCAM?news=true\">https://hubblesite.org/contents/media/images/2024/009/01HPMN3ZGXFN1E0M1W5Y8AVCAM?news=true</a>",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Jupiter_OPAL_2024.png/1280px-Jupiter_OPAL_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1810,
+  "h": 1639,
+  "page": "https://commons.wikimedia.org/wiki/File:Jupiter_OPAL_2024.png"
+ },
+ "moon:io": {
+  "file": "Io_highest_resolution_natural_color.png",
+  "license": "Public domain",
+  "artist": "NASA",
+  "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://photojournal.jpl.nasa.gov/catalog/PIA02308\">https://photojournal.jpl.nasa.gov/catalog/PIA02308</a>",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Io_highest_resolution_natural_color.png/1280px-Io_highest_resolution_natural_color.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3196,
+  "h": 3196,
+  "page": "https://commons.wikimedia.org/wiki/File:Io_highest_resolution_natural_color.png"
+ },
+ "moon:europa": {
+  "file": "Europa_-_Perijove_45_(cropped).png",
+  "license": "CC BY 2.0",
+  "artist": "NASA/JPL-Caltech/SwRI/MSSS/Kevin M. Gill",
+  "credit": "<a href=\"//commons.wikimedia.org/wiki/File:Europa_-_Perijove_45_(53255790801).png\" title=\"File:Europa - Perijove 45 (53255790801).png\">File:Europa - Perijove 45 (53255790801).png</a>, from <a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/kevinmgill/53255790801\">https://www.flickr.com/photos/kevinmgill/53255790801</a>",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Europa_-_Perijove_45_%28cropped%29.png/1280px-Europa_-_Perijove_45_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1700,
+  "h": 1700,
+  "page": "https://commons.wikimedia.org/wiki/File:Europa_-_Perijove_45_(cropped).png"
+ },
+ "moon:ganymede": {
+  "file": "Ganymede_-_Perijove_34_Composite.png",
+  "license": "CC BY 2.0",
+  "artist": "NASA/JPL-Caltech/SwRI/MSSS/<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/kevinmgill/\">Kevin M. Gill</a>",
+  "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/kevinmgill/51238659798/\">Ganymede - Perijove 34 Composite</a>",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Ganymede_-_Perijove_34_Composite.png/1280px-Ganymede_-_Perijove_34_Composite.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3445,
+  "h": 3445,
+  "page": "https://commons.wikimedia.org/wiki/File:Ganymede_-_Perijove_34_Composite.png"
+ },
+ "moon:callisto": {
+  "file": "Callisto_VGR2_C2060635_OGB.png",
+  "license": "CC BY-SA 2.0",
+  "artist": "zelario12",
+  "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/197038812@N04/54002253611/\">https://www.flickr.com/photos/197038812@N04/54002253611/</a>",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Callisto_VGR2_C2060635_OGB.png/1280px-Callisto_VGR2_C2060635_OGB.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1800,
+  "h": 1800,
+  "page": "https://commons.wikimedia.org/wiki/File:Callisto_VGR2_C2060635_OGB.png"
+ },
+ "planet:saturn": {
+  "file": "Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png",
+  "license": "Public domain",
+  "artist": "NASA / JPL-Caltech / SSI / color composite by Gordan Ugarkovic",
+  "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.planetary.org/space-images/saturn_globe_rings_open_ugodan\">https://www.planetary.org/space-images/saturn_globe_rings_open_ugodan</a>",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Saturn_global_view_from_Cassini%2C_rings_open_Better_Colour.png/1280px-Saturn_global_view_from_Cassini%2C_rings_open_Better_Colour.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5500,
+  "h": 2200,
+  "page": "https://commons.wikimedia.org/wiki/File:Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png"
+ },
+ "moon:mimas": {
+  "file": "Mimas_Masked.jpg",
+  "license": "Public domain",
+  "artist": "NASA / JPL / Space Science Institute",
+  "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://ciclops.org/view/6199/Mimas_Rev_126_Flyby_Raw_Preview_1\">http://ciclops.org/view/6199/Mimas_Rev_126_Flyby_Raw_Preview_1</a>",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Mimas_Masked.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 1280,
+  "h": 1280,
+  "page": "https://commons.wikimedia.org/wiki/File:Mimas_Masked.jpg"
+ },
+ "moon:enceladus": {
+  "file": "PIA17202_-_Approaching_Enceladus.jpg",
+  "license": "Public domain",
+  "artist": "<a href=\"https://en.wikipedia.org/wiki/NASA\" class=\"extiw\" title=\"wikipedia:NASA\">National Aeronautics and Space Administration</a> (NASA) / <a href=\"https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory\" class=\"extiw\" title=\"wikipedia:Jet Propulsion Laboratory\">Jet Propulsion Laboratory</a> (JPL)",
+  "credit": "<b><a rel=\"nofollow\" class=\"external text\" data-mw-original-href=\"http://photojournal.jpl.nasa.gov/catalog/PIA17202\" href=\"https://photojournal.jpl.nasa.gov/catalog/PIA17202\">PIA17202</a></b> from the <a rel=\"nofollow\" class=\"external text\" data-mw-original-href=\"http://photojournal.jpl.nasa.gov/\" href=\"https://photojournal.jpl.nasa.gov/\">NASA/JPL Photojournal</a>",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/PIA17202_-_Approaching_Enceladus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 1020,
+  "h": 1020,
+  "page": "https://commons.wikimedia.org/wiki/File:PIA17202_-_Approaching_Enceladus.jpg"
+ },
+ "moon:rhea": {
+  "file": "PIA07763_Rhea_full_globe5.jpg",
+  "license": "Public domain",
+  "artist": "<a href=\"https://en.wikipedia.org/wiki/National_Aeronautics_and_Space_Administration\" class=\"extiw\" title=\"w:National Aeronautics and Space Administration\">NASA</a>/<a href=\"https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory\" class=\"extiw\" title=\"w:Jet Propulsion Laboratory\">JPL</a>/<a href=\"https://en.wikipedia.org/wiki/Space_Science_Institute\" class=\"extiw\" title=\"w:Space Science Institute\">Space Science Institute</a>",
+  "credit": "<a rel=\"nofollow\" class=\"external free\" data-mw-original-href=\"http://photojournal.jpl.nasa.gov/catalog/PIA07763\" href=\"https://photojournal.jpl.nasa.gov/catalog/PIA07763\">http://photojournal.jpl.nasa.gov/catalog/PIA07763</a>",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/PIA07763_Rhea_full_globe5.jpg/1280px-PIA07763_Rhea_full_globe5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4920,
+  "h": 4920,
+  "page": "https://commons.wikimedia.org/wiki/File:PIA07763_Rhea_full_globe5.jpg"
+ },
+ "moon:titan": {
+  "file": "Titan_in_true_color_by_Kevin_M._Gill.jpg",
+  "license": "CC BY 2.0",
+  "artist": "NASA/JPL-Caltech/SSI/Kevin M. Gill",
+  "credit": "<a href=\"//commons.wikimedia.org/wiki/File:Titan_-_December_16_2011_(40047599334).jpg\" title=\"File:Titan - December 16 2011 (40047599334).jpg\">File:Titan - December 16 2011 (40047599334).jpg</a> by <a rel=\"nofollow\" class=\"external autonumber\" href=\"https://www.flickr.com/photos/kevinmgill/40047599334/\">[1]</a>",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Titan_in_true_color_by_Kevin_M._Gill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 750,
+  "h": 750,
+  "page": "https://commons.wikimedia.org/wiki/File:Titan_in_true_color_by_Kevin_M._Gill.jpg"
+ },
+ "moon:iapetus": {
+  "file": "Iapetus_as_seen_by_Cassini_True_Color.png",
+  "license": "Public domain",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Anonymsiy\" title=\"User:Anonymsiy\">Anonymsiy</a>",
+  "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Iapetus_as_seen_by_Cassini_True_Color.png/1280px-Iapetus_as_seen_by_Cassini_True_Color.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4224,
+  "h": 4032,
+  "page": "https://commons.wikimedia.org/wiki/File:Iapetus_as_seen_by_Cassini_True_Color.png"
+ },
+ "planet:uranus": {
+  "file": "Uranus_Voyager2_color_calibrated.png",
+  "license": "CC0",
+  "artist": "Ardenau4",
+  "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span><br>also published on Flickr: <a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/197038812@N04/53449450202/\">https://www.flickr.com/photos/197038812@N04/53449450202/</a>",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Uranus_Voyager2_color_calibrated.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 830,
+  "h": 830,
+  "page": "https://commons.wikimedia.org/wiki/File:Uranus_Voyager2_color_calibrated.png"
+ },
+ "moon:miranda": {
+  "file": "Miranda_mosaic_in_color_-_Voyager_2.png",
+  "license": "CC BY-SA 2.0",
+  "artist": "zelario12",
+  "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/197038812@N04/53467048107/\">https://www.flickr.com/photos/197038812@N04/53467048107/</a>",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Miranda_mosaic_in_color_-_Voyager_2.png/1280px-Miranda_mosaic_in_color_-_Voyager_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2320,
+  "h": 2320,
+  "page": "https://commons.wikimedia.org/wiki/File:Miranda_mosaic_in_color_-_Voyager_2.png"
+ },
+ "moon:titania": {
+  "file": "Titania_VGR2_C2684315.png",
+  "license": "CC BY-SA 2.0",
+  "artist": "zelario12",
+  "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/197038812@N04/53515363728/\">https://www.flickr.com/photos/197038812@N04/53515363728/</a>",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Titania_VGR2_C2684315.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 646,
+  "h": 646,
+  "page": "https://commons.wikimedia.org/wiki/File:Titania_VGR2_C2684315.png"
+ },
+ "planet:neptune": {
+  "file": "Neptune_Voyager2_color_calibrated.png",
+  "license": "CC0",
+  "artist": "NASA / Voyager 2 / PDS / OPUS / Ardenau4",
+  "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span><br>also published on Flickr: <a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/197038812@N04/53446862462/\">https://www.flickr.com/photos/197038812@N04/53446862462/</a>",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Neptune_Voyager2_color_calibrated.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 1200,
+  "h": 1200,
+  "page": "https://commons.wikimedia.org/wiki/File:Neptune_Voyager2_color_calibrated.png"
+ },
+ "moon:triton": {
+  "file": "Triton-usgs23-with-frame.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Michael T. Bland, U.S. Geological Survey (USGS)",
+  "credit": "<p><a rel=\"nofollow\" class=\"external free\" href=\"https://www.sciencebase.gov/catalog/item/6515fe80d34e469cabfce1bb\">https://www.sciencebase.gov/catalog/item/6515fe80d34e469cabfce1bb</a>\n</p>\n<a rel=\"nofollow\" class=\"external free\" href=\"https://iopscience.iop.org/article/10.3847/PSJ/ad33ca#psjad33cas6\">https://iopscience.iop.org/article/10.3847/PSJ/ad33ca#psjad33cas6</a>",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Triton-usgs23-with-frame.jpg/1280px-Triton-usgs23-with-frame.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5000,
+  "h": 5000,
+  "page": "https://commons.wikimedia.org/wiki/File:Triton-usgs23-with-frame.jpg"
+ },
+ "dwarf:pluto": {
+  "file": "Pluto_in_True_Color_-_High-Res.png",
+  "license": "Public domain",
+  "artist": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex Parker",
+  "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://pluto.jhuapl.edu/Galleries/Featured-Images/image.php?page=1&amp;gallery_id=2&amp;image_id=543\">http://pluto.jhuapl.edu/Galleries/Featured-Images/image.php?page=1&amp;gallery_id=2&amp;image_id=543</a>",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Pluto_in_True_Color_-_High-Res.png/1280px-Pluto_in_True_Color_-_High-Res.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 8000,
+  "h": 8000,
+  "page": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.png"
+ },
+ "moon:charon": {
+  "file": "Charon_in_True_Color_-_High-Res.png",
+  "license": "Public domain",
+  "artist": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex Parker",
+  "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://pluto.jhuapl.edu/Multimedia/Science-Photos/image.php?page=1&amp;gallery_id=2&amp;image_id=544\">http://pluto.jhuapl.edu/Multimedia/Science-Photos/image.php?page=1&amp;gallery_id=2&amp;image_id=544</a>",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Charon_in_True_Color_-_High-Res.png/1280px-Charon_in_True_Color_-_High-Res.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2000,
+  "h": 2000,
+  "page": "https://commons.wikimedia.org/wiki/File:Charon_in_True_Color_-_High-Res.png"
+ },
+ "dwarf:haumea": {
+  "file": "Haumea_Hubble.png",
+  "license": "Public domain",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Renerpho\" title=\"User:Renerpho\">Renerpho</a>",
+  "credit": "From 28x39s WFC3 exposures (images ico803sxq - ico803tmq), in public domain since 2016-05-13. Darin Ragozzine, Florida Institute of Technology: The Intriguing Formation of Haumea's Satellites (HST Proposal 13873)",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Haumea_Hubble.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 300,
+  "h": 300,
+  "page": "https://commons.wikimedia.org/wiki/File:Haumea_Hubble.png"
+ },
+ "dwarf:makemake": {
+  "file": "Makemake_and_its_moon.jpg",
+  "license": "CC BY 4.0",
+  "artist": "NASA, ESA, and A. Parker and M. Buie (Southwest Research Institute)",
+  "credit": "<a rel=\"nofollow\" class=\"external autonumber\" href=\"https://www.spacetelescope.org/images/opo1618b/\">[1]</a> or <a rel=\"nofollow\" class=\"external autonumber\" href=\"https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22target_name%22%2C%22niceName%22%3A%22target_name%22%2C%22values%22%3A%5B%5D%2C%22valString%22%3A%22Makemake%22%2C%22isDate%22%3Afalse%2C%22freeText%22%3A%22Makemake%22%2C%22displayString%22%3A%22Makemake%22%7D%5D%2C%22position%22%3A%22undefined%2C%20undefined%2C%20undefined%22%2C%22paramsService%22%3A%22Mast.Caom.Filtered%22%2C%22title%22%3A%22MAST%3A%20%20Advanced%20Search%201%22%2C%22tooltip%22%3A%22Makemake%3B%20%22%2C%22columns%22%3A%22*%22%2C%22columnsConfig%22%3A%22Mast.Caom.Cone%22%7D\">[2]</a>",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Makemake_and_its_moon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 600,
+  "h": 600,
+  "page": "https://commons.wikimedia.org/wiki/File:Makemake_and_its_moon.jpg"
+ },
+ "dwarf:eris": {
+  "file": "Eris_and_moon_Dysnomia_JWST_NIRCam.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "NASA/ESA/CSA JWST NIRCam; Ana Carolina de Souza Feliciano et al. &amp; <a href=\"//commons.wikimedia.org/wiki/User:Meli_thev\" title=\"User:Meli thev\">Melina Thévenot</a>",
+  "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Eris_and_moon_Dysnomia_JWST_NIRCam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 588,
+  "h": 588,
+  "page": "https://commons.wikimedia.org/wiki/File:Eris_and_moon_Dysnomia_JWST_NIRCam.jpg"
+ }
+}
