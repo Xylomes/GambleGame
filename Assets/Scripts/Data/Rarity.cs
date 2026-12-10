@@ -28,7 +28,7 @@ public static class RarityInfo
     public static readonly int[] CraftCost = { 40, 100, 400, 1600, 4000 };
 
     // Chance qu'une carte sorte en version Prismatique (toutes raretés)
-    public const float PrismaticChance = 0.02f;
+    public const float PrismaticChance = 0.005f;
     public const int PrismaticDustMultiplier = 3;
 
     public static string Name(Rarity r) => Names[(int)r];

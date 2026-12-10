@@ -123,8 +123,443 @@ for (key, name, family, rarity, visual, c1, c2, size, flavor, stats, credit) in 
         "source": cr["source"] if cr else "",
     })
 
+# ---------- Set « CIEL PROFOND » : les 110 objets de Messier, lus dans catalog_messier.json ----------
+# Photos : download_photos.py messier (crédits dans credits_messier.json). Phrases : flavor_messier.json (écrites par nous).
+import html, re
+MESSIER_SET = "CIEL PROFOND"
+NAMES = {7: "Amas de Ptolémée", 24: "Nuage du Sagittaire", 44: "Amas de la Crèche", 57: "Nébuleuse de l'Anneau",
+         63: "Galaxie du Tournesol", 64: "Galaxie de l'Œil noir", 76: "Petite Haltère", 81: "Galaxie de Bode",
+         82: "Galaxie du Cigare", 83: "Galaxie du Moulinet austral", 101: "Galaxie du Moulinet"}
+FAMILY = {16: "Nébuleuse", 24: "Nuage d'étoiles", 40: "Étoile double", 73: "Astérisme", 82: "Galaxie irrégulière",
+          81: "Galaxie spirale", 90: "Galaxie spirale", 101: "Galaxie spirale", 104: "Galaxie spirale", 108: "Galaxie spirale"}
+# Distances fausses dans Wikidata : M95 309,8 pc (en vrai ~33 millions d'a.-l.), M104 13 Mpc (en vrai ~31 millions d'a.-l.)
+DIST_FIX = {95: (33e6, "light-year"), 104: (31e6, "light-year")}
+# famille -> (visuel de secours, couleur1, couleur2)
+LOOK = {"Galaxie": ("Galaxy", "9FB8FF", "3A4A9A"), "Nébuleuse": ("Nebula", "FF6FA8", "5A2A8A"),
+        "Reste": ("Nebula", "FF9A5A", "7A2A2A"), "Amas globulaire": ("Star", "FFE9B0", "8A6A30"),
+        "Amas ouvert": ("Star", "BFD8FF", "3A5A9A"), "": ("Star", "D8D8FF", "4A4A7A")}
+TO_LY = {"light-year": 1, "parsec": 3.26156, "kiloparsec": 3261.56, "megaparsec": 3.26156e6}
+
+def m_family(m, types, fix=None):  # fix : familles écrites à la main (FAMILY pour Messier)
+    fix = FAMILY if fix is None else fix
+    if m in fix: return fix[m]
+    t = " ".join(types)
+    for word, fam in [("naine", "Galaxie naine"), ("spirale", "Galaxie spirale"), ("elliptique", "Galaxie elliptique"),
+                      ("lenticulaire", "Galaxie lenticulaire"), ("globulaire", "Amas globulaire"), ("amas ouvert", "Amas ouvert"),
+                      ("planétaire", "Nébuleuse planétaire"), ("supernova", "Reste de supernova"), ("nébuleuse", "Nébuleuse"),
+                      ("région HII", "Nébuleuse")]:
+        if word in t: return fam
+    raise ValueError("type inconnu pour l'objet %d : %s" % (m, t))
+
+def m_distance(m, o, fix=None):  # fix : distances corrigées (DIST_FIX pour Messier)
+    d, unit = (DIST_FIX if fix is None else fix).get(m) or (o.get("dist"), o.get("distUnit"))
+    if not d: return None
+    ly = float(d) * TO_LY[unit]
+    if ly >= 1e6: return ("%.1f" % (ly / 1e6)).replace(".0", "").replace(".", ",") + " millions d'a.-l."
+    return "{:,} a.-l.".format(int(round(ly, -1 if ly < 1000 else -2))).replace(",", " ")
+
+def clean(s):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", s or ""))).strip()
+
+def load(name, default=None):  # fichier de Tools/CardData (default si absent, ex. crédits pas encore téléchargés)
+    path = os.path.join(HERE, name)
+    return json.load(open(path, encoding="utf-8")) if os.path.exists(path) or default is None else default
+
+def rarities(ranked, counts):  # counts = nombre de Supernova, Nébuleuse, Stellaire, Lunaire (le reste : Poussière)
+    names, out, i = ["Supernova", "Nébuleuse", "Stellaire", "Lunaire"], {}, 0
+    for name, n in zip(names, counts):
+        for o in ranked[i:i + n]: out[id(o)] = name
+        i += n
+    for o in ranked[i:]: out[id(o)] = "Poussière"
+    return out
+
+photos_dir = os.path.join(os.path.dirname(OUT), "Photos")
+
+def photo_credit(credits, key):  # crédit de la photo, seulement si elle est bien dans Resources/Cards/Photos
+    cr = credits.get(key)
+    return cr if cr and os.path.exists(os.path.join(photos_dir, cr["photo"])) else None
+
+# ---------- Suite du set « SYSTÈME SOLAIRE » : autres lunes, astéroïdes, comètes (catalog_solar.json, fetch_solar.py) ----------
+# Photos : download_photos.py solar (crédits dans credits_solar.json). Nom, rareté, stats et phrase écrits à la main ci-dessous
+# (la célébrité Wikipédia favorise les vieilles lunes et astéroïdes : rareté choisie à la main, 1 / 2 / 5 / 12, le reste Poussière).
+SOLAR2 = {
+ "moon:amalthea": ("Amalthée", "Poussière", [("Diamètre", "167 km"), ("Tour de Jupiter", "11 h 57"), ("Découverte", "1892")],
+  "Plus rouge que tout le reste du système solaire, elle file autour de Jupiter en moins de 12 heures."),
+ "moon:hyperion": ("Hypérion", "Stellaire", [("Diamètre", "270 km"), ("Tour de Saturne", "21 jours"), ("Découverte", "1848")],
+  "Une éponge géante qui tourne sur elle-même au hasard, sans jamais garder le même rythme."),
+ "moon:tethys": ("Téthys", "Lunaire", [("Diamètre", "1 062 km"), ("Tour de Saturne", "1 jour 21 h"), ("Découverte", "1684")],
+  "Faite presque entièrement de glace, elle est fendue par une faille de 2 000 km."),
+ "moon:dione": ("Dioné", "Lunaire", [("Diamètre", "1 123 km"), ("Tour de Saturne", "2 jours 18 h"), ("Découverte", "1684")],
+  "Ses falaises de glace brillent comme des traits de craie sur un tableau noir."),
+ "moon:phoebe": ("Phœbé", "Poussière", [("Diamètre", "213 km"), ("Tour de Saturne", "550 jours"), ("Découverte", "1899")],
+  "Elle tourne à l'envers autour de Saturne : sans doute une voyageuse capturée."),
+ "moon:janus": ("Janus", "Poussière", [("Diamètre", "179 km"), ("Tour de Saturne", "16 h 41"), ("Découverte", "1966")],
+  "Tous les quatre ans, elle échange son orbite avec sa voisine Épiméthée."),
+ "moon:epimetheus": ("Épiméthée", "Poussière", [("Diamètre", "116 km"), ("Tour de Saturne", "16 h 40"), ("Découverte", "1966")],
+  "Elle partage presque la même route que Janus, sans jamais la percuter."),
+ "moon:pan": ("Pan", "Lunaire", [("Diamètre", "28 km"), ("Tour de Saturne", "13 h 48"), ("Découverte", "1990")],
+  "Elle ressemble à un ravioli et nettoie un couloir dans les anneaux de Saturne."),
+ "moon:atlas": ("Atlas", "Poussière", [("Diamètre", "29 km"), ("Tour de Saturne", "14 h 27"), ("Découverte", "1980")],
+  "Une soucoupe volante de glace qui ramasse la poussière des anneaux."),
+ "moon:prometheus": ("Prométhée", "Poussière", [("Diamètre", "86 km"), ("Tour de Saturne", "14 h 43"), ("Découverte", "1980")],
+  "En passant, elle sculpte de fines vagues dans l'anneau F de Saturne."),
+ "moon:pandora": ("Pandore", "Poussière", [("Diamètre", "81 km"), ("Tour de Saturne", "15 h 05"), ("Découverte", "1980")],
+  "Avec Prométhée, elle garde l'anneau F comme deux bergers gardent un troupeau."),
+ "moon:daphnis": ("Daphnis", "Poussière", [("Diamètre", "8 km"), ("Tour de Saturne", "14 h 15"), ("Découverte", "2005")],
+  "Pas plus grande qu'une ville, elle soulève dans les anneaux des vagues de plus d'un kilomètre."),
+ "moon:helene": ("Hélène", "Poussière", [("Diamètre", "36 km"), ("Tour de Saturne", "2 jours 18 h"), ("Découverte", "1980")],
+  "Elle voyage toujours devant Dioné, sur la même route, sans jamais la rattraper."),
+ "moon:ariel": ("Ariel", "Lunaire", [("Diamètre", "1 158 km"), ("Tour d'Uranus", "2 jours 12 h"), ("Découverte", "1851")],
+  "La plus brillante des lunes d'Uranus, rayée de longs canyons gelés."),
+ "moon:umbriel": ("Umbriel", "Poussière", [("Diamètre", "1 169 km"), ("Tour d'Uranus", "4 jours 3 h"), ("Découverte", "1851")],
+  "La plus sombre des grandes lunes d'Uranus porte un mystérieux anneau clair."),
+ "moon:oberon": ("Obéron", "Lunaire", [("Diamètre", "1 523 km"), ("Tour d'Uranus", "13 jours 11 h"), ("Découverte", "1787")],
+  "Elle porte le nom du roi des fées et une montagne de 11 km de haut."),
+ "moon:proteus": ("Protée", "Poussière", [("Diamètre", "420 km"), ("Tour de Neptune", "26 h 56"), ("Découverte", "1989")],
+  "Si sombre qu'on ne l'a trouvée qu'au passage de la sonde Voyager 2."),
+ "moon:nix": ("Nix", "Poussière", [("Diamètre", "environ 40 km"), ("Tour de Pluton", "25 jours"), ("Découverte", "2005")],
+  "Une petite pomme de terre de glace qui tourne autour de Pluton et Charon."),
+ "moon:dimorphos": ("Dimorphos", "Lunaire", [("Diamètre", "environ 160 m"), ("Tour de Didymos", "11 h 23"), ("Découverte", "2003")],
+  "En 2022, la sonde DART l'a percutée exprès pour dévier sa route. Mission réussie."),
+ "asteroid:vesta": ("Vesta", "Stellaire", [("Diamètre", "525 km"), ("Visité par", "Dawn (2011)"), ("Découverte", "1807")],
+  "Au fond de son plus grand cratère se dresse une montagne de 22 km de haut."),
+ "asteroid:pallas": ("Pallas", "Poussière", [("Diamètre", "512 km"), ("Visité par", "aucune sonde"), ("Découverte", "1802")],
+  "Sa route est si penchée qu'aucune sonde n'est encore allée la voir."),
+ "asteroid:hygiea": ("Hygie", "Poussière", [("Diamètre", "434 km"), ("Visité par", "aucune sonde"), ("Découverte", "1849")],
+  "Presque ronde, elle pourrait un jour devenir la plus petite des planètes naines."),
+ "asteroid:gaspra": ("Gaspra", "Poussière", [("Diamètre", "12 km"), ("Visité par", "Galileo (1991)"), ("Découverte", "1916")],
+  "Le tout premier astéroïde photographié de près par une sonde."),
+ "asteroid:ida": ("Ida", "Lunaire", [("Diamètre", "31 km"), ("Visité par", "Galileo (1993)"), ("Découverte", "1884")],
+  "Le premier astéroïde où l'on a trouvé une lune : la minuscule Dactyle."),
+ "asteroid:mathilde": ("Mathilde", "Poussière", [("Diamètre", "53 km"), ("Visité par", "NEAR (1997)"), ("Découverte", "1885")],
+  "Noire comme du charbon et creusée de cratères énormes pour sa taille."),
+ "asteroid:eros": ("Éros", "Lunaire", [("Diamètre", "17 km"), ("Visité par", "NEAR (2000)"), ("Découverte", "1898")],
+  "Le premier astéroïde sur lequel une sonde s'est posée, en 2001."),
+ "asteroid:itokawa": ("Itokawa", "Poussière", [("Taille", "330 m"), ("Visité par", "Hayabusa (2005)"), ("Découverte", "1998")],
+  "Un tas de cailloux en forme de cacahuète, d'où une sonde a rapporté des grains."),
+ "asteroid:ryugu": ("Ryugu", "Lunaire", [("Diamètre", "900 m"), ("Visité par", "Hayabusa2 (2018)"), ("Découverte", "1999")],
+  "Une toupie de rochers noirs. Une pincée de son sol est arrivée sur Terre en 2020."),
+ "asteroid:bennu": ("Bénou", "Stellaire", [("Diamètre", "490 m"), ("Visité par", "OSIRIS-REx (2018)"), ("Découverte", "1999")],
+  "Quand la sonde l'a touché, son sol s'est enfoncé comme une piscine à balles."),
+ "asteroid:lutetia": ("Lutèce", "Poussière", [("Diamètre", "100 km"), ("Visité par", "Rosetta (2010)"), ("Découverte", "1852")],
+  "Elle porte le nom latin de Paris, la ville où elle a été découverte."),
+ "asteroid:steins": ("Šteins", "Poussière", [("Diamètre", "5 km"), ("Visité par", "Rosetta (2008)"), ("Découverte", "1969")],
+  "Un diamant taillé de 5 km, croisé par Rosetta sur la route de sa comète."),
+ "asteroid:didymos": ("Didymos", "Poussière", [("Diamètre", "780 m"), ("Visité par", "DART (2022)"), ("Découverte", "1996")],
+  "Son nom veut dire « jumeau » : il ne voyage jamais sans sa petite lune Dimorphos."),
+ "asteroid:dinkinesh": ("Dinkinesh", "Poussière", [("Diamètre", "720 m"), ("Visité par", "Lucy (2023)"), ("Découverte", "1999")],
+  "On la croyait seule. La sonde Lucy lui a trouvé une lune double."),
+ "asteroid:toutatis": ("Toutatis", "Poussière", [("Taille", "4,5 km de long"), ("Visité par", "Chang'e 2 (2012)"), ("Découverte", "1989")],
+  "Il culbute dans l'espace comme un ballon mal lancé, sans axe fixe."),
+ "asteroid:arrokoth": ("Arrokoth", "Stellaire", [("Taille", "36 km de long"), ("Visité par", "New Horizons (2019)"), ("Découverte", "2014")],
+  "L'objet le plus lointain jamais visité : deux boules collées en bonhomme de neige."),
+ "comet:halley": ("Comète de Halley", "Supernova", [("Retour", "tous les 76 ans"), ("Noyau", "15 km"), ("Prochain passage", "2061")],
+  "Elle revient tous les 76 ans. Rendez-vous en 2061, ne soyez pas en retard."),
+ "comet:hale-bopp": ("Hale-Bopp", "Nébuleuse", [("Retour", "environ 2 400 ans"), ("Noyau", "environ 60 km"), ("Découverte", "1995")],
+  "En 1997, on l'a vue à l'œil nu pendant 18 mois : un record."),
+ "comet:67p": ("Tchouri", "Nébuleuse", [("Retour", "tous les 6,4 ans"), ("Noyau", "4 km"), ("Visitée par", "Rosetta (2014)")],
+  "Un canard de glace et de poussière : le premier noyau de comète où un robot s'est posé."),
+ "comet:shoemaker-levy-9": ("Shoemaker-Levy 9", "Stellaire", [("Découverte", "1993"), ("Morceaux", "21"), ("Chute sur Jupiter", "1994")],
+  "Brisée en 21 morceaux, elle s'est écrasée sur Jupiter sous les yeux du monde entier."),
+ "comet:tempel-1": ("Tempel 1", "Poussière", [("Retour", "tous les 5,5 ans"), ("Noyau", "6 km"), ("Visitée par", "Deep Impact (2005)")],
+  "En 2005, une sonde lui a lancé un projectile pour voir ce qu'elle cachait dedans."),
+ "comet:hartley-2": ("Hartley 2", "Poussière", [("Retour", "tous les 6,5 ans"), ("Noyau", "2 km de long"), ("Visitée par", "EPOXI (2010)")],
+  "Un petit os de glace qui crache des jets de gaz carbonique."),
+ "comet:wild-2": ("Wild 2", "Poussière", [("Retour", "tous les 6,4 ans"), ("Noyau", "5 km"), ("Visitée par", "Stardust (2004)")],
+  "La sonde Stardust a traversé sa chevelure et rapporté sa poussière sur Terre."),
+ "comet:borrelly": ("Borrelly", "Poussière", [("Retour", "tous les 6,8 ans"), ("Noyau", "8 km de long"), ("Visitée par", "Deep Space 1 (2001)")],
+  "Un noyau en forme de quille, l'un des objets les plus sombres du système solaire."),
+ "comet:hyakutake": ("Hyakutake", "Poussière", [("Découverte", "1996"), ("Plus près de nous", "15 millions de km"), ("Queue", "570 millions de km")],
+  "Sa queue mesurait près de quatre fois la distance de la Terre au Soleil."),
+ "comet:mcnaught": ("McNaught", "Poussière", [("Découverte", "2006"), ("Visible en plein jour", "janvier 2007"), ("Retour", "environ 90 000 ans")],
+  "La plus brillante comète depuis 40 ans, avec une queue en éventail dans le ciel austral."),
+ "comet:neowise": ("NEOWISE", "Lunaire", [("Découverte", "2020"), ("Noyau", "5 km"), ("Retour", "environ 6 800 ans")],
+  "En juillet 2020, on pouvait l'admirer depuis son jardin, à l'œil nu."),
+ "comet:tsuchinshan-atlas": ("Tsuchinshan-ATLAS", "Lunaire", [("Découverte", "2023"), ("Spectacle", "octobre 2024"), ("Origine", "nuage d'Oort")],
+  "Venue du lointain nuage d'Oort, elle a brillé dans le ciel du soir en octobre 2024."),
+ "comet:borisov": ("2I/Borisov", "Lunaire", [("Découverte", "2019"), ("Origine", "une autre étoile"), ("Vitesse", "32 km/s")],
+  "La première comète venue d'un autre système solaire. Elle ne fait que passer."),
+}
+# famille -> (visuel de secours, couleur1, couleur2)
+SOLAR2_LOOK = {"Lune d'astéroïde": ("Asteroid", "8A7564", "4A3D33"), "Lune": ("Moon", "C8C8C8", "6E6E6E"),
+               "Comète": ("Comet", "BFE6FF", "3A6A9A"), "": ("Asteroid", "8A7564", "4A3D33")}
+scredits = {c["key"]: c for c in load("credits_solar.json", [])}
+for o in load("catalog_solar.json"):
+    key = o["key"]
+    assert key not in keys, "clé en double : " + key
+    keys.add(key)
+    name, rarity, stats, flavor = SOLAR2[key]
+    visual, c1, c2 = next(v for k, v in SOLAR2_LOOK.items() if o["family"].startswith(k))
+    cr = photo_credit(scredits, key)
+    cards.append({
+        "key": key, "set": SET, "name": name, "family": o["family"], "rarity": rarity, "visual": visual,
+        "c1": c1, "c2": c2, "size": 0.5, "flavor": flavor,
+        "stats": [{"label": l, "value": v} for l, v in stats],
+        "photo": os.path.splitext(cr["photo"])[0] if cr else "",
+        "credit": clean(cr["artist"])[:200] if cr else "",
+        "license": cr["license"] if cr else "",
+        "source": cr["source"] if cr else "",
+    })
+assert len(SOLAR2) == len(load("catalog_solar.json")), "SOLAR2 et catalog_solar.json n'ont pas les mêmes cartes"
+
+catalog = load("catalog_messier.json")
+flavors = load("flavor_messier.json")
+mcredits = {c["key"]: c for c in load("credits_messier.json", [])}
+def m_named(o): return o["messier"] in NAMES or (o.get("labelFr") and o["labelFr"] != "M%d" % o["messier"])
+# Rareté = célébrité (nombre de langues Wikipédia), les objets qui ont un nom d'abord :
+# les 2 plus connus Supernova, puis 5 / 11 / 28, le reste Poussière. RARITY_FIX : exceptions choisies à la main.
+RARITY_FIX = {87: "Nébuleuse"}   # M87 : premier trou noir photographié
+ranked = sorted(catalog, key=lambda o: (not m_named(o), -int(o["links"]), o["messier"]))
+rr = rarities(ranked, [2, 5, 11, 28])
+RARITY = {o["messier"]: rr[id(o)] for o in catalog}
+RARITY.update(RARITY_FIX)
+
+for o in catalog:
+    m = o["messier"]
+    key = "messier:m%d" % m
+    assert key not in keys, "clé en double : " + key
+    keys.add(key)
+    label, named = o.get("labelFr"), m_named(o)
+    name = NAMES.get(m) or (label[0].upper() + label[1:] if named else "M%d" % m)
+    family = m_family(m, o.get("types", []))
+    visual, c1, c2 = next(v for k, v in LOOK.items() if family.startswith(k))
+    stats = ([("Catalogue", "Messier %d" % m)] if named else []) + [("Constellation", o["constFr"])]
+    dist = m_distance(m, o)
+    if dist: stats.append(("Distance", dist))
+    cr = photo_credit(mcredits, key)
+    cards.append({
+        "key": key, "set": MESSIER_SET, "name": name, "family": family, "rarity": RARITY[m], "visual": visual,
+        "c1": c1, "c2": c2, "size": 0.7, "flavor": flavors[str(m)],
+        "stats": [{"label": l, "value": v} for l, v in stats],
+        "photo": os.path.splitext(cr["photo"])[0] if cr else "",
+        "credit": clean(cr["artist"])[:200] if cr else "",
+        "license": cr["license"] if cr else "",
+        "source": cr["source"] if cr else "",
+    })
+
+# ---------- Set « CALDWELL » : les 109 objets du catalogue de Caldwell (catalog_caldwell.json, fetch_messier.py caldwell) ----------
+# Photos : download_photos.py caldwell (credits_caldwell.json). Phrases : flavor_caldwell.json (écrites par nous).
+CALDWELL_SET = "CALDWELL"
+C_NAMES = {2: "Nébuleuse du Nœud papillon", 4: "Nébuleuse de l'Iris", 5: "Galaxie cachée", 6: "Nébuleuse de l'Œil de Chat",
+    9: "Nébuleuse de la Caverne", 11: "Nébuleuse de la Bulle", 12: "Galaxie du Feu d'artifice", 13: "Amas de la Chouette",
+    14: "Double amas de Persée", 15: "Nébuleuse de l'Œil clignotant", 19: "Nébuleuse du Cocon", 20: "Nébuleuse de l'Amérique du Nord",
+    22: "Nébuleuse de la Boule de neige bleue", 24: "Persée A", 25: "Vagabond intergalactique", 27: "Nébuleuse du Croissant",
+    31: "Nébuleuse de l'Étoile flamboyante", 32: "Galaxie de la Baleine", 33: "Dentelles du Cygne Est", 34: "Dentelles du Cygne Ouest",
+    38: "Galaxie de l'Aiguille", 39: "Nébuleuse de l'Esquimau", 41: "Hyades", 43: "Petit Sombrero", 46: "Nébuleuse variable de Hubble",
+    49: "Nébuleuse de la Rosette", 50: "Amas de la Rosette", 53: "Galaxie du Fuseau", 55: "Nébuleuse Saturne",
+    56: "Nébuleuse de la Tête de mort", 57: "Galaxie de Barnard", 58: "Amas de Caroline", 59: "Fantôme de Jupiter",
+    60: "Antennes (NGC 4038)", 61: "Antennes (NGC 4039)", 63: "Nébuleuse de l'Hélice", 64: "Amas de Tau du Grand Chien",
+    65: "Galaxie du Sculpteur", 69: "Nébuleuse du Papillon", 74: "Nébuleuse de l'Anneau austral", 77: "Centaurus A",
+    80: "Omega du Centaure", 91: "Amas du Puits aux souhaits", 92: "Nébuleuse de la Carène", 94: "Boîte à bijoux",
+    96: "Ruche du Sud", 97: "Amas des Perles", 99: "Sac à charbon", 100: "Nébuleuse du Poulet qui court",
+    102: "Pléiades du Sud", 103: "Nébuleuse de la Tarentule", 106: "47 du Toucan"}
+# Code NGC/IC (nom des objets sans nom français), lu dans Wikidata
+C_CODE = {1: "NGC 188", 3: "NGC 4236", 7: "NGC 2403", 8: "NGC 559", 10: "NGC 663", 16: "NGC 7243", 17: "NGC 147", 18: "NGC 185",
+    21: "NGC 4449", 23: "NGC 891", 26: "NGC 4244", 28: "NGC 752", 29: "NGC 5005", 30: "NGC 7331", 35: "NGC 4889", 36: "NGC 4559",
+    37: "NGC 6885", 40: "NGC 3626", 42: "NGC 7006", 44: "NGC 7479", 45: "NGC 5248", 47: "NGC 6934", 48: "NGC 2775", 51: "IC 1613",
+    52: "NGC 4697", 54: "NGC 2506", 62: "NGC 247", 66: "NGC 5694", 67: "NGC 1097", 68: "NGC 6729", 70: "NGC 300", 71: "NGC 2477",
+    72: "NGC 55", 73: "NGC 1851", 75: "NGC 6124", 76: "NGC 6231", 78: "NGC 6541", 79: "NGC 3201", 81: "NGC 6352", 82: "NGC 6193",
+    83: "NGC 4945", 84: "NGC 5286", 85: "IC 2391", 86: "NGC 6397", 87: "NGC 1261", 88: "NGC 5823", 89: "NGC 6087", 90: "NGC 2867",
+    93: "NGC 6752", 95: "NGC 6025", 98: "NGC 4609", 101: "NGC 6744", 104: "NGC 362", 105: "NGC 4833", 107: "NGC 6101",
+    108: "NGC 4372", 109: "NGC 3195"}
+# Familles que les types de Wikidata donnent mal (ou pas du tout)
+C_FAMILY = {19: "Nébuleuse", 21: "Galaxie irrégulière", 23: "Galaxie spirale", 26: "Galaxie spirale", 27: "Nébuleuse",
+    30: "Galaxie spirale", 32: "Galaxie spirale", 33: "Reste de supernova", 34: "Reste de supernova", 35: "Galaxie elliptique",
+    37: "Amas ouvert", 38: "Galaxie spirale", 43: "Galaxie spirale", 56: "Nébuleuse planétaire", 60: "Galaxies en collision",
+    61: "Galaxies en collision", 62: "Galaxie spirale", 72: "Galaxie spirale", 75: "Amas ouvert", 77: "Galaxie lenticulaire", 89: "Amas ouvert",
+    97: "Amas ouvert", 98: "Amas ouvert", 99: "Nébuleuse obscure", 100: "Nébuleuse", 103: "Nébuleuse"}
+# Distances absentes de Wikidata (années-lumière, valeurs courantes arrondies)
+C_DIST = {n: (d, "light-year") for n, d in {14: 7500, 27: 5000, 31: 1500, 33: 2400, 34: 2400, 37: 2000, 42: 135000, 46: 2500,
+    49: 5200, 68: 420, 81: 18600, 92: 8500, 93: 13000, 99: 600, 103: 160000, 105: 21000, 107: 50000, 108: 19000}.items()}
+# Rareté : 2 Supernova et 5 Nébuleuse choisies à la main (les plus spectaculaires), puis 11 / 27 par célébrité, le reste Poussière.
+C_RARITY_FIX = {92: "Supernova", 63: "Supernova", 6: "Nébuleuse", 77: "Nébuleuse", 80: "Nébuleuse", 49: "Nébuleuse", 103: "Nébuleuse"}
+
+ccat = load("catalog_caldwell.json")
+cflav = load("flavor_caldwell.json")
+ccredits = {c["key"]: c for c in load("credits_caldwell.json", [])}
+crank = sorted([o for o in ccat if o["caldwell"] not in C_RARITY_FIX],
+               key=lambda o: (o["caldwell"] not in C_NAMES, -int(o["links"]), o["caldwell"]))
+cr_ = rarities(crank, [0, 0, 11, 27])
+C_RARITY = {o["caldwell"]: cr_[id(o)] for o in crank}
+C_RARITY.update(C_RARITY_FIX)
+assert len(ccat) == 109 and all(o["caldwell"] in C_NAMES or o["caldwell"] in C_CODE for o in ccat)
+
+for o in ccat:
+    n = o["caldwell"]
+    key = "caldwell:c%d" % n
+    assert key not in keys, "clé en double : " + key
+    keys.add(key)
+    family = m_family(n, o.get("types", []), C_FAMILY)
+    visual, c1, c2 = next(v for k, v in LOOK.items() if family.startswith(k))
+    stats = [("Catalogue", "Caldwell %d" % n), ("Constellation", o["constFr"])]
+    dist = m_distance(n, o, C_DIST)
+    if dist: stats.append(("Distance", dist))
+    cr = photo_credit(ccredits, key)
+    cards.append({
+        "key": key, "set": CALDWELL_SET, "name": C_NAMES.get(n) or C_CODE[n], "family": family, "rarity": C_RARITY[n],
+        "visual": visual, "c1": c1, "c2": c2, "size": 0.7, "flavor": cflav[str(n)],
+        "stats": [{"label": l, "value": v} for l, v in stats],
+        "photo": os.path.splitext(cr["photo"])[0] if cr else "",
+        "credit": clean(cr["artist"])[:200] if cr else "",
+        "license": cr["license"] if cr else "",
+        "source": cr["source"] if cr else "",
+    })
+
+# ---------- Set « EXPLORATION » : engins spatiaux, lus dans catalog_exploration.json (fetch_exploration.py) ----------
+# Photos : download_photos.py exploration (crédits dans credits_exploration.json). Phrases : flavor_exploration.json.
+EXPLO_SET = "EXPLORATION"
+EXPLO_NAMES = {
+    "explo:iss": "Station spatiale ISS", "explo:space-shuttle": "Navette spatiale", "explo:hubble": "Télescope Hubble",
+    "explo:jwst": "Télescope James-Webb", "explo:spitzer": "Télescope Spitzer", "explo:chandra": "Télescope Chandra",
+    "explo:kepler": "Télescope Kepler", "explo:tess": "TESS", "explo:herschel": "Télescope Herschel", "explo:soho": "SOHO",
+    "explo:soyuz-spacecraft": "Vaisseau Soyouz", "explo:soyuz-rocket": "Fusée Soyouz", "explo:crew-dragon": "Crew Dragon",
+    "explo:orion": "Vaisseau Orion", "explo:tiangong": "Station Tiangong", "explo:cassini": "Cassini-Huygens",
+    "explo:dart": "DART", "explo:juice": "JUICE", "explo:lunar-rover": "Rover lunaire Apollo",
+    "explo:apollo-lm": "Module lunaire Apollo", "explo:ingenuity": "Ingenuity", "explo:artemis-1": "Artemis I",
+}
+# Agence (écrite à la main : le champ « opérateur » de Wikidata est trop irrégulier)
+AGENCY = {
+    "sputnik-1": "URSS", "sputnik-2": "URSS", "explorer-1": "États-Unis", "vostok-1": "URSS", "apollo-8": "NASA",
+    "apollo-11": "NASA", "apollo-13": "NASA", "apollo-lm": "NASA", "lunar-rover": "NASA", "space-shuttle": "NASA",
+    "soyuz-spacecraft": "URSS / Russie", "crew-dragon": "SpaceX", "orion": "NASA", "artemis-1": "NASA", "shenzhou-5": "Chine",
+    "salyut-1": "URSS", "skylab": "NASA", "mir": "URSS / Russie", "iss": "15 pays", "tiangong": "Chine",
+    "r7": "URSS", "saturn-v": "NASA", "soyuz-rocket": "URSS / Russie", "ariane-5": "Europe (ESA)", "ariane-6": "Europe (ESA)",
+    "falcon-9": "SpaceX", "falcon-heavy": "SpaceX", "starship": "SpaceX", "sls": "NASA", "long-march-5": "Chine",
+    "hubble": "NASA / ESA", "jwst": "NASA / ESA / Canada", "spitzer": "NASA", "chandra": "NASA", "kepler": "NASA",
+    "tess": "NASA", "gaia": "ESA", "planck": "ESA", "herschel": "ESA", "euclid": "ESA", "soho": "ESA / NASA",
+    "luna-2": "URSS", "luna-9": "URSS", "mariner-4": "NASA", "mariner-10": "NASA", "venera-7": "URSS",
+    "pioneer-10": "NASA", "pioneer-11": "NASA", "voyager-1": "NASA", "voyager-2": "NASA", "giotto": "ESA",
+    "galileo": "NASA", "ulysses": "ESA / NASA", "cassini": "NASA / ESA / Italie", "messenger": "NASA",
+    "new-horizons": "NASA", "rosetta": "ESA", "philae": "ESA", "dawn": "NASA", "juno": "NASA", "hayabusa2": "Japon (JAXA)",
+    "osiris-rex": "NASA", "parker": "NASA", "bepicolombo": "ESA / Japon", "dart": "NASA", "juice": "ESA",
+    "europa-clipper": "NASA", "lunokhod-1": "URSS", "viking-1": "NASA", "sojourner": "NASA", "spirit": "NASA",
+    "opportunity": "NASA", "curiosity": "NASA", "insight": "NASA", "perseverance": "NASA", "ingenuity": "NASA",
+    "zhurong": "Chine", "chandrayaan-3": "Inde (ISRO)",
+}
+YEAR_FIX = {"lunar-rover": "1971", "soyuz-spacecraft": "1967", "orion": "2014", "r7": "1957", "soyuz-rocket": "1966",
+            "falcon-9": "2010", "sls": "2022"}   # dates absentes de Wikidata
+KG = {"Q11570": 1, "Q191118": 1000}   # kilogramme, tonne
+
+def mass_text(mass):
+    if not mass or mass[0]["unit"] not in KG: return None
+    kg = float(mass[0]["amount"]) * KG[mass[0]["unit"]]
+    if kg < 10: return ("%.1f kg" % kg).replace(".", ",")
+    if kg < 10000: return "{:,} kg".format(int(round(kg))).replace(",", " ")
+    return "{:,} t".format(int(round(kg / 1000))).replace(",", " ")
+
+explo = load("catalog_exploration.json")
+eflavors = load("flavor_exploration.json")
+ecredits = {c["key"]: c for c in load("credits_exploration.json", [])}
+# Rareté = célébrité (nombre de langues Wikipédia) : 3 Supernova, 5 Nébuleuse, 8 Stellaire, 20 Lunaire, le reste Poussière
+er = rarities(sorted(explo, key=lambda o: -int(o["links"])), [3, 5, 8, 20])
+for o in explo:
+    key, short = o["key"], o["key"].split(":", 1)[1]
+    assert key not in keys, "clé en double : " + key
+    keys.add(key)
+    label = o.get("labelFr") or o.get("labelEn")
+    name = EXPLO_NAMES.get(key) or label[0].upper() + label[1:]
+    year = YEAR_FIX.get(short) or o["date"][:4]
+    stats = [("1er vol" if o["family"] == "Fusée" else "Lancement", year), ("Agence", AGENCY[short])]
+    if mass_text(o["mass"]): stats.append(("Masse", mass_text(o["mass"])))
+    cr = photo_credit(ecredits, key)
+    cards.append({
+        "key": key, "set": EXPLO_SET, "name": name, "family": o["family"], "rarity": er[id(o)], "visual": "Star",
+        "c1": "C8D2E0", "c2": "4A5568", "size": 0.6, "flavor": eflavors[key],
+        "stats": [{"label": l, "value": v} for l, v in stats],
+        "photo": os.path.splitext(cr["photo"])[0] if cr else "",
+        "credit": clean(cr["artist"])[:200] if cr else "",
+        "license": cr["license"] if cr else "",
+        "source": cr["source"] if cr else "",
+    })
+
+# ---------- Set « ASTRONAUTES » (catalog_astronauts.json, fetch_astronauts.py) ----------
+ASTRO_SET = "ASTRONAUTES"
+# Photos : download_photos.py astronauts. Temps dans l'espace : Wikidata (P2873, en minutes), sauf TIME_FIX.
+# Nom, pays, année du 1er vol et phrase écrits à la main.
+ASTRO = {
+ "gagarin": ("Youri Gagarine", "URSS", "1961", "Le 12 avril 1961, il devient le premier humain dans l'espace : 108 minutes autour de la Terre."),
+ "titov": ("Guerman Titov", "URSS", "1961", "Deuxième homme en orbite, il fut le premier à dormir dans l'espace… et à y avoir le mal de mer."),
+ "shepard": ("Alan Shepard", "États-Unis", "1961", "Premier Américain dans l'espace, il a plus tard joué au golf sur la Lune."),
+ "glenn": ("John Glenn", "États-Unis", "1962", "Premier Américain en orbite en 1962, il est retourné dans l'espace à 77 ans."),
+ "tereshkova": ("Valentina Terechkova", "URSS", "1963", "En 1963, elle devient la première femme dans l'espace, seule à bord pendant trois jours."),
+ "leonov": ("Alexeï Leonov", "URSS", "1965", "Premier à flotter dans le vide en 1965, sa combinaison gonflée a failli l'empêcher de rentrer."),
+ "ed-white": ("Ed White", "États-Unis", "1965", "Le premier Américain à sortir dans l'espace. Il ne voulait plus rentrer."),
+ "armstrong": ("Neil Armstrong", "États-Unis", "1966", "« Un petit pas pour l'homme… » Le premier à marcher sur la Lune, en juillet 1969."),
+ "aldrin": ("Buzz Aldrin", "États-Unis", "1966", "Deuxième homme sur la Lune, quelques minutes après Neil Armstrong."),
+ "collins": ("Michael Collins", "États-Unis", "1966", "Pendant qu'on marchait sur la Lune, il tournait seul autour, plus isolé que tout humain avant lui."),
+ "lovell": ("Jim Lovell", "États-Unis", "1965", "Commandant d'Apollo 13 : il a ramené son équipage vivant après l'explosion d'un réservoir."),
+ "borman": ("Frank Borman", "États-Unis", "1965", "Commandant d'Apollo 8, le premier vol habité à faire le tour de la Lune."),
+ "anders": ("William Anders", "États-Unis", "1968", "Il a pris la photo « Lever de Terre » depuis l'orbite de la Lune, à Noël 1968."),
+ "conrad": ("Pete Conrad", "États-Unis", "1965", "Troisième homme sur la Lune, il a plaisanté sur sa petite taille en sautant de l'échelle."),
+ "bean": ("Alan Bean", "États-Unis", "1969", "Quatrième homme sur la Lune, il est devenu peintre et glissait de la poussière lunaire dans ses toiles."),
+ "young": ("John Young", "États-Unis", "1965", "Il a marché sur la Lune, puis commandé le tout premier vol de la navette spatiale."),
+ "duke": ("Charles Duke", "États-Unis", "1972", "Le plus jeune à marcher sur la Lune, à 36 ans. Il y a laissé une photo de sa famille."),
+ "cernan": ("Gene Cernan", "États-Unis", "1966", "Le dernier homme à avoir marché sur la Lune, en décembre 1972."),
+ "schmitt": ("Harrison Schmitt", "États-Unis", "1972", "Le seul géologue à avoir marché sur la Lune. Il savait quels cailloux ramasser."),
+ "savitskaya": ("Svetlana Savitskaïa", "URSS", "1982", "La première femme à sortir dans l'espace, en 1984."),
+ "chretien": ("Jean-Loup Chrétien", "France", "1982", "Le premier Français dans l'espace, en 1982, à bord d'une station soviétique."),
+ "sally-ride": ("Sally Ride", "États-Unis", "1983", "La première Américaine dans l'espace, en 1983, à bord de la navette Challenger."),
+ "bluford": ("Guion Bluford", "États-Unis", "1983", "Le premier Afro-Américain dans l'espace, en 1983."),
+ "merbold": ("Ulf Merbold", "Allemagne", "1983", "Le premier astronaute de l'Agence spatiale européenne, en 1983."),
+ "musgrave": ("Story Musgrave", "États-Unis", "1983", "Il a volé sur les cinq navettes spatiales et participé à la réparation de Hubble."),
+ "mccandless": ("Bruce McCandless", "États-Unis", "1984", "En 1984, il s'éloigne de la navette sans aucun câble, dans un fauteuil à réaction."),
+ "sharma": ("Rakesh Sharma", "Inde", "1984", "Le premier Indien dans l'espace. Vue d'en haut, l'Inde était pour lui « la plus belle du monde »."),
+ "polyakov": ("Valeri Poliakov", "URSS / Russie", "1988", "Record absolu : 437 jours d'affilée dans l'espace, à bord de la station Mir."),
+ "krikalev": ("Sergueï Krikaliov", "URSS / Russie", "1988", "Parti d'URSS en 1991, il est revenu sur Terre dans un autre pays : la Russie."),
+ "jemison": ("Mae Jemison", "États-Unis", "1992", "La première Afro-Américaine dans l'espace, en 1992. Elle est aussi médecin et danseuse."),
+ "eileen-collins": ("Eileen Collins", "États-Unis", "1995", "La première femme à piloter, puis à commander, une navette spatiale."),
+ "hadfield": ("Chris Hadfield", "Canada", "1995", "Il a chanté en jouant de la guitare dans l'ISS, dans une vidéo vue des millions de fois."),
+ "haignere": ("Claudie Haigneré", "France", "1996", "La première Française dans l'espace, en 1996. Elle est aussi médecin."),
+ "wakata": ("Koichi Wakata", "Japon", "1996", "Le premier Japonais à commander la Station spatiale internationale, en 2014."),
+ "scott-kelly": ("Scott Kelly", "États-Unis", "1999", "Presque un an dans l'ISS pendant que son frère jumeau restait sur Terre, pour comparer."),
+ "tito": ("Dennis Tito", "États-Unis", "2001", "Le premier touriste de l'espace, en 2001. Son billet a coûté 20 millions de dollars."),
+ "whitson": ("Peggy Whitson", "États-Unis", "2002", "Près de 700 jours dans l'espace au total : le record pour un Américain."),
+ "yang-liwei": ("Yang Liwei", "Chine", "2003", "Le premier Chinois dans l'espace, en 2003, à bord de Shenzhou 5."),
+ "wang-yaping": ("Wang Yaping", "Chine", "2013", "Elle a donné des cours de physique en direct depuis l'espace à des millions d'élèves."),
+ "cristoforetti": ("Samantha Cristoforetti", "Italie", "2014", "La première Européenne à commander l'ISS. Elle y a bu le premier espresso de l'espace."),
+ "gerst": ("Alexander Gerst", "Allemagne", "2014", "Il a passé 362 jours dans l'espace et commandé l'ISS en 2018."),
+ "peake": ("Tim Peake", "Royaume-Uni", "2015", "Il a couru le marathon de Londres sur le tapis de course de l'ISS."),
+ "pesquet": ("Thomas Pesquet", "France", "2016", "Le Français qui a passé le plus de temps dans l'espace. Il a commandé l'ISS en 2021."),
+ "koch": ("Christina Koch", "États-Unis", "2019", "328 jours d'affilée dans l'espace, et la première sortie dans l'espace 100 % féminine."),
+ "hurley": ("Doug Hurley", "États-Unis", "2009", "Il a piloté le dernier vol de la navette en 2011, puis le premier vol habité de Crew Dragon."),
+ "isaacman": ("Jared Isaacman", "États-Unis", "2021", "Il a mené le premier équipage 100 % civil, puis la première sortie spatiale privée."),
+}
+TIME_FIX = {"whitson": "695 jours", "isaacman": "8 jours"}   # Wikidata pas à jour (vols Axiom, Polaris Dawn)
+ASTRO_RARITY_FIX = {"pesquet": "Stellaire"}   # très connu en France, peu de langues Wikipédia
+
+def space_time(t):
+    if not t or t[0]["unit"] != "Q7727": return None   # Q7727 = minute
+    m = float(t[0]["amount"])
+    if m < 48 * 60: return "%d h %02d" % (m // 60, m % 60)   # moins de 2 jours : en heures (pas « 1 jours »)
+    return "{:,} jours".format(int(round(m / 1440))).replace(",", " ")
+
+astros = load("catalog_astronauts.json")
+acredits = {c["key"]: c for c in load("credits_astronauts.json", [])}
+assert len(ASTRO) == len(astros), "ASTRO et catalog_astronauts.json n'ont pas les mêmes astronautes"
+# Rareté = célébrité (nombre de langues Wikipédia) : 2 Supernova, 2 Nébuleuse, 5 Stellaire, 11 Lunaire, le reste Poussière
+ar = rarities(sorted(astros, key=lambda o: -int(o["links"])), [2, 2, 5, 11])
+for o in astros:
+    key, short = o["key"], o["key"].split(":", 1)[1]
+    assert key not in keys, "clé en double : " + key
+    keys.add(key)
+    name, country, year, flavor = ASTRO[short]
+    stats = [("Pays", country), ("1er vol", year)]
+    t = TIME_FIX.get(short) or space_time(o["timeInSpace"])
+    if t: stats.append(("Dans l'espace", t))
+    cr = photo_credit(acredits, key)
+    cards.append({
+        "key": key, "set": ASTRO_SET, "name": name, "family": o["family"], "rarity": ASTRO_RARITY_FIX.get(short) or ar[id(o)],
+        "visual": "Star", "c1": "C8D2E0", "c2": "4A5568", "size": 0.6, "flavor": flavor,
+        "stats": [{"label": l, "value": v} for l, v in stats],
+        "photo": os.path.splitext(cr["photo"])[0] if cr else "",
+        "credit": clean(cr["artist"])[:200] if cr else "",
+        "license": cr["license"] if cr else "",
+        "source": cr["source"] if cr else "",
+    })
+
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 json.dump({"set": SET, "cards": cards}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 from collections import Counter
 print(len(cards), "cartes ->", os.path.normpath(OUT))
-print(Counter(c["rarity"] for c in cards))
+for s in (SET, MESSIER_SET, CALDWELL_SET, EXPLO_SET, ASTRO_SET):
+    print(s, Counter(c["rarity"] for c in cards if c["set"] == s), "sans photo :", [c["key"] for c in cards if c["set"] == s and not c["photo"]])

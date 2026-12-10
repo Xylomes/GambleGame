@@ -1,0 +1,2864 @@
+[
+ {
+  "key": "explo:sputnik-1",
+  "family": "Satellite",
+  "wikidata": "Q80811",
+  "enwiki": "Sputnik 1",
+  "labelFr": "Spoutnik 1",
+  "labelEn": "Sputnik 1",
+  "links": "94",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Sputnik.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Sputnik%201.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Sputnik%201%20satellite%20model.png"
+  ],
+  "date": "1957-10-04",
+  "operators": [
+   "Union soviétique"
+  ],
+  "mass": [
+   {
+    "amount": "+83.6",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Sputnik.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Sputnik.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1360,
+    "height": 1024,
+    "license": "CC BY-SA 3.0",
+    "artist": "",
+    "credit": ""
+   },
+   {
+    "file": "File:Sputnik 1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Sputnik_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1339,
+    "height": 1800,
+    "license": "Public domain",
+    "artist": "U.S. Air Force photo",
+    "credit": "http://www.nationalmuseum.af.mil; exact source"
+   },
+   {
+    "file": "File:Sputnik 1 satellite model.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Sputnik_1_satellite_model.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 332,
+    "height": 442,
+    "license": "Public domain",
+    "artist": "Soyuz235",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "explo:sputnik-2",
+  "family": "Satellite",
+  "wikidata": "Q190555",
+  "enwiki": "Sputnik 2",
+  "labelFr": "Spoutnik 2",
+  "labelEn": "Sputnik 2",
+  "links": "63",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Laika%20ac%20Sputnik%202%20Replica%20%286995685051%29.jpg"
+  ],
+  "date": "1957-11-03",
+  "operators": [
+   "RKK Energia"
+  ],
+  "mass": [
+   {
+    "amount": "+508.3",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Laika ac Sputnik 2 Replica (6995685051).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Laika_ac_Sputnik_2_Replica_%286995685051%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3456,
+    "height": 5184,
+    "license": "CC BY-SA 2.0",
+    "artist": "Laika ac from USA",
+    "credit": "Sputnik 2 Replica"
+   }
+  ]
+ },
+ {
+  "key": "explo:explorer-1",
+  "family": "Satellite",
+  "wikidata": "Q49901",
+  "enwiki": "Explorer 1",
+  "labelFr": "Explorer 1",
+  "labelEn": "Explorer 1",
+  "links": "53",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Explorer1.jpg"
+  ],
+  "date": "1958-02-01",
+  "operators": [
+   "Army Ballistic Missile Agency"
+  ],
+  "mass": [
+   {
+    "amount": "+13.97",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Explorer1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Explorer1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 640,
+    "height": 410,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "[1], [2], [3]"
+   }
+  ]
+ },
+ {
+  "key": "explo:vostok-1",
+  "family": "Mission habitée",
+  "wikidata": "Q182524",
+  "enwiki": "Vostok 1",
+  "labelFr": "Vostok 1",
+  "labelEn": "Vostok 1",
+  "links": "66",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Vostok%201%20after%20landing.jpg"
+  ],
+  "date": "1961-04-12",
+  "operators": [
+   "programme spatial de l'Union soviétique et de la Russie"
+  ],
+  "mass": [
+   {
+    "amount": "+4725",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Vostok 1 after landing.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Vostok_1_after_landing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1024,
+    "height": 1536,
+    "license": "CC BY-SA 2.5",
+    "artist": "The original uploader was Errabee at English Wikipedia.",
+    "credit": "Transferred from en.wikipedia to Commons by Rcbutcher using CommonsHelper."
+   }
+  ]
+ },
+ {
+  "key": "explo:apollo-8",
+  "family": "Mission habitée",
+  "wikidata": "Q184201",
+  "enwiki": "Apollo 8",
+  "labelFr": "Apollo 8",
+  "labelEn": "Apollo 8",
+  "links": "66",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Apollo%208%20Crewmembers%20-%20GPN-2000-001125.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Ap8-S68-56310.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NASA-Apollo8-Dec24-Earthrise.jpg"
+  ],
+  "date": "1968-12-21",
+  "operators": [
+   "National Aeronautics and Space Administration"
+  ],
+  "mass": [
+   {
+    "amount": "+4979",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+28870",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Apollo 8 Crewmembers - GPN-2000-001125.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Apollo_8_Crewmembers_-_GPN-2000-001125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 6253,
+    "height": 7955,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "https://images.nasa.gov/details/S68-50265 http://dayton.hq.nasa.gov/IMAGES/LARGE/GPN-2000-001125.jpg on the Wayback Machine at the Wayback Machine http://grin.hq.nasa.gov/ABSTRACTS/GPN-2000-001125.htm"
+   },
+   {
+    "file": "File:Ap8-S68-56310.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Ap8-S68-56310.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 6838,
+    "height": 6838,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "http://www.hq.nasa.gov/office/pao/History/alsj/a410/ap8-S68-56310.jpg http://www.hq.nasa.gov/office/pao/History/alsj/a410/ap8-S68-56310HR.jpg (higher resolution 853 KB) https://archive.org/details/S68"
+   },
+   {
+    "file": "File:NASA-Apollo8-Dec24-Earthrise.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2400,
+    "height": 2400,
+    "license": "Public domain",
+    "artist": "NASA/Bill Anders",
+    "credit": "http://www.hq.nasa.gov/office/pao/History/alsj/a410/AS8-14-2383HR.jpg"
+   }
+  ]
+ },
+ {
+  "key": "explo:apollo-11",
+  "family": "Mission habitée",
+  "wikidata": "Q43653",
+  "enwiki": "Apollo 11",
+  "labelFr": "Apollo 11",
+  "labelEn": "Apollo 11",
+  "links": "111",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Apollo%2011%20Crew.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Apollo%2011%20Launch%20-%20GPN-2000-000630.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Buzz%20Aldrin%27s%20bootprint%20on%20the%20Moon%2C%20AS11-40-5877%20%2821472308758%29.jpg"
+  ],
+  "date": "1969-07-16",
+  "operators": [
+   "National Aeronautics and Space Administration"
+  ],
+  "mass": [
+   {
+    "amount": "+49734.6",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+4931.9",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Apollo 11 Crew.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Apollo_11_Crew.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4200,
+    "height": 3300,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "NASA Human Space Flight Gallery (image link)"
+   },
+   {
+    "file": "File:Apollo 11 Launch - GPN-2000-000630.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Apollo_11_Launch_-_GPN-2000-000630.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2400,
+    "height": 3000,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "http://grin.hq.nasa.gov/IMAGES/LARGE/GPN-2000-000630.jpg on the Wayback Machine at the Wayback Machine http://grin.hq.nasa.gov/ABSTRACTS/GPN-2000-000630.html on the Wayback Machine at the Wayback Mach"
+   },
+   {
+    "file": "File:Buzz Aldrin's bootprint on the Moon, AS11-40-5877 (21472308758).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Buzz_Aldrin%27s_bootprint_on_the_Moon%2C_AS11-40-5877_%2821472308758%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3924,
+    "height": 3949,
+    "license": "Public domain",
+    "artist": "Buzz Aldrin",
+    "credit": "Project Apollo Archive, AS11-40-5877"
+   }
+  ]
+ },
+ {
+  "key": "explo:apollo-13",
+  "family": "Mission habitée",
+  "wikidata": "Q182252",
+  "enwiki": "Apollo 13",
+  "labelFr": "Apollo 13",
+  "labelEn": "Apollo 13",
+  "links": "70",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Apollo%2013%20Prime%20Crew.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Apollo%2013%20passing%20Moon.jpg"
+  ],
+  "date": "1970-04-11",
+  "operators": [
+   "National Aeronautics and Space Administration"
+  ],
+  "mass": [
+   {
+    "amount": "+49997.67",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+5049.8",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Apollo 13 Prime Crew.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Apollo_13_Prime_Crew.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 6462,
+    "height": 5440,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "NASA Image and Video Library. Image number S70-36485."
+   },
+   {
+    "file": "File:Apollo 13 passing Moon.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Apollo_13_passing_Moon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2369,
+    "height": 2457,
+    "license": "Public domain",
+    "artist": "James Lovell, John Swigert, Fred Haise",
+    "credit": "The Apollo Image Gallery"
+   }
+  ]
+ },
+ {
+  "key": "explo:apollo-lm",
+  "family": "Vaisseau habité",
+  "wikidata": "Q208382",
+  "enwiki": "Apollo Lunar Module",
+  "labelFr": "module lunaire Apollo",
+  "labelEn": "Apollo Lunar Module",
+  "links": "46",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Apollo%2011%20Lunar%20Lander%20-%205927%20NASA.jpg"
+  ],
+  "date": "1969-03-03",
+  "operators": [
+   "National Aeronautics and Space Administration"
+  ],
+  "mass": [
+   {
+    "amount": "+15200",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+4280",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Apollo 11 Lunar Lander - 5927 NASA.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Apollo_11_Lunar_Lander_-_5927_NASA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2336,
+    "height": 2352,
+    "license": "Public domain",
+    "artist": "Neil Armstrong",
+    "credit": "NASA Apollo Archive (details: [1], source: [2]) Prepared and restored by Kipp Teague."
+   }
+  ]
+ },
+ {
+  "key": "explo:lunar-rover",
+  "family": "Véhicule lunaire",
+  "wikidata": "Q275816",
+  "enwiki": "Lunar Roving Vehicle",
+  "labelFr": "Rover lunaire",
+  "labelEn": "Lunar Roving Vehicle",
+  "links": "40",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Apollo15LunarRover.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [
+   {
+    "amount": "+210",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Apollo15LunarRover.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Apollo15LunarRover.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1644,
+    "height": 1088,
+    "license": "Public domain",
+    "artist": "NASA/Dave Scott; cropped by User:Bubba73",
+    "credit": "http://www.hq.nasa.gov/office/pao/History/alsj/a15/images15.html (direct link)"
+   }
+  ]
+ },
+ {
+  "key": "explo:space-shuttle",
+  "family": "Vaisseau habité",
+  "wikidata": "Q48806",
+  "enwiki": "Space Shuttle",
+  "labelFr": "navette spatiale américaine",
+  "labelEn": "Space Shuttle",
+  "links": "103",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/STS120LaunchHiRes-edit1.jpg"
+  ],
+  "date": "1981-04-12",
+  "operators": [],
+  "mass": [],
+  "photoInfo": [
+   {
+    "file": "File:STS120LaunchHiRes-edit1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/STS120LaunchHiRes-edit1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1888,
+    "height": 2956,
+    "license": "Public domain",
+    "artist": "NASA; edited by jjron (tilt corrected)",
+    "credit": "http://spaceflight.nasa.gov/gallery/images/shuttle/sts-120/html/sts120-s-028.html"
+   }
+  ]
+ },
+ {
+  "key": "explo:soyuz-spacecraft",
+  "family": "Vaisseau habité",
+  "wikidata": "Q579421",
+  "enwiki": "Soyuz (spacecraft)",
+  "labelFr": "Soyouz",
+  "labelEn": "Soyuz",
+  "links": "67",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Soyuz%20TMA-7%20spacecraft2edit1%20%28cropped%29.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Soyuz5-1.jpg"
+  ],
+  "date": "",
+  "operators": [
+   "programme spatial de l'Union soviétique et de la Russie",
+   "Agence spatiale fédérale russe"
+  ],
+  "mass": [],
+  "photoInfo": [
+   {
+    "file": "File:Soyuz TMA-7 spacecraft2edit1 (cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Soyuz_TMA-7_spacecraft2edit1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2009,
+    "height": 1506,
+    "license": "Public domain",
+    "artist": "The original uploader was Thegreenj at English Wikipedia.",
+    "credit": "Transferred from en.wikipedia to Commons."
+   },
+   {
+    "file": "File:Soyuz5-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Soyuz5-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 800,
+    "height": 600,
+    "license": "CC BY-SA 3.0",
+    "artist": "Lunokhod 2",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "explo:crew-dragon",
+  "family": "Vaisseau habité",
+  "wikidata": "Q17122887",
+  "enwiki": "SpaceX Dragon 2",
+  "labelFr": "Dragon V2",
+  "labelEn": "Dragon 2",
+  "links": "44",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Crew%20Dragon%20at%20the%20ISS%20for%20Demo%20Mission%201%20%28cropped%29.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Cargo%20Dragon%20CRS-21%20Undocking.png"
+  ],
+  "date": "2019-03-02",
+  "operators": [
+   "SpaceX"
+  ],
+  "mass": [
+   {
+    "amount": "+9525",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Crew Dragon at the ISS for Demo Mission 1 (cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Crew_Dragon_at_the_ISS_for_Demo_Mission_1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2000,
+    "height": 1500,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "https://www.flickr.com/photos/nasa2explore/40336773593/in/photostream/"
+   },
+   {
+    "file": "File:Cargo Dragon CRS-21 Undocking.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Cargo_Dragon_CRS-21_Undocking.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 800,
+    "height": 500,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "YouTube: https://www.youtube.com/watch?v=CClpVZFTluw – View/save archived versions on archive.org"
+   }
+  ]
+ },
+ {
+  "key": "explo:orion",
+  "family": "Vaisseau habité",
+  "wikidata": "Q211727",
+  "enwiki": "Orion (spacecraft)",
+  "labelFr": "Orion",
+  "labelEn": "Orion",
+  "links": "58",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Artemis%20I%20Orion%20October%2012%2C%202020.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [
+   {
+    "amount": "+33446",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Artemis I Orion October 12, 2020.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Artemis_I_Orion_October_12%2C_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 8368,
+    "height": 5584,
+    "license": "Public domain",
+    "artist": "NASA/Radislav Sinyak",
+    "credit": "https://www.flickr.com/photos/nasaorion/50510806301/"
+   }
+  ]
+ },
+ {
+  "key": "explo:artemis-1",
+  "family": "Mission",
+  "wikidata": "Q3389152",
+  "enwiki": "Artemis I",
+  "labelFr": "Artemis 1",
+  "labelEn": "Artemis I",
+  "links": "55",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Launch%20of%20Artemis%201%20%28NHQ202211160005%29%20%28cropped%29.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/KSC-20220318-PH-KLS03%200014%20%28cropped%29.jpg"
+  ],
+  "date": "2022-11-16",
+  "operators": [
+   "National Aeronautics and Space Administration"
+  ],
+  "mass": [],
+  "photoInfo": [
+   {
+    "file": "File:Launch of Artemis 1 (NHQ202211160005) (cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Launch_of_Artemis_1_%28NHQ202211160005%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2026,
+    "height": 1519,
+    "license": "Public domain",
+    "artist": "Joel Kowsky",
+    "credit": "https://flickr.com/photos/nasahqphoto/52503162496/"
+   },
+   {
+    "file": "File:KSC-20220318-PH-KLS03 0014 (cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/KSC-20220318-PH-KLS03_0014_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3800,
+    "height": 2852,
+    "license": "Public domain",
+    "artist": "Kim Shiflett",
+    "credit": "https://images.nasa.gov/details-KSC-20220318-PH-KLS03_0014"
+   }
+  ]
+ },
+ {
+  "key": "explo:shenzhou-5",
+  "family": "Mission habitée",
+  "wikidata": "Q378417",
+  "enwiki": "Shenzhou 5",
+  "labelFr": "Shenzhou 5",
+  "labelEn": "Shenzhou 5",
+  "links": "38",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Shenzhou%205%20in%20space%20Yang%20Liwei.png"
+  ],
+  "date": "2003-10-15",
+  "operators": [
+   "Société de sciences et technologies aérospatiales de Chine"
+  ],
+  "mass": [],
+  "photoInfo": [
+   {
+    "file": "File:Shenzhou 5 in space Yang Liwei.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Shenzhou_5_in_space_Yang_Liwei.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1280,
+    "height": 720,
+    "license": "CC BY 3.0",
+    "artist": "中国新闻社",
+    "credit": "https://www.youtube.com/watch?v=2hBOP7Wq96Q"
+   }
+  ]
+ },
+ {
+  "key": "explo:salyut-1",
+  "family": "Station spatiale",
+  "wikidata": "Q211761",
+  "enwiki": "Salyut 1",
+  "labelFr": "Saliout 1",
+  "labelEn": "Salyut 1",
+  "links": "43",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/1972%20CPA%204112.jpg"
+  ],
+  "date": "1971-04-19",
+  "operators": [],
+  "mass": [
+   {
+    "amount": "+18.2",
+    "unit": "Q191118"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:1972 CPA 4112.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/1972_CPA_4112.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1247,
+    "height": 889,
+    "license": "Public domain",
+    "artist": "USSR Post",
+    "credit": "Scanned 600 dpi by User Matsievsky from personal collection"
+   }
+  ]
+ },
+ {
+  "key": "explo:skylab",
+  "family": "Station spatiale",
+  "wikidata": "Q190776",
+  "enwiki": "Skylab",
+  "labelFr": "Skylab",
+  "labelEn": "Skylab",
+  "links": "70",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Skylab%20%28SL-4%29.jpg"
+  ],
+  "date": "1973-05-14",
+  "operators": [
+   "National Aeronautics and Space Administration"
+  ],
+  "mass": [
+   {
+    "amount": "+76295",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Skylab (SL-4).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Skylab_%28SL-4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1936,
+    "height": 1576,
+    "license": "Public domain",
+    "artist": "NASA (Crew of Skylab 4)",
+    "credit": "grin.hq.nasa.gov at the Wayback Machine (archived 2001-02-22)"
+   }
+  ]
+ },
+ {
+  "key": "explo:mir",
+  "family": "Station spatiale",
+  "wikidata": "Q48604",
+  "enwiki": "Mir",
+  "labelFr": "Mir",
+  "labelEn": "Mir",
+  "links": "87",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Mir%20on%2012%20June%201998edit1.jpg"
+  ],
+  "date": "1986-02-19",
+  "operators": [],
+  "mass": [
+   {
+    "amount": "+129700",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Mir on 12 June 1998edit1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Mir_on_12_June_1998edit1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2100,
+    "height": 2010,
+    "license": "Public domain",
+    "artist": "Original image: NASA/Crew of STS-91Retouched image: Thegreenj",
+    "credit": "http://spaceflight.nasa.gov/gallery/images/shuttle/sts-91/hires/91727051.jpg(http://spaceflight.nasa.gov/gallery/images/shuttle/sts-91/html/91727051.html)"
+   }
+  ]
+ },
+ {
+  "key": "explo:iss",
+  "family": "Station spatiale",
+  "wikidata": "Q25271",
+  "enwiki": "International Space Station",
+  "labelFr": "Station spatiale internationale",
+  "labelEn": "International Space Station",
+  "links": "137",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/The%20station%20pictured%20from%20the%20SpaceX%20Crew%20Dragon%205%20%28cropped%29.jpg"
+  ],
+  "date": "1998-11-20",
+  "operators": [
+   "National Aeronautics and Space Administration",
+   "Agence spatiale fédérale russe",
+   "Agence spatiale européenne",
+   "Agence d'exploration aérospatiale japonaise",
+   "Agence spatiale canadienne"
+  ],
+  "mass": [
+   {
+    "amount": "+419725",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:The station pictured from the SpaceX Crew Dragon 5 (cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/The_station_pictured_from_the_SpaceX_Crew_Dragon_5_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 6633,
+    "height": 3820,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "https://www.flickr.com/photos/nasa2explore/51749924967/in/photostream/; see also https://images.nasa.gov/details-jsc2021e064211_alt"
+   }
+  ]
+ },
+ {
+  "key": "explo:tiangong",
+  "family": "Station spatiale",
+  "wikidata": "Q5100935",
+  "enwiki": "Tiangong space station",
+  "labelFr": "Station spatiale chinoise",
+  "labelEn": "Tiangong space station",
+  "links": "55",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Chinese%20Tiangong%20Space%20Station.jpg"
+  ],
+  "date": "2021-04-29",
+  "operators": [
+   "Administration spatiale nationale chinoise"
+  ],
+  "mass": [
+   {
+    "amount": "+100000",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Chinese Tiangong Space Station.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Chinese_Tiangong_Space_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2160,
+    "height": 2160,
+    "license": "CC BY-SA 4.0",
+    "artist": "Shujianyang",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "explo:r7",
+  "family": "Fusée",
+  "wikidata": "Q221675",
+  "enwiki": "R-7 Semyorka",
+  "labelFr": "R-7 Semiorka",
+  "labelEn": "R-7 Semyorka",
+  "links": "42",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Vostok-K%20Carrier%20Rocket%20%E2%80%93%20VDNKh%2C%20Moscow%20%2838921927071%29.jpg"
+  ],
+  "date": "",
+  "operators": [
+   "Forces des missiles stratégiques de l'URSS"
+  ],
+  "mass": [
+   {
+    "amount": "+279100",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Vostok-K Carrier Rocket – VDNKh, Moscow (38921927071).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Vostok-K_Carrier_Rocket_%E2%80%93_VDNKh%2C_Moscow_%2838921927071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3065,
+    "height": 4598,
+    "license": "CC BY-SA 2.0",
+    "artist": "Alan Wilson from Stilton, Peterborough, Cambs, UK",
+    "credit": "Vostok-K Carrier Rocket – VDNKh, Moscow"
+   }
+  ]
+ },
+ {
+  "key": "explo:saturn-v",
+  "family": "Fusée",
+  "wikidata": "Q54363",
+  "enwiki": "Saturn V",
+  "labelFr": "Saturn V",
+  "labelEn": "Saturn V",
+  "links": "62",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Apollo%2011%20Launch2.jpg"
+  ],
+  "date": "1967-11-09",
+  "operators": [],
+  "mass": [
+   {
+    "amount": "+2822171",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+2965241",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+238229",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+245819",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+1955691",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+736079",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Apollo 11 Launch2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Apollo_11_Launch2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2400,
+    "height": 3000,
+    "license": "Public domain",
+    "artist": "NASA; restored by Michel Vuijlsteke",
+    "credit": "https://images.nasa.gov/details/S69-39963 http://grin.hq.nasa.gov/IMAGES/LARGE/GPN-2000-000629.jpg on the Wayback Machine at the Wayback Machine http://grin.hq.nasa.gov/ABSTRACTS/GPN-2000-000629.html "
+   }
+  ]
+ },
+ {
+  "key": "explo:soyuz-rocket",
+  "family": "Fusée",
+  "wikidata": "Q1299641",
+  "enwiki": "Soyuz (rocket family)",
+  "labelFr": "Soyouz",
+  "labelEn": "Soyuz",
+  "links": "40",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Soyuz%20TMA-5%20launch.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "photoInfo": [
+   {
+    "file": "File:Soyuz TMA-5 launch.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Soyuz_TMA-5_launch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1819,
+    "height": 2831,
+    "license": "Public domain",
+    "artist": "Bill Ingalls",
+    "credit": "http://spaceflight.nasa.gov/gallery/images/station/crew-10/html/jsc2004e46228.html"
+   }
+  ]
+ },
+ {
+  "key": "explo:ariane-5",
+  "family": "Fusée",
+  "wikidata": "Q18532",
+  "enwiki": "Ariane 5",
+  "labelFr": "Ariane 5",
+  "labelEn": "Ariane 5",
+  "links": "47",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Ariane%205ES%20with%20ATV%204%20on%20its%20way%20to%20ELA-3.jpg"
+  ],
+  "date": "1996-06-04",
+  "operators": [
+   "Arianespace"
+  ],
+  "mass": [
+   {
+    "amount": "+777000",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Ariane 5ES with ATV 4 on its way to ELA-3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Ariane_5ES_with_ATV_4_on_its_way_to_ELA-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1600,
+    "height": 2400,
+    "license": "CC BY 2.0",
+    "artist": "DLR German Aerospace Center",
+    "credit": "Raumfrachter ATV-4 \"Albert Einstein\" Ariane 5ES Rollout_4"
+   }
+  ]
+ },
+ {
+  "key": "explo:ariane-6",
+  "family": "Fusée",
+  "wikidata": "Q15720682",
+  "enwiki": "Ariane 6",
+  "labelFr": "Ariane 6",
+  "labelEn": "Ariane 6",
+  "links": "35",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Ariane%206%20on%20pad.jpg"
+  ],
+  "date": "2024-07-09",
+  "operators": [
+   "Arianespace"
+  ],
+  "mass": [],
+  "photoInfo": [
+   {
+    "file": "File:Ariane 6 on pad.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Ariane_6_on_pad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 728,
+    "height": 843,
+    "license": "CC BY-SA 3.0 igo",
+    "artist": "ESA",
+    "credit": "https://www.esa.int/ESA_Multimedia/Images/2024/04/Ariane_6_media_kit_cover"
+   }
+  ]
+ },
+ {
+  "key": "explo:falcon-9",
+  "family": "Fusée",
+  "wikidata": "Q249091",
+  "enwiki": "Falcon 9",
+  "labelFr": "Falcon 9",
+  "labelEn": "Falcon 9",
+  "links": "63",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Es%27hail-2%20Mission%20%28cropped%29.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/SES-9%20%2825168697841%29%20%28cropped%29.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "photoInfo": [
+   {
+    "file": "File:Es'hail-2 Mission (cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Es%27hail-2_Mission_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 450,
+    "height": 800,
+    "license": "CC0",
+    "artist": "Official SpaceX Photos",
+    "credit": "https://www.flickr.com/photos/spacex/32040174368/"
+   },
+   {
+    "file": "File:SES-9 (25168697841) (cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/SES-9_%2825168697841%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1600,
+    "height": 2400,
+    "license": "CC0",
+    "artist": "SpaceX",
+    "credit": "https://www.flickr.com/photos/spacexphotos/25168697841"
+   }
+  ]
+ },
+ {
+  "key": "explo:falcon-heavy",
+  "family": "Fusée",
+  "wikidata": "Q1093627",
+  "enwiki": "Falcon Heavy",
+  "labelFr": "Falcon Heavy",
+  "labelEn": "Falcon Heavy",
+  "links": "56",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Falcon-heavy-crop.jpg"
+  ],
+  "date": "2018-02-06",
+  "operators": [],
+  "mass": [
+   {
+    "amount": "+1420788",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Falcon-heavy-crop.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Falcon-heavy-crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 961,
+    "height": 1289,
+    "license": "CC0",
+    "artist": "spacex",
+    "credit": "This image has been extracted from another file"
+   }
+  ]
+ },
+ {
+  "key": "explo:starship",
+  "family": "Fusée",
+  "wikidata": "Q62833385",
+  "enwiki": "SpaceX Starship",
+  "labelFr": "Starship",
+  "labelEn": "Starship",
+  "links": "59",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Starship%20full%20stack.jpg"
+  ],
+  "date": "2023-04-20",
+  "operators": [],
+  "mass": [
+   {
+    "amount": "+5000",
+    "unit": "Q191118"
+   },
+   {
+    "amount": "+11000000",
+    "unit": "Q100995"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Starship full stack.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Starship_full_stack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1099,
+    "height": 3427,
+    "license": "CC BY-SA 2.0",
+    "artist": "Hotel Pika",
+    "credit": "https://www.flickr.com/photos/195131646@N04/51912424446"
+   }
+  ]
+ },
+ {
+  "key": "explo:sls",
+  "family": "Fusée",
+  "wikidata": "Q64127",
+  "enwiki": "Space Launch System",
+  "labelFr": "Space Launch System",
+  "labelEn": "Space Launch System",
+  "links": "49",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Sls%20block1%20on-pad%20sunrisesmall.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Artemis%20II%20launch%20%28SLS%20MAF%2020260401%20ArtemisIILaunch%2002%29%20crop.jpg"
+  ],
+  "date": "",
+  "operators": [
+   "National Aeronautics and Space Administration"
+  ],
+  "mass": [],
+  "photoInfo": [
+   {
+    "file": "File:Sls block1 on-pad sunrisesmall.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Sls_block1_on-pad_sunrisesmall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3000,
+    "height": 4511,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "https://www.nasa.gov/sites/default/files/thumbnails/image/sls_block1_on-pad_sunrisesmall.jpg"
+   },
+   {
+    "file": "File:Artemis II launch (SLS MAF 20260401 ArtemisIILaunch 02) crop.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Artemis_II_launch_%28SLS_MAF_20260401_ArtemisIILaunch_02%29_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1399,
+    "height": 2099,
+    "license": "Public domain",
+    "artist": "https://www.nasa.gov/marshall/",
+    "credit": "https://www.nasa.gov/marshall/"
+   }
+  ]
+ },
+ {
+  "key": "explo:long-march-5",
+  "family": "Fusée",
+  "wikidata": "Q787531",
+  "enwiki": "Long March 5",
+  "labelFr": "Longue Marche 5",
+  "labelEn": "Long March 5",
+  "links": "32",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/%E9%95%BF%E5%BE%81%E4%BA%94%E5%8F%B7%E9%81%A5%E4%BA%8C%E7%81%AB%E7%AE%AD%E8%BD%AC%E5%9C%BA.jpg"
+  ],
+  "date": "2016-11-03",
+  "operators": [
+   "Administration spatiale nationale chinoise"
+  ],
+  "mass": [],
+  "photoInfo": [
+   {
+    "file": "File:长征五号遥二火箭转场.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/%E9%95%BF%E5%BE%81%E4%BA%94%E5%8F%B7%E9%81%A5%E4%BA%8C%E7%81%AB%E7%AE%AD%E8%BD%AC%E5%9C%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2110,
+    "height": 3751,
+    "license": "CC BY 4.0",
+    "artist": "篁竹水声",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "explo:hubble",
+  "family": "Télescope spatial",
+  "wikidata": "Q2513",
+  "enwiki": "Hubble Space Telescope",
+  "labelFr": "télescope spatial Hubble",
+  "labelEn": "Hubble Space Telescope",
+  "links": "115",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Hubble%202009%20close-up.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/1990%20s31%20IMAX%20view%20of%20HST%20release.jpg"
+  ],
+  "date": "1990-04-24",
+  "operators": [
+   "",
+   "Space Telescope Science Institute"
+  ],
+  "mass": [
+   {
+    "amount": "+11110",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+12247",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Hubble 2009 close-up.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Hubble_2009_close-up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4288,
+    "height": 2847,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "http://spaceflight.nasa.gov/gallery/images/shuttle/sts-125/html/s125e012033.html"
+   },
+   {
+    "file": "File:1990 s31 IMAX view of HST release.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/1990_s31_IMAX_view_of_HST_release.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1730,
+    "height": 1105,
+    "license": "Public domain",
+    "artist": "NASA/IMAX",
+    "credit": "http://mix.msfc.nasa.gov/abstracts.php?p=1711"
+   }
+  ]
+ },
+ {
+  "key": "explo:jwst",
+  "family": "Télescope spatial",
+  "wikidata": "Q186447",
+  "enwiki": "James Webb Space Telescope",
+  "labelFr": "télescope spatial James-Webb",
+  "labelEn": "James Webb Space Telescope",
+  "links": "105",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/JWST%20spacecraft%20model%202.png"
+  ],
+  "date": "2021-12-25",
+  "operators": [
+   "Space Telescope Science Institute",
+   ""
+  ],
+  "mass": [
+   {
+    "amount": "+6161.42",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:JWST spacecraft model 2.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/JWST_spacecraft_model_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1654,
+    "height": 1735,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "https://science.nasa.gov/multimedia/spacecraft-icons/ (image link)"
+   }
+  ]
+ },
+ {
+  "key": "explo:spitzer",
+  "family": "Télescope spatial",
+  "wikidata": "Q201953",
+  "enwiki": "Spitzer Space Telescope",
+  "labelFr": "Spitzer",
+  "labelEn": "Spitzer Space Telescope",
+  "links": "63",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Spitzer%20space%20telescope.jpg"
+  ],
+  "date": "2003-08-25",
+  "operators": [
+   "Jet Propulsion Laboratory",
+   "Infrared Processing and Analysis Center"
+  ],
+  "mass": [
+   {
+    "amount": "+950",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+884",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+851.5",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+15.6",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Spitzer space telescope.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Spitzer_space_telescope.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2048,
+    "height": 1536,
+    "license": "Public domain",
+    "artist": "NASA/JPL-Caltech",
+    "credit": "http://www.spitzer.caltech.edu/images/3072-SIRTF-Spitzer-Rendered-against-an-Infrared-100-Micron-Sky"
+   }
+  ]
+ },
+ {
+  "key": "explo:chandra",
+  "family": "Télescope spatial",
+  "wikidata": "Q49002",
+  "enwiki": "Chandra X-ray Observatory",
+  "labelFr": "Chandra",
+  "labelEn": "Chandra X-ray Observatory",
+  "links": "55",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Chandra%20X-ray%20Observatory%20spacecraft%20model.png"
+  ],
+  "date": "1999-07-23",
+  "operators": [
+   "Smithsonian Astrophysical Observatory",
+   "centre de vol spatial Marshall"
+  ],
+  "mass": [
+   {
+    "amount": "+5864.9",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+4789.9",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+976.6",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Chandra X-ray Observatory spacecraft model.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Chandra_X-ray_Observatory_spacecraft_model.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1001,
+    "height": 553,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "https://science.nasa.gov/toolkits/spacecraft-icons (image link)"
+   }
+  ]
+ },
+ {
+  "key": "explo:kepler",
+  "family": "Télescope spatial",
+  "wikidata": "Q47272",
+  "enwiki": "Kepler space telescope",
+  "labelFr": "Kepler",
+  "labelEn": "Kepler Space Telescope",
+  "links": "77",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Kepler%20Space%20Telescope%20spacecraft%20model%202.png"
+  ],
+  "date": "2009-03-07",
+  "operators": [
+   "National Aeronautics and Space Administration",
+   "Laboratoire de physique atmosphérique et spatiale"
+  ],
+  "mass": [
+   {
+    "amount": "+1052.4",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+1040.7",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+478.0",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+11.7",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Kepler Space Telescope spacecraft model 2.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Kepler_Space_Telescope_spacecraft_model_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1395,
+    "height": 1529,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "https://science.nasa.gov/toolkits/spacecraft-icons (image link)"
+   }
+  ]
+ },
+ {
+  "key": "explo:tess",
+  "family": "Télescope spatial",
+  "wikidata": "Q1323537",
+  "enwiki": "Transiting Exoplanet Survey Satellite",
+  "labelFr": null,
+  "labelEn": null,
+  "links": "41",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Transiting%20Exoplanet%20Survey%20Satellite%20artist%20concept%20%28transparent%20background%29.png"
+  ],
+  "date": "2018-04-18",
+  "operators": [
+   "Institut de technologie du Massachusetts"
+  ],
+  "mass": [
+   {
+    "amount": "+362",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Transiting Exoplanet Survey Satellite artist concept (transparent background).png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Transiting_Exoplanet_Survey_Satellite_artist_concept_%28transparent_background%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1200,
+    "height": 850,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "http://tess.gsfc.nasa.gov/documents/TESS-Litho.pdf"
+   }
+  ]
+ },
+ {
+  "key": "explo:gaia",
+  "family": "Télescope spatial",
+  "wikidata": "Q767805",
+  "enwiki": "Gaia (spacecraft)",
+  "labelFr": "Gaia",
+  "labelEn": "Gaia",
+  "links": "51",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Maquette%20de%20Gaia%20salon%20du%20Bourget%202013%20DSC%200191.JPG"
+  ],
+  "date": "2013-12-19",
+  "operators": [
+   "Agence spatiale européenne"
+  ],
+  "mass": [
+   {
+    "amount": "+2029",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Maquette de Gaia salon du Bourget 2013 DSC 0191.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Maquette_de_Gaia_salon_du_Bourget_2013_DSC_0191.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2804,
+    "height": 2786,
+    "license": "CC BY-SA 3.0",
+    "artist": "Pline",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "explo:planck",
+  "family": "Télescope spatial",
+  "wikidata": "Q725309",
+  "enwiki": "Planck (spacecraft)",
+  "labelFr": "Planck",
+  "labelEn": "Planck",
+  "links": "38",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Model%20of%20the%20Planck%20Satellite.jpg"
+  ],
+  "date": "2009-05-14",
+  "operators": [
+   "Agence spatiale européenne"
+  ],
+  "mass": [
+   {
+    "amount": "+1950",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Model of the Planck Satellite.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Model_of_the_Planck_Satellite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2569,
+    "height": 2569,
+    "license": "CC BY-SA 4.0",
+    "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "explo:herschel",
+  "family": "Télescope spatial",
+  "wikidata": "Q209630",
+  "enwiki": "Herschel Space Observatory",
+  "labelFr": "Herschel",
+  "labelEn": "Herschel Space Observatory",
+  "links": "52",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Celebrating%20Herschel%27s%20legacy%20ESA383761.jpg"
+  ],
+  "date": "2009-05-14",
+  "operators": [
+   "Centre européen des opérations spatiales",
+   "centre d'astronomie spatiale européen"
+  ],
+  "mass": [
+   {
+    "amount": "+3400",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Celebrating Herschel's legacy ESA383761.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Celebrating_Herschel%27s_legacy_ESA383761.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3000,
+    "height": 1039,
+    "license": "CC BY-SA 3.0 igo",
+    "artist": "European Space Agency",
+    "credit": "http://www.esa.int/spaceinimages/Images/2017/09/Celebrating_Herschel_s_legacy"
+   }
+  ]
+ },
+ {
+  "key": "explo:euclid",
+  "family": "Télescope spatial",
+  "wikidata": "Q578497",
+  "enwiki": "Euclid (space telescope)",
+  "labelFr": "Euclid",
+  "labelEn": "Euclid",
+  "links": "33",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Euclid%20looking%20into%20the%20Universe%20ESA24697255%20%28cropped%29.jpg"
+  ],
+  "date": "2023-07-01",
+  "operators": [
+   "Centre européen des opérations spatiales",
+   "centre d'astronomie spatiale européen",
+   "Consortium Euclid"
+  ],
+  "mass": [
+   {
+    "amount": "+1988.1",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Euclid looking into the Universe ESA24697255 (cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Euclid_looking_into_the_Universe_ESA24697255_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3450,
+    "height": 2300,
+    "license": "CC BY-SA 3.0 igo",
+    "artist": "European Space Agency",
+    "credit": "Euclid looking into the Universe"
+   }
+  ]
+ },
+ {
+  "key": "explo:soho",
+  "family": "Observatoire solaire",
+  "wikidata": "Q320638",
+  "enwiki": "Solar and Heliospheric Observatory",
+  "labelFr": "Solar and Heliospheric Observatory",
+  "labelEn": "Solar and Heliospheric Observatory",
+  "links": "40",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NASA%20SOHO%20spacecraft.png"
+  ],
+  "date": "1995-12-02",
+  "operators": [
+   "Agence spatiale européenne",
+   "National Aeronautics and Space Administration"
+  ],
+  "mass": [
+   {
+    "amount": "+1850",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:NASA SOHO spacecraft.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/NASA_SOHO_spacecraft.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1889,
+    "height": 1984,
+    "license": "Public domain",
+    "artist": "Cgruda",
+    "credit": "http://sohowww.nascom.nasa.gov/gallery/images/SOHOLower2.html File:SOHO nasa.tif"
+   }
+  ]
+ },
+ {
+  "key": "explo:luna-2",
+  "family": "Sonde spatiale",
+  "wikidata": "Q1159927",
+  "enwiki": "Luna 2",
+  "labelFr": "Luna 2",
+  "labelEn": "Luna 2",
+  "links": "59",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Luna%201%20-%202%20Spacecraft.png"
+  ],
+  "date": "1959-09-12",
+  "operators": [
+   "RKK Energia"
+  ],
+  "mass": [
+   {
+    "amount": "+390.2",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Luna 1 - 2 Spacecraft.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Luna_1_-_2_Spacecraft.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 650,
+    "height": 1040,
+    "license": "Public domain",
+    "artist": "NASA/NSSDCA (public domain)",
+    "credit": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1959-014A"
+   }
+  ]
+ },
+ {
+  "key": "explo:luna-9",
+  "family": "Sonde spatiale",
+  "wikidata": "Q1159933",
+  "enwiki": "Luna 9",
+  "labelFr": "Luna 9",
+  "labelEn": "Luna 9",
+  "links": "49",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Luna%209%20Space%20Probe.jpg"
+  ],
+  "date": "1966-01-31",
+  "operators": [],
+  "mass": [
+   {
+    "amount": "+1583.71",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Luna 9 Space Probe.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Luna_9_Space_Probe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3744,
+    "height": 5944,
+    "license": "CC BY 4.0",
+    "artist": "Stolbovsky",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "explo:mariner-4",
+  "family": "Sonde spatiale",
+  "wikidata": "Q203805",
+  "enwiki": "Mariner 4",
+  "labelFr": "Mariner 4",
+  "labelEn": "Mariner 4",
+  "links": "54",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Mariner%203%20and%204.jpg"
+  ],
+  "date": "1964-11-28",
+  "operators": [
+   "Jet Propulsion Laboratory"
+  ],
+  "mass": [
+   {
+    "amount": "+260.8",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Mariner 3 and 4.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Mariner_3_and_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 640,
+    "height": 380,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "http://solarsystem.nasa.gov/multimedia/display.cfm?IM_ID=1897 http://nssdc.gsfc.nasa.gov/image/spacecraft/mariner04.gif"
+   }
+  ]
+ },
+ {
+  "key": "explo:mariner-10",
+  "family": "Sonde spatiale",
+  "wikidata": "Q59131",
+  "enwiki": "Mariner 10",
+  "labelFr": "Mariner 10",
+  "labelEn": "Mariner 10",
+  "links": "62",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Mariner%2010.jpg"
+  ],
+  "date": "1973-11-03",
+  "operators": [
+   "Jet Propulsion Laboratory"
+  ],
+  "mass": [
+   {
+    "amount": "+502.9",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+473.9",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+79.4",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+29",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Mariner 10.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Mariner_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3008,
+    "height": 2208,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "https://solarviews.com/cap/craft/marin10.htm (image link)"
+   }
+  ]
+ },
+ {
+  "key": "explo:venera-7",
+  "family": "Sonde spatiale",
+  "wikidata": "Q152800",
+  "enwiki": "Venera 7",
+  "labelFr": "Venera 7",
+  "labelEn": "Venera 7",
+  "links": "50",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Venera-7%20spuskaemiy%20apparat.jpg"
+  ],
+  "date": "1970-08-17",
+  "operators": [
+   "NPO Lavotchkine"
+  ],
+  "mass": [
+   {
+    "amount": "+1180",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+500",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Venera-7 spuskaemiy apparat.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Venera-7_spuskaemiy_apparat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3024,
+    "height": 4032,
+    "license": "CC BY-SA 4.0",
+    "artist": "Emerezhko",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "explo:pioneer-10",
+  "family": "Sonde spatiale",
+  "wikidata": "Q59103",
+  "enwiki": "Pioneer 10",
+  "labelFr": "Pioneer 10",
+  "labelEn": "Pioneer 10",
+  "links": "72",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Pioneer%2010%20Construction.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Pioneer%2010-11%20spacecraft.jpg"
+  ],
+  "date": "1973-03-03",
+  "operators": [
+   "Ames Research Center"
+  ],
+  "mass": [
+   {
+    "amount": "+258",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Pioneer 10 Construction.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Pioneer_10_Construction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2316,
+    "height": 3000,
+    "license": "Public domain",
+    "artist": "NASA Ames Research Center",
+    "credit": "http://solarsystem.nasa.gov/multimedia/display.cfm?IM_ID=1586"
+   },
+   {
+    "file": "File:Pioneer 10-11 spacecraft.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Pioneer_10-11_spacecraft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1400,
+    "height": 1400,
+    "license": "Public domain",
+    "artist": "Don Davis for NASA",
+    "credit": "https://solarsystem.nasa.gov/resources/717/outbound-pioneer-artists-concept/"
+   }
+  ]
+ },
+ {
+  "key": "explo:pioneer-11",
+  "family": "Sonde spatiale",
+  "wikidata": "Q59113",
+  "enwiki": "Pioneer 11",
+  "labelFr": "Pioneer 11",
+  "labelEn": "Pioneer 11",
+  "links": "68",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Pioneer%2010-11%20spacecraft.jpg"
+  ],
+  "date": "1973-04-06",
+  "operators": [
+   "Ames Research Center"
+  ],
+  "mass": [
+   {
+    "amount": "+259",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Pioneer 10-11 spacecraft.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Pioneer_10-11_spacecraft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1400,
+    "height": 1400,
+    "license": "Public domain",
+    "artist": "Don Davis for NASA",
+    "credit": "https://solarsystem.nasa.gov/resources/717/outbound-pioneer-artists-concept/"
+   }
+  ]
+ },
+ {
+  "key": "explo:voyager-1",
+  "family": "Sonde spatiale",
+  "wikidata": "Q48469",
+  "enwiki": "Voyager 1",
+  "labelFr": "Voyager 1",
+  "labelEn": "Voyager 1",
+  "links": "101",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Voyager%20spacecraft%20%28cropped2%29.jpg"
+  ],
+  "date": "1977-09-05",
+  "operators": [
+   "National Aeronautics and Space Administration"
+  ],
+  "mass": [
+   {
+    "amount": "+815",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+733",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Voyager spacecraft (cropped2).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Voyager_spacecraft_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2403,
+    "height": 1803,
+    "license": "Public domain",
+    "artist": "NASA/JPL",
+    "credit": "http://solarsystem.nasa.gov/multimedia/display.cfm?IM_ID=2194 (file)"
+   }
+  ]
+ },
+ {
+  "key": "explo:voyager-2",
+  "family": "Sonde spatiale",
+  "wikidata": "Q48475",
+  "enwiki": "Voyager 2",
+  "labelFr": "Voyager 2",
+  "labelEn": "Voyager 2",
+  "links": "93",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Voyager%20spacecraft%20%28cropped2%29.jpg"
+  ],
+  "date": "1977-08-20",
+  "operators": [
+   "National Aeronautics and Space Administration"
+  ],
+  "mass": [
+   {
+    "amount": "+815",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+735",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Voyager spacecraft (cropped2).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Voyager_spacecraft_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2403,
+    "height": 1803,
+    "license": "Public domain",
+    "artist": "NASA/JPL",
+    "credit": "http://solarsystem.nasa.gov/multimedia/display.cfm?IM_ID=2194 (file)"
+   }
+  ]
+ },
+ {
+  "key": "explo:giotto",
+  "family": "Sonde spatiale",
+  "wikidata": "Q660356",
+  "enwiki": "Giotto (spacecraft)",
+  "labelFr": "Giotto",
+  "labelEn": "Giotto",
+  "links": "41",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Giotto%20Whipple%20shield%20ESA239195.jpg"
+  ],
+  "date": "1985-07-02",
+  "operators": [
+   "Centre européen des opérations spatiales"
+  ],
+  "mass": [
+   {
+    "amount": "+960",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Giotto Whipple shield ESA239195.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Giotto_Whipple_shield_ESA239195.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 853,
+    "height": 1280,
+    "license": "CC BY-SA 3.0 igo",
+    "artist": "European Space Agency",
+    "credit": "http://www.esa.int/spaceinimages/Images/2009/02/Giotto_Whipple_shield"
+   }
+  ]
+ },
+ {
+  "key": "explo:galileo",
+  "family": "Sonde spatiale",
+  "wikidata": "Q105425030",
+  "enwiki": "Galileo (spacecraft)",
+  "labelFr": "Galileo",
+  "labelEn": "Galileo",
+  "links": "11",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Artwork%20Galileo-Io-Jupiter.JPG"
+  ],
+  "date": "1989-10-18",
+  "operators": [
+   "Jet Propulsion Laboratory"
+  ],
+  "mass": [
+   {
+    "amount": "+2223",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+1298",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Artwork Galileo-Io-Jupiter.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Artwork_Galileo-Io-Jupiter.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3014,
+    "height": 2422,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "http://solarsystem.nasa.gov/multimedia/display.cfm?IM_ID=2071 (image link)http://photojournal.jpl.nasa.gov/catalog/PIA18176 (image link)"
+   }
+  ]
+ },
+ {
+  "key": "explo:ulysses",
+  "family": "Sonde spatiale",
+  "wikidata": "Q156081",
+  "enwiki": "Ulysses (spacecraft)",
+  "labelFr": "Ulysses",
+  "labelEn": "Ulysses",
+  "links": "41",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Ulysses%20spacecraft.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Ulysses%20at%20Jupiter%20H1.jpg"
+  ],
+  "date": "1990-10-06",
+  "operators": [
+   "Jet Propulsion Laboratory",
+   "Centre européen des opérations spatiales",
+   "Centre européen de technologie spatiale"
+  ],
+  "mass": [
+   {
+    "amount": "+371",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Ulysses spacecraft.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Ulysses_spacecraft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1004,
+    "height": 811,
+    "license": "Public domain",
+    "artist": "",
+    "credit": ""
+   },
+   {
+    "file": "File:Ulysses at Jupiter H1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Ulysses_at_Jupiter_H1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1191,
+    "height": 849,
+    "license": "Public domain",
+    "artist": "NASA/ESA",
+    "credit": "http://www.esa.int/var/esa/storage/images/esa_multimedia/images/2002/01/ulysses_artist_s_impression/9131148-5-eng-GB/Ulysses_artist_s_impression.jpg"
+   }
+  ]
+ },
+ {
+  "key": "explo:cassini",
+  "family": "Sonde spatiale",
+  "wikidata": "Q165585",
+  "enwiki": "Cassini–Huygens",
+  "labelFr": "Cassini-Huygens",
+  "labelEn": "Cassini−Huygens",
+  "links": "82",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Cassini%20spacecraft%20model.png"
+  ],
+  "date": "1997-10-15",
+  "operators": [],
+  "mass": [
+   {
+    "amount": "+5712",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Cassini spacecraft model.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Cassini_spacecraft_model.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2994,
+    "height": 3000,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "https://science.nasa.gov/toolkits/spacecraft-icons (image link)"
+   }
+  ]
+ },
+ {
+  "key": "explo:messenger",
+  "family": "Sonde spatiale",
+  "wikidata": "Q182539",
+  "enwiki": "MESSENGER",
+  "labelFr": "MESSENGER",
+  "labelEn": "MESSENGER",
+  "links": "60",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/MESSENGER.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/MESSENGER%20-%20spacecraft%20at%20mercury%20-%20atmercury%20lg.jpg"
+  ],
+  "date": "2004-08-03",
+  "operators": [
+   "National Aeronautics and Space Administration",
+   "Applied Physics Laboratory"
+  ],
+  "mass": [
+   {
+    "amount": "+1107.9",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:MESSENGER.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/MESSENGER.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2038,
+    "height": 1529,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "http://www.nasa.gov/mission_pages/messenger/multimedia/orbit_concept.html"
+   },
+   {
+    "file": "File:MESSENGER - spacecraft at mercury - atmercury lg.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/MESSENGER_-_spacecraft_at_mercury_-_atmercury_lg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2130,
+    "height": 1737,
+    "license": "Public domain",
+    "artist": "NASA / JHU/APL",
+    "credit": "http://messenger.jhuapl.edu/the_mission/artistimpression/artists_impression.html Direct link"
+   }
+  ]
+ },
+ {
+  "key": "explo:new-horizons",
+  "family": "Sonde spatiale",
+  "wikidata": "Q48461",
+  "enwiki": "New Horizons",
+  "labelFr": "New Horizons",
+  "labelEn": "New Horizons",
+  "links": "93",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Encounter%2001%20lg.jpg"
+  ],
+  "date": "2006-01-19",
+  "operators": [
+   "National Aeronautics and Space Administration"
+  ],
+  "mass": [
+   {
+    "amount": "+478",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+401",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+29.62",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+76.8",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Encounter 01 lg.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Encounter_01_lg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3000,
+    "height": 2400,
+    "license": "Public domain",
+    "artist": "Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute",
+    "credit": "https://web.archive.org/web/20080828014358/http://pluto.jhuapl.edu/gallery/artistConcepts/artistConcepts_01.html [1]"
+   }
+  ]
+ },
+ {
+  "key": "explo:rosetta",
+  "family": "Sonde spatiale",
+  "wikidata": "Q48572",
+  "enwiki": "Rosetta (spacecraft)",
+  "labelFr": "Rosetta",
+  "labelEn": "Rosetta",
+  "links": "76",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Rosetta%20spacecraft%20model.png"
+  ],
+  "date": "2004-03-02",
+  "operators": [
+   "Agence spatiale européenne"
+  ],
+  "mass": [
+   {
+    "amount": "+3000",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Rosetta spacecraft model.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Rosetta_spacecraft_model.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3222,
+    "height": 1500,
+    "license": "CC BY-SA 2.0",
+    "artist": "ESA/ATG medialab",
+    "credit": "https://www.flickr.com/photos/europeanspaceagency/11206647984/"
+   }
+  ]
+ },
+ {
+  "key": "explo:philae",
+  "family": "Atterrisseur",
+  "wikidata": "Q1041962",
+  "enwiki": "Philae (spacecraft)",
+  "labelFr": "Philae",
+  "labelEn": "Philae",
+  "links": "59",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Bundeskunsthalle%20-%20OuterSpace%20-%20Impressionen-0284.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Philae%20lander%20%28transparent%20bg%29.png"
+  ],
+  "date": "2004-03-02",
+  "operators": [
+   "Agence spatiale européenne"
+  ],
+  "mass": [
+   {
+    "amount": "+97.9",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Bundeskunsthalle - OuterSpace - Impressionen-0284.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Bundeskunsthalle_-_OuterSpace_-_Impressionen-0284.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 5184,
+    "height": 3456,
+    "license": "CC BY-SA 4.0",
+    "artist": "Raimond Spekking",
+    "credit": "Own work"
+   },
+   {
+    "file": "File:Philae lander (transparent bg).png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Philae_lander_%28transparent_bg%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1515,
+    "height": 1045,
+    "license": "CC BY-SA 2.0",
+    "artist": "ESA/ATG medialab",
+    "credit": "https://www.flickr.com/photos/europeanspaceagency/11206758513/"
+   }
+  ]
+ },
+ {
+  "key": "explo:dawn",
+  "family": "Sonde spatiale",
+  "wikidata": "Q48558",
+  "enwiki": "Dawn (spacecraft)",
+  "labelFr": "Dawn",
+  "labelEn": "Dawn",
+  "links": "61",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Dawn%20Flight%20Configuration%202.jpg"
+  ],
+  "date": "2007-09-27",
+  "operators": [
+   "Jet Propulsion Laboratory"
+  ],
+  "mass": [
+   {
+    "amount": "+1217.7",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+747.1",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Dawn Flight Configuration 2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Dawn_Flight_Configuration_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1500,
+    "height": 1147,
+    "license": "Public domain",
+    "artist": "",
+    "credit": ""
+   }
+  ]
+ },
+ {
+  "key": "explo:juno",
+  "family": "Sonde spatiale",
+  "wikidata": "Q48546",
+  "enwiki": "Juno (spacecraft)",
+  "labelFr": "Juno",
+  "labelEn": "Juno",
+  "links": "64",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/JUNO%20-%20PIA13746.jpg"
+  ],
+  "date": "2011-08-05",
+  "operators": [
+   "Jet Propulsion Laboratory"
+  ],
+  "mass": [
+   {
+    "amount": "+3625",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+1593",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:JUNO - PIA13746.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/JUNO_-_PIA13746.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4800,
+    "height": 4000,
+    "license": "Public domain",
+    "artist": "NASA/JPL",
+    "credit": "http://photojournal.jpl.nasa.gov/catalog/PIA13746"
+   }
+  ]
+ },
+ {
+  "key": "explo:hayabusa2",
+  "family": "Sonde spatiale",
+  "wikidata": "Q2113134",
+  "enwiki": "Hayabusa2",
+  "labelFr": "Hayabusa2",
+  "labelEn": "Hayabusa2",
+  "links": "44",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/%E3%81%AF%E3%82%84%E3%81%B6%E3%81%952.jpg"
+  ],
+  "date": "2014-12-03",
+  "operators": [
+   "Agence d'exploration aérospatiale japonaise"
+  ],
+  "mass": [
+   {
+    "amount": "+609",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+490",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:はやぶさ2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/%E3%81%AF%E3%82%84%E3%81%B6%E3%81%952.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1696,
+    "height": 998,
+    "license": "CC BY-SA 4.0",
+    "artist": "Go Miyazaki",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "explo:osiris-rex",
+  "family": "Sonde spatiale",
+  "wikidata": "Q604428",
+  "enwiki": "OSIRIS-REx",
+  "labelFr": "OSIRIS-REx",
+  "labelEn": "OSIRIS-REx",
+  "links": "50",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/OSIRIS-REx%20spacecraft%20model.png"
+  ],
+  "date": "2016-09-08",
+  "operators": [
+   "Université de l'Arizona"
+  ],
+  "mass": [
+   {
+    "amount": "+2110",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+880",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:OSIRIS-REx spacecraft model.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/OSIRIS-REx_spacecraft_model.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2068,
+    "height": 2096,
+    "license": "Public domain",
+    "artist": "National Aeronautics and Space Administration (NASA) / Goddard Space Flight Center (GSFC) / University of Arizona / Lockheed Martin",
+    "credit": "Website used: \"[We will find organic materials on Asteroid Bennu, says OSIRIS-REx principal investigator http://phys.org/news/2015-07-materials-asteroid-bennu-osiris-rex-principal.html]\" by Phys.orgDi"
+   }
+  ]
+ },
+ {
+  "key": "explo:parker",
+  "family": "Sonde spatiale",
+  "wikidata": "Q899091",
+  "enwiki": "Parker Solar Probe",
+  "labelFr": "Parker Solar Probe",
+  "labelEn": "Parker Solar Probe",
+  "links": "53",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Parker%20Solar%20Probe.jpg"
+  ],
+  "date": "2018-08-12",
+  "operators": [
+   "Applied Physics Laboratory"
+  ],
+  "mass": [
+   {
+    "amount": "+685",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Parker Solar Probe.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Parker_Solar_Probe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 6501,
+    "height": 4500,
+    "license": "Public domain",
+    "artist": "NASA/Johns Hopkins APL/Steve Gribben",
+    "credit": "http://parkersolarprobe.jhuapl.edu/Multimedia/Images.php"
+   }
+  ]
+ },
+ {
+  "key": "explo:bepicolombo",
+  "family": "Sonde spatiale",
+  "wikidata": "Q113169",
+  "enwiki": "BepiColombo",
+  "labelFr": "BepiColombo",
+  "labelEn": "BepiColombo",
+  "links": "44",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/BepiColombo%20spacecraft%20model.png"
+  ],
+  "date": "2018-10-20",
+  "operators": [
+   "Centre européen des opérations spatiales",
+   "Sagamihara Campus"
+  ],
+  "mass": [
+   {
+    "amount": "+4043.2",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+2632.3",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:BepiColombo spacecraft model.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/BepiColombo_spacecraft_model.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1750,
+    "height": 1750,
+    "license": "Public domain",
+    "artist": "National Aeronautics and Space Administration (NASA)",
+    "credit": "Published source': \"Spacecraft Icons\" at NASA ScienceDirect source: Image hosted by smd-prod.s3.amazonaws.com."
+   }
+  ]
+ },
+ {
+  "key": "explo:dart",
+  "family": "Sonde spatiale",
+  "wikidata": "Q47482008",
+  "enwiki": "Double Asteroid Redirection Test",
+  "labelFr": "Double Asteroid Redirection Test",
+  "labelEn": "Double Asteroid Redirection Test",
+  "links": "43",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/DART%20spacecraft%20model%202.png"
+  ],
+  "date": "2021-11-24",
+  "operators": [
+   "Applied Physics Laboratory",
+   "centre de vol spatial Marshall"
+  ],
+  "mass": [],
+  "photoInfo": [
+   {
+    "file": "File:DART spacecraft model 2.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/DART_spacecraft_model_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2699,
+    "height": 2025,
+    "license": "Public domain",
+    "artist": "NASA/Johns Hopkins APL",
+    "credit": "https://dart.jhuapl.edu/Gallery/ (image link)"
+   }
+  ]
+ },
+ {
+  "key": "explo:juice",
+  "family": "Sonde spatiale",
+  "wikidata": "Q63350",
+  "enwiki": "Jupiter Icy Moons Explorer",
+  "labelFr": "Jupiter Icy Moons Explorer",
+  "labelEn": "Jupiter Icy Moons Explorer",
+  "links": "41",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Juice%20launch%20kit%20cover%20close-up.png"
+  ],
+  "date": "2023-04-14",
+  "operators": [
+   "Agence spatiale européenne"
+  ],
+  "mass": [
+   {
+    "amount": "+5963",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Juice launch kit cover close-up.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Juice_launch_kit_cover_close-up.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4760,
+    "height": 2684,
+    "license": "CC BY-SA 3.0 igo",
+    "artist": "ESA",
+    "credit": "https://www.esa.int/Science_Exploration/Space_Science/Juice/Juice_launch_kit"
+   }
+  ]
+ },
+ {
+  "key": "explo:europa-clipper",
+  "family": "Sonde spatiale",
+  "wikidata": "Q15637513",
+  "enwiki": "Europa Clipper",
+  "labelFr": "Europa Clipper",
+  "labelEn": "Europa Clipper",
+  "links": "35",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Europa%20Clipper%20spacecraft%20model.png",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Europa%20Mission%20Spacecraft%20-%20Artist%27s%20Rendering.jpg"
+  ],
+  "date": "2024-10-14",
+  "operators": [
+   "Jet Propulsion Laboratory"
+  ],
+  "mass": [
+   {
+    "amount": "+6001",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+3241",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+2752",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Europa Clipper spacecraft model.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Europa_Clipper_spacecraft_model.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 5423,
+    "height": 4500,
+    "license": "Public domain",
+    "artist": "National Aeronautics and Space Administration (NASA) · Jet Propulsion Laboratory",
+    "credit": "Published source: Europa Mission Spacecraft - Artist's Rendering \" by the Jet Propulsion Laboratory.Direct source: Image hosted by jpl.nasa.gov."
+   },
+   {
+    "file": "File:Europa Mission Spacecraft - Artist's Rendering.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Europa_Mission_Spacecraft_-_Artist%27s_Rendering.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 8352,
+    "height": 7352,
+    "license": "",
+    "artist": "NASA/JPL-Caltech",
+    "credit": "http://www.jpl.nasa.gov/spaceimages/details.php?id=PIA20025"
+   }
+  ]
+ },
+ {
+  "key": "explo:lunokhod-1",
+  "family": "Rover",
+  "wikidata": "Q261052",
+  "enwiki": "Lunokhod 1",
+  "labelFr": "Lunokhod 1",
+  "labelEn": "Lunokhod 1",
+  "links": "33",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Soviet%20moonrover.JPG"
+  ],
+  "date": "1970-11-10",
+  "operators": [
+   "NPO Lavotchkine"
+  ],
+  "mass": [
+   {
+    "amount": "+756",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Soviet moonrover.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Soviet_moonrover.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3648,
+    "height": 2736,
+    "license": "CC BY-SA 3.0",
+    "artist": "Petar Milošević",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "explo:viking-1",
+  "family": "Atterrisseur",
+  "wikidata": "Q210199",
+  "enwiki": "Viking 1",
+  "labelFr": "Viking 1",
+  "labelEn": "Viking 1",
+  "links": "48",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Viking%20spacecraft.jpg"
+  ],
+  "date": "1975-08-20",
+  "operators": [
+   "National Aeronautics and Space Administration"
+  ],
+  "mass": [
+   {
+    "amount": "+3527",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Viking spacecraft.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Viking_spacecraft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1528,
+    "height": 1200,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "NASA website; description,[1] high resolution image.[2] Former version sources[3][4]"
+   }
+  ]
+ },
+ {
+  "key": "explo:sojourner",
+  "family": "Rover",
+  "wikidata": "Q1770537",
+  "enwiki": "Sojourner (rover)",
+  "labelFr": "Sojourner",
+  "labelEn": "Sojourner",
+  "links": "27",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Sojourner%20on%20Mars%20PIA01122.jpg"
+  ],
+  "date": "1996-12-04",
+  "operators": [
+   "Jet Propulsion Laboratory"
+  ],
+  "mass": [
+   {
+    "amount": "+11.5",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Sojourner on Mars PIA01122.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Sojourner_on_Mars_PIA01122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1276,
+    "height": 1170,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "http://photojournal.jpl.nasa.gov/catalog/PIA01122"
+   }
+  ]
+ },
+ {
+  "key": "explo:spirit",
+  "family": "Rover",
+  "wikidata": "Q176276",
+  "enwiki": "Spirit (rover)",
+  "labelFr": "Spirit",
+  "labelEn": "Spirit",
+  "links": "63",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/KSC-03PD-0786.jpg"
+  ],
+  "date": "2003-06-10",
+  "operators": [
+   "Jet Propulsion Laboratory"
+  ],
+  "mass": [
+   {
+    "amount": "+185",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:KSC-03PD-0786.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/KSC-03PD-0786.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3000,
+    "height": 1955,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "https://archive.org/details/KSC-KSC-03PD-0786"
+   }
+  ]
+ },
+ {
+  "key": "explo:opportunity",
+  "family": "Rover",
+  "wikidata": "Q193538",
+  "enwiki": "Opportunity (rover)",
+  "labelFr": "Opportunity",
+  "labelEn": "Opportunity",
+  "links": "60",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NASA%20Mars%20Rover.jpg"
+  ],
+  "date": "2003-07-08",
+  "operators": [
+   "Jet Propulsion Laboratory"
+  ],
+  "mass": [
+   {
+    "amount": "+185",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:NASA Mars Rover.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/NASA_Mars_Rover.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3000,
+    "height": 2400,
+    "license": "Public domain",
+    "artist": "NASA/JPL/Cornell University, Maas Digital LLC",
+    "credit": "http://photojournal.jpl.nasa.gov/catalog/PIA04413 (image link)"
+   }
+  ]
+ },
+ {
+  "key": "explo:curiosity",
+  "family": "Rover",
+  "wikidata": "Q48485",
+  "enwiki": "Curiosity (rover)",
+  "labelFr": "Curiosity",
+  "labelEn": "Curiosity",
+  "links": "59",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Curiosity%20rover%20self%20portrait%20at%20John%20Klein%20site%20%28PIA16764%2C%20cropped%29.jpg"
+  ],
+  "date": "2011-11-26",
+  "operators": [
+   "National Aeronautics and Space Administration"
+  ],
+  "mass": [
+   {
+    "amount": "+899",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Curiosity rover self portrait at John Klein site (PIA16764, cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Curiosity_rover_self_portrait_at_John_Klein_site_%28PIA16764%2C_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 6750,
+    "height": 5550,
+    "license": "Public domain",
+    "artist": "NASA/JPL-Caltech/MSSS",
+    "credit": "http://www.nasa.gov/mission_pages/msl/multimedia/pia16764.html (image link)"
+   }
+  ]
+ },
+ {
+  "key": "explo:insight",
+  "family": "Atterrisseur",
+  "wikidata": "Q1660590",
+  "enwiki": "InSight",
+  "labelFr": "InSight",
+  "labelEn": "InSight",
+  "links": "59",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/InSight%20Lander.jpg"
+  ],
+  "date": "2018-05-05",
+  "operators": [
+   "National Aeronautics and Space Administration",
+   "Jet Propulsion Laboratory"
+  ],
+  "mass": [
+   {
+    "amount": "+694",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+348",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:InSight Lander.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/InSight_Lander.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 5000,
+    "height": 5400,
+    "license": "Public domain",
+    "artist": "JPL/NASA",
+    "credit": "http://photojournal.jpl.nasa.gov/catalog/PIA16079"
+   }
+  ]
+ },
+ {
+  "key": "explo:perseverance",
+  "family": "Rover",
+  "wikidata": "Q87749354",
+  "enwiki": "Perseverance (rover)",
+  "labelFr": "Perseverance",
+  "labelEn": "Perseverance",
+  "links": "64",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/PIA23499-Mars2020Rover-FirstTestDrive-20191217a.jpg"
+  ],
+  "date": "2020-07-30",
+  "operators": [
+   "National Aeronautics and Space Administration"
+  ],
+  "mass": [
+   {
+    "amount": "+1025",
+    "unit": "Q11570"
+   },
+   {
+    "amount": "+1026",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:PIA23499-Mars2020Rover-FirstTestDrive-20191217a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/PIA23499-Mars2020Rover-FirstTestDrive-20191217a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 8238,
+    "height": 5492,
+    "license": "",
+    "artist": "NASA/JPL-Caltech",
+    "credit": "https://www.jpl.nasa.gov/spaceimages/images/largesize/PIA23499_hires.jpg"
+   }
+  ]
+ },
+ {
+  "key": "explo:ingenuity",
+  "family": "Hélicoptère",
+  "wikidata": "Q48814715",
+  "enwiki": "Ingenuity (helicopter)",
+  "labelFr": null,
+  "labelEn": null,
+  "links": "53",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/PIA23882-MarsHelicopterIngenuity-20200429%20%28trsp%29.png",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Mastcam-Z%20Gives%20Ingenuity%20a%20Close-up.jpg"
+  ],
+  "date": "2020-07-30",
+  "operators": [
+   "Jet Propulsion Laboratory"
+  ],
+  "mass": [
+   {
+    "amount": "+1.8",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:PIA23882-MarsHelicopterIngenuity-20200429 (trsp).png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/PIA23882-MarsHelicopterIngenuity-20200429_%28trsp%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 6768,
+    "height": 4347,
+    "license": "Public domain",
+    "artist": "NASA/JPL-Caltech",
+    "credit": "https://photojournal.jpl.nasa.gov/jpeg/PIA23882.jpg"
+   },
+   {
+    "file": "File:Mastcam-Z Gives Ingenuity a Close-up.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Mastcam-Z_Gives_Ingenuity_a_Close-up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1604,
+    "height": 1196,
+    "license": "Public domain",
+    "artist": "NASA/JPL-Caltech/ASU/MSSS",
+    "credit": "https://mars.nasa.gov/resources/25784/mastcam-z-gives-ingenuity-a-close-up/"
+   }
+  ]
+ },
+ {
+  "key": "explo:zhurong",
+  "family": "Rover",
+  "wikidata": "Q106614244",
+  "enwiki": "Zhurong (rover)",
+  "labelFr": "Zhurong",
+  "labelEn": "Zhurong",
+  "links": "27",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Mars%20Global%20Remote%20Sensing%20Orbiter%20and%20Small%20Rover%20at%20IAC%20Bremen%202018%2002.jpg"
+  ],
+  "date": "2020-07-23",
+  "operators": [
+   "Administration spatiale nationale chinoise"
+  ],
+  "mass": [
+   {
+    "amount": "+240",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Mars Global Remote Sensing Orbiter and Small Rover at IAC Bremen 2018 02.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Mars_Global_Remote_Sensing_Orbiter_and_Small_Rover_at_IAC_Bremen_2018_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4032,
+    "height": 3024,
+    "license": "CC BY-SA 3.0",
+    "artist": "Pablo de León",
+    "credit": "Pablo de León via e mail"
+   }
+  ]
+ },
+ {
+  "key": "explo:chandrayaan-3",
+  "family": "Mission",
+  "wikidata": "Q65049774",
+  "enwiki": "Chandrayaan-3",
+  "labelFr": "Chandrayaan-3",
+  "labelEn": "Chandrayaan-3",
+  "links": "67",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Chandrayaan%203%20Vikram%20lander%20stereo%20%2853167467822%29%20crop.png"
+  ],
+  "date": "2023-07-14",
+  "operators": [
+   "Organisation indienne de recherche spatiale"
+  ],
+  "mass": [
+   {
+    "amount": "+3900",
+    "unit": "Q11570"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Chandrayaan 3 Vikram lander stereo (53167467822) crop.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Chandrayaan_3_Vikram_lander_stereo_%2853167467822%29_crop.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1046,
+    "height": 735,
+    "license": "CC BY 2.0",
+    "artist": "ISRO/Simeon Schmauß",
+    "credit": "Wikimedia commons:"
+   }
+  ]
+ }
+]

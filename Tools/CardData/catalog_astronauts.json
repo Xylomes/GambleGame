@@ -1,0 +1,1684 @@
+[
+ {
+  "key": "astronaut:gagarin",
+  "family": "Cosmonaute",
+  "wikidata": "Q7327",
+  "enwiki": "Yuri Gagarin",
+  "labelFr": "Youri Gagarine",
+  "labelEn": "Yuri Gagarin",
+  "links": "206",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Yuri%20Gagarin%20portrait.png"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+108",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Yuri Gagarin portrait.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Yuri_Gagarin_portrait.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1466,
+    "height": 2118,
+    "license": "CC BY 4.0",
+    "artist": "В. Жихаренко / ТАСС Обработка: Roman Kubanskiy",
+    "credit": "Ю.А. Гагарин. Не позднее 1961 г.. Открытка с автографом. Главархив Москвы, ГБУ «ЦГА Москвы». Ф. Л-396. Оп. 1. Д. 1319. Л. 1 ([1]) Гагарин Ю. А., 1961 год. Опубликовано в: Вечерняя Москва. 12 апреля 19"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:titov",
+  "family": "Cosmonaute",
+  "wikidata": "Q152298",
+  "enwiki": "Gherman Titov",
+  "labelFr": "Guerman Titov",
+  "labelEn": "Gherman Titov",
+  "links": "60",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Gherman%20Titov%201961%20%28cropped%29.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+1518",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Gherman Titov 1961 (cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Gherman_Titov_1961_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 316,
+    "height": 421,
+    "license": "CC BY-SA 3.0 nl",
+    "artist": "Unknown authorUnknown author",
+    "credit": "[1] [2] Dutch National Archives, The Hague, Fotocollectie Algemeen Nederlands Persbureau (ANEFO), 1945-1989"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:shepard",
+  "family": "Astronaute",
+  "wikidata": "Q174979",
+  "enwiki": "Alan Shepard",
+  "labelFr": "Alan Shepard",
+  "labelEn": "Alan Shepard",
+  "links": "71",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Shepard%20Plants%20Flag%20-%20GPN-2000-001120.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Business%20suit%20portrait%20of%20Al%20Shepard.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+13017",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Shepard Plants Flag - GPN-2000-001120.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Shepard_Plants_Flag_-_GPN-2000-001120.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3005,
+    "height": 3000,
+    "license": "Public domain",
+    "artist": "NASA Edgar D. Mitchell",
+    "credit": "Great Images in NASA Description"
+   },
+   {
+    "file": "File:Business suit portrait of Al Shepard.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Business_suit_portrait_of_Al_Shepard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 714,
+    "height": 900,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "https://www.hq.nasa.gov/alsj/a14/ap14-S71-51258.jpg"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:glenn",
+  "family": "Astronaute",
+  "wikidata": "Q182642",
+  "enwiki": "John Glenn",
+  "labelFr": "John Glenn",
+  "labelEn": "John Glenn",
+  "links": "83",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/John%20Glenn%20Low%20Res%20crop.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/John%20Glenn%20Mercury%20%28small%29.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+13414",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:John Glenn Low Res crop.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/John_Glenn_Low_Res_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1488,
+    "height": 1984,
+    "license": "Public domain",
+    "artist": "U.S. Senate Historical Office",
+    "credit": "File:John Glenn Low Res.jpg"
+   },
+   {
+    "file": "File:John Glenn Mercury (small).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/John_Glenn_Mercury_%28small%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1188,
+    "height": 1345,
+    "license": "Public domain",
+    "artist": "",
+    "credit": ""
+   }
+  ]
+ },
+ {
+  "key": "astronaut:tereshkova",
+  "family": "Cosmonaute",
+  "wikidata": "Q44371",
+  "enwiki": "Valentina Tereshkova",
+  "labelFr": "Valentina Terechkova",
+  "labelEn": "Valentina Tereshkova",
+  "links": "133",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/RIAN%20archive%20612748%20Valentina%20Tereshkova.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+4272",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:RIAN archive 612748 Valentina Tereshkova.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/RIAN_archive_612748_Valentina_Tereshkova.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1014,
+    "height": 1024,
+    "license": "CC BY-SA 3.0",
+    "artist": "Alexander Mokletsov / Александр Моклецов",
+    "credit": "RIA Novosti archive, image #612748, http://visualrian.ru/media/612748 6x6 film / 6х6 негатив"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:leonov",
+  "family": "Cosmonaute",
+  "wikidata": "Q154269",
+  "enwiki": "Alexei Leonov",
+  "labelFr": "Alexeï Leonov",
+  "labelEn": "Alexey Leonov",
+  "links": "87",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Alexei%20Leonov.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+10112",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Alexei Leonov.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Alexei_Leonov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3075,
+    "height": 3844,
+    "license": "Public domain",
+    "artist": "This image or video was catalogued by Lyndon B. Johnson Space Center of the United States National Aeronautics and Space Administration (NASA) under Photo ID: S74-20824.",
+    "credit": "Description page (archive); direct link to file (archive of file)"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:ed-white",
+  "family": "Astronaute",
+  "wikidata": "Q216726",
+  "enwiki": "Ed White (astronaut)",
+  "labelFr": "Edward White",
+  "labelEn": "Ed White",
+  "links": "51",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/EdwardWhite.jpeg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+5876",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:EdwardWhite.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/EdwardWhite.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2390,
+    "height": 3000,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "http://spaceflight.nasa.gov/gallery/images/apollo/apollo1/html/s66-35219.html (direct link) (JSC reference/uncropped version of original upload)"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:armstrong",
+  "family": "Astronaute",
+  "wikidata": "Q1615",
+  "enwiki": "Neil Armstrong",
+  "labelFr": "Neil Armstrong",
+  "labelEn": "Neil Armstrong",
+  "links": "221",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Neil%20Armstrong%20pose.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+12372.5",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Neil Armstrong pose.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Neil_Armstrong_pose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3300,
+    "height": 4125,
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "credit": "NASA Photo ID: S69-31741 - Program: Apollo XI"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:aldrin",
+  "family": "Astronaute",
+  "wikidata": "Q2252",
+  "enwiki": "Buzz Aldrin",
+  "labelFr": "Buzz Aldrin",
+  "labelEn": "Buzz Aldrin",
+  "links": "115",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Aldrin%20Apollo%2011%20%283x5%20crop%29.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Buzz%20Aldrin.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+17392",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Aldrin Apollo 11 (3x5 crop).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Aldrin_Apollo_11_%283x5_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1152,
+    "height": 1920,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "https://images.nasa.gov/details/as11-40-5903 http://grin.hq.nasa.gov/ABSTRACTS/GPN-2001-000013.html on the Wayback Machine at the Wayback Machine"
+   },
+   {
+    "file": "File:Buzz Aldrin.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Buzz_Aldrin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 6498,
+    "height": 8123,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "Description page (direct image link)"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:collins",
+  "family": "Astronaute",
+  "wikidata": "Q104859",
+  "enwiki": "Michael Collins (astronaut)",
+  "labelFr": "Michael Collins",
+  "labelEn": "Michael Collins",
+  "links": "87",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Collins%20%28S69-31742%2C%20restoration%29.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+15964.716666667",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Michael Collins (S69-31742, restoration).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Michael_Collins_%28S69-31742%2C_restoration%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 6461,
+    "height": 8076,
+    "license": "Public domain",
+    "artist": "NASA; restored by Coffeeandcrumbs",
+    "credit": "Description page (direct link)"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:lovell",
+  "family": "Astronaute",
+  "wikidata": "Q111240",
+  "enwiki": "Jim Lovell",
+  "labelFr": "James Lovell",
+  "labelEn": "Jim Lovell",
+  "links": "65",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/James%20Lovell.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+42903",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:James Lovell.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/James_Lovell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 6548,
+    "height": 8185,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "NASA Human Space Flight Gallery"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:borman",
+  "family": "Astronaute",
+  "wikidata": "Q18762",
+  "enwiki": "Frank Borman",
+  "labelFr": "Frank Borman",
+  "labelEn": "Frank Borman",
+  "links": "61",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Astronaut%20Frank%20Borman.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+28655",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Astronaut Frank Borman.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Astronaut_Frank_Borman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2400,
+    "height": 3000,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "https://www.flickr.com/photos/nasa2explore/9351678514/in/album-72157634758224005/"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:anders",
+  "family": "Astronaute",
+  "wikidata": "Q19242",
+  "enwiki": "William Anders",
+  "labelFr": "William Anders",
+  "labelEn": "Bill Anders",
+  "links": "56",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/William%20Anders.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+8820",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:William Anders.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/William_Anders.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 5520,
+    "height": 6900,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "NASA Image and Video Library"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:conrad",
+  "family": "Astronaute",
+  "wikidata": "Q213076",
+  "enwiki": "Pete Conrad",
+  "labelFr": "Charles Conrad",
+  "labelEn": "Pete Conrad",
+  "links": "57",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Conrad%20%28S64-31465%29%20%28cropped%29.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Conrad%20Unfurls%20Flag%20-%20GPN-2000-001104.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+70778",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Charles Conrad (S64-31465) (cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Charles_Conrad_%28S64-31465%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1791,
+    "height": 2623,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "Description page (direct link)"
+   },
+   {
+    "file": "File:Conrad Unfurls Flag - GPN-2000-001104.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Conrad_Unfurls_Flag_-_GPN-2000-001104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3000,
+    "height": 3026,
+    "license": "Public domain",
+    "artist": "NASA Alan Bean",
+    "credit": "https://images.nasa.gov/details/as12-47-6897 http://dayton.hq.nasa.gov/IMAGES/LARGE/GPN-2000-001104.jpg on the Wayback Machine at the Wayback Machine http://grin.hq.nasa.gov/ABSTRACTS/GPN-2000-001104."
+   }
+  ]
+ },
+ {
+  "key": "astronaut:bean",
+  "family": "Astronaute",
+  "wikidata": "Q310924",
+  "enwiki": "Alan Bean",
+  "labelFr": "Alan Bean",
+  "labelEn": "Alan Bean",
+  "links": "60",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Apollo12Visor.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Alan%20Bean%20NASA%20portrait%20%28S69-38859%29.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+100305",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Apollo12Visor.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Apollo12Visor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4095,
+    "height": 4095,
+    "license": "Public domain",
+    "artist": "NASA/Charles Conrad",
+    "credit": "Most recent upload: http://spaceflight.nasa.gov/gallery/images/apollo/apollo12/html/as12-49-7278.htmlFirst upload: http://www.hq.nasa.gov/office/pao/History/alsj/a12/as12-49-7278.jpg (high resolution:"
+   },
+   {
+    "file": "File:Alan Bean NASA portrait (S69-38859).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Alan_Bean_NASA_portrait_%28S69-38859%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 6590,
+    "height": 8238,
+    "license": "Public domain",
+    "artist": "NASA / Johnson Space Center (NASA-JSC)",
+    "credit": "Description page (direct link)"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:young",
+  "family": "Astronaute",
+  "wikidata": "Q107667",
+  "enwiki": "John Young (astronaut)",
+  "labelFr": "John Watts Young",
+  "labelEn": "John Young",
+  "links": "56",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/John%20Watts%20Young.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/John%20Young%20sampling%20fillet%20rock%20at%20Station%2011.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Astronaut%20John%20Young%20official%20portrait.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/John%20W.%20Young%20on%20the%20Moon.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+50139",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:John Watts Young.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/John_Watts_Young.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2400,
+    "height": 3000,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "http://www.rnasa.org/2000files/jsc2002e43166YoungOfficial.jpg"
+   },
+   {
+    "file": "File:John Young sampling fillet rock at Station 11.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/John_Young_sampling_fillet_rock_at_Station_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2340,
+    "height": 2350,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "https://www.hq.nasa.gov/office/pao/History/alsj/a16/AS16-106-17340HR.jpg"
+   },
+   {
+    "file": "File:Astronaut John Young official portrait.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Astronaut_John_Young_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4096,
+    "height": 5160,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "http://images.jsc.nasa.gov/luceneweb/caption_direct.jsp?photoId=S86-38018"
+   },
+   {
+    "file": "File:John W. Young on the Moon.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/John_W._Young_on_the_Moon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3928,
+    "height": 3928,
+    "license": "Public domain",
+    "artist": "Charlie Duke",
+    "credit": "https://www.nasa.gov/sites/default/files/602735main_johnyoung_large_full.jpg"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:duke",
+  "family": "Astronaute",
+  "wikidata": "Q112284",
+  "enwiki": "Charles Duke",
+  "labelFr": "Charles Duke",
+  "labelEn": "Charles Duke",
+  "links": "46",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Official%20NASA%20portrait%20Charles%20Moss%20Duke%20Jr.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Duke%20%2829881269755%29.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+15951",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Official NASA portrait Charles Moss Duke Jr.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Official_NASA_portrait_Charles_Moss_Duke_Jr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 6033,
+    "height": 7541,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "This image or video was catalogued by one of the centers of the United States National Aeronautics and Space Administration (NASA) under Photo ID: S71-51289."
+   },
+   {
+    "file": "File:Charles Duke (29881269755).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Charles_Duke_%2829881269755%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3874,
+    "height": 3874,
+    "license": "No restrictions",
+    "artist": "NASA on The Commons",
+    "credit": "Charles Duke"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:cernan",
+  "family": "Astronaute",
+  "wikidata": "Q158486",
+  "enwiki": "Gene Cernan",
+  "labelFr": "Eugene Cernan",
+  "labelEn": "Eugene Cernan",
+  "links": "59",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Cernan%20s71-51308.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+33975",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Cernan s71-51308.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Cernan_s71-51308.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 6403,
+    "height": 8004,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "NASA S71-51308"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:schmitt",
+  "family": "Astronaute",
+  "wikidata": "Q108886",
+  "enwiki": "Harrison Schmitt",
+  "labelFr": "Harrison Schmitt",
+  "labelEn": "Harrison Schmitt",
+  "links": "46",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Harrison%20H.%20Schmitt.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Schmitt%20Covered%20with%20Lunar%20Dirt%20-%20GPN-2000-001124.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+18112",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Harrison H. Schmitt.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Harrison_H._Schmitt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2168,
+    "height": 3097,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "http://spaceflight.nasa.gov/gallery/images/apollo/apollo17/html/s71-52260.html, NASA Image and Video Library"
+   },
+   {
+    "file": "File:Schmitt Covered with Lunar Dirt - GPN-2000-001124.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Schmitt_Covered_with_Lunar_Dirt_-_GPN-2000-001124.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3000,
+    "height": 3043,
+    "license": "Public domain",
+    "artist": "NASA Eugene Cernan",
+    "credit": "https://images.nasa.gov/details/as17-145-22157 http://dayton.hq.nasa.gov/IMAGES/LARGE/GPN-2000-001124.jpg on the Wayback Machine at the Wayback Machine http://grin.hq.nasa.gov/ABSTRACTS/GPN-2000-00112"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:savitskaya",
+  "family": "Cosmonaute",
+  "wikidata": "Q152318",
+  "enwiki": "Svetlana Savitskaya",
+  "labelFr": "Svetlana Savitskaya",
+  "labelEn": "Svetlana Savitskaya",
+  "links": "69",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Svetlana%20Savitskaya%2C%207%20December%202018.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+28386",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Svetlana Savitskaya, 7 December 2018.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Svetlana_Savitskaya%2C_7_December_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 578,
+    "height": 743,
+    "license": "CC BY 4.0",
+    "artist": "Mikhail Klimentyev / Russian Presidential Press and Information Office",
+    "credit": "Reception celebrating Heroes of Fatherland Day at kremlin.ru (1,880 × 1,160 image)"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:chretien",
+  "family": "Spationaute",
+  "wikidata": "Q434205",
+  "enwiki": "Jean-Loup Chrétien",
+  "labelFr": "Jean-Loup Chrétien",
+  "labelEn": "Jean-Loup Chrétien",
+  "links": "32",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Loup%20Jacques%20Marie%20Chr%C3%A9tien%2C%20French%20Spationaut%20%28NASA%29.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+62599",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Jean-Loup Jacques Marie Chrétien, French Spationaut (NASA).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Jean-Loup_Jacques_Marie_Chr%C3%A9tien%2C_French_Spationaut_%28NASA%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3312,
+    "height": 4140,
+    "license": "Public domain",
+    "artist": "uploaded by w:User:Rama, from NASA photo.",
+    "credit": "http://www.jsc.nasa.gov/Bios/portraits/chretien.jpg (Copy on Internet Archive)"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:sally-ride",
+  "family": "Astronaute",
+  "wikidata": "Q49285",
+  "enwiki": "Sally Ride",
+  "labelFr": "Sally Ride",
+  "labelEn": "Sally Ride",
+  "links": "90",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Sally%20Ride%20%281984%29.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+20626",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Sally Ride (1984).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Sally_Ride_%281984%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2790,
+    "height": 3487,
+    "license": "Public domain",
+    "artist": "NASA; retouched by Coffeeandcrumbs",
+    "credit": "Description page (direct image link)"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:bluford",
+  "family": "Astronaute",
+  "wikidata": "Q528943",
+  "enwiki": "Guion Bluford",
+  "labelFr": "Guion Bluford",
+  "labelEn": "Guion Bluford",
+  "links": "25",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Guion%20Bluford.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+41313",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Guion Bluford.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Guion_Bluford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 6625,
+    "height": 8281,
+    "license": "Public domain",
+    "artist": "NASA; retouched by Cofeeandcrumbs",
+    "credit": "description page [ direct link ] (older source description page)"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:merbold",
+  "family": "Astronaute",
+  "wikidata": "Q215124",
+  "enwiki": "Ulf Merbold",
+  "labelFr": "Ulf Merbold",
+  "labelEn": "Ulf Merbold",
+  "links": "33",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Persconferentie%20bij%20ESTEC%20in%20Noordwijk%20met%20de%20astronaut%20Ulf%20Merbold%2C%20Bestanddeelnr%20932-8300.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+71856",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Persconferentie bij ESTEC in Noordwijk met de astronaut Ulf Merbold, Bestanddeelnr 932-8300.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Persconferentie_bij_ESTEC_in_Noordwijk_met_de_astronaut_Ulf_Merbold%2C_Bestanddeelnr_932-8300.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2462,
+    "height": 3690,
+    "license": "CC0",
+    "artist": "Marcel Antonisse / Anefo",
+    "credit": "http://proxy.handle.net/10648/ad331660-d0b4-102d-bcf8-003048976d84"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:musgrave",
+  "family": "Astronaute",
+  "wikidata": "Q462132",
+  "enwiki": "Story Musgrave",
+  "labelFr": "Story Musgrave",
+  "labelEn": "Story Musgrave",
+  "links": "34",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/StoryMusgrave.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+76915",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:StoryMusgrave.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/StoryMusgrave.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 6116,
+    "height": 7645,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "https://images.nasa.gov/details/S79-37745"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:mccandless",
+  "family": "Astronaute",
+  "wikidata": "Q433608",
+  "enwiki": "Bruce McCandless II",
+  "labelFr": "Bruce McCandless II",
+  "labelEn": "Bruce McCandless II",
+  "links": "42",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Bruce%20McCandless%20II%20during%20EVA%20in%201984.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+18751",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Bruce McCandless II during EVA in 1984.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Bruce_McCandless_II_during_EVA_in_1984.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3072,
+    "height": 3072,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "grin.hq.nasa.gov at the Wayback Machine (archived 2001-02-23)"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:sharma",
+  "family": "Cosmonaute",
+  "wikidata": "Q325205",
+  "enwiki": "Rakesh Sharma",
+  "labelFr": "Rakesh Sharma",
+  "labelEn": "Rakesh Sharma",
+  "links": "48",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Rakesh%20Sharma.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+11380",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Rakesh Sharma.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Rakesh_Sharma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 569,
+    "height": 807,
+    "license": "Public domain",
+    "artist": "Subhav Sharma",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:polyakov",
+  "family": "Cosmonaute",
+  "wikidata": "Q317792",
+  "enwiki": "Valeri Polyakov",
+  "labelFr": "Valeri Poliakov",
+  "labelEn": "Valeri Polyakov",
+  "links": "50",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Valery%20Polyakov.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Cosmonaut%20Polyakov%20Watches%20Discovery%27s%20Rendezvous%20With%20Mir%20crop.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+977312",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Valery Polyakov.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Valery_Polyakov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 482,
+    "height": 713,
+    "license": "CC BY 4.0",
+    "artist": "Министерство обороны Российской Федерации",
+    "credit": "http://encyclopedia.mil.ru/encyclopedia/history/more.htm?id=11917775@cmsArticle"
+   },
+   {
+    "file": "File:Cosmonaut Polyakov Watches Discovery's Rendezvous With Mir crop.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Cosmonaut_Polyakov_Watches_Discovery%27s_Rendezvous_With_Mir_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 794,
+    "height": 726,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "http://en.wikipedia.org/wiki/File:Cosmonaut_Polyakov_Watches_Discovery%27s_Rendezvous_With_Mir_-_GPN-2002-000078.jpg"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:krikalev",
+  "family": "Cosmonaute",
+  "wikidata": "Q313815",
+  "enwiki": "Sergei Krikalev",
+  "labelFr": "Sergueï Krikaliov",
+  "labelEn": "Sergei Krikalev",
+  "links": "40",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Sergei%20Krikalev.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Sergei%20Konstantinovich%20Krikalev.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+1156899",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Sergei Krikalev.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Sergei_Krikalev.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2616,
+    "height": 4016,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "http://spaceflight.nasa.gov/gallery/images/station/crew-11/html/jsc2005e13488.html"
+   },
+   {
+    "file": "File:Sergei Konstantinovich Krikalev.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Sergei_Konstantinovich_Krikalev.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1600,
+    "height": 2000,
+    "license": "Public domain",
+    "artist": "NASA Users FEXX, Jaques on de.wikipedia",
+    "credit": "NASA http://spaceflight.nasa.gov/gallery/images/shuttle/sts-88/html/s93-40675.html Originally from de.wikipedia; description page is (was) here 14:37, 17. Jul 2005 FEXX 1600 x 2000 (2.211.504 Byte) 11"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:jemison",
+  "family": "Astronaute",
+  "wikidata": "Q34091",
+  "enwiki": "Mae Jemison",
+  "labelFr": "Mae C. Jemison",
+  "labelEn": "Mae Jemison",
+  "links": "69",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Mae%20Carol%20Jemison.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+11430.383333333",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Mae Carol Jemison.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Mae_Carol_Jemison.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 6204,
+    "height": 7755,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "NASA Image and Video Library (file)"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:eileen-collins",
+  "family": "Astronaute",
+  "wikidata": "Q229635",
+  "enwiki": "Eileen Collins",
+  "labelFr": "Eileen Collins",
+  "labelEn": "Eileen Collins",
+  "links": "49",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Commander%20Eileen%20Collins%20-%20GPN-2000-001177.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+55210",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Commander Eileen Collins - GPN-2000-001177.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Commander_Eileen_Collins_-_GPN-2000-001177.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2615,
+    "height": 3269,
+    "license": "Public domain",
+    "artist": "Robert Markowitz",
+    "credit": "Great Images in NASA (archive) Description (archive)"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:hadfield",
+  "family": "Astronaute",
+  "wikidata": "Q1076962",
+  "enwiki": "Chris Hadfield",
+  "labelFr": null,
+  "labelEn": null,
+  "links": "39",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Chris%20Hadfield%202011.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+239040",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Chris Hadfield 2011.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Chris_Hadfield_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2400,
+    "height": 3000,
+    "license": "Public domain",
+    "artist": "Robert Markowitz",
+    "credit": "This image or video was catalogued by Lyndon B. Johnson Space Center of the United States National Aeronautics and Space Administration (NASA) under Photo ID: JSC2011-E-203354."
+   }
+  ]
+ },
+ {
+  "key": "astronaut:haignere",
+  "family": "Spationaute",
+  "wikidata": "Q235580",
+  "enwiki": "Claudie Haigneré",
+  "labelFr": "Claudie Haigneré",
+  "labelEn": "Claudie Haigneré",
+  "links": "34",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/20140927%20Femmes%20de%20science%20-%20Claudie%20Haigner%C3%A9%2002.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/HaignereClaudie.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Claudie%20Haigner%C3%A9.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Claudie%20Haigner%C3%A9%20%E2%80%93%201er%20f%C3%A9vrier%202014.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+36862",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:20140927 Femmes de science - Claudie Haigneré 02.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/20140927_Femmes_de_science_-_Claudie_Haigner%C3%A9_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1692,
+    "height": 2509,
+    "license": "CC BY-SA 4.0",
+    "artist": "Pierre-Yves Beaudouin",
+    "credit": "Own work"
+   },
+   {
+    "file": "File:HaignereClaudie.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HaignereClaudie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 453,
+    "height": 467,
+    "license": "Public domain",
+    "artist": "Frank Leuband",
+    "credit": "Own work"
+   },
+   {
+    "file": "File:Claudie Haigneré.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Claudie_Haigner%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1600,
+    "height": 1067,
+    "license": "CC BY-SA 3.0",
+    "artist": "Olivier Ezratty",
+    "credit": "http://picasaweb.google.fr/Olivier.Ezratty/SeminaireNumeriqueGrandEmpruntSept2009#5381627717016101346"
+   },
+   {
+    "file": "File:Claudie Haigneré – 1er février 2014.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Claudie_Haigner%C3%A9_%E2%80%93_1er_f%C3%A9vrier_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3520,
+    "height": 2640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Wikinade",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:wakata",
+  "family": "Astronaute",
+  "wikidata": "Q375566",
+  "enwiki": "Koichi Wakata",
+  "labelFr": "Koichi Wakata",
+  "labelEn": "Koichi Wakata",
+  "links": "36",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Koichi%20wakata.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+726872",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Koichi wakata.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Koichi_wakata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3198,
+    "height": 4000,
+    "license": "Public domain",
+    "artist": "Mark Sowa",
+    "credit": "NASA Image and Video Library"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:scott-kelly",
+  "family": "Astronaute",
+  "wikidata": "Q362190",
+  "enwiki": "Scott Kelly (astronaut)",
+  "labelFr": "Scott Kelly",
+  "labelEn": "Scott Kelly",
+  "links": "38",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Scott%20J%20Kelly.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Scott%20Kelly%2C%20Johnson%20Space%20Center%20portrait%2C%202019%20%28cropped%29%202.tif"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+749400",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Scott J Kelly.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Scott_J_Kelly.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2400,
+    "height": 3000,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "NASA Image and Video Library"
+   },
+   {
+    "file": "File:Scott Kelly, Johnson Space Center portrait, 2019 (cropped) 2.tif",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Scott_Kelly%2C_Johnson_Space_Center_portrait%2C_2019_%28cropped%29_2.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2082,
+    "height": 3172,
+    "license": "Public domain",
+    "artist": "NASA, Johnson Space Center, Bill Ingalls",
+    "credit": "https://images.nasa.gov/details/NHQ201907080003"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:tito",
+  "family": "Touriste spatial",
+  "wikidata": "Q210184",
+  "enwiki": "Dennis Tito",
+  "labelFr": "Dennis Tito",
+  "labelEn": "Dennis Tito",
+  "links": "51",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Dennis%20Tito.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+11404",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Dennis Tito.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Dennis_Tito.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3000,
+    "height": 2322,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "http://nix.ksc.nasa.gov/info;jsessionid=2ooqgoj4jqqjb?id=KSC-03PD-1489&orgid=5"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:whitson",
+  "family": "Astronaute",
+  "wikidata": "Q235523",
+  "enwiki": "Peggy Whitson",
+  "labelFr": "Peggy Whitson",
+  "labelEn": "Peggy Whitson",
+  "links": "45",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/PeggyWhitson-NASA.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Peggy%20Whitson%20Friday%20at%20the%20Smithsonian%27s%20National%20Air%20and%20Space%20Museum%20on%20March%202%2C%202018%20%28cropped%29.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+972228",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:PeggyWhitson-NASA.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/PeggyWhitson-NASA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1808,
+    "height": 2176,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "Cropped from: Image:Peggy Whitson.jpg Original: http://spaceflight.nasa.gov/gallery/images/station/crew-5/html/jsc2001-03044.html Transferred from en.wikipedia to Commons.; description page is/was her"
+   },
+   {
+    "file": "File:Peggy Whitson Friday at the Smithsonian's National Air and Space Museum on March 2, 2018 (cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Peggy_Whitson_Friday_at_the_Smithsonian%27s_National_Air_and_Space_Museum_on_March_2%2C_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1382,
+    "height": 2128,
+    "license": "Public domain",
+    "artist": "NASA, Joel Kowsky",
+    "credit": "https://images.nasa.gov/details/NHQ201803020004"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:yang-liwei",
+  "family": "Taïkonaute",
+  "wikidata": "Q147581",
+  "enwiki": "Yang Liwei",
+  "labelFr": "Yang Liwei",
+  "labelEn": "Yang Liwei",
+  "links": "53",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Yang%20Liwei.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+1282",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Yang Liwei.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Yang_Liwei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3264,
+    "height": 4896,
+    "license": "CC BY-SA 3.0",
+    "artist": "Dyor",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:wang-yaping",
+  "family": "Taïkonaute",
+  "wikidata": "Q705626",
+  "enwiki": "Wang Yaping",
+  "labelFr": "Wang Yaping",
+  "labelEn": "Wang Yaping",
+  "links": "44",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Wang%20Yaping%20in%202021.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+283681",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Wang Yaping in 2021.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Wang_Yaping_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 703,
+    "height": 828,
+    "license": "CC BY 4.0",
+    "artist": "China News Service",
+    "credit": "Youtube at 1:03"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:cristoforetti",
+  "family": "Astronaute",
+  "wikidata": "Q379039",
+  "enwiki": "Samantha Cristoforetti",
+  "labelFr": "Samantha Cristoforetti",
+  "labelEn": "Samantha Cristoforetti",
+  "links": "52",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Samantha%20Cristoforetti%20portrait.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Samantha%20Cristoforetti%20official%20portrait%20in%20an%20EMU%20spacesuit.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+287562",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Samantha Cristoforetti portrait.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Samantha_Cristoforetti_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3200,
+    "height": 4000,
+    "license": "Public domain",
+    "artist": "Robert Markowitz",
+    "credit": "https://www.flickr.com/photos/nasa2explore/12778323323/"
+   },
+   {
+    "file": "File:Samantha Cristoforetti official portrait in an EMU spacesuit.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Samantha_Cristoforetti_official_portrait_in_an_EMU_spacesuit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3200,
+    "height": 4000,
+    "license": "Public domain",
+    "artist": "Robert Markowitz",
+    "credit": "https://www.flickr.com/photos/nasa2explore/12778323243/"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:gerst",
+  "family": "Astronaute",
+  "wikidata": "Q71248",
+  "enwiki": "Alexander Gerst",
+  "labelFr": "Alexander Gerst",
+  "labelEn": "Alexander Gerst",
+  "links": "38",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Alexander%20Gerst%20-%20Neutral%20Buoyancy%20Laboratory%201.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+521390",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Alexander Gerst - Neutral Buoyancy Laboratory 1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Alexander_Gerst_-_Neutral_Buoyancy_Laboratory_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3166,
+    "height": 4748,
+    "license": "Public domain",
+    "artist": "James Blair",
+    "credit": "http://spaceflight.nasa.gov/gallery/images/station/crew-40/html/jsc2012e237433.html"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:peake",
+  "family": "Astronaute",
+  "wikidata": "Q518012",
+  "enwiki": "Tim Peake",
+  "labelFr": "Timothy Peake",
+  "labelEn": "Timothy Peake",
+  "links": "29",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Timothy%20Peake%2C%20official%20portrait.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+267731",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Timothy Peake, official portrait.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Timothy_Peake%2C_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 5412,
+    "height": 6765,
+    "license": "Public domain",
+    "artist": "Robert Markowitz",
+    "credit": "https://www.flickr.com/photos/nasa2explore/18306699143/"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:pesquet",
+  "family": "Spationaute",
+  "wikidata": "Q512266",
+  "enwiki": "Thomas Pesquet",
+  "labelFr": "Thomas Pesquet",
+  "labelEn": "Thomas Pesquet",
+  "links": "37",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Pesquet%2C%20official%20portrait%20%282%29.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Pesquet%20EMU%20training.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+570934",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Thomas Pesquet, official portrait (2).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Thomas_Pesquet%2C_official_portrait_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3000,
+    "height": 4000,
+    "license": "Public domain",
+    "artist": "Bill Stafford",
+    "credit": "https://www.flickr.com/photos/nasa2explore/24925955860/"
+   },
+   {
+    "file": "File:Thomas Pesquet EMU training.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Thomas_Pesquet_EMU_training.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3280,
+    "height": 4373,
+    "license": "Public domain",
+    "artist": "James Blair",
+    "credit": "https://www.flickr.com/photos/europeanastronauttraining/8631174330/"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:koch",
+  "family": "Astronaute",
+  "wikidata": "Q13500192",
+  "enwiki": "Christina Koch",
+  "labelFr": null,
+  "labelEn": null,
+  "links": "63",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Jsc2023e0016435%20alt.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+473158",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Jsc2023e0016435 alt.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Jsc2023e0016435_alt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4497,
+    "height": 5996,
+    "license": "Public domain",
+    "artist": "Josh Valcarcel",
+    "credit": "This image or video was catalogued by Lyndon B. Johnson Space Center of the United States National Aeronautics and Space Administration (NASA) under Photo ID: jsc2023e0016435_alt."
+   }
+  ]
+ },
+ {
+  "key": "astronaut:hurley",
+  "family": "Astronaute",
+  "wikidata": "Q120793",
+  "enwiki": "Doug Hurley",
+  "labelFr": "Douglas G. Hurley",
+  "labelEn": "Douglas G. Hurley",
+  "links": "36",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Douglas%20Hurley.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+133118",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Douglas Hurley.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Douglas_Hurley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3200,
+    "height": 4000,
+    "license": "Public domain",
+    "artist": "Bill Stafford",
+    "credit": "http://spaceflight.nasa.gov/gallery/images/shuttle/sts-135/html/jsc2011e026188.html"
+   }
+  ]
+ },
+ {
+  "key": "astronaut:isaacman",
+  "family": "Astronaute privé",
+  "wikidata": "Q6160001",
+  "enwiki": "Jared Isaacman",
+  "labelFr": null,
+  "labelEn": "Jared Isaacman",
+  "links": "36",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Jared%20Isaacman%20%28cropped%29.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Jared%20Isaacman%20Senate%20Confirmation%20Hearing%20%28cropped%29.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Jared%20isaacman%20official%20portrait.jpg"
+  ],
+  "date": "",
+  "operators": [],
+  "mass": [],
+  "timeInSpace": [
+   {
+    "amount": "+4263",
+    "unit": "Q7727"
+   }
+  ],
+  "photoInfo": [
+   {
+    "file": "File:Jared Isaacman (cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Jared_Isaacman_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 419,
+    "height": 571,
+    "license": "Public domain",
+    "artist": "NASA/Norah Moran",
+    "credit": "flickr.com"
+   },
+   {
+    "file": "File:Jared Isaacman Senate Confirmation Hearing (cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Jared_Isaacman_Senate_Confirmation_Hearing_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2606,
+    "height": 3477,
+    "license": "Public domain",
+    "artist": "NASA Headquarters / NASA/Bill Ingalls",
+    "credit": "This image or video was catalogued by NASA Headquarters of the United States National Aeronautics and Space Administration (NASA) under Photo ID: NHQ202504090014."
+   },
+   {
+    "file": "File:Jared isaacman official portrait.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Jared_isaacman_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4857,
+    "height": 6071,
+    "license": "Public domain",
+    "artist": "Bill Ingalls",
+    "credit": "This image or video was catalogued by NASA Headquarters of the United States National Aeronautics and Space Administration (NASA) under Photo ID: NHQ202512180001."
+   }
+  ]
+ }
+]

@@ -7,7 +7,7 @@ public class CardView : MonoBehaviour
 {
     public const float W = 500f, H = 700f;
 
-    [HideInInspector] public CardDef card;
+    [System.NonSerialized] public CardDef card;
     [HideInInspector] public bool prismatic, faceUp;
     [HideInInspector] public Vector2 extraTilt;  // inclinaison ajoutée à la main (drag dans la vue détail)
     public bool useInputTilt = true;             // suit l'inclinaison du téléphone

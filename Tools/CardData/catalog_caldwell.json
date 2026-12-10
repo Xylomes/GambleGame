@@ -1,0 +1,3057 @@
+[
+ {
+  "caldwell": 1,
+  "wikidata": "Q696260",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%20188%2C%20Caldwell%201%20%28noao0906a%29.jpg"
+  ],
+  "key": "caldwell:c1",
+  "constFr": "Céphée",
+  "mag": "8.1",
+  "links": "45",
+  "dist": "5600",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:NGC 188, Caldwell 1 (noao0906a).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/NGC_188%2C_Caldwell_1_%28noao0906a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1900,
+    "height": 1900,
+    "license": "CC BY 4.0",
+    "artist": "NOIRLab/NSF/AURA",
+    "credit": "NGC 188, Caldwell 1"
+   }
+  ]
+ },
+ {
+  "caldwell": 2,
+  "wikidata": "Q43933",
+  "types": [
+   "nébuleuse planétaire",
+   "source d'infrarouge proche"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC40%20-%20Noao-ngc40w.jpg"
+  ],
+  "key": "caldwell:c2",
+  "constFr": "Céphée",
+  "mag": "11.46",
+  "links": "49",
+  "dist": "1983.7334",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC40 - Noao-ngc40w.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/NGC40_-_Noao-ngc40w.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1018,
+    "height": 682,
+    "license": "CC BY 4.0",
+    "artist": "Credit: WIYN/NOIRLab/NSF",
+    "credit": "https://noirlab.edu/public/images/noaoann08014a/"
+   }
+  ]
+ },
+ {
+  "caldwell": 3,
+  "wikidata": "Q696627",
+  "types": [
+   "galaxie spirale"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%204236%20I%20FUV%20g2006.jpg"
+  ],
+  "key": "caldwell:c3",
+  "labelEn": "NGC 4236",
+  "constFr": "Dragon",
+  "mag": "10.08",
+  "links": "44",
+  "dist": "4",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC 4236 I FUV g2006.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/NGC_4236_I_FUV_g2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 384,
+    "height": 382,
+    "license": "Public domain",
+    "artist": "GALEX",
+    "credit": "http://nedwww.ipac.caltech.edu/cgi-bin/nph-imgdata?objid=29790&objname=NGC%204236"
+   }
+  ]
+ },
+ {
+  "caldwell": 4,
+  "wikidata": "Q649379",
+  "types": [
+   "nébuleuse par réflexion",
+   "nébuleuse obscure",
+   "source astrophysique de rayons UV"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Iris1HunterWilson.jpg"
+  ],
+  "key": "caldwell:c4",
+  "labelEn": "Iris Nebula",
+  "constFr": "Céphée",
+  "mag": "7",
+  "links": "43",
+  "dist": "1400",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Iris1HunterWilson.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Iris1HunterWilson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 850,
+    "height": 850,
+    "license": "CC BY-SA 3.0",
+    "artist": "Hewholooks",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "caldwell": 5,
+  "wikidata": "Q757396",
+  "types": [
+   "galaxie spirale intermédiaire",
+   "galaxie à sursaut de formation d'étoiles"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/IC342%20RGB2.jpg"
+  ],
+  "key": "caldwell:c5",
+  "labelEn": "IC 342",
+  "constFr": "Girafe",
+  "mag": "9.1",
+  "links": "37",
+  "dist": "10000000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:IC342 RGB2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/IC342_RGB2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1556,
+    "height": 1209,
+    "license": "CC BY-SA 3.0",
+    "artist": "Sean Curry",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "caldwell": 6,
+  "wikidata": "Q15829",
+  "types": [
+   "nébuleuse planétaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Catseye-big.jpg"
+  ],
+  "key": "caldwell:c6",
+  "labelFr": "nébuleuse de l'Œil de Chat",
+  "labelEn": "Cat's Eye Nebula",
+  "constFr": "Dragon",
+  "mag": "11.28",
+  "links": "68",
+  "dist": "1623",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:Catseye-big.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Catseye-big.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1417,
+    "height": 1417,
+    "license": "Public domain",
+    "artist": "NASA, ESA, HEIC, and The Hubble Heritage Team (STScI/AURA)",
+    "credit": "http://www.nasa.gov/multimedia/imagegallery/image_feature_211.html"
+   }
+  ]
+ },
+ {
+  "caldwell": 7,
+  "wikidata": "Q493073",
+  "types": [
+   "galaxie spirale",
+   "noyau galactique actif"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC2403%20Galaxy%20from%20the%20Mount%20Lemmon%20SkyCenter%20Schulman%20Telescope%20courtesy%20Adam%20Block.jpg"
+  ],
+  "key": "caldwell:c7",
+  "labelEn": "NGC 2403",
+  "constFr": "Girafe",
+  "mag": "8.38",
+  "links": "51",
+  "dist": "3.22",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC2403 Galaxy from the Mount Lemmon SkyCenter Schulman Telescope courtesy Adam Block.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/NGC2403_Galaxy_from_the_Mount_Lemmon_SkyCenter_Schulman_Telescope_courtesy_Adam_Block.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3500,
+    "height": 2314,
+    "license": "CC BY-SA 4.0",
+    "artist": "Ngc1535",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "caldwell": 8,
+  "wikidata": "Q754101",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%200559%20DSS.jpg"
+  ],
+  "key": "caldwell:c8",
+  "constFr": "Cassiopée",
+  "mag": "9.5",
+  "links": "36",
+  "dist": "7900",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:NGC 0559 DSS.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/NGC_0559_DSS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 982,
+    "height": 745,
+    "license": "CC BY-SA 4.0",
+    "artist": "Donald Pelletier",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "caldwell": 9,
+  "wikidata": "Q859146",
+  "types": [
+   "région HII"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Cave%20Nebula.jpg"
+  ],
+  "key": "caldwell:c9",
+  "labelFr": "nébuleuse Cave",
+  "labelEn": "Cave Nebula",
+  "constFr": "Céphée",
+  "mag": "7.7",
+  "links": "25",
+  "dist": "0.84",
+  "distUnit": "kiloparsec",
+  "photoInfo": [
+   {
+    "file": "File:Cave Nebula.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Cave_Nebula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1100,
+    "height": 733,
+    "license": "CC BY 3.0",
+    "artist": "en:User:Hewholooks",
+    "credit": "en.wikipedia"
+   }
+  ]
+ },
+ {
+  "caldwell": 10,
+  "wikidata": "Q825894",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC663HunterWilson.jpg"
+  ],
+  "key": "caldwell:c10",
+  "constFr": "Cassiopée",
+  "mag": "7.1",
+  "links": "38",
+  "dist": "7900",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:NGC663HunterWilson.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/NGC663HunterWilson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1100,
+    "height": 828,
+    "license": "CC BY-SA 3.0",
+    "artist": "Hewholooks",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "caldwell": 11,
+  "wikidata": "Q725471",
+  "types": [
+   "région HII"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Bubble%20Nebula%20-%20NGC%207635%20-%20Heic1608a.jpg"
+  ],
+  "key": "caldwell:c11",
+  "labelEn": "NGC 7635",
+  "constFr": "Cassiopée",
+  "mag": "10",
+  "links": "42",
+  "dist": "2.41",
+  "distUnit": "kiloparsec",
+  "photoInfo": [
+   {
+    "file": "File:The Bubble Nebula - NGC 7635 - Heic1608a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/The_Bubble_Nebula_-_NGC_7635_-_Heic1608a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 7857,
+    "height": 7462,
+    "license": "Public domain",
+    "artist": "NASA, ESA, Hubble Heritage Team",
+    "credit": "http://www.spacetelescope.org/images/heic1608a/ (direct link)"
+   }
+  ]
+ },
+ {
+  "caldwell": 12,
+  "wikidata": "Q671210",
+  "types": [
+   "galaxie spirale"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/FireworksGalaxis-Ngc6946.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/SpiralGalaxy%20NGC6946.jpg"
+  ],
+  "key": "caldwell:c12",
+  "constFr": "Céphée",
+  "mag": "9",
+  "links": "42",
+  "dist": "22500000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:FireworksGalaxis-Ngc6946.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/FireworksGalaxis-Ngc6946.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1772,
+    "height": 2390,
+    "license": "Attribution",
+    "artist": "Credit: Simon Driver (St. Andrews).",
+    "credit": "http://www.ing.iac.es/PR/science/galaxies.html"
+   },
+   {
+    "file": "File:SpiralGalaxy NGC6946.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/SpiralGalaxy_NGC6946.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 755,
+    "height": 737,
+    "license": "Public domain",
+    "artist": "Renseb at English Wikipedia",
+    "credit": "Transferred from en.wikipedia to Commons by Liftarn using CommonsHelper."
+   }
+  ]
+ },
+ {
+  "caldwell": 13,
+  "wikidata": "Q730450",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC457.jpg"
+  ],
+  "key": "caldwell:c13",
+  "constFr": "Cassiopée",
+  "mag": "6.4",
+  "links": "42",
+  "dist": "7920",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:NGC457.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/NGC457.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 614,
+    "height": 435,
+    "license": "CC BY-SA 2.5",
+    "artist": "Henryk Kowalewski",
+    "credit": "http://www.ccd.neostrada.pl/HTM/NGC457.htm"
+   }
+  ]
+ },
+ {
+  "caldwell": 14,
+  "wikidata": "Q1327951",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC869NGC884.jpg"
+  ],
+  "key": "caldwell:c14",
+  "labelFr": "Double amas de Persée",
+  "labelEn": "Double Cluster",
+  "constFr": "Persée",
+  "links": "24",
+  "photoInfo": [
+   {
+    "file": "File:NGC869NGC884.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/NGC869NGC884.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 600,
+    "height": 400,
+    "license": "CC BY-SA 3.0",
+    "artist": "Andrew Cooper acooper@pobox.com",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "caldwell": 15,
+  "wikidata": "Q725474",
+  "types": [
+   "nébuleuse planétaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%206826HSTFull.jpg"
+  ],
+  "key": "caldwell:c15",
+  "constFr": "Cygne",
+  "mag": "9.6",
+  "links": "39",
+  "dist": "1575",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC 6826HSTFull.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/NGC_6826HSTFull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 737,
+    "height": 737,
+    "license": "Public domain",
+    "artist": "Bruce Balick (University of Washington), Jason Alexander (University of Washington), Arsen Hajian (U.S. Naval Observatory), Yervant Terzian (Cornell University), Mario Perinotto (University of Florence, Italy), Patrizio Patriarchi (Arcetri Observatory, Italy) and NASA",
+    "credit": "https://hubblesite.org/contents/media/images/1997/38/574-Image.html"
+   }
+  ]
+ },
+ {
+  "caldwell": 16,
+  "wikidata": "Q830930",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Caldwell%2016.jpg"
+  ],
+  "key": "caldwell:c16",
+  "labelEn": "NGC 7243",
+  "constFr": "Lézard",
+  "mag": "6.4",
+  "links": "37",
+  "dist": "808",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:Caldwell 16.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Caldwell_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1981,
+    "height": 1963,
+    "license": "CC BY-SA 3.0",
+    "artist": "Egres73",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "caldwell": 17,
+  "wikidata": "Q493581",
+  "types": [
+   "galaxie elliptique",
+   "galaxie naine sphéroïdale"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC147.jpg"
+  ],
+  "key": "caldwell:c17",
+  "constFr": "Cassiopée",
+  "mag": "9.5",
+  "links": "45",
+  "dist": "2200000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:NGC147.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/NGC147.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 659,
+    "height": 513,
+    "license": "CC BY-SA 2.5",
+    "artist": "Ole Nielsen",
+    "credit": "http://www.ngc7000.org/ccd/gal-andromeda.html#ngc147"
+   }
+  ]
+ },
+ {
+  "caldwell": 18,
+  "wikidata": "Q490334",
+  "types": [
+   "quasar",
+   "source d'infrarouge",
+   "galaxie de Seyfert de type 2",
+   "galaxie naine elliptique"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%200185%202MASS.jpg"
+  ],
+  "key": "caldwell:c18",
+  "constFr": "Cassiopée",
+  "mag": "9.2",
+  "links": "46",
+  "dist": "0.66",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC 0185 2MASS.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/NGC_0185_2MASS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 653,
+    "height": 653,
+    "license": "Public domain",
+    "artist": "Unknown (2MASS-Team)",
+    "credit": "Two Micron All Sky Survey (2MASS)"
+   }
+  ]
+ },
+ {
+  "caldwell": 19,
+  "wikidata": "Q261879",
+  "types": [
+   "amas ouvert",
+   "région de formation d'étoiles"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/IC%205146%20Cocoon%20Nebula.jpg"
+  ],
+  "key": "caldwell:c19",
+  "labelEn": "IC 5146",
+  "constFr": "Cygne",
+  "mag": "7.2",
+  "links": "30",
+  "dist": "1986.095",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:IC 5146 Cocoon Nebula.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/IC_5146_Cocoon_Nebula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3266,
+    "height": 2069,
+    "license": "CC BY-SA 4.0",
+    "artist": "Jacob O. Harvey",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "caldwell": 20,
+  "wikidata": "Q265515",
+  "types": [
+   "région HII"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%207000%20photo.jpg"
+  ],
+  "key": "caldwell:c20",
+  "labelFr": "Nébuleuse de l'Amérique du Nord",
+  "labelEn": "North America Nebula",
+  "constFr": "Cygne",
+  "mag": "4",
+  "links": "46",
+  "dist": "580",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC 7000 photo.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/NGC_7000_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 800,
+    "height": 1114,
+    "license": "Public domain",
+    "artist": "Nynyny",
+    "credit": "self-made, amateur photo"
+   }
+  ]
+ },
+ {
+  "caldwell": 21,
+  "wikidata": "Q631918",
+  "types": [
+   "galaxie irrégulière",
+   "galaxie présentant des raies en émission"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Starburst%20in%20NGC%204449%20%28captured%20by%20the%20Hubble%20Space%20Telescope%29.jpg"
+  ],
+  "key": "caldwell:c21",
+  "constFr": "Chiens de chasse",
+  "mag": "9.64",
+  "links": "41",
+  "dist": "3.82",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:Starburst in NGC 4449 (captured by the Hubble Space Telescope).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Starburst_in_NGC_4449_%28captured_by_the_Hubble_Space_Telescope%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 8736,
+    "height": 5630,
+    "license": "Public domain",
+    "artist": "NASA, ESA, A. Aloisi (STScI/ESA), and The Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration",
+    "credit": "http://hubblesite.org/newscenter/archive/releases/2007/26/image/a/ (direct link)"
+   }
+  ]
+ },
+ {
+  "caldwell": 22,
+  "wikidata": "Q613521",
+  "types": [
+   "nébuleuse planétaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Caldwell%2022.jpg"
+  ],
+  "key": "caldwell:c22",
+  "labelEn": "NGC 7662",
+  "constFr": "Andromède",
+  "mag": "8.3",
+  "links": "37",
+  "dist": "1962",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:Caldwell 22.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Caldwell_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1800,
+    "height": 1800,
+    "license": "CC BY 2.0",
+    "artist": "NASA Hubble",
+    "credit": "https://www.flickr.com/photos/144614754@N02/49096705147/"
+   }
+  ]
+ },
+ {
+  "caldwell": 23,
+  "wikidata": "Q490345",
+  "types": [
+   "galaxie vue par la tranche"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/N891s.jpg"
+  ],
+  "key": "caldwell:c23",
+  "constFr": "Andromède",
+  "mag": "9.93",
+  "links": "43",
+  "dist": "9.12",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:N891s.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/N891s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1200,
+    "height": 913,
+    "license": "CC BY-SA 3.0 us",
+    "artist": "Credit Line and Copyright Adam Block/Mount Lemmon SkyCenter/University of Arizona",
+    "credit": "http://www.caelumobservatory.com/gallery/n891.shtml"
+   }
+  ]
+ },
+ {
+  "caldwell": 24,
+  "wikidata": "Q497687",
+  "types": [
+   "galaxie elliptique",
+   "galaxie lenticulaire",
+   "galaxie de Seyfert de type 2"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%201275%20Hubble.jpg"
+  ],
+  "key": "caldwell:c24",
+  "labelEn": "NGC 1275",
+  "constFr": "Persée",
+  "mag": "12.48",
+  "links": "41",
+  "dist": "71.6",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC 1275 Hubble.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/NGC_1275_Hubble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4633,
+    "height": 3590,
+    "license": "Public domain",
+    "artist": "NASA, ESA, and the Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration",
+    "credit": "http://hubblesite.org/newscenter/archive/releases/2008/28/image/a/ https://hubblesite.org/contents/media/images/2008/28/2375-Image.html"
+   }
+  ]
+ },
+ {
+  "caldwell": 25,
+  "wikidata": "Q744991",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%202419.jpg"
+  ],
+  "key": "caldwell:c25",
+  "labelEn": "Intergalactic Wanderer",
+  "constFr": "Lynx",
+  "mag": "10.39",
+  "links": "38",
+  "dist": "270000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:NGC 2419.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/NGC_2419.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1000,
+    "height": 943,
+    "license": "CC BY-SA 3.0",
+    "artist": "Adam Block/Mount Lemmon SkyCenter/University of Arizona",
+    "credit": "Caelum Observatory"
+   }
+  ]
+ },
+ {
+  "caldwell": 26,
+  "wikidata": "Q736657",
+  "types": [
+   "galaxie vue par la tranche"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%204244%20Sylvain%20Duguay.jpg"
+  ],
+  "key": "caldwell:c26",
+  "constFr": "Chiens de chasse",
+  "mag": "10",
+  "links": "39",
+  "dist": "4.3",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC 4244 Sylvain Duguay.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/NGC_4244_Sylvain_Duguay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2048,
+    "height": 1339,
+    "license": "CC BY-SA 4.0",
+    "artist": "Sylvain Duguay",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "caldwell": 27,
+  "wikidata": "Q202993",
+  "types": [
+   "milieu interstellaire",
+   "rémanent de supernova"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/CrescentBicolorHunterWilson.jpg"
+  ],
+  "key": "caldwell:c27",
+  "labelFr": "nébuleuse du Croissant",
+  "labelEn": "Crescent Nebula",
+  "constFr": "Cygne",
+  "mag": "7.4",
+  "links": "40",
+  "photoInfo": [
+   {
+    "file": "File:CrescentBicolorHunterWilson.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/CrescentBicolorHunterWilson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 550,
+    "height": 480,
+    "license": "CC BY-SA 3.0",
+    "artist": "Hewholooks",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "caldwell": 28,
+  "wikidata": "Q725479",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC752-Tayson.jpg"
+  ],
+  "key": "caldwell:c28",
+  "constFr": "Andromède",
+  "mag": "5.7",
+  "links": "39",
+  "dist": "1490",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:NGC752-Tayson.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/NGC752-Tayson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1500,
+    "height": 954,
+    "license": "CC BY-SA 4.0",
+    "artist": "Tayson82",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "caldwell": 29,
+  "wikidata": "Q745018",
+  "types": [
+   "galaxie spirale"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Caldwell%2029%20%2850191857313%29.jpg"
+  ],
+  "key": "caldwell:c29",
+  "constFr": "Chiens de chasse",
+  "mag": "9.8",
+  "links": "38",
+  "dist": "14.1",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:Caldwell 29 (50191857313).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Caldwell_29_%2850191857313%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3442,
+    "height": 1964,
+    "license": "CC BY 2.0",
+    "artist": "NASA Hubble Space Telescope",
+    "credit": "Caldwell 29"
+   }
+  ]
+ },
+ {
+  "caldwell": 30,
+  "wikidata": "Q671450",
+  "types": [
+   "LINER"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC7331Visible.jpg"
+  ],
+  "key": "caldwell:c30",
+  "constFr": "Pégase",
+  "mag": "9.48",
+  "links": "44",
+  "dist": "12.8",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC7331Visible.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/NGC7331Visible.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1177,
+    "height": 1200,
+    "license": "Public domain",
+    "artist": "NASA/JPL-Caltech/M. Regan (STScI), and the SINGS Team / Daniel Bramich (ING) and Nik Szymanek",
+    "credit": "http://www.spitzer.caltech.edu/Media/releases/ssc2004-12/ssc2004-12a.shtml"
+   }
+  ]
+ },
+ {
+  "caldwell": 31,
+  "wikidata": "Q841306",
+  "types": [
+   "nébuleuse en émission"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/FlamingStarHunterWilson.jpg"
+  ],
+  "key": "caldwell:c31",
+  "labelEn": "IC 405",
+  "constFr": "Cocher",
+  "mag": "9.2",
+  "links": "31",
+  "photoInfo": [
+   {
+    "file": "File:FlamingStarHunterWilson.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/FlamingStarHunterWilson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 843,
+    "height": 850,
+    "license": "CC BY-SA 3.0",
+    "artist": "Hewholooks",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "caldwell": 32,
+  "wikidata": "Q506384",
+  "types": [
+   "galaxie vue par la tranche",
+   "galaxie en interaction"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/N4631s.jpg"
+  ],
+  "key": "caldwell:c32",
+  "labelEn": "NGC 4631",
+  "constFr": "Chiens de chasse",
+  "mag": "9.19",
+  "links": "41",
+  "dist": "7.35",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:N4631s.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/N4631s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1200,
+    "height": 812,
+    "license": "CC BY-SA 3.0 us",
+    "artist": "Credit Line and Copyright Adam Block/Mount Lemmon SkyCenter/University of Arizona",
+    "credit": "http://www.caelumobservatory.com/gallery/n4631.shtml"
+   }
+  ]
+ },
+ {
+  "caldwell": 33,
+  "wikidata": "Q1148964",
+  "types": [
+   "objet céleste"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC6992%20Veil%20Nebula%20Supernova%20Remnant%20from%20the%20Mount%20Lemmon%20SkyCenter%20Schulman%20Telescope%20courtesy%20Adam%20Block.jpg"
+  ],
+  "key": "caldwell:c33",
+  "labelEn": "The Eastern Veil",
+  "constFr": "Cygne",
+  "links": "20",
+  "photoInfo": [
+   {
+    "file": "File:NGC6992 Veil Nebula Supernova Remnant from the Mount Lemmon SkyCenter Schulman Telescope courtesy Adam Block.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NGC6992_Veil_Nebula_Supernova_Remnant_from_the_Mount_Lemmon_SkyCenter_Schulman_Telescope_courtesy_Adam_Block.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1400,
+    "height": 927,
+    "license": "CC BY-SA 4.0",
+    "artist": "Ngc1535",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "caldwell": 34,
+  "wikidata": "Q1148792",
+  "types": [
+   "milieu interstellaire",
+   "nébuleuse"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/WestVeilHunterWilson.jpg"
+  ],
+  "key": "caldwell:c34",
+  "labelEn": "The Western Veil",
+  "constFr": "Cygne",
+  "links": "21",
+  "photoInfo": [
+   {
+    "file": "File:WestVeilHunterWilson.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/WestVeilHunterWilson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1100,
+    "height": 745,
+    "license": "CC BY-SA 3.0",
+    "artist": "Hewholooks",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "caldwell": 35,
+  "wikidata": "Q754715",
+  "types": [
+   "source radio",
+   "source astrophysique de rayons X",
+   "galaxie de type cD"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%204889%20HST.png"
+  ],
+  "key": "caldwell:c35",
+  "labelEn": "NGC 4889",
+  "constFr": "Chevelure de Bérénice",
+  "mag": "11.3",
+  "links": "42",
+  "dist": "104.71",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC 4889 HST.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/NGC_4889_HST.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4000,
+    "height": 3880,
+    "license": "CC BY 2.0",
+    "artist": "Judy Schmidt from Fresh Meadows, NY, USA",
+    "credit": "NGC 4889"
+   }
+  ]
+ },
+ {
+  "caldwell": 36,
+  "wikidata": "Q176208",
+  "types": [
+   "galaxie spirale"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC4559%20-%20SDSS%20DR14%20%28panorama%29.jpg"
+  ],
+  "key": "caldwell:c36",
+  "constFr": "Chevelure de Bérénice",
+  "mag": "10.01",
+  "links": "38",
+  "dist": "7.3",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC4559 - SDSS DR14 (panorama).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/NGC4559_-_SDSS_DR14_%28panorama%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2000,
+    "height": 2000,
+    "license": "CC BY 4.0",
+    "artist": "Sloan Digital Sky Survey",
+    "credit": "http://skyserver.sdss.org/dr14/SkyServerWS/ImgCutout/getjpeg?TaskName=Skyserver.Chart.Image&ra=188.9901664267152&dec=+27.9599610109061&scale=0.36&width=2000&height=2000&opt=&query="
+   }
+  ]
+ },
+ {
+  "caldwell": 37,
+  "wikidata": "Q1062737",
+  "types": [
+   "amas stellaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%206885%20large.png"
+  ],
+  "key": "caldwell:c37",
+  "constFr": "Petit Renard",
+  "mag": "8.1",
+  "links": "27",
+  "photoInfo": [
+   {
+    "file": "File:NGC 6885 large.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/NGC_6885_large.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 861,
+    "height": 699,
+    "license": "CC BY-SA 3.0",
+    "artist": "Roberto Mura",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "caldwell": 38,
+  "wikidata": "Q622690",
+  "types": [
+   "galaxie vue par la tranche",
+   "LINER"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Needle%20Galaxy%204565.jpeg"
+  ],
+  "key": "caldwell:c38",
+  "constFr": "Chevelure de Bérénice",
+  "mag": "12.43",
+  "links": "42",
+  "dist": "40000000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Needle Galaxy 4565.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Needle_Galaxy_4565.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4064,
+    "height": 3843,
+    "license": "CC BY-SA 3.0",
+    "artist": "Ken Crawford",
+    "credit": "https://www.imagingdeepsky.com/Galaxies/NGC4565/NGC4565.htm"
+   }
+  ]
+ },
+ {
+  "caldwell": 39,
+  "wikidata": "Q215543",
+  "types": [
+   "nébuleuse planétaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Lion%20Nebula%20roars%20to%20life%20for%20Webb%20ESA524574.jpg"
+  ],
+  "key": "caldwell:c39",
+  "labelFr": "Nébuleuse de l'Esquimau",
+  "constFr": "Gémeaux",
+  "mag": "9.68",
+  "links": "45",
+  "dist": "1259",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:Lion Nebula roars to life for Webb ESA524574.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Lion_Nebula_roars_to_life_for_Webb_ESA524574.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3505,
+    "height": 3505,
+    "license": "CC BY 4.0",
+    "artist": "European Space Agency",
+    "credit": "Lion Nebula roars to life for Webb"
+   }
+  ]
+ },
+ {
+  "caldwell": 40,
+  "wikidata": "Q853828",
+  "types": [
+   "galaxie spirale"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%203626%20SDSS.jpg"
+  ],
+  "key": "caldwell:c40",
+  "labelEn": "NGC 3626",
+  "constFr": "Lion",
+  "mag": "10.7",
+  "links": "34",
+  "dist": "24.95",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC 3626 SDSS.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/NGC_3626_SDSS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 800,
+    "height": 800,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "Sloan Digitalised Sky Survey"
+   }
+  ]
+ },
+ {
+  "caldwell": 41,
+  "wikidata": "Q13511",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Hyades%20star%20cluster%20%28noirlab2018e%29.jpg"
+  ],
+  "key": "caldwell:c41",
+  "labelEn": "Hyades",
+  "constFr": "Taureau",
+  "mag": "0.5",
+  "links": "58",
+  "dist": "153",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:The Hyades star cluster (noirlab2018e).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/The_Hyades_star_cluster_%28noirlab2018e%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 10000,
+    "height": 5838,
+    "license": "CC BY 4.0",
+    "artist": "NOIRLab/NSF/AURA/Digitized Sky Survey 2",
+    "credit": "The Hyades star cluster"
+   }
+  ]
+ },
+ {
+  "caldwell": 42,
+  "wikidata": "Q745052",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Caldwell%2042.jpg"
+  ],
+  "key": "caldwell:c42",
+  "constFr": "Dauphin",
+  "mag": "10.46",
+  "links": "39",
+  "photoInfo": [
+   {
+    "file": "File:Caldwell 42.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Caldwell_42.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3851,
+    "height": 3851,
+    "license": "CC BY 2.0",
+    "artist": "NASA Hubble",
+    "credit": "https://www.flickr.com/photos/144614754@N02/49200475127/"
+   }
+  ]
+ },
+ {
+  "caldwell": 43,
+  "wikidata": "Q519890",
+  "types": [
+   "source d'infrarouge",
+   "galaxie vue par la tranche",
+   "source de raie HI"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Potw1505a.tif"
+  ],
+  "key": "caldwell:c43",
+  "labelEn": "NGC 7814",
+  "constFr": "Pégase",
+  "mag": "10.8",
+  "links": "41",
+  "dist": "19.2",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:Potw1505a.tif",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Potw1505a.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4042,
+    "height": 2009,
+    "license": "CC BY 4.0",
+    "artist": "Credit: ESA/Hubble & NASA Acknowledgement: Josh Barrington",
+    "credit": "http://www.spacetelescope.org/images/potw1505a/ http://www.spacetelescope.org/static/archives/images/original/potw1505a.tif"
+   }
+  ]
+ },
+ {
+  "caldwell": 44,
+  "wikidata": "Q754097",
+  "types": [
+   "galaxie spirale",
+   "galaxie de Seyfert de type 2"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Caldwell%2044.jpg"
+  ],
+  "key": "caldwell:c44",
+  "labelEn": "NGC 7479",
+  "constFr": "Pégase",
+  "mag": "10.85",
+  "links": "37",
+  "dist": "34.2",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:Caldwell 44.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Caldwell_44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3182,
+    "height": 3261,
+    "license": "CC BY 2.0",
+    "artist": "NASA Hubble",
+    "credit": "https://www.flickr.com/photos/144614754@N02/49201013441/"
+   }
+  ]
+ },
+ {
+  "caldwell": 45,
+  "wikidata": "Q754717",
+  "types": [
+   "galaxie spirale intermédiaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Starbursts%20on%20grand%20scale%20%28potw2441a%29.jpg"
+  ],
+  "key": "caldwell:c45",
+  "constFr": "Bouvier",
+  "mag": "10.1",
+  "links": "36",
+  "dist": "20.8",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:Starbursts on grand scale (potw2441a).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Starbursts_on_grand_scale_%28potw2441a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3781,
+    "height": 4119,
+    "license": "CC BY 4.0",
+    "artist": "ESA/Hubble & NASA, F. Belfiore, J. Lee and the PHANGS-HST Team",
+    "credit": "Starbursts on grand scale"
+   }
+  ]
+ },
+ {
+  "caldwell": 46,
+  "wikidata": "Q338392",
+  "types": [
+   "nébuleuse par réflexion"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Ngc2261.jpg"
+  ],
+  "key": "caldwell:c46",
+  "labelFr": "NGC 2261",
+  "labelEn": "NGC 2261",
+  "constFr": "Licorne",
+  "mag": "9",
+  "links": "39",
+  "photoInfo": [
+   {
+    "file": "File:Ngc2261.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Ngc2261.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1472,
+    "height": 1505,
+    "license": "Public domain",
+    "artist": "The original uploader was Clh288 at English Wikipedia.",
+    "credit": "Transferred from en.wikipedia to Commons by ShinePhantom using CommonsHelper."
+   }
+  ]
+ },
+ {
+  "caldwell": 47,
+  "wikidata": "Q745029",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%206934%20Hubble%20WikiSky.jpg"
+  ],
+  "key": "caldwell:c47",
+  "constFr": "Dauphin",
+  "mag": "9.75",
+  "links": "36",
+  "dist": "0.016",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC 6934 Hubble WikiSky.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/NGC_6934_Hubble_WikiSky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4200,
+    "height": 4200,
+    "license": "Public domain",
+    "artist": "en:NASA, en:STScI, en:WikiSky",
+    "credit": "en:WikiSky's snapshot tool - [1]"
+   }
+  ]
+ },
+ {
+  "caldwell": 48,
+  "wikidata": "Q249820",
+  "types": [
+   "galaxie spirale"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/N2775ss.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Spiral%2C%20elliptical%20or%20neither%3F%20%28potw2538a%29.jpg"
+  ],
+  "key": "caldwell:c48",
+  "constFr": "Cancer",
+  "mag": "10.481",
+  "links": "41",
+  "dist": "17",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:N2775ss.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/N2775ss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1200,
+    "height": 889,
+    "license": "CC BY-SA 3.0 us",
+    "artist": "Credit Line and Copyright Adam Block/Mount Lemmon SkyCenter/University of Arizona",
+    "credit": "http://www.caelumobservatory.com/gallery/n2775.shtml"
+   },
+   {
+    "file": "File:Spiral, elliptical or neither? (potw2538a).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Spiral%2C_elliptical_or_neither%3F_%28potw2538a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4150,
+    "height": 3879,
+    "license": "CC BY 4.0",
+    "artist": "ESA/Hubble & NASA, F. Belfiore, J. Lee and the PHANGS-HST Team",
+    "credit": "Spiral, elliptical or neither?"
+   }
+  ]
+ },
+ {
+  "caldwell": 49,
+  "wikidata": "Q108041",
+  "types": [
+   "région HII"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Rosette%20Nebula%20Captured%20with%20DECam%20%28noirlab2424a%29.jpg"
+  ],
+  "key": "caldwell:c49",
+  "labelFr": "Nébuleuse de la Rosette",
+  "labelEn": "Rosette Nebula",
+  "constFr": "Licorne",
+  "mag": "9",
+  "links": "40",
+  "photoInfo": [
+   {
+    "file": "File:Rosette Nebula Captured with DECam (noirlab2424a).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Rosette_Nebula_Captured_with_DECam_%28noirlab2424a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 21057,
+    "height": 17915,
+    "license": "CC BY 4.0",
+    "artist": "CTIO/NOIRLab/DOE/NSF/AURA Image Processing: T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), D. de Martin & M. Zamani (NSF NOIRLab)",
+    "credit": "This media was produced by NOIRLab, under the identifier noirlab2424a This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licens"
+   }
+  ]
+ },
+ {
+  "caldwell": 50,
+  "wikidata": "Q217045",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC2244-HOO-LViatour-Hamois-16-12-2022.jpg"
+  ],
+  "key": "caldwell:c50",
+  "constFr": "Licorne",
+  "mag": "4.8",
+  "links": "36",
+  "dist": "2792.544",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC2244-HOO-LViatour-Hamois-16-12-2022.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/NGC2244-HOO-LViatour-Hamois-16-12-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 8040,
+    "height": 5362,
+    "license": "CC BY-SA 2.5",
+    "artist": "Lviatour",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "caldwell": 51,
+  "wikidata": "Q663703",
+  "types": [
+   "galaxie irrégulière",
+   "galaxie naine"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Dwarf%20galaxy%20IC%201613.jpg"
+  ],
+  "key": "caldwell:c51",
+  "labelEn": "IC 1613",
+  "constFr": "Baleine",
+  "mag": "10.01",
+  "links": "36",
+  "dist": "0.74",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:Dwarf galaxy IC 1613.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Dwarf_galaxy_IC_1613.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 7100,
+    "height": 4829,
+    "license": "CC BY 4.0",
+    "artist": "ESO",
+    "credit": "ESO website"
+   }
+  ]
+ },
+ {
+  "caldwell": 52,
+  "wikidata": "Q729053",
+  "types": [
+   "galaxie elliptique"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%204697%20HST%2010003%20R850%20B475.png"
+  ],
+  "key": "caldwell:c52",
+  "constFr": "Vierge",
+  "mag": "9.2",
+  "links": "39",
+  "dist": "11.4",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC 4697 HST 10003 R850 B475.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/NGC_4697_HST_10003_R850_B475.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2560,
+    "height": 1600,
+    "license": "CC BY-SA 3.0",
+    "artist": "Own work",
+    "credit": "datafile from http://hla.stsci.edu/hlaview.html"
+   }
+  ]
+ },
+ {
+  "caldwell": 53,
+  "wikidata": "Q671468",
+  "types": [
+   "galaxie du champ",
+   "galaxie lenticulaire",
+   "galaxie vue par la tranche"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%203115.jpg"
+  ],
+  "key": "caldwell:c53",
+  "constFr": "Sextant",
+  "mag": "8.6",
+  "links": "41",
+  "dist": "10.33",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC 3115.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/NGC_3115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3600,
+    "height": 3193,
+    "license": "Public domain",
+    "artist": "Image credit: X-ray: NASA/CXC/Univ. of Alabama/K. Wong et al; Optical: ESO/VLT",
+    "credit": "http://www.nasa.gov/mission_pages/chandra/multimedia/photo-H-11-248.html"
+   }
+  ]
+ },
+ {
+  "caldwell": 54,
+  "wikidata": "Q302799",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%202506%20AOFPK.jpg"
+  ],
+  "key": "caldwell:c54",
+  "constFr": "Licorne",
+  "mag": "7.6",
+  "links": "33",
+  "dist": "3460",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC 2506 AOFPK.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/NGC_2506_AOFPK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2971,
+    "height": 2981,
+    "license": "CC BY 4.0",
+    "artist": "StudentAstronomyGroupUoC",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "caldwell": 55,
+  "wikidata": "Q15831",
+  "types": [
+   "nébuleuse planétaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%207009%20Hubble.jpg"
+  ],
+  "key": "caldwell:c55",
+  "labelFr": "Nébuleuse Saturne",
+  "labelEn": "Saturn Nebula",
+  "constFr": "Verseau",
+  "mag": "12.07",
+  "links": "50",
+  "dist": "2000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:NGC 7009 Hubble.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NGC_7009_Hubble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 512,
+    "height": 512,
+    "license": "Public domain",
+    "artist": "en:NASA, en:STScI",
+    "credit": "http://hubblesite.org/newscenter/archive/releases/1997/38/image/g/"
+   }
+  ]
+ },
+ {
+  "caldwell": 56,
+  "wikidata": "Q536591",
+  "types": [
+   "galaxie spirale",
+   "nébuleuse planétaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/N246s.jpg"
+  ],
+  "key": "caldwell:c56",
+  "constFr": "Baleine",
+  "mag": "11.76",
+  "links": "44",
+  "dist": "1600",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:N246s.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/N246s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 900,
+    "height": 954,
+    "license": "CC BY-SA 3.0 us",
+    "artist": "Credit Line and Copyright Adam Block/Mount Lemmon SkyCenter/University of Arizona",
+    "credit": "http://www.caelumobservatory.com/gallery/n246.shtml"
+   }
+  ]
+ },
+ {
+  "caldwell": 57,
+  "wikidata": "Q622789",
+  "types": [
+   "galaxie naine"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Barnard%27s%20Galaxy.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Euclid%E2%80%99s%20view%20of%20irregular%20galaxy%20NGC%206822%20ESA25170768.jpg"
+  ],
+  "key": "caldwell:c57",
+  "labelEn": "Barnard's galaxy",
+  "constFr": "Sagittaire",
+  "mag": "8.1",
+  "links": "46",
+  "dist": "1630000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Barnard's Galaxy.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Barnard%27s_Galaxy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 6480,
+    "height": 5868,
+    "license": "CC BY 4.0",
+    "artist": "ESO",
+    "credit": "https://www.eso.org/public/images/eso0938a/"
+   },
+   {
+    "file": "File:Euclid’s view of irregular galaxy NGC 6822 ESA25170768.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Euclid%E2%80%99s_view_of_irregular_galaxy_NGC_6822_ESA25170768.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 8200,
+    "height": 8200,
+    "license": "CC BY-SA 3.0 igo",
+    "artist": "ESA/Euclid/Euclid Consortium/NASA image processing by J.-C. Cuillandre (CEA Paris-Saclay) G. Anselmi",
+    "credit": "Euclid’s view of irregular galaxy NGC 6822"
+   }
+  ]
+ },
+ {
+  "caldwell": 58,
+  "wikidata": "Q249924",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Caldwell%2058%20%2850193004227%29.jpg"
+  ],
+  "key": "caldwell:c58",
+  "constFr": "Grand Chien",
+  "mag": "7.2",
+  "links": "34",
+  "dist": "1887",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:Caldwell 58 (50193004227).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Caldwell_58_%2850193004227%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4015,
+    "height": 3895,
+    "license": "CC BY 2.0",
+    "artist": "NASA Hubble Space Telescope",
+    "credit": "Caldwell 58"
+   }
+  ]
+ },
+ {
+  "caldwell": 59,
+  "wikidata": "Q223282",
+  "types": [
+   "nébuleuse planétaire",
+   "source d'infrarouge",
+   "source astrophysique de rayons X",
+   "source radio centimétrique",
+   "source submillimétrique"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%203242%20%22Ghost%20of%20Jupiter%22.png"
+  ],
+  "key": "caldwell:c59",
+  "labelEn": "NGC 3242",
+  "constFr": "Hydre",
+  "mag": "12.15",
+  "links": "43",
+  "dist": "1094",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC 3242 \"Ghost of Jupiter\".png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/NGC_3242_%22Ghost_of_Jupiter%22.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1047,
+    "height": 1015,
+    "license": "CC BY 2.0",
+    "artist": "Judy Schmidt",
+    "credit": "Flickr: NGC 3242 \"Ghost of Jupiter\""
+   }
+  ]
+ },
+ {
+  "caldwell": 60,
+  "wikidata": "Q2357875",
+  "types": [
+   "galaxie"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Antennae%20galaxies%20xl.jpg"
+  ],
+  "key": "caldwell:c60",
+  "constFr": "Corbeau",
+  "mag": "10.3",
+  "links": "18",
+  "dist": "22",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:Antennae galaxies xl.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Antennae_galaxies_xl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3915,
+    "height": 3885,
+    "license": "Public domain",
+    "artist": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)-ESA/Hubble Collaboration",
+    "credit": "http://www.spacetelescope.org/images/heic0615a/ http://hubblesite.org/newscenter/archive/releases/2006/46/image/a/ (direct link)"
+   }
+  ]
+ },
+ {
+  "caldwell": 61,
+  "wikidata": "Q2421864",
+  "types": [
+   "galaxie spirale"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Antennae%20galaxies%20xl.jpg"
+  ],
+  "key": "caldwell:c61",
+  "constFr": "Corbeau",
+  "mag": "10.4",
+  "links": "16",
+  "dist": "20.61",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:Antennae galaxies xl.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Antennae_galaxies_xl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3915,
+    "height": 3885,
+    "license": "Public domain",
+    "artist": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)-ESA/Hubble Collaboration",
+    "credit": "http://www.spacetelescope.org/images/heic0615a/ http://hubblesite.org/newscenter/archive/releases/2006/46/image/a/ (direct link)"
+   }
+  ]
+ },
+ {
+  "caldwell": 62,
+  "wikidata": "Q594396",
+  "types": [
+   "galaxie à faible brillance de surface",
+   "galaxie naine spirale"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Wide%20Field%20Imager%20view%20of%20the%20spiral%20galaxy%20NGC%20247.jpg"
+  ],
+  "key": "caldwell:c62",
+  "constFr": "Baleine",
+  "mag": "9.1",
+  "links": "43",
+  "dist": "11800000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Wide Field Imager view of the spiral galaxy NGC 247.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Wide_Field_Imager_view_of_the_spiral_galaxy_NGC_247.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 8517,
+    "height": 5295,
+    "license": "CC BY 4.0",
+    "artist": "ESO",
+    "credit": "http://www.eso.org/public/images/eso1107a/"
+   }
+  ]
+ },
+ {
+  "caldwell": 63,
+  "wikidata": "Q97017154",
+  "types": [
+   "nébuleuse planétaire",
+   "source radio",
+   "source astrophysique de rayons X",
+   "source d'infrarouge"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%207293.jpg"
+  ],
+  "key": "caldwell:c63",
+  "labelEn": "Helix Nebula",
+  "constFr": "Verseau",
+  "mag": "13.524",
+  "links": "59",
+  "dist": "200.9646",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC 7293.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/NGC_7293.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3200,
+    "height": 3200,
+    "license": "Public domain",
+    "artist": "NASA, NOAO, ESA, the Hubble Helix Nebula Team, M. Meixner (STScI), and T.A. Rector (NRAO)",
+    "credit": "http://hubblesite.org/newscenter/archive/releases/2003/11/image/a"
+   }
+  ]
+ },
+ {
+  "caldwell": 64,
+  "wikidata": "Q15086",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%202362%20NASA.jpg"
+  ],
+  "key": "caldwell:c64",
+  "labelEn": "NGC 2362",
+  "constFr": "Grand Chien",
+  "mag": "4.1",
+  "links": "36",
+  "dist": "1389",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC 2362 NASA.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/NGC_2362_NASA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 708,
+    "height": 799,
+    "license": "Public domain",
+    "artist": "NASA/JPL-Caltech/Harvard-Smithsonian CfA",
+    "credit": "NASA Jet Propulsion Laboratory, California Institute of Technology"
+   }
+  ]
+ },
+ {
+  "caldwell": 65,
+  "wikidata": "Q487221",
+  "types": [
+   "galaxie spirale",
+   "galaxie à sursaut de formation d'étoiles",
+   "galaxie de Seyfert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%20253%20Galaxy.jpg"
+  ],
+  "key": "caldwell:c65",
+  "labelFr": "galaxie du Sculpteur",
+  "labelEn": "Sculptor Galaxy",
+  "constFr": "Sculpteur",
+  "mag": "7.3",
+  "links": "53",
+  "dist": "3.56",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC 253 Galaxy.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NGC_253_Galaxy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 8285,
+    "height": 7510,
+    "license": "CC BY 4.0",
+    "artist": "ESO",
+    "credit": "http://www.eso.org/public/images/eso0902c/"
+   }
+  ]
+ },
+ {
+  "caldwell": 66,
+  "wikidata": "Q221015",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%205694.jpg"
+  ],
+  "key": "caldwell:c66",
+  "constFr": "Hydre",
+  "mag": "10.89",
+  "links": "33",
+  "dist": "0.035",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC 5694.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/NGC_5694.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 667,
+    "height": 657,
+    "license": "CC BY 2.0",
+    "artist": "Judy Schmidt",
+    "credit": "Flickr: NGC 5694"
+   }
+  ]
+ },
+ {
+  "caldwell": 67,
+  "wikidata": "Q493569",
+  "types": [
+   "galaxie spirale barrée",
+   "LINER"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC1097%20-%20ESO%20-%20eso0438d.jpg"
+  ],
+  "key": "caldwell:c67",
+  "constFr": "Fourneau",
+  "mag": "9.48",
+  "links": "44",
+  "dist": "45000000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:NGC1097 - ESO - eso0438d.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/NGC1097_-_ESO_-_eso0438d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 6592,
+    "height": 7725,
+    "license": "CC BY 4.0",
+    "artist": "ESO",
+    "credit": "https://www.eso.org/public/images/eso0438d/ https://cdn.eso.org/images/large/eso0438d.jpg"
+   }
+  ]
+ },
+ {
+  "caldwell": 68,
+  "wikidata": "Q840841",
+  "types": [
+   "milieu interstellaire",
+   "nébuleuse par réflexion"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%206729.jpg"
+  ],
+  "key": "caldwell:c68",
+  "constFr": "Couronne australe",
+  "mag": "9.5",
+  "links": "33",
+  "photoInfo": [
+   {
+    "file": "File:NGC 6729.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/NGC_6729.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2139,
+    "height": 2140,
+    "license": "CC BY 4.0",
+    "artist": "ESO/Sergey Stepanenko",
+    "credit": "http://www.eso.org/public/images/eso1109a/"
+   }
+  ]
+ },
+ {
+  "caldwell": 69,
+  "wikidata": "Q497739",
+  "types": [
+   "nébuleuse planétaire",
+   "source d'infrarouge",
+   "maser astronomique",
+   "source radio millimétrique",
+   "source submillimétrique"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%206302%20Hubble%202009.full.jpg"
+  ],
+  "key": "caldwell:c69",
+  "constFr": "Scorpion",
+  "mag": "10.1",
+  "links": "44",
+  "dist": "741",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC 6302 Hubble 2009.full.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NGC_6302_Hubble_2009.full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3527,
+    "height": 4110,
+    "license": "Public domain",
+    "artist": "NASA, ESA and the Hubble SM4 ERO Team",
+    "credit": "http://www.hubblesite.org/newscenter/archive/releases/2009/25/image/f/"
+   }
+  ]
+ },
+ {
+  "caldwell": 70,
+  "wikidata": "Q490599",
+  "types": [
+   "galaxie spirale"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Phot-18a-02-hires.jpg"
+  ],
+  "key": "caldwell:c70",
+  "labelEn": "NGC 300",
+  "constFr": "Sculpteur",
+  "mag": "8.13",
+  "links": "48",
+  "dist": "6500000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Phot-18a-02-hires.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Phot-18a-02-hires.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4000,
+    "height": 3722,
+    "license": "CC BY 4.0",
+    "artist": "ESO",
+    "credit": "https://www.eso.org/public/images/eso0221a/"
+   }
+  ]
+ },
+ {
+  "caldwell": 71,
+  "wikidata": "Q840003",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC2477.jpg"
+  ],
+  "key": "caldwell:c71",
+  "constFr": "Poupe",
+  "mag": "5.8",
+  "links": "38",
+  "dist": "1222",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC2477.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/NGC2477.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1015,
+    "height": 676,
+    "license": "CC BY 3.0",
+    "artist": "Guillermo Abramson",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "caldwell": 72,
+  "wikidata": "Q50650",
+  "types": [
+   "galaxie vue par la tranche"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Irregular%20Galaxy%20NGC%2055%20%28ESO%200914a%29.jpg"
+  ],
+  "key": "caldwell:c72",
+  "constFr": "Sculpteur",
+  "mag": "7.87",
+  "links": "50",
+  "dist": "2",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:Irregular Galaxy NGC 55 (ESO 0914a).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Irregular_Galaxy_NGC_55_%28ESO_0914a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4396,
+    "height": 4008,
+    "license": "CC BY 4.0",
+    "artist": "ESO",
+    "credit": "\"Two Galaxies for a Unique Event\" (Photo Release No. eso0914-en-us) This media was produced by the European Southern Observatory (ESO), under the identifier eso0914a This tag does not indicate the cop"
+   }
+  ]
+ },
+ {
+  "caldwell": 73,
+  "wikidata": "Q85781211",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/PIA07908.jpg"
+  ],
+  "key": "caldwell:c73",
+  "constFr": "Colombe",
+  "mag": "9.403",
+  "links": "41",
+  "dist": "39400",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:PIA07908.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/PIA07908.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1008,
+    "height": 1008,
+    "license": "Public domain",
+    "artist": "NASA/JPL-Caltech/SSC",
+    "credit": "http://photojournal.jpl.nasa.gov/catalog/PIA07908"
+   }
+  ]
+ },
+ {
+  "caldwell": 74,
+  "wikidata": "Q725489",
+  "types": [
+   "nébuleuse planétaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Southern%20Ring%20Nebula%20by%20Webb%20Telescope%20%282022%29.jpg"
+  ],
+  "key": "caldwell:c74",
+  "constFr": "Voiles",
+  "mag": "10.01",
+  "links": "47",
+  "dist": "864.5284",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:Southern Ring Nebula by Webb Telescope (2022).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Southern_Ring_Nebula_by_Webb_Telescope_%282022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4833,
+    "height": 4501,
+    "license": "Public domain",
+    "artist": "Image: National Aeronautics and Space Administration (a U.S. federal government agency; https://www.nasa.gov/) European space agency (https://www.esa.int/), Canadian Space Agency (https://www.asc-csa.gc.ca/eng/) Space Telescope Science Institute (https://www.stsci.edu/, science operations center for the Hubble Space Telescope)",
+    "credit": "https://www.jwst.nasa.gov/content/webbLaunch/assets/images/firstImages/image3-StellarDeath/STSCI-J-p22033b-4000px.jpg"
+   }
+  ]
+ },
+ {
+  "caldwell": 75,
+  "wikidata": "Q841204",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%206124%20DECaPS%20DR2.jpg"
+  ],
+  "key": "caldwell:c75",
+  "labelEn": "NGC 6124",
+  "constFr": "Scorpion",
+  "mag": "5.8",
+  "links": "34",
+  "dist": "470",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC 6124 DECaPS DR2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/NGC_6124_DECaPS_DR2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3000,
+    "height": 3000,
+    "license": "CC BY 4.0",
+    "artist": "Legacy Surveys / D.Lang (Perimeter Institute) & Meli thev",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "caldwell": 76,
+  "wikidata": "Q825941",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%206231%20AOFPK.jpg"
+  ],
+  "key": "caldwell:c76",
+  "constFr": "Scorpion",
+  "mag": "2.6",
+  "links": "36",
+  "dist": "1250",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC 6231 AOFPK.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/NGC_6231_AOFPK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2799,
+    "height": 2166,
+    "license": "CC BY 4.0",
+    "artist": "StudentAstronomyGroupUoC",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "caldwell": 77,
+  "wikidata": "Q487255",
+  "types": [
+   "galaxie de Seyfert de type 2",
+   "source radio centimétrique",
+   "objet BL Lacertae",
+   "galaxie lenticulaire",
+   "galaxie à sursaut de formation d'étoiles",
+   "source d'infrarouge",
+   "radiogalaxie",
+   "galaxie particulière",
+   "source astrophysique de rayons X"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/ESO%20Centaurus%20A%20LABOCA.jpg"
+  ],
+  "key": "caldwell:c77",
+  "labelFr": "Centaurus A",
+  "labelEn": "Centaurus A",
+  "constFr": "Centaure",
+  "mag": "6.84",
+  "links": "61",
+  "dist": "3.8",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:ESO Centaurus A LABOCA.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/ESO_Centaurus_A_LABOCA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2808,
+    "height": 2957,
+    "license": "CC BY 4.0",
+    "artist": "ESO/WFI (Optical); MPIfR/ESO/APEX/A.Weiss et al. (Submillimetre); NASA/CXC/CfA/R.Kraft et al. (X-ray)",
+    "credit": "http://www.eso.org/public/images/eso0903a/"
+   }
+  ]
+ },
+ {
+  "caldwell": 78,
+  "wikidata": "Q377467",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Caldwell%2078%20%2850291821361%29.jpg"
+  ],
+  "key": "caldwell:c78",
+  "constFr": "Couronne australe",
+  "mag": "7.32",
+  "links": "35",
+  "dist": "0.007",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:Caldwell 78 (50291821361).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Caldwell_78_%2850291821361%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4319,
+    "height": 3754,
+    "license": "CC BY 2.0",
+    "artist": "NASA Hubble Space Telescope",
+    "credit": "Caldwell 78"
+   }
+  ]
+ },
+ {
+  "caldwell": 79,
+  "wikidata": "Q840010",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%203201.jpg"
+  ],
+  "key": "caldwell:c79",
+  "constFr": "Voiles",
+  "mag": "8.24",
+  "links": "38",
+  "dist": "16000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:NGC 3201.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/NGC_3201.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2014,
+    "height": 1618,
+    "license": "CC BY 4.0",
+    "artist": "ESO",
+    "credit": "http://www.eso.org/public/images/ngc3201/"
+   }
+  ]
+ },
+ {
+  "caldwell": 80,
+  "wikidata": "Q14275",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Omega%20Centauri%20by%20ESO.jpg"
+  ],
+  "key": "caldwell:c80",
+  "labelFr": "Omega Centauri",
+  "labelEn": "Omega Centauri",
+  "constFr": "Centaure",
+  "mag": "5.33",
+  "links": "60",
+  "dist": "0.005",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:Omega Centauri by ESO.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Omega_Centauri_by_ESO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 8040,
+    "height": 7560,
+    "license": "CC BY 4.0",
+    "artist": "ESO",
+    "credit": "https://www.eso.org/public/images/eso0844a/"
+   }
+  ]
+ },
+ {
+  "caldwell": 81,
+  "wikidata": "Q840005",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%206352.jpg"
+  ],
+  "key": "caldwell:c81",
+  "constFr": "Autel",
+  "mag": "8.87",
+  "links": "34",
+  "photoInfo": [
+   {
+    "file": "File:NGC 6352.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/NGC_6352.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4000,
+    "height": 4200,
+    "license": "Public domain",
+    "artist": "NASA - Hubble Space Telescope",
+    "credit": "http://server1.wikisky.org/imageView?image_id=60479"
+   }
+  ]
+ },
+ {
+  "caldwell": 82,
+  "wikidata": "Q731070",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Rgb-ngc6193.jpg"
+  ],
+  "key": "caldwell:c82",
+  "labelEn": "NGC 6193",
+  "constFr": "Autel",
+  "mag": "5.2",
+  "links": "40",
+  "dist": "1155",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:Rgb-ngc6193.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Rgb-ngc6193.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1911,
+    "height": 1916,
+    "license": "CC BY 3.0",
+    "artist": "Rbarba",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "caldwell": 83,
+  "wikidata": "Q530998",
+  "types": [
+   "source d'infrarouge",
+   "galaxie de Seyfert de type 2",
+   "source radio centimétrique",
+   "galaxie spirale",
+   "source astrophysique de rayons X"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Spiral%20Galaxy%20NGC%204945.jpg"
+  ],
+  "key": "caldwell:c83",
+  "labelEn": "NGC 4945",
+  "constFr": "Centaure",
+  "mag": "14.4",
+  "links": "43",
+  "dist": "3.47",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:Spiral Galaxy NGC 4945.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Spiral_Galaxy_NGC_4945.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 5538,
+    "height": 5538,
+    "license": "CC BY 4.0",
+    "artist": "ESO",
+    "credit": "http://www.eso.org/public/images/eso0931a/"
+   }
+  ]
+ },
+ {
+  "caldwell": 84,
+  "wikidata": "Q915535",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%205286%20hlsp%20acsggct%20hst%20acs-wfc%20R606%20hst%2013297%20B336.png"
+  ],
+  "key": "caldwell:c84",
+  "constFr": "Centaure",
+  "mag": "8.31",
+  "links": "32",
+  "dist": "0.011",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC 5286 hlsp acsggct hst acs-wfc R606 hst 13297 B336.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/NGC_5286_hlsp_acsggct_hst_acs-wfc_R606_hst_13297_B336.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3600,
+    "height": 3600,
+    "license": "CC BY-SA 3.0",
+    "artist": "Own work",
+    "credit": "datafile from http://hla.stsci.edu/hlaview.html"
+   }
+  ]
+ },
+ {
+  "caldwell": 85,
+  "wikidata": "Q915499",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/O%20Velorum%20Cluster%20iTelescope.png"
+  ],
+  "key": "caldwell:c85",
+  "labelEn": "IC 2391",
+  "constFr": "Voiles",
+  "mag": "2.5",
+  "links": "26",
+  "dist": "176",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:O Velorum Cluster iTelescope.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/O_Velorum_Cluster_iTelescope.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1361,
+    "height": 1370,
+    "license": "CC BY-SA 4.0",
+    "artist": "YayLol123",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "caldwell": 86,
+  "wikidata": "Q757175",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/P0321a.jpg"
+  ],
+  "key": "caldwell:c86",
+  "labelEn": "NGC 6397",
+  "constFr": "Autel",
+  "mag": "5.17",
+  "links": "38",
+  "dist": "7800",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:P0321a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/P0321a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2500,
+    "height": 2566,
+    "license": "Public domain",
+    "artist": "NASA/ESA and the Hubble Heritage Team (AURA/STScI)",
+    "credit": "http://www.spacetelescope.org/images/opo0321a/ (direct link, original TIFF image)"
+   }
+  ]
+ },
+ {
+  "caldwell": 87,
+  "wikidata": "Q59191",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Ngc%201261.jpg"
+  ],
+  "key": "caldwell:c87",
+  "constFr": "Horloge",
+  "mag": "8.63",
+  "links": "40",
+  "dist": "53100",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Ngc 1261.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Ngc_1261.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4080,
+    "height": 4080,
+    "license": "CC BY-SA 4.0",
+    "artist": "Lithopsian",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "caldwell": 88,
+  "wikidata": "Q857095",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%205823.png"
+  ],
+  "key": "caldwell:c88",
+  "labelEn": "NGC 5823",
+  "constFr": "Compas",
+  "mag": "7.9",
+  "links": "35",
+  "dist": "1192",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC 5823.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/NGC_5823.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 672,
+    "height": 543,
+    "license": "CC BY-SA 3.0",
+    "artist": "Roberto Mura",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "caldwell": 89,
+  "wikidata": "Q223671",
+  "types": [
+   "amas stellaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Caldwell%2089%20%2850328205511%29.jpg"
+  ],
+  "key": "caldwell:c89",
+  "constFr": "Règle",
+  "mag": "5.4",
+  "links": "36",
+  "dist": "901",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:Caldwell 89 (50328205511).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Caldwell_89_%2850328205511%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1495,
+    "height": 1340,
+    "license": "CC BY 2.0",
+    "artist": "NASA Hubble Space Telescope",
+    "credit": "Caldwell 89"
+   }
+  ]
+ },
+ {
+  "caldwell": 90,
+  "wikidata": "Q97017048",
+  "types": [
+   "objet céleste",
+   "nébuleuse planétaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%202867.jpg"
+  ],
+  "key": "caldwell:c90",
+  "constFr": "Carène",
+  "mag": "10.3",
+  "links": "36",
+  "dist": "2228",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC 2867.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/NGC_2867.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 833,
+    "height": 817,
+    "license": "CC BY 2.0",
+    "artist": "Judy Schmidt",
+    "credit": "Flickr: NGC 2867"
+   }
+  ]
+ },
+ {
+  "caldwell": 91,
+  "wikidata": "Q372496",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Eso1439a.jpg"
+  ],
+  "key": "caldwell:c91",
+  "constFr": "Carène",
+  "mag": "3",
+  "links": "34",
+  "dist": "497",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:Eso1439a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Eso1439a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 8652,
+    "height": 8361,
+    "license": "CC BY 4.0",
+    "artist": "ESO/G. Beccari",
+    "credit": "http://www.eso.org/public/news/eso1439/"
+   }
+  ]
+ },
+ {
+  "caldwell": 92,
+  "wikidata": "Q50042",
+  "types": [
+   "région HII"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Eta%20small%20Giuseppe%20Donatiello%20%2818835023732%29.jpg"
+  ],
+  "key": "caldwell:c92",
+  "labelFr": "Nébuleuse de la Carène",
+  "labelEn": "Carina Nebula",
+  "constFr": "Carène",
+  "mag": "3",
+  "links": "52",
+  "photoInfo": [
+   {
+    "file": "File:Eta small Giuseppe Donatiello (18835023732).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Eta_small_Giuseppe_Donatiello_%2818835023732%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1824,
+    "height": 2264,
+    "license": "CC0",
+    "artist": "Giuseppe Donatiello",
+    "credit": "Eta small Giuseppe Donatiello"
+   }
+  ]
+ },
+ {
+  "caldwell": 93,
+  "wikidata": "Q267072",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%206752%20Hubble%20WikiSky.jpg"
+  ],
+  "key": "caldwell:c93",
+  "constFr": "Paon",
+  "mag": "6.28",
+  "links": "38",
+  "photoInfo": [
+   {
+    "file": "File:NGC 6752 Hubble WikiSky.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/NGC_6752_Hubble_WikiSky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4200,
+    "height": 4200,
+    "license": "Public domain",
+    "artist": "en:NASA, en:STScI, en:WikiSky",
+    "credit": "en:WikiSky's snapshot tool - [1]"
+   }
+  ]
+ },
+ {
+  "caldwell": 94,
+  "wikidata": "Q725477",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/A%20Snapshot%20of%20the%20Jewel%20Box%20cluster%20with%20the%20ESO%20VLT.jpg"
+  ],
+  "key": "caldwell:c94",
+  "labelEn": "Jewel Box",
+  "constFr": "Croix du Sud",
+  "mag": "4.2",
+  "links": "41",
+  "dist": "6400",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:A Snapshot of the Jewel Box cluster with the ESO VLT.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/A_Snapshot_of_the_Jewel_Box_cluster_with_the_ESO_VLT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1563,
+    "height": 1567,
+    "license": "CC BY 4.0",
+    "artist": "ESO/Y. Beletsky",
+    "credit": "ESO"
+   }
+  ]
+ },
+ {
+  "caldwell": 95,
+  "wikidata": "Q841193",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%206025%20DECaPS%20DR2.jpg"
+  ],
+  "key": "caldwell:c95",
+  "constFr": "Triangle austral",
+  "mag": "5.1",
+  "links": "37",
+  "dist": "769",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC 6025 DECaPS DR2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/NGC_6025_DECaPS_DR2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3000,
+    "height": 3000,
+    "license": "CC BY 4.0",
+    "artist": "Legacy Surveys / D.Lang (Perimeter Institute) & Meli thev",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "caldwell": 96,
+  "wikidata": "Q745008",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Caldwell%2096%20%2850327623248%29.jpg"
+  ],
+  "key": "caldwell:c96",
+  "constFr": "Carène",
+  "mag": "3.8",
+  "links": "36",
+  "dist": "346",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:Caldwell 96 (50327623248).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Caldwell_96_%2850327623248%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1519,
+    "height": 1388,
+    "license": "CC BY 2.0",
+    "artist": "NASA Hubble Space Telescope",
+    "credit": "Caldwell 96"
+   }
+  ]
+ },
+ {
+  "caldwell": 97,
+  "wikidata": "Q581019",
+  "types": [
+   "association stellaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Star%20cluster%20NGC%203766.jpg"
+  ],
+  "key": "caldwell:c97",
+  "labelEn": "NGC 3766",
+  "constFr": "Centaure",
+  "mag": "5.3",
+  "links": "41",
+  "dist": "1745",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:Star cluster NGC 3766.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Star_cluster_NGC_3766.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 6303,
+    "height": 6046,
+    "license": "CC BY 4.0",
+    "artist": "ESO",
+    "credit": "https://www.eso.org/public/images/eso1326a/"
+   }
+  ]
+ },
+ {
+  "caldwell": 98,
+  "wikidata": "Q853868",
+  "types": [
+   "amas stellaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%204609%20large.png"
+  ],
+  "key": "caldwell:c98",
+  "constFr": "Croix du Sud",
+  "mag": "6.9",
+  "links": "32",
+  "dist": "1223",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:NGC 4609 large.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/NGC_4609_large.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 681,
+    "height": 567,
+    "license": "CC BY-SA 3.0",
+    "artist": "Roberto Mura",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "caldwell": 99,
+  "wikidata": "Q14273",
+  "types": [
+   "nébuleuse obscure"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Part%20of%20the%20Coalsack%20Nebula.jpg"
+  ],
+  "key": "caldwell:c99",
+  "labelFr": "sac de charbon",
+  "labelEn": "Coalsack Nebula",
+  "constFr": "Croix du Sud",
+  "links": "39",
+  "photoInfo": [
+   {
+    "file": "File:Part of the Coalsack Nebula.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Part_of_the_Coalsack_Nebula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 8574,
+    "height": 9506,
+    "license": "CC BY 4.0",
+    "artist": "ESO",
+    "credit": "ESO website"
+   }
+  ]
+ },
+ {
+  "caldwell": 100,
+  "wikidata": "Q79642350",
+  "types": [
+   "région HII",
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Very%20Large%20Telescope%20Snaps%20a%20Stellar%20Nursery%20and%20Celebrates%20Fifteen%20Years%20of%20Operations.jpg"
+  ],
+  "key": "caldwell:c100",
+  "labelEn": "IC 2944",
+  "constFr": "Centaure",
+  "mag": "4.5",
+  "links": "31",
+  "dist": "1794",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:The Very Large Telescope Snaps a Stellar Nursery and Celebrates Fifteen Years of Operations.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/The_Very_Large_Telescope_Snaps_a_Stellar_Nursery_and_Celebrates_Fifteen_Years_of_Operations.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3397,
+    "height": 3451,
+    "license": "CC BY 4.0",
+    "artist": "ESO",
+    "credit": "This media was produced by the European Southern Observatory (ESO), under the identifier eso1322a This tag does not indicate the copyright status of the attached work. A normal copyright tag is still "
+   }
+  ]
+ },
+ {
+  "caldwell": 101,
+  "wikidata": "Q279134",
+  "types": [
+   "galaxie spirale"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Wide%20Field%20Imager%20view%20of%20a%20Milky%20Way%20look-alike%20NGC%206744.jpg"
+  ],
+  "key": "caldwell:c101",
+  "labelEn": "NGC 6744",
+  "constFr": "Paon",
+  "mag": "8.25",
+  "links": "41",
+  "dist": "9.51",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:Wide Field Imager view of a Milky Way look-alike NGC 6744.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Wide_Field_Imager_view_of_a_Milky_Way_look-alike_NGC_6744.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 5312,
+    "height": 4472,
+    "license": "CC BY 3.0",
+    "artist": "ESO",
+    "credit": "http://www.eso.org/public/images/eso1118a/ This is a featured picture on the Persian language Wikipedia (نگاره‌های برگزیده) and is considered one of the finest images. See its nomination here. If you "
+   }
+  ]
+ },
+ {
+  "caldwell": 102,
+  "wikidata": "Q50050",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Southern%20Pleiades%20%28IC%202602%29.jpg"
+  ],
+  "key": "caldwell:c102",
+  "constFr": "Carène",
+  "mag": "1.9",
+  "links": "27",
+  "dist": "166.725",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:The Southern Pleiades (IC 2602).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/The_Southern_Pleiades_%28IC_2602%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2750,
+    "height": 2100,
+    "license": "CC BY 2.0",
+    "artist": "Tel Lekatsas",
+    "credit": "https://www.flickr.com/photos/147127001@N04/24607733248/"
+   }
+  ]
+ },
+ {
+  "caldwell": 103,
+  "wikidata": "Q23306973",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Tarantula%20Nebula.jpg"
+  ],
+  "key": "caldwell:c103",
+  "labelEn": "NGC 2070",
+  "constFr": "Dorade",
+  "mag": "7.25",
+  "links": "8",
+  "photoInfo": [
+   {
+    "file": "File:Tarantula Nebula.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Tarantula_Nebula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2046,
+    "height": 2042,
+    "license": "CC BY 4.0",
+    "artist": "ESO",
+    "credit": "http://www.eso.org/gallery/v/ESOPIA/Nebulae/phot-13a-06.tif.html (TIFF original)"
+   }
+  ]
+ },
+ {
+  "caldwell": 104,
+  "wikidata": "Q597212",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Caldwell%20104.jpg"
+  ],
+  "key": "caldwell:c104",
+  "constFr": "Toucan",
+  "mag": "6.58",
+  "links": "37",
+  "dist": "0.009",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:Caldwell 104.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Caldwell_104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3981,
+    "height": 4017,
+    "license": "CC BY 4.0",
+    "artist": "ESA/Hubble & NASA",
+    "credit": "https://www.flickr.com/photos/144614754@N02/49214617111/; see also https://www.flickr.com/photos/europeanspaceagency/30236689120/"
+   }
+  ]
+ },
+ {
+  "caldwell": 105,
+  "wikidata": "Q840301",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%204833%20Hubble%20WikiSky.jpg"
+  ],
+  "key": "caldwell:c105",
+  "constFr": "Mouche",
+  "mag": "7.79",
+  "links": "32",
+  "photoInfo": [
+   {
+    "file": "File:NGC 4833 Hubble WikiSky.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/NGC_4833_Hubble_WikiSky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4120,
+    "height": 4120,
+    "license": "Public domain",
+    "artist": "en:NASA, en:STScI, en:WikiSky",
+    "credit": "en:WikiSky's snapshot tool - [1]"
+   }
+  ]
+ },
+ {
+  "caldwell": 106,
+  "wikidata": "Q14276",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Globular%20Cluster%2047%20Tu.jpg"
+  ],
+  "key": "caldwell:c106",
+  "labelFr": "47 Tucanae",
+  "labelEn": "47 Tucanae",
+  "constFr": "Toucan",
+  "mag": "4.09",
+  "links": "47",
+  "dist": "13400",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:The Globular Cluster 47 Tu.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/The_Globular_Cluster_47_Tu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 5370,
+    "height": 5455,
+    "license": "CC BY 3.0",
+    "artist": "ESO",
+    "credit": "http://www.eso.org/public/news/eso0620/"
+   }
+  ]
+ },
+ {
+  "caldwell": 107,
+  "wikidata": "Q841202",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%206101.jpg"
+  ],
+  "key": "caldwell:c107",
+  "labelEn": "NGC 6101",
+  "constFr": "Oiseau de paradis",
+  "mag": "10.08",
+  "links": "35",
+  "photoInfo": [
+   {
+    "file": "File:NGC 6101.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/NGC_6101.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4800,
+    "height": 4800,
+    "license": "Public domain",
+    "artist": "NASA - Hubble Space Telescope",
+    "credit": "http://server1.wikisky.org/imageView?image_id=60472"
+   }
+  ]
+ },
+ {
+  "caldwell": 108,
+  "wikidata": "Q899854",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%204372%20in%20Musca.jpg"
+  ],
+  "key": "caldwell:c108",
+  "constFr": "Mouche",
+  "mag": "9.85",
+  "links": "35",
+  "photoInfo": [
+   {
+    "file": "File:NGC 4372 in Musca.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/NGC_4372_in_Musca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2202,
+    "height": 2028,
+    "license": "CC0",
+    "artist": "Roberto Mura",
+    "credit": "http://it.wikipedia.org/wiki/File:NGC_4372_in_Musca.jpg"
+   }
+  ]
+ },
+ {
+  "caldwell": 109,
+  "wikidata": "Q241301",
+  "types": [
+   "nébuleuse planétaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Caldwell%20109.jpg"
+  ],
+  "key": "caldwell:c109",
+  "constFr": "Caméléon",
+  "mag": "11.6",
+  "links": "37",
+  "dist": "1975",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:Caldwell 109.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Caldwell_109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 464,
+    "height": 471,
+    "license": "CC BY 2.0",
+    "artist": "NASA Hubble",
+    "credit": "https://www.flickr.com/photos/144614754@N02/49214703236/"
+   }
+  ]
+ }
+]
