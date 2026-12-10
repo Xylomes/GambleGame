@@ -7,6 +7,8 @@ using UnityEngine.UI;
 // 1) on déchire le sachet en glissant le doigt
 // 2) les cartes sortent, on les retourne une par une (anticipation selon la rareté)
 // 3) récapitulatif
+// Mise en page : objet Canvas/World/SafeArea/Screens/OpeningScreen de la scène.
+// Le sachet et les cartes sont créés dans "Stage" à partir des prefabs Pack et Card.
 public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBeginDragHandler
 {
     enum State { Busy, Tear, Reveal, Shown, Summary }
@@ -15,44 +17,65 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
     // Durée d'anticipation avant le retournement, par rareté
     static readonly float[] Anticipation = { 0.12f, 0.45f, 0.75f, 1.1f, 1.8f };
 
+    [SerializeField] Image dim, rays;
+    [SerializeField] Text hint, label, sublabel;
+    [SerializeField] RectTransform stage;
+    [SerializeField] JuicyButton continueBtn, againBtn;
+    [SerializeField] PackView packPrefab;
+    [SerializeField] CardView cardPrefab;
+
     State state = State.Busy;
     List<Pull> pulls;
     readonly List<CardView> cards = new List<CardView>();
     PackView pack;
-    Image dim, rays;
-    Text hint, label, sublabel;
-    RectTransform stage;
     float tear, nextSpark, hintAlpha = 1f;
     int index;
+    Vector2 labelPos, sublabelPos;
+    float dimAlpha;
+    bool layoutSaved;
 
-    public override void Init()
+    protected override void OnShow()
     {
-        var hit = rt.gameObject.AddComponent<Image>();
-        hit.color = new Color(0f, 0f, 0f, 0f); // capte les touchers sur tout l'écran
+        if (!layoutSaved)
+        {
+            labelPos = label.rectTransform.anchoredPosition;
+            sublabelPos = sublabel.rectTransform.anchoredPosition;
+            dimAlpha = dim.color.a;
+            layoutSaved = true;
+        }
 
-        dim = Gui.Img("Dim", rt, null, new Color(0f, 0f, 0f, 0.35f));
-        dim.rectTransform.Stretch(-100f, -100f, -100f, -100f);
-        stage = Gui.Rect("Stage", rt).Stretch();
+        // Remise à zéro (l'écran peut être rouvert avec "ENCORE !")
+        state = State.Busy;
+        foreach (Transform child in stage) if (child != rays.transform) Destroy(child.gameObject);
+        cards.Clear();
+        index = 0;
+        tear = 0f;
+        rays.gameObject.SetActive(false);
+        var dc = dim.color; dc.a = dimAlpha; dim.color = dc;
+        Juice.SetVignette(0f);
+        ResetText(label, labelPos);
+        ResetText(sublabel, sublabelPos);
+        continueBtn.gameObject.SetActive(false);
+        againBtn.gameObject.SetActive(false);
 
-        pack = PackView.Create(stage);
+        pack = Instantiate(packPrefab, stage, false);
+        pack.name = "Pack";
         pack.rt.anchoredPosition = new Vector2(0f, 120f);
         pack.rt.localScale = Vector3.one * 0.3f;
         Tween.Scale(pack.rt, 1.1f, 0.5f, Ease.OutBack);
 
-        hint = Gui.Txt("Hint", rt, "", 40, Color.white);
-        hint.rectTransform.Place(0f, 95f, 1000f, 120f, 0.5f, 0f);
-        hint.Shadowed(3f, 0.5f);
         SetHint("Glisse ton doigt sur le booster\npour le déchirer");
-
-        label = Gui.Txt("Label", rt, "", 78, Color.white);
-        label.rectTransform.Place(0f, -290f, 1060f, 100f);
-        label.Shadowed(5f, 0.6f);
-        sublabel = Gui.Txt("Sub", rt, "", 40, Color.white);
-        sublabel.rectTransform.Place(0f, -375f, 1000f, 60f);
-        sublabel.Shadowed(3f, 0.5f);
 
         pulls = Booster.Open();
         state = State.Tear;
+    }
+
+    static void ResetText(Text t, Vector2 pos)
+    {
+        t.text = "";
+        t.color = Color.white;
+        t.rectTransform.anchoredPosition = pos;
+        t.rectTransform.localScale = Vector3.one;
     }
 
     void Update()
@@ -129,7 +152,7 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
         // Les cartes sont créées DERRIÈRE le sachet (face cachée), la carte 0 au-dessus de la pile
         for (int i = pulls.Count - 1; i >= 0; i--)
         {
-            var cv = CardView.Create(stage, pulls[i].card, pulls[i].prismatic, false);
+            var cv = CardView.Spawn(cardPrefab, stage, pulls[i].card, pulls[i].prismatic, false);
             cv.rt.SetSiblingIndex(pack.rt.GetSiblingIndex());
             cv.rt.anchoredPosition = pack.rt.anchoredPosition + new Vector2(0f, -60f);
             cv.rt.localScale = Vector3.one * 0.85f;
@@ -203,12 +226,11 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
         if ((int)p.card.rarity >= 3 || p.prismatic)
         {
             Color rc = p.prismatic ? Color.white : RarityInfo.GetColor(p.card.rarity);
-            rays = Gui.Img("Rays", stage, Proc.Rays, new Color(rc.r, rc.g, rc.b, 0f));
-            rays.rectTransform.Place(Center.x, Center.y, 1700f, 1700f);
+            rays.gameObject.SetActive(true);
+            rays.color = new Color(rc.r, rc.g, rc.b, 0f);
+            rays.rectTransform.anchoredPosition = Center;
             rays.rectTransform.SetSiblingIndex(0);
-            rays.material = Proc.Hdr(1.7f);
             rays.rectTransform.localScale = Vector3.one * 0.3f;
-            rays.gameObject.AddComponent<Spinner>().speed = 18f;
             Tween.Scale(rays.rectTransform, 1f, 0.6f, Ease.OutBack);
             Tween.Fade(rays, 0.55f, 0.3f);
         }
@@ -256,11 +278,8 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
         Tween.Scale(label.rectTransform, 0f, 0.15f, Ease.InQuad);
         Tween.Scale(sublabel.rectTransform, 0f, 0.15f, Ease.InQuad);
         Tween.Fade(dim, 0.35f, 0.3f);
-        if (rays != null)
-        {
-            var oldRays = rays; rays = null;
-            Tween.Fade(oldRays, 0f, 0.3f, null, 0f, () => Destroy(oldRays.gameObject));
-        }
+        if (rays.gameObject.activeSelf)
+            Tween.Fade(rays, 0f, 0.3f, null, 0f, () => rays.gameObject.SetActive(false));
 
         index++;
         if (index < cards.Count)
@@ -304,26 +323,29 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
         Sfx.Reveal(Rarity.Lunaire, false);
         if (dust > 0) Tween.Delay(this, 0.3f, Sfx.Dust);
 
-        var cont = Gui.Button(rt, "CONTINUER", Gui.Purple, 560f, 140f, 50);
-        cont.RT.Place(0f, 170f, 560f, 140f, 0.5f, 0f);
-        cont.onClick = () => GameManager.I.Show<HomeScreen>();
-        PopIn(cont.RT, 0.4f);
+        continueBtn.gameObject.SetActive(true);
+        PopIn(continueBtn.RT, 0.4f);
 
         if (Save.Data.packs > 0)
         {
-            var again = Gui.Button(rt, "ENCORE !  (x" + Save.Data.packs + ")", Gui.Gold, 560f, 150f, 50);
-            again.RT.Place(0f, 345f, 560f, 150f, 0.5f, 0f);
-            again.onClick = () =>
-            {
-                if (Save.Data.packs <= 0) return;
-                Save.Data.packs--;
-                Save.UpdatePackTimer();
-                Save.Write();
-                Juice.Flash(new Color(1f, 1f, 1f, 0.5f), 0.3f);
-                GameManager.I.Show<OpeningScreen>();
-            };
-            PopIn(again.RT, 0.5f);
+            againBtn.gameObject.SetActive(true);
+            againBtn.label.text = "ENCORE !  (x" + Save.Data.packs + ")";
+            PopIn(againBtn.RT, 0.5f);
         }
+    }
+
+    // ---------- Actions des boutons (réglées dans l'Inspector) ----------
+
+    public void Continue() => GameManager.I.Show<HomeScreen>();
+
+    public void OpenAnother()
+    {
+        if (Save.Data.packs <= 0) return;
+        Save.Data.packs--;
+        Save.UpdatePackTimer();
+        Save.Write();
+        Juice.Flash(new Color(1f, 1f, 1f, 0.5f), 0.3f);
+        GameManager.I.Show<OpeningScreen>();
     }
 
     static void PopIn(RectTransform t, float delay)

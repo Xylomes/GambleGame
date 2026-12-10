@@ -1,0 +1,286 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+// Sons du jeu, tous synthétisés par code (aucun fichier audio).
+// Pour utiliser tes propres sons plus tard : remplace un AudioClip ici par un clip importé.
+public class Sfx : MonoBehaviour
+{
+    public static Sfx I;
+    const int SR = 44100;
+    const string MuteKey = "sfx_muted";
+
+    readonly List<AudioSource> pool = new List<AudioSource>();
+    AudioSource riser;
+    int next;
+
+    // Banque de sons
+    AudioClip[] tearGrains;
+    AudioClip tearBig, flip, whoosh, thud, click, error, ding, dust, boom, shimmer, riserClip;
+    AudioClip[] revealChimes; // un par rareté
+
+    public static bool Muted
+    {
+        get => PlayerPrefs.GetInt(MuteKey, 0) == 1;
+        set { PlayerPrefs.SetInt(MuteKey, value ? 1 : 0); AudioListener.volume = value ? 0f : 1f; }
+    }
+
+    public static void Init(GameObject host)
+    {
+        I = host.AddComponent<Sfx>();
+        for (int i = 0; i < 12; i++)
+        {
+            var s = host.AddComponent<AudioSource>();
+            s.playOnAwake = false;
+            I.pool.Add(s);
+        }
+        I.riser = host.AddComponent<AudioSource>();
+        I.riser.playOnAwake = false;
+        AudioListener.volume = Muted ? 0f : 1f;
+        I.Build();
+    }
+
+    // ---------- API ----------
+
+    public static void Play(AudioClip clip, float volume = 1f, float pitch = 1f, float pitchRandom = 0.05f)
+    {
+        if (I == null || clip == null) return;
+        var s = I.pool[I.next];
+        I.next = (I.next + 1) % I.pool.Count;
+        s.clip = clip;
+        s.volume = volume;
+        s.pitch = pitch * (1f + Random.Range(-pitchRandom, pitchRandom));
+        s.Play();
+    }
+
+    public static void TearGrain() { if (I) Play(I.tearGrains[Random.Range(0, I.tearGrains.Length)], 0.55f, 1f, 0.15f); }
+    public static void TearBig() { if (I) { Play(I.tearBig, 1f); Play(I.boom, 0.5f, 1.4f); } }
+    public static void Flip() { if (I) Play(I.flip, 0.7f, 1f, 0.1f); }
+    public static void Whoosh(float pitch = 1f) { if (I) Play(I.whoosh, 0.5f, pitch, 0.1f); }
+    public static void Thud() { if (I) Play(I.thud, 0.6f, 1f, 0.2f); }
+    public static void Click() { if (I) Play(I.click, 0.45f, 1f, 0.08f); }
+    public static void Error() { if (I) Play(I.error, 0.5f); }
+    public static void Ding() { if (I) Play(I.ding, 0.55f); }
+    public static void Dust() { if (I) Play(I.dust, 0.5f, 1f, 0.03f); }
+
+    // Son de révélation : plus c'est rare, plus c'est le jackpot
+    public static void Reveal(Rarity r, bool prismatic)
+    {
+        if (I == null) return;
+        int k = (int)r;
+        Play(I.revealChimes[k], 0.8f, 1f, 0f);
+        if (k >= 2) Play(I.shimmer, 0.25f + 0.15f * k, 1f, 0.05f);
+        if (k >= 3) Play(I.boom, 0.6f + 0.2f * (k - 3), 1f, 0f);
+        if (prismatic) { Play(I.shimmer, 0.8f, 1.5f, 0f); Play(I.revealChimes[4], 0.5f, 1.5f, 0f); }
+    }
+
+    // Montée de tension pendant l'anticipation, calée sur sa durée
+    public static void StartRiser(float duration, float volume)
+    {
+        if (I == null || duration < 0.3f) return;
+        I.riser.clip = I.riserClip;
+        I.riser.volume = volume;
+        I.riser.pitch = Mathf.Clamp(I.riserClip.length / duration, 0.5f, 3f);
+        I.riser.Play();
+    }
+
+    public static void StopRiser() { if (I) I.riser.Stop(); }
+
+    // ---------- Synthèse ----------
+
+    static readonly System.Random rng = new System.Random(1234);
+    static float Noise() => (float)rng.NextDouble() * 2f - 1f;
+
+    static AudioClip Clip(string name, float[] d)
+    {
+        float peak = 0.0001f;
+        foreach (float v in d) peak = Mathf.Max(peak, Mathf.Abs(v));
+        float g = 0.9f / peak;
+        for (int i = 0; i < d.Length; i++) d[i] *= g;
+        var c = AudioClip.Create(name, d.Length, 1, SR, false);
+        c.SetData(d, 0);
+        return c;
+    }
+
+    static float[] Buf(float seconds) => new float[Mathf.CeilToInt(seconds * SR)];
+
+    // Note de clochette (sinus + harmoniques, décroissance exponentielle)
+    static void AddBell(float[] d, float start, float freq, float amp, float decay)
+    {
+        int s0 = (int)(start * SR);
+        for (int i = s0; i < d.Length; i++)
+        {
+            float t = (i - s0) / (float)SR;
+            float env = Mathf.Min(1f, t * 400f) * Mathf.Exp(-t * decay);
+            if (env < 0.0005f && t > 0.05f) break;
+            float w = 2f * Mathf.PI * freq * t;
+            d[i] += amp * env * (Mathf.Sin(w) + 0.35f * Mathf.Sin(w * 2.01f) + 0.12f * Mathf.Sin(w * 3.02f) + 0.05f * Mathf.Sin(w * 4.2f));
+        }
+    }
+
+    void Build()
+    {
+        // Petits craquements pendant qu'on déchire
+        tearGrains = new AudioClip[4];
+        for (int g = 0; g < tearGrains.Length; g++)
+        {
+            var d = Buf(0.07f); float lp = 0f;
+            for (int i = 0; i < d.Length; i++)
+            {
+                float t = i / (float)SR;
+                float n = Noise(); lp += 0.25f * (n - lp);
+                float crackle = rng.NextDouble() > 0.6 ? 1f : 0.25f;
+                d[i] = (n - lp) * crackle * Mathf.Min(1f, t * 2000f) * Mathf.Exp(-t * (40f + g * 10f));
+            }
+            tearGrains[g] = Clip("TearGrain" + g, d);
+        }
+
+        // Grosse déchirure : suite de craquements + coup sourd
+        {
+            var d = Buf(0.5f); float lp = 0f, lp2 = 0f, chunk = 1f;
+            for (int i = 0; i < d.Length; i++)
+            {
+                float t = i / (float)SR;
+                if (i % 220 == 0) chunk = 0.2f + (float)rng.NextDouble();
+                float n = Noise(); lp += 0.35f * (n - lp); lp2 += 0.05f * (n - lp2);
+                float rip = (lp - lp2) * chunk * Mathf.Exp(-t * 5f) * Mathf.Min(1f, t * 300f);
+                float whomp = Mathf.Sin(2f * Mathf.PI * 90f * t) * Mathf.Exp(-t * 18f) * 0.6f;
+                d[i] = rip + whomp;
+            }
+            tearBig = Clip("TearBig", d);
+        }
+
+        // Retournement de carte : souffle court
+        {
+            var d = Buf(0.18f); float lp = 0f;
+            for (int i = 0; i < d.Length; i++)
+            {
+                float t = i / (float)SR, k = t / 0.18f;
+                float a = Mathf.Lerp(0.04f, 0.5f, k);
+                float n = Noise(); lp += a * (n - lp);
+                float env = Mathf.Pow(Mathf.Sin(Mathf.PI * k), 2f);
+                float snap = k > 0.85f ? Mathf.Sin(2f * Mathf.PI * 1800f * t) * Mathf.Exp(-(t - 0.153f) * 200f) * 0.3f : 0f;
+                d[i] = lp * env + snap;
+            }
+            flip = Clip("Flip", d);
+        }
+
+        // Whoosh : souffle qui monte puis redescend
+        {
+            var d = Buf(0.55f); float lp = 0f;
+            for (int i = 0; i < d.Length; i++)
+            {
+                float t = i / (float)SR, k = t / 0.55f;
+                float a = 0.02f + 0.15f * Mathf.Sin(Mathf.PI * k);
+                float n = Noise(); lp += a * (n - lp);
+                d[i] = lp * Mathf.Pow(Mathf.Sin(Mathf.PI * k), 1.5f);
+            }
+            whoosh = Clip("Whoosh", d);
+        }
+
+        // Petit choc quand une carte atterrit
+        {
+            var d = Buf(0.15f);
+            for (int i = 0; i < d.Length; i++)
+            {
+                float t = i / (float)SR;
+                float f = Mathf.Lerp(170f, 60f, t / 0.15f);
+                d[i] = Mathf.Sin(2f * Mathf.PI * f * t) * Mathf.Exp(-t * 30f) + Noise() * Mathf.Exp(-t * 120f) * 0.2f;
+            }
+            thud = Clip("Thud", d);
+        }
+
+        // Clic de bouton : "pop"
+        {
+            var d = Buf(0.09f); float ph = 0f;
+            for (int i = 0; i < d.Length; i++)
+            {
+                float t = i / (float)SR;
+                ph += 2f * Mathf.PI * Mathf.Lerp(500f, 1100f, t / 0.09f) / SR;
+                d[i] = Mathf.Sin(ph) * Mathf.Min(1f, t * 1500f) * Mathf.Exp(-t * 45f);
+            }
+            click = Clip("Click", d);
+        }
+
+        // Erreur : petit bourdon grave
+        {
+            var d = Buf(0.22f);
+            for (int i = 0; i < d.Length; i++)
+            {
+                float t = i / (float)SR;
+                float sq = Mathf.Sign(Mathf.Sin(2f * Mathf.PI * 140f * t)) * 0.5f + Mathf.Sin(2f * Mathf.PI * 147f * t) * 0.5f;
+                d[i] = sq * Mathf.Min(1f, t * 300f) * Mathf.Exp(-t * 10f) * 0.6f;
+            }
+            error = Clip("Error", d);
+        }
+
+        // Ding (nouvelle carte) et pluie de poussière
+        { var d = Buf(0.6f); AddBell(d, 0f, 1318f, 1f, 7f); AddBell(d, 0.08f, 1760f, 0.8f, 6f); ding = Clip("Ding", d); }
+        { var d = Buf(0.5f); for (int k = 0; k < 6; k++) AddBell(d, k * 0.035f, 2093f + k * 220f, 0.5f, 18f); dust = Clip("Dust", d); }
+
+        // Boom grave (gros impact)
+        {
+            var d = Buf(1f); float ph = 0f, lp = 0f;
+            for (int i = 0; i < d.Length; i++)
+            {
+                float t = i / (float)SR;
+                ph += 2f * Mathf.PI * Mathf.Lerp(110f, 35f, Mathf.Min(1f, t * 2f)) / SR;
+                float n = Noise(); lp += 0.03f * (n - lp);
+                d[i] = Mathf.Sin(ph) * Mathf.Exp(-t * 4f) + lp * 3f * Mathf.Exp(-t * 9f);
+            }
+            boom = Clip("Boom", d);
+        }
+
+        // Scintillement : plein de petites clochettes aiguës
+        {
+            var d = Buf(1.4f);
+            for (int k = 0; k < 40; k++)
+                AddBell(d, (float)rng.NextDouble() * 1.0f, 2500f + (float)rng.NextDouble() * 3000f, 0.15f + (float)rng.NextDouble() * 0.2f, 14f);
+            shimmer = Clip("Shimmer", d);
+        }
+
+        // Montée de tension (2 s) : souffle + ton qui montent
+        {
+            var d = Buf(2f); float lp = 0f, ph = 0f;
+            for (int i = 0; i < d.Length; i++)
+            {
+                float t = i / (float)SR, k = t / 2f;
+                float n = Noise(); lp += Mathf.Lerp(0.02f, 0.4f, k) * (n - lp);
+                ph += 2f * Mathf.PI * Mathf.Lerp(180f, 900f, k * k) / SR;
+                float trem = 0.7f + 0.3f * Mathf.Sin(2f * Mathf.PI * Mathf.Lerp(4f, 18f, k) * t);
+                d[i] = (lp * 0.8f + Mathf.Sin(ph) * 0.35f) * k * k * trem;
+            }
+            riserClip = Clip("Riser", d);
+        }
+
+        // Révélations : arpèges en gamme pentatonique, de plus en plus longs selon la rareté
+        float[] scale = { 523f, 587f, 659f, 784f, 880f, 1046f, 1175f, 1318f, 1568f, 1760f, 2093f };
+        revealChimes = new AudioClip[RarityInfo.Count];
+        // Poussière : une seule note douce
+        { var d = Buf(0.5f); AddBell(d, 0f, 784f, 0.7f, 9f); revealChimes[0] = Clip("Reveal0", d); }
+        // Lunaire : deux notes
+        { var d = Buf(0.7f); AddBell(d, 0f, 784f, 0.8f, 7f); AddBell(d, 0.09f, 1046f, 0.9f, 6f); revealChimes[1] = Clip("Reveal1", d); }
+        // Stellaire : arpège + accord
+        {
+            var d = Buf(1.3f);
+            int[] n = { 0, 2, 3, 5 };
+            for (int k = 0; k < n.Length; k++) AddBell(d, k * 0.07f, scale[n[k]], 0.8f, 4.5f);
+            AddBell(d, 0.3f, scale[5], 0.6f, 3f); AddBell(d, 0.3f, scale[7], 0.5f, 3f);
+            revealChimes[2] = Clip("Reveal2", d);
+        }
+        // Nébuleuse : JACKPOT
+        {
+            var d = Buf(2.2f);
+            for (int k = 0; k < 7; k++) AddBell(d, k * 0.06f, scale[k + 1], 0.75f, 4f);
+            foreach (int k in new[] { 5, 7, 8 }) AddBell(d, 0.45f, scale[k], 0.55f, 1.8f);
+            revealChimes[3] = Clip("Reveal3", d);
+        }
+        // Supernova : GROS JACKPOT (arpège montant, puis accord long et brillant)
+        {
+            var d = Buf(3.2f);
+            for (int k = 0; k < scale.Length; k++) AddBell(d, k * 0.05f, scale[k], 0.7f, 3.5f);
+            for (int k = 0; k < scale.Length; k++) AddBell(d, 0.6f + k * 0.04f, scale[scale.Length - 1 - k], 0.35f, 5f);
+            foreach (int k in new[] { 0, 2, 3, 5, 7, 10 }) AddBell(d, 1.1f, scale[k], 0.5f, 1.2f);
+            revealChimes[4] = Clip("Reveal4", d);
+        }
+    }
+}

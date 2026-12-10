@@ -2,16 +2,19 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem.UI;
-using UnityEngine.UI;
 
-// Point d'entrée : construit le Canvas, le fond, les effets, et gère le passage d'un écran à l'autre.
-// Il suffit de mettre ce script sur un GameObject vide dans la scène.
+// Point d'entrée : gère le passage d'un écran à l'autre.
+// Toute l'interface (Canvas, fond, écrans, boutons...) est construite dans la scène Main : voir la Hierarchy.
 public class GameManager : MonoBehaviour
 {
     public static GameManager I;
 
-    [HideInInspector] public Canvas canvas;
-    [HideInInspector] public RectTransform screens;
+    public Canvas canvas;
+    [Tooltip("Les écrans du jeu (enfants de Canvas/World/SafeArea/Screens)")]
+    public GameScreen[] screens;
+    [Tooltip("L'écran affiché au lancement")]
+    public GameScreen firstScreen;
+
     GameScreen current;
 
     void Awake()
@@ -19,69 +22,33 @@ public class GameManager : MonoBehaviour
         I = this;
         Application.targetFrameRate = 60;
         Save.Load();
-        BuildCanvas();
-        Show<HomeScreen>();
-        StartCoroutine(PrewarmArt());
+
+        // Le module d'entrée UI doit avoir ses actions (souris / doigt)
+        var module = FindAnyObjectByType<InputSystemUIInputModule>();
+        if (module != null && module.actionsAsset == null) module.AssignDefaultActions();
+
+        foreach (var s in screens) s.gameObject.SetActive(false);
     }
 
-    void BuildCanvas()
+    void Start()
     {
-        if (FindAnyObjectByType<EventSystem>() == null)
-        {
-            var es = new GameObject("EventSystem", typeof(EventSystem), typeof(InputSystemUIInputModule));
-            es.GetComponent<InputSystemUIInputModule>().AssignDefaultActions();
-        }
-
-        var go = new GameObject("Canvas", typeof(RectTransform), typeof(Canvas), typeof(CanvasScaler), typeof(GraphicRaycaster));
-        go.layer = 5;
-        canvas = go.GetComponent<Canvas>();
-        // Mode caméra : permet les captures d'écran et, plus tard, des post-effets (bloom...)
-        if (Camera.main != null)
-        {
-            canvas.renderMode = RenderMode.ScreenSpaceCamera;
-            canvas.worldCamera = Camera.main;
-            canvas.planeDistance = 5f;
-        }
-        else canvas.renderMode = RenderMode.ScreenSpaceOverlay;
-        var scaler = go.GetComponent<CanvasScaler>();
-        scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
-        scaler.referenceResolution = new Vector2(1080f, 1920f);
-        scaler.screenMatchMode = CanvasScaler.ScreenMatchMode.MatchWidthOrHeight;
-        scaler.matchWidthOrHeight = 0.5f;
-
-        var root = (RectTransform)go.transform;
-        var world = Gui.Rect("World", root).Stretch();          // tout ce qui tremble avec le screen shake
-
-        var bg = Gui.Rect("Background", world).Stretch(-150f, -150f, -150f, -150f);
-        bg.gameObject.AddComponent<Canvas>();                    // canvas séparé : le fond animé ne redessine pas le reste
-        bg.gameObject.AddComponent<Starfield>().Build();
-
-        var safe = Gui.Rect("SafeArea", world).Stretch();
-        safe.gameObject.AddComponent<SafeArea>();
-        screens = Gui.Rect("Screens", safe).Stretch();
-
-        var fx = Gui.Rect("FX", root).Stretch();                 // particules + flash par-dessus tout
-        fx.gameObject.AddComponent<Canvas>();
-        Juice.Init(gameObject, world, fx);
-        Juice.SetupPostFX(Camera.main);
-
-        // Son : il faut un AudioListener (les "oreilles") dans la scène
-        if (FindAnyObjectByType<AudioListener>() == null)
-            (Camera.main != null ? Camera.main.gameObject : gameObject).AddComponent<AudioListener>();
-        Sfx.Init(gameObject);
+        Show(firstScreen);
+        StartCoroutine(PrewarmArt());
     }
 
     // Change d'écran avec un fondu
     public void Show<T>() where T : GameScreen
     {
-        if (current != null) current.Exit();
-        var rt = Gui.Rect(typeof(T).Name, screens).Stretch();
-        var cg = rt.gameObject.AddComponent<CanvasGroup>();
-        var s = rt.gameObject.AddComponent<T>();
-        s.rt = rt; s.cg = cg;
-        s.Init();
-        s.Enter();
-        current = s;
+        foreach (var s in screens) if (s is T) { Show(s); return; }
+        Debug.LogError("Écran introuvable dans GameManager.screens : " + typeof(T).Name);
+    }
+
+    public void Show(GameScreen next)
+    {
+        if (next == null) return;
+        if (current != null && current != next) current.Exit();
+        current = next;
+        next.Enter();
     }
 
     // Génère en avance les illustrations des 30 cartes de base (les autres sont générées à la demande)
@@ -96,15 +63,23 @@ public class GameManager : MonoBehaviour
     }
 }
 
+// Base des écrans. Chaque écran est un objet de la scène (désactivé quand il n'est pas affiché),
+// avec un CanvasGroup pour le fondu.
+[RequireComponent(typeof(CanvasGroup))]
 public abstract class GameScreen : MonoBehaviour
 {
-    [HideInInspector] public RectTransform rt;
-    [HideInInspector] public CanvasGroup cg;
+    public RectTransform rt => (RectTransform)transform;
+    public CanvasGroup cg => GetComponent<CanvasGroup>();
 
-    public abstract void Init();
+    // Remet l'écran dans son état de départ, à chaque fois qu'il s'affiche
+    protected abstract void OnShow();
 
     public void Enter()
     {
+        gameObject.SetActive(true);
+        transform.SetAsLastSibling();
+        cg.blocksRaycasts = true;
+        OnShow();
         cg.alpha = 0f;
         rt.localScale = Vector3.one * 1.06f;
         Tween.Fade(cg, 1f, 0.3f);
@@ -115,6 +90,6 @@ public abstract class GameScreen : MonoBehaviour
     {
         cg.blocksRaycasts = false;
         Tween.Scale(rt, 0.94f, 0.2f);
-        Tween.Fade(cg, 0f, 0.2f, null, 0f, () => Destroy(gameObject));
+        Tween.Fade(cg, 0f, 0.2f, null, 0f, () => gameObject.SetActive(false));
     }
 }

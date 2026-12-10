@@ -17,8 +17,8 @@ public class SaveData
 public static class Save
 {
     const string Key = "cielprofond_save_v1";
-    public const int MaxPacks = 3;
-    public static readonly TimeSpan PackInterval = TimeSpan.FromMinutes(4);
+    public const int MaxPacks = 10;
+    public static readonly TimeSpan PackInterval = TimeSpan.FromMinutes(10);
 
     static SaveData data;
     public static SaveData Data { get { if (data == null) Load(); return data; } }

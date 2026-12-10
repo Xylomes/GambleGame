@@ -1,11 +1,14 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.Events;
 using UnityEngine.UI;
 
-// Bouton qui s'écrase quand on appuie, rebondit au relâché, et frétille s'il est désactivé
+// Bouton qui s'écrase quand on appuie, rebondit au relâché, et frétille s'il est désactivé.
+// L'action du bouton se règle dans l'Inspector (On Pressed), comme un bouton Unity classique.
 public class JuicyButton : MonoBehaviour, IPointerDownHandler, IPointerUpHandler, IPointerClickHandler, IPointerExitHandler
 {
-    public System.Action onClick;
+    public UnityEvent onPressed = new UnityEvent();   // réglé dans l'Inspector
+    public System.Action onClick;                      // ou par code (cartes de la collection)
     public bool interactable = true;
     public float baseScale = 1f;
     public Image bg, lip;
@@ -37,6 +40,7 @@ public class JuicyButton : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
         Sfx.Click();
         Juice.Burst(transform.position, bg != null ? bg.color : Color.white, 8, 500f, 0.4f, 26f, 0f);
         onClick?.Invoke();
+        onPressed?.Invoke();
     }
 
     public void Wiggle()

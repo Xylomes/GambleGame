@@ -14,19 +14,53 @@ public static class Proc
     static readonly Dictionary<int, Texture2D> artCache = new Dictionary<int, Texture2D>();
 
     // ---------- Sprites d'UI ----------
-    public static Sprite Rounded { get { if (rounded == null) rounded = MakeRounded(128, 40); return rounded; } }
-    public static Sprite Circle { get { if (circle == null) circle = MakeRadial(128, d => Mathf.Clamp01((1f - d) * 64f)); return circle; } }
-    public static Sprite Glow { get { if (glow == null) glow = MakeRadial(128, d => Mathf.Pow(Mathf.Clamp01(1f - d), 2.2f)); return glow; } }
-    public static Sprite Ring { get { if (ring == null) ring = MakeRadial(128, d => Mathf.Clamp01(1f - Mathf.Abs(d - 0.88f) * 12f)); return ring; } }
-    public static Sprite Sparkle { get { if (sparkle == null) sparkle = MakeSparkle(64); return sparkle; } }
-    public static Sprite Shine { get { if (shine == null) shine = MakeShine(); return shine; } }
-    public static Sprite Rays { get { if (rays == null) rays = MakeRays(256); return rays; } }
+    // Les images sont des fichiers PNG dans Assets/Resources/UI (visibles et réglables dans l'éditeur).
+    // Si un fichier manque, l'image est générée par code comme avant.
+    public static Sprite Rounded { get { if (rounded == null) rounded = LoadSprite("Rounded") ?? MakeRounded(128, 40); return rounded; } }
+    public static Sprite Circle { get { if (circle == null) circle = LoadSprite("Circle") ?? MakeRadial(128, d => Mathf.Clamp01((1f - d) * 64f)); return circle; } }
+    public static Sprite Glow { get { if (glow == null) glow = LoadSprite("Glow") ?? MakeRadial(128, d => Mathf.Pow(Mathf.Clamp01(1f - d), 2.2f)); return glow; } }
+    public static Sprite Ring { get { if (ring == null) ring = LoadSprite("Ring") ?? MakeRadial(128, d => Mathf.Clamp01(1f - Mathf.Abs(d - 0.88f) * 12f)); return ring; } }
+    public static Sprite Sparkle { get { if (sparkle == null) sparkle = LoadSprite("Sparkle") ?? MakeSparkle(64); return sparkle; } }
+    public static Sprite Shine { get { if (shine == null) shine = LoadSprite("Shine") ?? MakeShine(); return shine; } }
+    public static Sprite Rays { get { if (rays == null) rays = LoadSprite("Rays") ?? MakeRays(256); return rays; } }
 
-    public static Texture2D Holo { get { if (holo == null) holo = MakeHolo(); return holo; } }
-    public static Texture2D CardBack { get { if (cardBack == null) cardBack = MakeCardBack(); return cardBack; } }
-    public static Texture2D PackArt { get { if (packArt == null) packArt = MakePackArt(); return packArt; } }
-    public static Texture2D Crimp { get { if (crimp == null) crimp = MakeCrimp(); return crimp; } }
-    public static Texture2D BgGradient { get { if (bgGradient == null) bgGradient = MakeBgGradient(); return bgGradient; } }
+    public static Texture2D Holo { get { if (holo == null) holo = LoadTex("Holo") ?? MakeHolo(); return holo; } }
+    public static Texture2D CardBack { get { if (cardBack == null) cardBack = LoadTex("CardBack") ?? MakeCardBack(); return cardBack; } }
+    public static Texture2D PackArt { get { if (packArt == null) packArt = LoadTex("PackArt") ?? MakePackArt(); return packArt; } }
+    public static Texture2D Crimp { get { if (crimp == null) crimp = LoadTex("Crimp") ?? MakeCrimp(); return crimp; } }
+    public static Texture2D BgGradient { get { if (bgGradient == null) bgGradient = LoadTex("BgGradient") ?? MakeBgGradient(); return bgGradient; } }
+
+    static Sprite LoadSprite(string n) { var s = Resources.Load<Sprite>("UI/" + n); return s != null ? s : null; }
+    static Texture2D LoadTex(string n) { var t = Resources.Load<Texture2D>("UI/" + n); return t != null ? t : null; }
+
+    // Oublie les images déjà chargées (pour recharger les PNG après les avoir modifiés)
+    public static void ResetUiCache()
+    {
+        rounded = circle = glow = sparkle = ring = shine = rays = null;
+        holo = cardBack = packArt = crimp = bgGradient = null;
+    }
+
+    // Utilisé par l'outil d'éditeur qui enregistre les images en PNG : génère toujours par code
+    public static Texture2D Generate(string n, out Vector4 border)
+    {
+        border = Vector4.zero;
+        switch (n)
+        {
+            case "Rounded": { var s = MakeRounded(128, 40); border = s.border; return s.texture; }
+            case "Circle": return MakeRadial(128, d => Mathf.Clamp01((1f - d) * 64f)).texture;
+            case "Glow": return MakeRadial(128, d => Mathf.Pow(Mathf.Clamp01(1f - d), 2.2f)).texture;
+            case "Ring": return MakeRadial(128, d => Mathf.Clamp01(1f - Mathf.Abs(d - 0.88f) * 12f)).texture;
+            case "Sparkle": return MakeSparkle(64).texture;
+            case "Shine": return MakeShine().texture;
+            case "Rays": return MakeRays(256).texture;
+            case "Holo": return MakeHolo();
+            case "CardBack": return MakeCardBack();
+            case "PackArt": return MakePackArt();
+            case "Crimp": return MakeCrimp();
+            case "BgGradient": return MakeBgGradient();
+        }
+        return null;
+    }
 
     // Matériau d'UI "plus brillant que le blanc" (HDR) : c'est ce qui déclenche le bloom.
     // intensity 1 = normal, 2-4 = brille de plus en plus.

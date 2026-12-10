@@ -29,35 +29,23 @@ public class Juice : MonoBehaviour
     readonly List<Particle> live = new List<Particle>();
     readonly Stack<Particle> pool = new Stack<Particle>();
 
-    public static void Init(GameObject host, RectTransform shakeTarget, RectTransform fxLayer)
-    {
-        I = host.AddComponent<Juice>();
-        I.shakeTarget = shakeTarget;
-        I.fx = fxLayer;
-        I.flash = Gui.Img("Flash", fxLayer, null, new Color(1f, 1f, 1f, 0f));
-        I.flash.rectTransform.Stretch(-60f, -60f, -60f, -60f);
-    }
+    // Les références sont réglées dans l'Inspector (objet GameManager de la scène)
+    [SerializeField] RectTransform shakeTargetRef, fxRef;
+    [SerializeField] Image flashRef;
+    [SerializeField] Volume volume;   // Volume global avec Bloom + Vignette (profil Assets/Settings/PostFX.asset)
 
-    // Active le post-processing sur la caméra et crée un Volume global avec Bloom + Vignette
-    public static void SetupPostFX(Camera cam)
+    void Awake()
     {
-        if (!I || cam == null) return;
-        cam.allowHDR = true;
-        cam.GetUniversalAdditionalCameraData().renderPostProcessing = true;
-
-        var vol = I.gameObject.AddComponent<Volume>();
-        vol.isGlobal = true;
-        vol.priority = 10f;
-        var profile = ScriptableObject.CreateInstance<VolumeProfile>();
-        I.bloom = profile.Add<Bloom>(true);
-        I.bloom.threshold.Override(1.05f);   // seuls les éléments HDR (> blanc) brillent
-        I.bloom.intensity.Override(BaseBloom);
-        I.bloom.scatter.Override(0.72f);
-        I.vignette = profile.Add<Vignette>(true);
-        I.vignette.intensity.Override(BaseVignette);
-        I.vignette.smoothness.Override(0.45f);
-        I.vignette.color.Override(Color.black);
-        vol.profile = profile;
+        I = this;
+        shakeTarget = shakeTargetRef;
+        fx = fxRef;
+        flash = flashRef;
+        if (volume != null)
+        {
+            var profile = volume.profile; // copie : on ne modifie pas le fichier du profil en jouant
+            profile.TryGet(out bloom);
+            profile.TryGet(out vignette);
+        }
     }
 
     // Coup de lumière : le bloom s'intensifie d'un coup puis redescend

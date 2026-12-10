@@ -24,19 +24,20 @@ public class Sfx : MonoBehaviour
         set { PlayerPrefs.SetInt(MuteKey, value ? 1 : 0); AudioListener.volume = value ? 0f : 1f; }
     }
 
-    public static void Init(GameObject host)
+    // Les sons sont fabriqués par code au lancement. Les AudioSources sont sur l'objet "Audio" de la scène :
+    // les 12 premières servent aux bruitages, "riser" (réglé dans l'Inspector) à la montée de tension.
+    [SerializeField] AudioSource riserSource;
+
+    void Awake()
     {
-        I = host.AddComponent<Sfx>();
-        for (int i = 0; i < 12; i++)
-        {
-            var s = host.AddComponent<AudioSource>();
-            s.playOnAwake = false;
-            I.pool.Add(s);
-        }
-        I.riser = host.AddComponent<AudioSource>();
-        I.riser.playOnAwake = false;
+        I = this;
+        foreach (var s in GetComponents<AudioSource>())
+            if (s != riserSource) { s.playOnAwake = false; pool.Add(s); }
+        if (pool.Count == 0) pool.Add(gameObject.AddComponent<AudioSource>());
+        riser = riserSource != null ? riserSource : gameObject.AddComponent<AudioSource>();
+        riser.playOnAwake = false;
         AudioListener.volume = Muted ? 0f : 1f;
-        I.Build();
+        Build();
     }
 
     // ---------- API ----------

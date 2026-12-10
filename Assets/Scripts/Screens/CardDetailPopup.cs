@@ -2,60 +2,48 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
-// Vue d'une carte en grand : on peut la faire pivoter au doigt, et créer les cartes manquantes avec la poussière
+// Vue d'une carte en grand : on peut la faire pivoter au doigt, et créer les cartes manquantes avec la poussière.
+// Mise en page : objet CollectionScreen/CardDetail de la scène (désactivé tant qu'il n'est pas ouvert).
+[RequireComponent(typeof(CanvasGroup))]
 public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHandler, IDragHandler, IEndDragHandler
 {
+    [SerializeField] Image dim;
+    [SerializeField] RectTransform pop, tiltRoot;
+    [SerializeField] Text info, dustText;
+    [SerializeField] JuicyButton craftBtn;
+    [SerializeField] CardView cardPrefab;
+
     CardDef card;
     System.Action onChanged;
     bool changed, busy, dragging, closing;
-    RectTransform rt, pop, tiltRoot;
     CanvasGroup cg;
-    Image dim;
     CardView cv;
-    Text info, dustText;
-    JuicyButton craftBtn;
     Vector2 tilt;
 
-    public static void Open(CardDef card, System.Action onChanged)
+    public void Open(CardDef c, System.Action onChangedCallback)
     {
-        var rt = Gui.Rect("CardDetail", GameManager.I.screens).Stretch();
-        var p = rt.gameObject.AddComponent<CardDetailPopup>();
-        p.rt = rt; p.card = card; p.onChanged = onChanged;
-        p.Build();
-    }
-
-    void Build()
-    {
-        cg = gameObject.AddComponent<CanvasGroup>();
-        dim = Gui.Img("Dim", rt, null, new Color(0.01f, 0.01f, 0.05f, 0.88f), true);
-        dim.rectTransform.Stretch(-100f, -100f, -100f, -100f);
-
-        pop = Gui.Rect("Pop", rt).Place(0f, 170f, CardView.W, CardView.H);
-        tiltRoot = Gui.Rect("Tilt", pop).Stretch();
-        var cardHit = tiltRoot.gameObject.AddComponent<Image>();
-        cardHit.color = new Color(0f, 0f, 0f, 0f); // toucher la carte ne ferme pas la vue
+        card = c; onChanged = onChangedCallback;
+        changed = busy = dragging = closing = false;
+        tilt = Vector2.zero;
+        gameObject.SetActive(true);
+        transform.SetAsLastSibling();
+        cg = GetComponent<CanvasGroup>();
+        cg.blocksRaycasts = true;
 
         var d = Save.Data;
         bool owned = Save.Owned(card.id) > 0;
-        cv = CardView.Create(tiltRoot, card, d.prismCounts[card.id] > 0, false);
+        if (cv != null) Destroy(cv.gameObject);
+        cv = CardView.Spawn(cardPrefab, tiltRoot, card, d.prismCounts[card.id] > 0, false);
+        tiltRoot.localScale = Vector3.one;
+        tiltRoot.localEulerAngles = Vector3.zero;
 
-        info = Gui.Txt("Info", rt, "", 36, Color.white);
-        info.rectTransform.Place(0f, -400f, 1000f, 140f);
-        info.Shadowed(3f, 0.5f);
-        dustText = Gui.DustCounter(rt);
-        ((RectTransform)dustText.transform.parent).anchoredPosition = new Vector2(-150f, -55f);
-
-        var close = Gui.Button(rt, "FERMER", Gui.Purple, 460f, 130f, 46);
-        close.RT.Place(0f, 110f, 460f, 130f, 0.5f, 0f);
-        close.onClick = Close;
-
+        craftBtn.gameObject.SetActive(!owned);
         if (!owned)
         {
             int cost = RarityInfo.CraftCost[(int)card.rarity];
-            craftBtn = Gui.Button(rt, "CRÉER  ·  " + cost + " poussière", Gui.Gold, 680f, 150f, 44);
-            craftBtn.RT.Place(0f, -560f, 680f, 150f);
-            craftBtn.onClick = Craft;
-            if (d.dust < cost) craftBtn.SetColor(Gui.Grey);
+            craftBtn.label.text = "CRÉER  ·  " + cost + " poussière";
+            craftBtn.SetColor(d.dust < cost ? Gui.Grey : Gui.Gold);
+            craftBtn.RT.localScale = Vector3.one;
         }
         UpdateInfo();
 
@@ -65,8 +53,11 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
         pop.localScale = Vector3.one * 0.3f;
         Tween.Scale(pop, 1.25f, 0.5f, Ease.OutBack);
         if (owned)
-            Tween.Delay(this, 0.12f, () => cv.Flip(0.35f,
-                () => Juice.Burst(cv.rt.position, RarityInfo.GetColor(card.rarity), 14, 600f, 0.5f, 28f, -300f)));
+        {
+            var view = cv;
+            Tween.Delay(view, 0.12f, () => view.Flip(0.35f,
+                () => Juice.Burst(view.rt.position, RarityInfo.GetColor(card.rarity), 14, 600f, 0.5f, 28f, -300f)));
+        }
     }
 
     void UpdateInfo()
@@ -85,7 +76,8 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
         dustText.text = d.dust.ToString();
     }
 
-    void Craft()
+    // Bouton CRÉER (réglé dans l'Inspector)
+    public void Craft()
     {
         if (busy) return;
         int cost = RarityInfo.CraftCost[(int)card.rarity];
@@ -141,6 +133,9 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
     }
     public void OnEndDrag(PointerEventData e) { dragging = false; }
 
+    // Bouton FERMER (réglé dans l'Inspector)
+    public void CloseButton() => Close();
+
     public void OnPointerClick(PointerEventData e)
     {
         if (e.dragging || busy) return;
@@ -149,6 +144,7 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
 
     void Update()
     {
+        if (cv == null) return;
         if (!dragging) tilt = Vector2.Lerp(tilt, Vector2.zero, 1f - Mathf.Exp(-5f * Time.deltaTime));
         cv.extraTilt = tilt * 1.5f;
         // Faux effet 3D : on écrase la carte horizontalement selon l'angle
@@ -165,7 +161,8 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
         Tween.Fade(cg, 0f, 0.2f, null, 0f, () =>
         {
             if (changed) onChanged?.Invoke();
-            Destroy(gameObject);
+            if (cv != null) { Destroy(cv.gameObject); cv = null; }
+            gameObject.SetActive(false);
         });
     }
 }
