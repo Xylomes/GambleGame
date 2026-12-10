@@ -36,7 +36,7 @@ public class CollectionCell : MonoBehaviour
         {
             Color rc = RarityInfo.GetColor(card.rarity);
             silhouetteBorder.color = new Color(rc.r, rc.g, rc.b, 0.3f);
-            silhouetteNumber.text = "#" + card.Number.ToString("00");
+            silhouetteNumber.text = "#" + card.setNumber.ToString("00");
             int r = (int)card.rarity;
             for (int k = 0; k < silhouetteStars.Length; k++)
             {

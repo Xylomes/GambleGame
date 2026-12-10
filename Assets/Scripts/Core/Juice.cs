@@ -212,8 +212,12 @@ public class Juice : MonoBehaviour
             p.rt.localEulerAngles = new Vector3(0f, 0f, p.rt.localEulerAngles.z + p.spin * dt);
             float k = p.life / p.maxLife;
             float alpha = p.fadeIn ? Mathf.Clamp01((1f - k) * 3f) : k;
-            p.rt.sizeDelta = Vector2.one * (p.size * (p.fadeIn ? 1f : 0.3f + 0.7f * k));
-            p.img.color = new Color(p.color.r, p.color.g, p.color.b, alpha);
+            // Taille et couleur posées une fois ; ensuite échelle + alpha du CanvasRenderer (pas de reconstruction de la forme à chaque image)
+            if (p.rt.sizeDelta.x != p.size) p.rt.sizeDelta = Vector2.one * p.size;
+            var c = new Color(p.color.r, p.color.g, p.color.b, 1f);
+            if (p.img.color != c) p.img.color = c;
+            p.rt.localScale = Vector3.one * (p.fadeIn ? 1f : 0.3f + 0.7f * k);
+            p.img.canvasRenderer.SetAlpha(alpha);
         }
 
         // Bloom et vignette reviennent doucement à la normale

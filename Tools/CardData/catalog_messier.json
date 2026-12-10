@@ -1,0 +1,3423 @@
+[
+ {
+  "messier": 1,
+  "wikidata": "Q10934",
+  "types": [
+   "rémanent de supernova"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Crab%20Nebula%20%28new%20image%20from%201999-2000%20data%29%20%28heic2607b%29.jpg"
+  ],
+  "labelFr": "nébuleuse du Crabe",
+  "labelEn": "Crab Nebula",
+  "constFr": "Taureau",
+  "mag": "8.4",
+  "links": "80",
+  "dist": "1.93",
+  "distUnit": "kiloparsec",
+  "photoInfo": [
+   {
+    "file": "File:Crab Nebula (new image from 1999-2000 data) (heic2607b).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Crab_Nebula_%28new_image_from_1999-2000_data%29_%28heic2607b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3864,
+    "height": 3864,
+    "license": "CC BY 4.0",
+    "artist": "NASA, ESA, STScI, W. Blair (JHU). Image Processing: J. DePasquale (STScI)",
+    "credit": "This media was produced by the Hubble Space Telescope and shared by the European Space Agency under the identifier heic2607b. This tag does not indicate the copyright status of the attached work. A no"
+   }
+  ]
+ },
+ {
+  "messier": 2,
+  "wikidata": "Q11099",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M2%20Globular%20Cluster.jpg"
+  ],
+  "labelEn": "Messier 2",
+  "constFr": "Verseau",
+  "mag": "6.25",
+  "links": "64",
+  "dist": "37200",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M2 Globular Cluster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/M2_Globular_Cluster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3164,
+    "height": 2402,
+    "license": "CC BY-SA 4.0",
+    "artist": "SeanXCurry",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "messier": 3,
+  "wikidata": "Q78384126",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier3%20-%20SDSS%20DR14%20%28panorama%29.jpg"
+  ],
+  "labelFr": "M3",
+  "labelEn": "Messier 3",
+  "constFr": "Chiens de chasse",
+  "mag": "6.39",
+  "links": "63",
+  "dist": "32600",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier3 - SDSS DR14 (panorama).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Messier3_-_SDSS_DR14_%28panorama%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4096,
+    "height": 4096,
+    "license": "CC BY 4.0",
+    "artist": "Sloan Digital Sky Survey",
+    "credit": "Mosaic of http://skyserver.sdss.org/dr14/SkyServerWS/ImgCutout/getjpeg?TaskName=Skyserver.Chart.Image&ra=205.4348&dec=+28.27728&scale=0.3515625&width=2048&height=2048&opt=&query= http://skyserver.sdss"
+   }
+  ]
+ },
+ {
+  "messier": 4,
+  "wikidata": "Q11212",
+  "types": [
+   "amas globulaire",
+   "amas stellaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M4HunterWilson.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M4HunterWilsonNew.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M4map.png",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%204%20-%20Hubble.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%204%20HST.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%204%20Hubble%20WikiSky.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/The%20globular%20star%20cluster%20Messier%204.jpg"
+  ],
+  "labelFr": "M4",
+  "labelEn": "Messier 4",
+  "constFr": "Scorpion",
+  "mag": "5.6",
+  "links": "62",
+  "dist": "7200",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M4HunterWilson.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/M4HunterWilson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1100,
+    "height": 839,
+    "license": "CC BY-SA 3.0",
+    "artist": "Hewholooks",
+    "credit": "Own work"
+   },
+   {
+    "file": "File:M4HunterWilsonNew.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/M4HunterWilsonNew.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1100,
+    "height": 729,
+    "license": "CC BY-SA 3.0",
+    "artist": "Hewholooks",
+    "credit": "Own work"
+   },
+   {
+    "file": "File:M4map.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/M4map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 478,
+    "height": 493,
+    "license": "CC BY-SA 3.0",
+    "artist": "Roberto Mura",
+    "credit": "Own work"
+   },
+   {
+    "file": "File:Messier 4 - Hubble.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Messier_4_-_Hubble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1000,
+    "height": 1000,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "HubbleSite: gallery, release."
+   },
+   {
+    "file": "File:Messier 4 HST.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Messier_4_HST.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4165,
+    "height": 4132,
+    "license": "CC BY 3.0",
+    "artist": "ESA/Hubble & NASA",
+    "credit": "http://www.spacetelescope.org/images/potw1236a/"
+   },
+   {
+    "file": "File:Messier 4 Hubble WikiSky.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Messier_4_Hubble_WikiSky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4200,
+    "height": 4200,
+    "license": "Public domain",
+    "artist": "NASA, STScI, WikiSky",
+    "credit": "WikiSky's snapshot tool - [1]"
+   },
+   {
+    "file": "File:The globular star cluster Messier 4.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/The_globular_star_cluster_Messier_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 7982,
+    "height": 7712,
+    "license": "CC BY 3.0",
+    "artist": "ESO. Acknowledgement: ESO Imaging Survey",
+    "credit": "https://www.eso.org/public/images/eso1235a/"
+   }
+  ]
+ },
+ {
+  "messier": 5,
+  "wikidata": "Q11217",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier5%20-%20SDSS%20DR14%20%28panorama%29.jpg"
+  ],
+  "labelFr": "M5",
+  "labelEn": "Messier 5",
+  "constFr": "Serpent",
+  "mag": "5.95",
+  "links": "60",
+  "dist": "23800",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier5 - SDSS DR14 (panorama).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Messier5_-_SDSS_DR14_%28panorama%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4096,
+    "height": 4096,
+    "license": "CC BY 4.0",
+    "artist": "Sloan Digital Sky Survey",
+    "credit": "Mosaic of http://skyserver.sdss.org/dr14/SkyServerWS/ImgCutout/getjpeg?TaskName=Skyserver.Chart.Image&ra=229.73842&dec=+02.18103&scale=0.3515625&width=2048&height=2048&opt=&query= http://skyserver.sds"
+   }
+  ]
+ },
+ {
+  "messier": 6,
+  "wikidata": "Q11225",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M6a.jpg"
+  ],
+  "labelFr": "amas du Papillon",
+  "labelEn": "Butterfly Cluster",
+  "constFr": "Scorpion",
+  "mag": "4.2",
+  "links": "59",
+  "dist": "1600",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M6a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/M6a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 900,
+    "height": 675,
+    "license": "CC BY-SA 2.5",
+    "artist": "Ole Nielsen",
+    "credit": "http://www.ngc7000.org/ccd/m6-20050902-900.jpg"
+   }
+  ]
+ },
+ {
+  "messier": 7,
+  "wikidata": "Q11234",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/The%20star%20cluster%20Messier%207.jpg"
+  ],
+  "labelFr": "M7",
+  "labelEn": "Messier 7",
+  "constFr": "Scorpion",
+  "mag": "3.3",
+  "links": "58",
+  "dist": "800",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:The star cluster Messier 7.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/The_star_cluster_Messier_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 8344,
+    "height": 8094,
+    "license": "CC BY 3.0",
+    "artist": "Credit: ESO",
+    "credit": "https://www.eso.org/public/images/eso1406a/ https://www.eso.org/public/archives/images/large/eso1406a.jpg"
+   }
+  ]
+ },
+ {
+  "messier": 8,
+  "wikidata": "Q11243",
+  "types": [
+   "région HII"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/LagoonHunterWilson.jpg"
+  ],
+  "labelFr": "nébuleuse de la Lagune",
+  "labelEn": "Lagoon Nebula",
+  "constFr": "Sagittaire",
+  "mag": "6",
+  "links": "66",
+  "dist": "4100",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:LagoonHunterWilson.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/LagoonHunterWilson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1100,
+    "height": 749,
+    "license": "CC BY-SA 3.0",
+    "artist": "Hewholooks",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "messier": 9,
+  "wikidata": "Q11258",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%209%20Hubble%20WikiSky%20wfpc2%20patched.jpg"
+  ],
+  "labelFr": "M9",
+  "labelEn": "Messier 9",
+  "constFr": "Ophiuchus",
+  "mag": "8.42",
+  "links": "57",
+  "dist": "25800",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier 9 Hubble WikiSky wfpc2 patched.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Messier_9_Hubble_WikiSky_wfpc2_patched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4000,
+    "height": 4000,
+    "license": "Public domain",
+    "artist": "en:NASA, en:STScI, en:WikiSky",
+    "credit": "en:WikiSky's snapshot tool - [1]"
+   }
+  ]
+ },
+ {
+  "messier": 10,
+  "wikidata": "Q11267",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Globular%20Cluster%20M10.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M10.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M10%20allthesky.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M10HunterWilson.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M10map.png",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%2010%20Hubble%20WikiSky.jpg"
+  ],
+  "labelFr": "M10",
+  "labelEn": "Messier 10",
+  "constFr": "Ophiuchus",
+  "mag": "4.98",
+  "links": "57",
+  "dist": "14300",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Globular Cluster M10.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Globular_Cluster_M10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4059,
+    "height": 4059,
+    "license": "CC BY 3.0",
+    "artist": "ESA/Hubble & NASA",
+    "credit": "http://www.spacetelescope.org/images/potw1225a/"
+   },
+   {
+    "file": "File:M10.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/M10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 698,
+    "height": 710,
+    "license": "Copyrighted free use",
+    "artist": "Two Micron All Sky Survey",
+    "credit": "2MASS Catalog"
+   },
+   {
+    "file": "File:M10 allthesky.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/M10_allthesky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 512,
+    "height": 497,
+    "license": "CC BY-SA 2.0 de",
+    "artist": "Till Credner und Sven Kohle, Observatorium Hoher List",
+    "credit": "https://www.allthesky.com/clusters/preview/m10-p.jpg (https://www.allthesky.com/clusters/m10-d.html)"
+   },
+   {
+    "file": "File:M10HunterWilson.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/M10HunterWilson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 931,
+    "height": 850,
+    "license": "CC BY-SA 3.0",
+    "artist": "Hewholooks",
+    "credit": "Own work"
+   },
+   {
+    "file": "File:M10map.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/M10map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 600,
+    "height": 526,
+    "license": "CC BY 3.0",
+    "artist": "Roberto Mura",
+    "credit": "Own work"
+   },
+   {
+    "file": "File:Messier 10 Hubble WikiSky.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Messier_10_Hubble_WikiSky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4200,
+    "height": 4200,
+    "license": "Public domain",
+    "artist": "en:NASA, en:STScI, en:WikiSky",
+    "credit": "en:WikiSky - Wikisky's snapshot tool"
+   }
+  ]
+ },
+ {
+  "messier": 11,
+  "wikidata": "Q11294",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier11.jpg"
+  ],
+  "labelFr": "amas du Canard Sauvage",
+  "labelEn": "Wild Duck Cluster",
+  "constFr": "Écu de Sobieski",
+  "mag": "5.8",
+  "links": "57",
+  "dist": "6120",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier11.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Messier11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 516,
+    "height": 387,
+    "license": "Public domain",
+    "artist": "",
+    "credit": ""
+   }
+  ]
+ },
+ {
+  "messier": 12,
+  "wikidata": "Q11307",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M12%20Hubble.jpg"
+  ],
+  "labelFr": "M12",
+  "labelEn": "Messier 12",
+  "constFr": "Ophiuchus",
+  "mag": "6.07",
+  "links": "57",
+  "dist": "15700",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M12 Hubble.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/M12_Hubble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3899,
+    "height": 3708,
+    "license": "Public domain",
+    "artist": "ESA/Hubble & NASA",
+    "credit": "http://www.spacetelescope.org/images/potw1113a/"
+   }
+  ]
+ },
+ {
+  "messier": 13,
+  "wikidata": "Q11312",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Kugelsternhaufen%20M13.jpg"
+  ],
+  "labelFr": "Amas d'Hercule",
+  "labelEn": "Messier 13",
+  "constFr": "Hercule",
+  "mag": "5.8",
+  "links": "58",
+  "dist": "23150",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Kugelsternhaufen M13.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Kugelsternhaufen_M13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3542,
+    "height": 5100,
+    "license": "CC BY-SA 4.0",
+    "artist": "Burkhard Mücke",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "messier": 14,
+  "wikidata": "Q11320",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M14HunterWilson.jpg"
+  ],
+  "labelFr": "M14",
+  "labelEn": "Messier 14",
+  "constFr": "Ophiuchus",
+  "mag": "5.73",
+  "links": "56",
+  "dist": "30300",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M14HunterWilson.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/M14HunterWilson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1032,
+    "height": 850,
+    "license": "CC BY-SA 3.0",
+    "artist": "Hewholooks",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "messier": 15,
+  "wikidata": "Q11332",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%2015%20HST.jpg"
+  ],
+  "labelFr": "M15",
+  "labelEn": "Messier 15",
+  "constFr": "Pégase",
+  "mag": "3",
+  "links": "60",
+  "dist": "33300",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier 15 HST.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Messier_15_HST.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4089,
+    "height": 4089,
+    "license": "Public domain",
+    "artist": "ESA/Hubble & NASA",
+    "credit": "http://www.spacetelescope.org/images/potw1107a/"
+   }
+  ]
+ },
+ {
+  "messier": 16,
+  "wikidata": "Q11349",
+  "types": [
+   "amas ouvert",
+   "région HII",
+   "source radio"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Eagle%20Nebula%20from%20ESO.jpg"
+  ],
+  "labelFr": "nébuleuse de l'Aigle",
+  "labelEn": "Eagle Nebula",
+  "constFr": "Serpent",
+  "mag": "6",
+  "links": "67",
+  "dist": "5870",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Eagle Nebula from ESO.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Eagle_Nebula_from_ESO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 8084,
+    "height": 8084,
+    "license": "CC BY 4.0",
+    "artist": "ESO",
+    "credit": "http://www.eso.org/public/images/eso0926a/"
+   }
+  ]
+ },
+ {
+  "messier": 17,
+  "wikidata": "Q11357",
+  "types": [
+   "région HII"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Omega%20Nebula.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/VST%20image%20of%20the%20spectacular%20star-forming%20region%20Messier%2017%20%28Omega%20Nebula%29.jpg"
+  ],
+  "labelFr": "nébuleuse Oméga",
+  "labelEn": "Omega Nebula",
+  "constFr": "Sagittaire",
+  "mag": "6",
+  "links": "59",
+  "dist": "5000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Omega Nebula.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Omega_Nebula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2163,
+    "height": 1756,
+    "license": "Public domain",
+    "artist": "NASA, ESA and J. Hester (ASU)",
+    "credit": "http://spacetelescope.org/images/heic0305a/ ([cdn.spacetelescope.org/archives/images/screen/heic0305a.jpg direct link]) http://hubblesite.org/newscenter/archive/releases/2003/13/image/a/"
+   },
+   {
+    "file": "File:VST image of the spectacular star-forming region Messier 17 (Omega Nebula).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/VST_image_of_the_spectacular_star-forming_region_Messier_17_%28Omega_Nebula%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 16017,
+    "height": 16017,
+    "license": "CC BY 4.0",
+    "artist": "ESO/INAF-VST/OmegaCAM. Acknowledgement: OmegaCen/Astro-WISE/Kapteyn Institute",
+    "credit": "http://www.eso.org/public/images/eso1119a/"
+   }
+  ]
+ },
+ {
+  "messier": 18,
+  "wikidata": "Q11370",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Eso1628a-crop.png"
+  ],
+  "labelFr": "M18",
+  "labelEn": "Messier 18",
+  "constFr": "Sagittaire",
+  "mag": "6.9",
+  "links": "52",
+  "dist": "4230",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Eso1628a-crop.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Eso1628a-crop.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 900,
+    "height": 900,
+    "license": "CC BY 4.0",
+    "artist": "ESO",
+    "credit": "crop of http://www.eso.org/public/images/eso1628a/"
+   }
+  ]
+ },
+ {
+  "messier": 19,
+  "wikidata": "Q11374",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%2019%20Hubble%20WikiSky.jpg"
+  ],
+  "labelFr": "M19",
+  "labelEn": "Messier 19",
+  "constFr": "Ophiuchus",
+  "mag": "5.57",
+  "links": "56",
+  "dist": "28700",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier 19 Hubble WikiSky.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Messier_19_Hubble_WikiSky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1480,
+    "height": 1480,
+    "license": "Public domain",
+    "artist": "en:NASA, en:STScI, en:WikiSky",
+    "credit": "en:WikiSky's snapshot tool - [1]"
+   }
+  ]
+ },
+ {
+  "messier": 20,
+  "wikidata": "Q11377",
+  "types": [
+   "région HII"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Trifid.nebula.arp.750pix.jpg"
+  ],
+  "labelFr": "nébuleuse Trifide",
+  "labelEn": "Trifid Nebula",
+  "constFr": "Sagittaire",
+  "mag": "6.3",
+  "links": "62",
+  "dist": "816",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:Trifid.nebula.arp.750pix.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Trifid.nebula.arp.750pix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 800,
+    "height": 800,
+    "license": "Public domain",
+    "artist": "",
+    "credit": ""
+   }
+  ]
+ },
+ {
+  "messier": 21,
+  "wikidata": "Q11383",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M21a.jpg"
+  ],
+  "labelFr": "M21",
+  "labelEn": "Messier 21",
+  "constFr": "Sagittaire",
+  "mag": "5.9",
+  "links": "56",
+  "dist": "3900",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M21a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/M21a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 500,
+    "height": 373,
+    "license": "CC BY-SA 2.5",
+    "artist": "Ole Nielsen",
+    "credit": "http://www.ngc7000.org/ccd/m21-2003aug02.jpg"
+   }
+  ]
+ },
+ {
+  "messier": 22,
+  "wikidata": "Q11392",
+  "types": [
+   "amas globulaire",
+   "source astrophysique de rayons X"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M22%20Combine7%20cp%20Vs%20%2818670836859%29.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/The%20crammed%20centre%20of%20Messier%2022.jpg"
+  ],
+  "labelFr": "M22",
+  "labelEn": "Messier 22",
+  "constFr": "Sagittaire",
+  "mag": "6.17",
+  "links": "54",
+  "dist": "10400",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M22 Combine7 cp Vs (18670836859).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/M22_Combine7_cp_Vs_%2818670836859%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2360,
+    "height": 2316,
+    "license": "CC0",
+    "artist": "Giuseppe Donatiello",
+    "credit": "m22 Combine7_cp Vs"
+   },
+   {
+    "file": "File:The crammed centre of Messier 22.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/The_crammed_centre_of_Messier_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4105,
+    "height": 4193,
+    "license": "CC BY 4.0",
+    "artist": "ESA/Hubble & NASA",
+    "credit": "http://www.spacetelescope.org/images/potw1514a/"
+   }
+  ]
+ },
+ {
+  "messier": 23,
+  "wikidata": "Q11396",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M023.jpg"
+  ],
+  "labelFr": "M23",
+  "labelEn": "Messier 23",
+  "constFr": "Sagittaire",
+  "mag": "5.5",
+  "links": "55",
+  "dist": "2050",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M023.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/M023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4656,
+    "height": 3520,
+    "license": "CC BY-SA 4.0",
+    "artist": "Starhopper",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "messier": 24,
+  "wikidata": "Q13618",
+  "types": [
+   "astérisme",
+   "association stellaire",
+   "nuage d'étoiles"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M24%20-%20VST%20-%20potw2237a.jpg"
+  ],
+  "labelFr": "M24",
+  "labelEn": "Sagittarius Star Cloud",
+  "constFr": "Sagittaire",
+  "mag": "4.6",
+  "links": "48",
+  "dist": "13000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M24 - VST - potw2237a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/M24_-_VST_-_potw2237a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 16823,
+    "height": 16823,
+    "license": "CC BY 4.0",
+    "artist": "(Credit) ESO/TIMER survey",
+    "credit": "https://www.eso.org/public/images/potw2237a/"
+   }
+  ]
+ },
+ {
+  "messier": 25,
+  "wikidata": "Q13623",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M025.jpg"
+  ],
+  "labelFr": "M25",
+  "labelEn": "Messier 25",
+  "constFr": "Sagittaire",
+  "mag": "4.6",
+  "links": "47",
+  "dist": "2000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M025.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/M025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4656,
+    "height": 3520,
+    "license": "CC BY-SA 4.0",
+    "artist": "Starhopper",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "messier": 26,
+  "wikidata": "Q13626",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%206694%20PanS.jpg"
+  ],
+  "labelFr": "M26",
+  "labelEn": "Messier 26",
+  "constFr": "Écu de Sobieski",
+  "mag": "8.87",
+  "links": "54",
+  "dist": "5400",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:NGC 6694 PanS.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/NGC_6694_PanS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 944,
+    "height": 564,
+    "license": "CC BY-SA 4.0",
+    "artist": "Donald Pelletier",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "messier": 27,
+  "wikidata": "Q13628",
+  "types": [
+   "nébuleuse planétaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier27.jpg"
+  ],
+  "labelFr": "nébuleuse de l'Haltère",
+  "labelEn": "Dumbbell Nebula",
+  "constFr": "Petit Renard",
+  "mag": "14.089",
+  "links": "58",
+  "dist": "1250",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier27.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Messier27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3700,
+    "height": 3700,
+    "license": "CC BY 4.0",
+    "artist": "Credit: George Jacoby, WIYN/NSF",
+    "credit": "https://noirlab.edu/public/images/noao-m27mm/"
+   }
+  ]
+ },
+ {
+  "messier": 28,
+  "wikidata": "Q13644",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%2028%20HST11615%2002R814GB390asinh.png"
+  ],
+  "labelFr": "M28",
+  "labelEn": "Messier 28",
+  "constFr": "Sagittaire",
+  "mag": "3.03",
+  "links": "54",
+  "dist": "17900",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier 28 HST11615 02R814GB390asinh.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Messier_28_HST11615_02R814GB390asinh.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3942,
+    "height": 2013,
+    "license": "CC BY-SA 3.0",
+    "artist": "HST / Fabian RRRR (talk)",
+    "credit": "HST"
+   }
+  ]
+ },
+ {
+  "messier": 29,
+  "wikidata": "Q13647",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M29a.jpg"
+  ],
+  "labelFr": "M29",
+  "labelEn": "Messier 29",
+  "constFr": "Cygne",
+  "mag": "6.6",
+  "links": "52",
+  "dist": "5000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M29a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/M29a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 500,
+    "height": 373,
+    "license": "CC BY-SA 2.5",
+    "artist": "Ole Nielsen",
+    "credit": "http://www.ngc7000.org/ccd/oc-summer.html#m29"
+   }
+  ]
+ },
+ {
+  "messier": 30,
+  "wikidata": "Q13653",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%2030%20Hubble%20WikiSky.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Lessons%20from%20a%20stellar%20instructor%20%28potm2610a%29.jpg"
+  ],
+  "labelFr": "M30",
+  "labelEn": "Messier 30",
+  "constFr": "Capricorne",
+  "mag": "7.1",
+  "links": "54",
+  "dist": "26400",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier 30 Hubble WikiSky.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Messier_30_Hubble_WikiSky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4200,
+    "height": 4200,
+    "license": "Public domain",
+    "artist": "en:NASA, en:STScI, en:WikiSky",
+    "credit": "en:WikiSky's snapshot tool - [1]"
+   },
+   {
+    "file": "File:Lessons from a stellar instructor (potm2610a).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Lessons_from_a_stellar_instructor_%28potm2610a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3887,
+    "height": 3427,
+    "license": "CC BY 4.0",
+    "artist": "ESA/Hubble & NASA, M. Libralato, G. Piotto, A. Sarajedini",
+    "credit": "This media was produced by the Hubble Space Telescope and shared by the European Space Agency under the identifier potm2610a. This tag does not indicate the copyright status of the attached work. A no"
+   }
+  ]
+ },
+ {
+  "messier": 31,
+  "wikidata": "Q2469",
+  "types": [
+   "galaxie spirale"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M31-Andromede-16-09-2023-Hamois.jpg"
+  ],
+  "labelFr": "galaxie d'Andromède",
+  "labelEn": "Andromeda Galaxy",
+  "constFr": "Andromède",
+  "mag": "3.44",
+  "links": "114",
+  "dist": "0.77",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:M31-Andromede-16-09-2023-Hamois.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/M31-Andromede-16-09-2023-Hamois.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 8161,
+    "height": 5395,
+    "license": "CC BY-SA 2.5",
+    "artist": "Lviatour",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "messier": 32,
+  "wikidata": "Q13720",
+  "types": [
+   "galaxie naine elliptique",
+   "source astrophysique de rayons X",
+   "source d'infrarouge"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M32.jpg"
+  ],
+  "labelFr": "M32",
+  "labelEn": "Messier 32",
+  "constFr": "Andromède",
+  "mag": "8.08",
+  "links": "59",
+  "dist": "2900000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M32.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/M32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 480,
+    "height": 480,
+    "license": "Public domain",
+    "artist": "",
+    "credit": ""
+   }
+  ]
+ },
+ {
+  "messier": 33,
+  "wikidata": "Q13724",
+  "types": [
+   "galaxie spirale cotonneuse"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M33.jpg"
+  ],
+  "labelFr": "galaxie du Triangle",
+  "labelEn": "Triangulum Galaxy",
+  "constFr": "Triangle",
+  "mag": "5.72",
+  "links": "78",
+  "dist": "2920000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M33.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/M33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2904,
+    "height": 2904,
+    "license": "Public domain",
+    "artist": "NASA/JPL-Caltech",
+    "credit": "http://photojournal.jpl.nasa.gov/gallery/universe?subselect=Target:M33"
+   }
+  ]
+ },
+ {
+  "messier": 34,
+  "wikidata": "Q13729",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M34a.jpg"
+  ],
+  "labelFr": "M34",
+  "labelEn": "Messier 34",
+  "constFr": "Persée",
+  "mag": "5.2",
+  "links": "55",
+  "dist": "1400",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M34a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/M34a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 900,
+    "height": 689,
+    "license": "CC BY-SA 2.5",
+    "artist": "Ole Nielsen",
+    "credit": "http://www.ngc7000.org/ccd/oc-autumn.html#m34"
+   }
+  ]
+ },
+ {
+  "messier": 35,
+  "wikidata": "Q13736",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier-35-and-NGC-2158.jpeg"
+  ],
+  "labelFr": "M35",
+  "labelEn": "Messier 35",
+  "constFr": "Gémeaux",
+  "mag": "5.1",
+  "links": "53",
+  "dist": "2800",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier-35-and-NGC-2158.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Messier-35-and-NGC-2158.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 900,
+    "height": 604,
+    "license": "CC BY-SA 3.0",
+    "artist": "Oliver Stein",
+    "credit": "Homepage of Oliver Stein http://www.estelar.de/deepsky/kb_300_800mm/m35.htm"
+   }
+  ]
+ },
+ {
+  "messier": 36,
+  "wikidata": "Q13738",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M036.jpg"
+  ],
+  "labelFr": "M36",
+  "labelEn": "Messier 36",
+  "constFr": "Cocher",
+  "mag": "6",
+  "links": "54",
+  "dist": "4100",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M036.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/M036.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3522,
+    "height": 2348,
+    "license": "CC BY-SA 4.0",
+    "artist": "Starhopper",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "messier": 37,
+  "wikidata": "Q13878",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M37a.jpg"
+  ],
+  "labelFr": "M37",
+  "labelEn": "Messier 37",
+  "constFr": "Cocher",
+  "mag": "5.6",
+  "links": "55",
+  "dist": "4500",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M37a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/M37a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 900,
+    "height": 712,
+    "license": "CC BY-SA 2.5",
+    "artist": "",
+    "credit": ""
+   }
+  ]
+ },
+ {
+  "messier": 38,
+  "wikidata": "Q13880",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M38a.jpg"
+  ],
+  "labelFr": "M38",
+  "labelEn": "Messier 38",
+  "constFr": "Cocher",
+  "mag": "6.4",
+  "links": "55",
+  "dist": "4200",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M38a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/M38a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 900,
+    "height": 683,
+    "license": "CC BY-SA 2.5",
+    "artist": "",
+    "credit": ""
+   }
+  ]
+ },
+ {
+  "messier": 39,
+  "wikidata": "Q13883",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M39.jpg"
+  ],
+  "labelFr": "M39",
+  "labelEn": "Messier 39",
+  "constFr": "Cygne",
+  "mag": "4.6",
+  "links": "56",
+  "dist": "825",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M39.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/M39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1248,
+    "height": 780,
+    "license": "CC BY-SA 3.0",
+    "artist": "Christian van Endern",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "messier": 40,
+  "wikidata": "Q13886",
+  "types": [
+   "étoile double"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%20object%2040.jpg"
+  ],
+  "labelEn": "Messier 40",
+  "constFr": "Grande Ourse",
+  "mag": "8.4",
+  "links": "47",
+  "dist": "455",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier object 40.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Messier_object_40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 150,
+    "height": 150,
+    "license": "Public domain",
+    "artist": "",
+    "credit": ""
+   }
+  ]
+ },
+ {
+  "messier": 41,
+  "wikidata": "Q13897",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%20041%202MASS.jpg"
+  ],
+  "labelFr": "M41",
+  "labelEn": "Messier 41",
+  "constFr": "Grand Chien",
+  "mag": "4.5",
+  "links": "54",
+  "dist": "2300",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier 041 2MASS.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Messier_041_2MASS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1755,
+    "height": 2348,
+    "license": "Public domain",
+    "artist": "Two Micron All Sky Survey (2MASS), a joint project of the University of Massachusetts and the Infrared Processing and Analysis Center/California Institute of Technology, funded by the National Aeronautics and Space Administration and the National Science Foundation.",
+    "credit": "2MASS Atlas Image Gallery: The Messier Catalog"
+   }
+  ]
+ },
+ {
+  "messier": 42,
+  "wikidata": "Q13903",
+  "types": [
+   "région HII",
+   "nébuleuse par réflexion",
+   "nébuleuse diffuse",
+   "source radio",
+   "source astrophysique de rayons X"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Orion%20Nebula%20-%20Hubble%202006%20mosaic%2018000.jpg"
+  ],
+  "labelFr": "nébuleuse d'Orion",
+  "labelEn": "Orion Nebula",
+  "constFr": "Orion",
+  "mag": "4",
+  "links": "81",
+  "dist": "1345",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Orion Nebula - Hubble 2006 mosaic 18000.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 18000,
+    "height": 18000,
+    "license": "Public domain",
+    "artist": "NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Team",
+    "credit": "http://hubblesite.org/newscenter/newsdesk/archive/releases/2006/01/ https://www.spacetelescope.org/news/heic0601/"
+   }
+  ]
+ },
+ {
+  "messier": 43,
+  "wikidata": "Q13906",
+  "types": [
+   "région HII",
+   "nébuleuse en émission",
+   "nébuleuse par réflexion"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier-42-10.12.2004-filtered.jpeg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%2043%20HST.jpg"
+  ],
+  "labelFr": "M43",
+  "labelEn": "Messier 43",
+  "constFr": "Orion",
+  "mag": "9",
+  "links": "57",
+  "dist": "1600",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier-42-10.12.2004-filtered.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Messier-42-10.12.2004-filtered.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 950,
+    "height": 656,
+    "license": "Attribution",
+    "artist": "Rochus Hess",
+    "credit": "Homepage of Rochus Hess http://astrofotografie-hess.heimat.eu/galerie/deepsky/he_m42.htm"
+   },
+   {
+    "file": "File:Messier 43 HST.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Messier_43_HST.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3873,
+    "height": 3943,
+    "license": "Public domain",
+    "artist": "ESA/Hubble & NASA",
+    "credit": "http://www.spacetelescope.org/images/potw1109a/"
+   }
+  ]
+ },
+ {
+  "messier": 44,
+  "wikidata": "Q13760",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%2044%202018.jpg"
+  ],
+  "labelFr": "M44",
+  "labelEn": "Beehive Cluster",
+  "constFr": "Cancer",
+  "mag": "3.1",
+  "links": "56",
+  "dist": "607",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier 44 2018.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Messier_44_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2667,
+    "height": 2000,
+    "license": "CC0",
+    "artist": "Giuseppe Donatiello from Oria (Brindisi), Italy",
+    "credit": "Messier 44 2018"
+   }
+  ]
+ },
+ {
+  "messier": 45,
+  "wikidata": "Q13423",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Pleiades%20large.jpg"
+  ],
+  "labelFr": "Pléiades",
+  "labelEn": "Pleiades",
+  "constFr": "Taureau",
+  "mag": "1.6",
+  "links": "118",
+  "dist": "134.4",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:Pleiades large.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Pleiades_large.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4877,
+    "height": 3515,
+    "license": "Public domain",
+    "artist": "NASA, ESA, AURA/Caltech, Palomar Observatory The science team consists of: D. Soderblom and E. Nelan (STScI), F. Benedict and B. Arthur (U. Texas), and B. Jones (Lick Obs.)",
+    "credit": "https://hubblesite.org/contents/media/images/2004/20/1562-Image.html?Topic=104-stars-and-nebulas&keyword=pleiades (TIF image link)"
+   }
+  ]
+ },
+ {
+  "messier": 46,
+  "wikidata": "Q13910",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%2046%20-%20NGC%202437.jpg"
+  ],
+  "labelFr": "M46",
+  "labelEn": "Messier 46",
+  "constFr": "Poupe",
+  "mag": "6.1",
+  "links": "53",
+  "dist": "5400",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier 46 - NGC 2437.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Messier_46_-_NGC_2437.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3268,
+    "height": 2469,
+    "license": "CC BY-SA 4.0",
+    "artist": "Jose Luis Martinez",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "messier": 47,
+  "wikidata": "Q13942",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%20047%202MASS.jpg"
+  ],
+  "labelFr": "M47",
+  "labelEn": "Messier 47",
+  "constFr": "Poupe",
+  "mag": "4.42",
+  "links": "54",
+  "dist": "1600",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier 047 2MASS.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Messier_047_2MASS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1772,
+    "height": 1785,
+    "license": "Public domain",
+    "artist": "Two Micron All Sky Survey (2MASS), a joint project of the University of Massachusetts and the Infrared Processing and Analysis Center/California Institute of Technology, funded by the National Aeronautics and Space Administration and the National Science Foundation.",
+    "credit": "2MASS Atlas Image Gallery: The Messier Catalog"
+   }
+  ]
+ },
+ {
+  "messier": 48,
+  "wikidata": "Q13951",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier48%20-%20SDSS%20DR14%20%28panorama%29.jpg"
+  ],
+  "labelFr": "M48",
+  "labelEn": "Messier 48",
+  "constFr": "Hydre",
+  "mag": "5.8",
+  "links": "52",
+  "dist": "1500",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier48 - SDSS DR14 (panorama).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Messier48_-_SDSS_DR14_%28panorama%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1500,
+    "height": 1100,
+    "license": "CC BY 4.0",
+    "artist": "Sloan Digital Sky Survey",
+    "credit": "http://skyserver.sdss.org/dr14/SkyServerWS/ImgCutout/getjpeg?TaskName=Skyserver.Chart.Image&ra=123.4292&dec=-05.7500&scale=2&width=2048&height=2048&opt=&query= (rotated, cropped)"
+   }
+  ]
+ },
+ {
+  "messier": 49,
+  "wikidata": "Q13952",
+  "types": [
+   "galaxie elliptique",
+   "galaxie de Seyfert de type 2",
+   "galaxie de type cD",
+   "source radio",
+   "source astrophysique de rayons X"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%2049-Rubin%20Observatory.png"
+  ],
+  "labelFr": "M49",
+  "labelEn": "Messier 49",
+  "constFr": "Vierge",
+  "mag": "12.17",
+  "links": "56",
+  "dist": "52000000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier 49-Rubin Observatory.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Messier_49-Rubin_Observatory.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2001,
+    "height": 2001,
+    "license": "CC BY 4.0",
+    "artist": "RubinObs/NOIRLab/SLAC/NSF/DOE/AURA",
+    "credit": "The Vera C. Rubin Observatory website https://rubinobservatory.org/gallery/collections/first-look-gallery/mlis3sriah6pn6nfr5ecp46h3i"
+   }
+  ]
+ },
+ {
+  "messier": 50,
+  "wikidata": "Q13956",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M50a.jpg"
+  ],
+  "labelFr": "M50",
+  "labelEn": "Messier 50",
+  "constFr": "Licorne",
+  "mag": "5.9",
+  "links": "55",
+  "dist": "3100",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M50a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/M50a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 644,
+    "height": 473,
+    "license": "CC BY-SA 2.5",
+    "artist": "Ole Nielsen",
+    "credit": "http://www.ngc7000.org/ccd/oc-winter.html#m50"
+   }
+  ]
+ },
+ {
+  "messier": 51,
+  "wikidata": "Q13957",
+  "types": [
+   "galaxie spirale de grand style",
+   "galaxie de Seyfert de type 2",
+   "galaxie en interaction"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M51%20Hubble%20Remix.jpg"
+  ],
+  "labelFr": "galaxie du Tourbillon",
+  "labelEn": "Whirlpool Galaxy",
+  "constFr": "Chiens de chasse",
+  "mag": "8.36",
+  "links": "62",
+  "dist": "23000000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M51 Hubble Remix.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/M51_Hubble_Remix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1388,
+    "height": 2000,
+    "license": "Public domain",
+    "artist": "S. Beckwith (STScI), Hubble Heritage Team, (STScI/AURA), ESA, NASA, Additional Processing: Robert Gendler",
+    "credit": "NASA Astronomy Picture of the Day"
+   }
+  ]
+ },
+ {
+  "messier": 52,
+  "wikidata": "Q13958",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M52atlas.jpg"
+  ],
+  "constFr": "Cassiopée",
+  "mag": "7.3",
+  "links": "56",
+  "dist": "4600",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M52atlas.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/M52atlas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 601,
+    "height": 749,
+    "license": "Public domain",
+    "artist": "",
+    "credit": ""
+   }
+  ]
+ },
+ {
+  "messier": 53,
+  "wikidata": "Q13960",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier53%20-%20SDSS%20DR14%20%28panorama%29.jpg"
+  ],
+  "labelFr": "M53",
+  "labelEn": "Messier 53",
+  "constFr": "Chevelure de Bérénice",
+  "mag": "7.79",
+  "links": "55",
+  "dist": "58400",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier53 - SDSS DR14 (panorama).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Messier53_-_SDSS_DR14_%28panorama%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2048,
+    "height": 2048,
+    "license": "CC BY 4.0",
+    "artist": "Sloan Digital Sky Survey",
+    "credit": "http://skyserver.sdss.org/dr14/SkyServerWS/ImgCutout/getjpeg?TaskName=Skyserver.Chart.Image&ra=198.23021&dec=+18.16817&scale=0.3515625&width=2048&height=2048&opt=&query="
+   }
+  ]
+ },
+ {
+  "messier": 54,
+  "wikidata": "Q13962",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%2054%20HST.jpg"
+  ],
+  "labelFr": "M54",
+  "labelEn": "Messier 54",
+  "constFr": "Sagittaire",
+  "mag": "4.78",
+  "links": "54",
+  "dist": "86400",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier 54 HST.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Messier_54_HST.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4266,
+    "height": 4182,
+    "license": "CC BY 3.0",
+    "artist": "ESA/Hubble & NASA",
+    "credit": "http://spacetelescope.org/images/potw1145a/"
+   }
+  ]
+ },
+ {
+  "messier": 55,
+  "wikidata": "Q13965",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M55.jpg"
+  ],
+  "labelFr": "M55",
+  "labelEn": "Messier 55",
+  "constFr": "Sagittaire",
+  "mag": "6.49",
+  "links": "53",
+  "dist": "17600",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M55.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/M55.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 526,
+    "height": 521,
+    "license": "Public domain",
+    "artist": "",
+    "credit": ""
+   }
+  ]
+ },
+ {
+  "messier": 56,
+  "wikidata": "Q13967",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%2056%20Hubble%20WikiSky.jpg"
+  ],
+  "labelFr": "M56",
+  "labelEn": "Messier 56",
+  "constFr": "Lyre",
+  "mag": "5.58",
+  "links": "53",
+  "dist": "30700",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier 56 Hubble WikiSky.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Messier_56_Hubble_WikiSky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4320,
+    "height": 4320,
+    "license": "Public domain",
+    "artist": "en:NASA, en:STScI, en:WikiSky",
+    "credit": "en:WikiSky's snapshot tool - [1]"
+   }
+  ]
+ },
+ {
+  "messier": 57,
+  "wikidata": "Q13969",
+  "types": [
+   "nébuleuse planétaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Ring%20Nebula.jpg"
+  ],
+  "labelFr": "nébuleuse de la Lyre",
+  "labelEn": "Ring Nebula",
+  "constFr": "Lyre",
+  "mag": "15.769",
+  "links": "61",
+  "dist": "2300",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Ring Nebula.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Ring_Nebula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 800,
+    "height": 1000,
+    "license": "Public domain",
+    "artist": "The Hubble Heritage Team (AURA/STScI/NASA)",
+    "credit": "This image has been extracted from another file"
+   }
+  ]
+ },
+ {
+  "messier": 58,
+  "wikidata": "Q13970",
+  "types": [
+   "galaxie spirale",
+   "galaxie de Seyfert",
+   "source astrophysique de rayons X",
+   "source submillimétrique",
+   "source de raie HI",
+   "source d'infrarouge"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M58s%20%28visible%29.jpg"
+  ],
+  "labelFr": "M58",
+  "labelEn": "Messier 58",
+  "constFr": "Vierge",
+  "mag": "9.66",
+  "links": "53",
+  "dist": "62000000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M58s (visible).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/M58s_%28visible%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1010,
+    "height": 950,
+    "license": "CC BY-SA 3.0 us",
+    "artist": "Credit Line and Copyright Adam Block/Mount Lemmon SkyCenter/University of Arizona",
+    "credit": "http://www.caelumobservatory.com/gallery/m58.shtml"
+   }
+  ]
+ },
+ {
+  "messier": 59,
+  "wikidata": "Q13971",
+  "types": [
+   "galaxie elliptique",
+   "source astrophysique de rayons X"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier59%20-%20HST%20-%20Potw1921a.jpg"
+  ],
+  "labelFr": "M59",
+  "labelEn": "Messier 59",
+  "constFr": "Vierge",
+  "mag": "9.6",
+  "links": "53",
+  "dist": "60000000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier59 - HST - Potw1921a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Messier59_-_HST_-_Potw1921a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3762,
+    "height": 3000,
+    "license": "CC BY 4.0",
+    "artist": "Credit: ESA/Hubble & NASA, L. Ho et al.",
+    "credit": "https://www.spacetelescope.org/images/potw1921a/ https://cdn.spacetelescope.org/archives/images/large/potw1921a.jpg"
+   }
+  ]
+ },
+ {
+  "messier": 60,
+  "wikidata": "Q13976",
+  "types": [
+   "galaxie elliptique",
+   "source radio",
+   "source astrophysique de rayons X"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Arp116%20Hubble.jpg"
+  ],
+  "labelFr": "M60",
+  "labelEn": "Messier 60",
+  "constFr": "Vierge",
+  "mag": "5.739",
+  "links": "52",
+  "dist": "56700000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Arp116 Hubble.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Arp116_Hubble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 7373,
+    "height": 6220,
+    "license": "CC BY 3.0",
+    "artist": "NASA, ESA",
+    "credit": "http://www.spacetelescope.org/images/heic1213a/"
+   }
+  ]
+ },
+ {
+  "messier": 61,
+  "wikidata": "Q13978",
+  "types": [
+   "galaxie spirale",
+   "galaxie de Seyfert de type 2",
+   "source astrophysique de rayons X",
+   "source de raie HI",
+   "source d'infrarouge"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M61%203.6%205.8%208.0%20microns%20spitzer.png",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%2061%20looks%20straight%20into%20the%20camera.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Portion%20of%20Virgo%20Cluster%20%28without%20asteroids%29%20%28noirlab2521ak%29.jpg"
+  ],
+  "labelFr": "M61",
+  "labelEn": "Messier 61",
+  "constFr": "Vierge",
+  "mag": "9.65",
+  "links": "53",
+  "dist": "52500000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M61 3.6 5.8 8.0 microns spitzer.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/M61_3.6_5.8_8.0_microns_spitzer.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 443,
+    "height": 416,
+    "license": "CC BY 2.5",
+    "artist": "No machine-readable author provided. Med assumed (based on copyright claims).",
+    "credit": "No machine-readable source provided. Own work assumed (based on copyright claims)."
+   },
+   {
+    "file": "File:Messier 61 looks straight into the camera.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Messier_61_looks_straight_into_the_camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1497,
+    "height": 1477,
+    "license": "Public domain",
+    "artist": "ESA/Hubble & NASA Acknowledgements: G. Chapdelaine, L. Limatola, and R. Gendler.",
+    "credit": "http://www.spacetelescope.org/images/potw1324a/"
+   },
+   {
+    "file": "File:Portion of Virgo Cluster (without asteroids) (noirlab2521ak).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Portion_of_Virgo_Cluster_%28without_asteroids%29_%28noirlab2521ak%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2380,
+    "height": 1810,
+    "license": "CC BY 4.0",
+    "artist": "RubinObs/NOIRLab/SLAC/NSF/DOE/AURA",
+    "credit": "Portion of Virgo Cluster (without asteroids)"
+   }
+  ]
+ },
+ {
+  "messier": 62,
+  "wikidata": "Q13980",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%2062%20Hubble%20WikiSky.jpg"
+  ],
+  "labelFr": "M62",
+  "labelEn": "Messier 62",
+  "constFr": "Ophiuchus",
+  "mag": "7.39",
+  "links": "52",
+  "dist": "22200",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier 62 Hubble WikiSky.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Messier_62_Hubble_WikiSky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2000,
+    "height": 2000,
+    "license": "Public domain",
+    "artist": "en:NASA, en:STScI, en:WikiSky",
+    "credit": "en:WikiSky's snapshot tool - [1]"
+   }
+  ]
+ },
+ {
+  "messier": 63,
+  "wikidata": "Q13981",
+  "types": [
+   "galaxie spirale",
+   "source submillimétrique",
+   "LINER",
+   "source d'infrarouge"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M63s.jpg"
+  ],
+  "labelFr": "M63",
+  "labelEn": "Sunflower Galaxy",
+  "constFr": "Chiens de chasse",
+  "mag": "8.59",
+  "links": "61",
+  "dist": "28900000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M63s.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/M63s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1718,
+    "height": 823,
+    "license": "CC BY-SA 3.0 us",
+    "artist": "Credit Line and Copyright Adam Block/Mount Lemmon SkyCenter/University of Arizona",
+    "credit": "http://www.caelumobservatory.com/gallery/m63.shtml"
+   }
+  ]
+ },
+ {
+  "messier": 64,
+  "wikidata": "Q13983",
+  "types": [
+   "galaxie spirale",
+   "source de raie HI",
+   "source astrophysique de rayons X",
+   "galaxie de Seyfert",
+   "source d'infrarouge"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Blackeyegalaxy.jpg"
+  ],
+  "labelFr": "M64",
+  "labelEn": "Black Eye Galaxy",
+  "constFr": "Chevelure de Bérénice",
+  "mag": "8.52",
+  "links": "64",
+  "dist": "17000000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Blackeyegalaxy.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Blackeyegalaxy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 897,
+    "height": 1065,
+    "license": "Public domain",
+    "artist": "NASA and The Hubble Heritage Team (AURA/STScI)",
+    "credit": "http://hubblesite.org/newscenter/archive/releases/2004/04/image/a/ (direct link)"
+   }
+  ]
+ },
+ {
+  "messier": 65,
+  "wikidata": "Q13986",
+  "types": [
+   "galaxie spirale",
+   "source astrophysique de rayons X"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M65%20Galaxy%20from%20the%20Mount%20Lemmon%20SkyCenter%20Schulman%20Telescope%20courtesy%20Adam%20Block.jpg"
+  ],
+  "labelFr": "M65",
+  "labelEn": "Messier 65",
+  "constFr": "Lion",
+  "mag": "9.3",
+  "links": "54",
+  "dist": "41300000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M65 Galaxy from the Mount Lemmon SkyCenter Schulman Telescope courtesy Adam Block.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/M65_Galaxy_from_the_Mount_Lemmon_SkyCenter_Schulman_Telescope_courtesy_Adam_Block.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1200,
+    "height": 880,
+    "license": "CC BY-SA 4.0",
+    "artist": "Ngc1535",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "messier": 66,
+  "wikidata": "Q13992",
+  "types": [
+   "galaxie spirale",
+   "source de raie HI",
+   "source submillimétrique",
+   "source astrophysique de rayons X",
+   "source d'infrarouge"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M66%20Galaxy%20from%20the%20Mount%20Lemmon%20SkyCenter%20Schulman%20Telescope%20courtesy%20Adam%20Block.jpg"
+  ],
+  "labelFr": "M66",
+  "labelEn": "Messier 66",
+  "constFr": "Lion",
+  "mag": "8.92",
+  "links": "54",
+  "dist": "35000000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M66 Galaxy from the Mount Lemmon SkyCenter Schulman Telescope courtesy Adam Block.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/M66_Galaxy_from_the_Mount_Lemmon_SkyCenter_Schulman_Telescope_courtesy_Adam_Block.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1056,
+    "height": 950,
+    "license": "CC BY-SA 4.0",
+    "artist": "Ngc1535",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "messier": 67,
+  "wikidata": "Q13997",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC2682%20-%20SDSS%20DR14%20%28panorama%29.jpg"
+  ],
+  "labelFr": "M67",
+  "labelEn": "Messier 67",
+  "constFr": "Cancer",
+  "mag": "6.9",
+  "links": "55",
+  "dist": "2700",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:NGC2682 - SDSS DR14 (panorama).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/NGC2682_-_SDSS_DR14_%28panorama%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2048,
+    "height": 2048,
+    "license": "CC BY 4.0",
+    "artist": "Sloan Digital Sky Survey",
+    "credit": "http://skyserver.sdss.org/dr14/SkyServerWS/ImgCutout/getjpeg?TaskName=Skyserver.Chart.Image&ra=132.8750&dec=+11.8300&scale=.792&width=2048&height=2048&opt=&query="
+   }
+  ]
+ },
+ {
+  "messier": 68,
+  "wikidata": "Q14000",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%2068%20Hubble%20WikiSky.jpg"
+  ],
+  "labelFr": "M68",
+  "labelEn": "Messier 68",
+  "constFr": "Hydre",
+  "mag": "7.96",
+  "links": "54",
+  "dist": "33000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier 68 Hubble WikiSky.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Messier_68_Hubble_WikiSky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4000,
+    "height": 4000,
+    "license": "Public domain",
+    "artist": "en:NASA, en:STScI, en:WikiSky",
+    "credit": "en:WikiSky's snapshot tool - [1]"
+   }
+  ]
+ },
+ {
+  "messier": 69,
+  "wikidata": "Q14002",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%2069%20Hubble%20WikiSky.jpg"
+  ],
+  "labelFr": "M69",
+  "labelEn": "Messier 69",
+  "constFr": "Sagittaire",
+  "mag": "8.31",
+  "links": "53",
+  "dist": "28700",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier 69 Hubble WikiSky.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Messier_69_Hubble_WikiSky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4280,
+    "height": 4280,
+    "license": "Public domain",
+    "artist": "en:NASA, en:STScI, en:WikiSky",
+    "credit": "en:WikiSky's snapshot tool - [1]"
+   }
+  ]
+ },
+ {
+  "messier": 70,
+  "wikidata": "Q14004",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%2070%20Hubble%20WikiSky.jpg"
+  ],
+  "labelFr": "M70",
+  "labelEn": "Messier 70",
+  "constFr": "Sagittaire",
+  "mag": "9.06",
+  "links": "55",
+  "dist": "29300",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier 70 Hubble WikiSky.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Messier_70_Hubble_WikiSky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4000,
+    "height": 4000,
+    "license": "Public domain",
+    "artist": "en:NASA, en:STScI, en:WikiSky",
+    "credit": "en:WikiSky's snapshot tool - [1]"
+   }
+  ]
+ },
+ {
+  "messier": 71,
+  "wikidata": "Q14006",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%2071%20Hubble%20WikiSky.jpg"
+  ],
+  "labelFr": "M71",
+  "labelEn": "Messier 71",
+  "constFr": "Flèche",
+  "mag": "6.1",
+  "links": "53",
+  "dist": "13000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier 71 Hubble WikiSky.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Messier_71_Hubble_WikiSky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4000,
+    "height": 4000,
+    "license": "Public domain",
+    "artist": "en:NASA, en:STScI, en:WikiSky",
+    "credit": "en:WikiSky's snapshot tool - [1]"
+   }
+  ]
+ },
+ {
+  "messier": 72,
+  "wikidata": "Q14008",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M72%20Hubble%20WikiSky.jpg"
+  ],
+  "labelFr": "M72",
+  "labelEn": "Messier 72",
+  "constFr": "Verseau",
+  "mag": "8.96",
+  "links": "55",
+  "dist": "55500",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M72 Hubble WikiSky.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/M72_Hubble_WikiSky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4120,
+    "height": 4120,
+    "license": "Public domain",
+    "artist": "en:NASA, en:STScI, en:WikiSky",
+    "credit": "en:WikiSky's snapshot tool - [1]"
+   }
+  ]
+ },
+ {
+  "messier": 73,
+  "wikidata": "Q14009",
+  "types": [
+   "astérisme"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%20073%202MASS.jpg"
+  ],
+  "labelFr": "M73",
+  "labelEn": "Messier 73",
+  "constFr": "Verseau",
+  "mag": "8.9",
+  "links": "54",
+  "photoInfo": [
+   {
+    "file": "File:Messier 073 2MASS.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Messier_073_2MASS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 192,
+    "height": 199,
+    "license": "Public domain",
+    "artist": "Two Micron All Sky Survey (2MASS), a joint project of the University of Massachusetts and the Infrared Processing and Analysis Center/California Institute of Technology, funded by the National Aeronautics and Space Administration and the National Science Foundation.",
+    "credit": "2MASS Atlas Image Gallery: The Messier Catalog"
+   }
+  ]
+ },
+ {
+  "messier": 74,
+  "wikidata": "Q14013",
+  "types": [
+   "galaxie spirale de grand style"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M74%203.6%205.8%208.0%20microns%20spitzer.png",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/PESSTO%20Snaps%20Supernova%20in%20Messier%2074.jpg"
+  ],
+  "labelFr": "M74",
+  "labelEn": "Messier 74",
+  "constFr": "Poissons",
+  "mag": "9.46",
+  "links": "60",
+  "dist": "35000000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M74 3.6 5.8 8.0 microns spitzer.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/M74_3.6_5.8_8.0_microns_spitzer.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 796,
+    "height": 761,
+    "license": "CC BY 2.5",
+    "artist": "No machine-readable author provided. Med assumed (based on copyright claims).",
+    "credit": "No machine-readable source provided. Own work assumed (based on copyright claims)."
+   },
+   {
+    "file": "File:PESSTO Snaps Supernova in Messier 74.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/PESSTO_Snaps_Supernova_in_Messier_74.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 980,
+    "height": 985,
+    "license": "CC BY 4.0",
+    "artist": "ESO/PESSTO/S. Smartt",
+    "credit": "http://www.eso.org/public/images/potw1335a/"
+   }
+  ]
+ },
+ {
+  "messier": 75,
+  "wikidata": "Q14014",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%2075%20-hst11628%2010%2008723%2043-Lasinh%20ABR555B438log.png"
+  ],
+  "labelFr": "M75",
+  "labelEn": "Messier 75",
+  "constFr": "Sagittaire",
+  "mag": "8.26",
+  "links": "54",
+  "dist": "68200",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier 75 -hst11628 10 08723 43-Lasinh ABR555B438log.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Messier_75_-hst11628_10_08723_43-Lasinh_ABR555B438log.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3520,
+    "height": 3520,
+    "license": "CC BY-SA 3.0",
+    "artist": "HST / Fabian RRRR (talk)",
+    "credit": "HST"
+   }
+  ]
+ },
+ {
+  "messier": 76,
+  "wikidata": "Q14015",
+  "types": [
+   "nébuleuse planétaire",
+   "source radio",
+   "source d'infrarouge"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Little%20Dumbbell%20Nebula%20M76.jpg"
+  ],
+  "labelFr": "M76",
+  "labelEn": "Little Dumbbell Nebula",
+  "constFr": "Persée",
+  "mag": "17.48",
+  "links": "55",
+  "dist": "2500",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Little Dumbbell Nebula M76.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Little_Dumbbell_Nebula_M76.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 7505,
+    "height": 4736,
+    "license": "CC BY-SA 3.0 igo",
+    "artist": "ESA",
+    "credit": "https://www.esa.int/Science_Exploration/Space_Science/Hubble_celebrates_34th_anniversary"
+   }
+  ]
+ },
+ {
+  "messier": 77,
+  "wikidata": "Q14017",
+  "types": [
+   "galaxie spirale barrée",
+   "source de raie HI",
+   "source radio centimétrique",
+   "source astrophysique de rayons X",
+   "galaxie de Seyfert",
+   "source d'infrarouge"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%2077%20spiral%20galaxy%20by%20HST.jpg"
+  ],
+  "labelFr": "M77",
+  "labelEn": "Messier 77",
+  "constFr": "Baleine",
+  "mag": "8.87",
+  "links": "56",
+  "dist": "60000000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier 77 spiral galaxy by HST.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Messier_77_spiral_galaxy_by_HST.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2948,
+    "height": 2321,
+    "license": "Public domain",
+    "artist": "NASA, ESA & A. van der Hoeven",
+    "credit": "http://www.spacetelescope.org/news/heic1305/"
+   }
+  ]
+ },
+ {
+  "messier": 78,
+  "wikidata": "Q14018",
+  "types": [
+   "nébuleuse par réflexion"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%2078%20reflection%20nebula%20in%20Orion.jpg"
+  ],
+  "labelFr": "M78",
+  "labelEn": "Messier 78",
+  "constFr": "Orion",
+  "mag": "8",
+  "links": "59",
+  "dist": "1600",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier 78 reflection nebula in Orion.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Messier_78_reflection_nebula_in_Orion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1920,
+    "height": 1200,
+    "license": "CC BY 4.0",
+    "artist": "ESO/Igor Chekalin",
+    "credit": "http://www.eso.org/public/images/eso1105a/"
+   }
+  ]
+ },
+ {
+  "messier": 79,
+  "wikidata": "Q14019",
+  "types": [
+   "amas globulaire",
+   "source astrophysique de rayons X"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/A%20snowstorm%20of%20stars.jpg"
+  ],
+  "labelFr": "M79",
+  "labelEn": "Messier 79",
+  "constFr": "Lièvre",
+  "mag": "8.16",
+  "links": "52",
+  "dist": "42100",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:A snowstorm of stars.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/A_snowstorm_of_stars.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1503,
+    "height": 1002,
+    "license": "CC BY 4.0",
+    "artist": "NASA and ESA Acknowledgement: S. Djorgovski (Caltech) and F. Ferraro (University of Bologna)",
+    "credit": "https://www.spacetelescope.org/images/potw1751a/"
+   }
+  ]
+ },
+ {
+  "messier": 80,
+  "wikidata": "Q14021",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/A%20Swarm%20of%20Ancient%20Stars%20-%20GPN-2000-000930.jpg"
+  ],
+  "labelFr": "M80",
+  "labelEn": "Messier 80",
+  "constFr": "Scorpion",
+  "mag": "4.85",
+  "links": "54",
+  "dist": "28400",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:A Swarm of Ancient Stars - GPN-2000-000930.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/A_Swarm_of_Ancient_Stars_-_GPN-2000-000930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1777,
+    "height": 1864,
+    "license": "Public domain",
+    "artist": "NASA, The Hubble Heritage Team, STScI, AURA",
+    "credit": "Great Images in NASA Description"
+   }
+  ]
+ },
+ {
+  "messier": 81,
+  "wikidata": "Q81102410",
+  "types": [
+   "noyau galactique actif",
+   "source radio",
+   "source astrophysique de rayons X",
+   "galaxie de Seyfert de type 2",
+   "source d'infrarouge"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M81.jpg"
+  ],
+  "labelFr": "M81",
+  "labelEn": "Messier 81",
+  "constFr": "Grande Ourse",
+  "mag": "6.94",
+  "links": "66",
+  "dist": "12000000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M81.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/M81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4018,
+    "height": 4012,
+    "license": "CC BY-SA 4.0",
+    "artist": "Ken Crawford",
+    "credit": "http://www.imagingdeepsky.com/Galaxies/M81/M81.htm"
+   }
+  ]
+ },
+ {
+  "messier": 82,
+  "wikidata": "Q14026",
+  "types": [
+   "galaxie en interaction",
+   "galaxie à sursaut de formation d'étoiles",
+   "galaxie irrégulière",
+   "galaxies en interaction",
+   "source radio",
+   "galaxie vue par la tranche",
+   "galaxie lumineuse en infrarouge"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M82%20HST%20ACS%202006-14-a-large%20web.jpg"
+  ],
+  "labelFr": "M82",
+  "labelEn": "Messier 82",
+  "constFr": "Grande Ourse",
+  "mag": "8.41",
+  "links": "63",
+  "dist": "12000000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M82 HST ACS 2006-14-a-large web.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/M82_HST_ACS_2006-14-a-large_web.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 9500,
+    "height": 7400,
+    "license": "Public domain",
+    "artist": "NASA, ESA, and The Hubble Heritage Team (STScI/AURA)",
+    "credit": "http://www.spacetelescope.org/images/heic0604a/ ([cdn.spacetelescope.org/archives/images/screen/heic0604a.jpg direct link]) http://hubblesite.org/gallery/album/entire_collection/pr2006014a/"
+   }
+  ]
+ },
+ {
+  "messier": 83,
+  "wikidata": "Q14030",
+  "types": [
+   "galaxie spirale",
+   "galaxie à sursaut de formation d'étoiles",
+   "source de raie HI",
+   "source astrophysique de rayons X",
+   "source d'infrarouge"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier83%20-%20Heic1403a.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Outskirts%20of%20the%20Southern%20Pinwheel%20Galaxy%20%28noirlab2429a%29.jpg"
+  ],
+  "labelFr": "M83",
+  "labelEn": "Messier 83",
+  "constFr": "Hydre",
+  "mag": "7.52",
+  "links": "56",
+  "dist": "15000000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier83 - Heic1403a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Messier83_-_Heic1403a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 11405,
+    "height": 7419,
+    "license": "Public domain",
+    "artist": "Credit: NASA, ESA, and the Hubble Heritage Team (STScI/AURA) Acknowledgement: William Blair (Johns Hopkins University)",
+    "credit": "https://www.spacetelescope.org/images/heic1403a/"
+   },
+   {
+    "file": "File:The Outskirts of the Southern Pinwheel Galaxy (noirlab2429a).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/The_Outskirts_of_the_Southern_Pinwheel_Galaxy_%28noirlab2429a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 7270,
+    "height": 6118,
+    "license": "CC BY 4.0",
+    "artist": "CTIO/NOIRLab/DOE/NSF/AURA Image processing: T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), D. de Martin (NSF NOIRLab) & M. Zamani (NSF NOIRLab)",
+    "credit": "The Outskirts of the Southern Pinwheel Galaxy"
+   }
+  ]
+ },
+ {
+  "messier": 84,
+  "wikidata": "Q92258118",
+  "types": [
+   "galaxie elliptique",
+   "galaxie lenticulaire",
+   "source submillimétrique",
+   "source astrophysique de rayons X",
+   "galaxie de Seyfert de type 2",
+   "source d'infrarouge"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Phot-04a-03-hires.jpg"
+  ],
+  "labelFr": "M84",
+  "labelEn": "Messier 84",
+  "constFr": "Vierge",
+  "mag": "10.49",
+  "links": "56",
+  "dist": "55000000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Phot-04a-03-hires.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Phot-04a-03-hires.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4252,
+    "height": 3933,
+    "license": "CC BY 4.0",
+    "artist": "ESO",
+    "credit": "http://www.eso.org/gallery/v/ESOPIA/Galaxies/phot-04a-03-hires.jpg.html"
+   }
+  ]
+ },
+ {
+  "messier": 85,
+  "wikidata": "Q14035",
+  "types": [
+   "galaxie elliptique",
+   "galaxie lenticulaire",
+   "source astrophysique de rayons X"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%2085%20Hubble%20WikiSky.jpg"
+  ],
+  "labelFr": "M85",
+  "labelEn": "Messier 85",
+  "constFr": "Chevelure de Bérénice",
+  "mag": "9.1",
+  "links": "54",
+  "dist": "51700000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier 85 Hubble WikiSky.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Messier_85_Hubble_WikiSky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3200,
+    "height": 3200,
+    "license": "Public domain",
+    "artist": "en:NASA, en:STScI, en:WikiSky",
+    "credit": "http://wikisky.org/snapshot?img_size=&img_res=&ra=12.42336&de=18.1897&angle=0.04355&projection=tan&rotation=9.4&survey=astrophoto&img_id=905630&width=3200&height=3200&img_borders=0&interpolation=bicub"
+   }
+  ]
+ },
+ {
+  "messier": 86,
+  "wikidata": "Q92258250",
+  "types": [
+   "galaxie elliptique",
+   "galaxie lenticulaire",
+   "source de raie HI",
+   "source astrophysique de rayons X",
+   "source d'infrarouge"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%2086%20Hubble%20WikiSky.jpg"
+  ],
+  "labelFr": "M86",
+  "labelEn": "Messier 86",
+  "constFr": "Vierge",
+  "mag": "8.9",
+  "links": "54",
+  "dist": "56000000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier 86 Hubble WikiSky.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Messier_86_Hubble_WikiSky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3280,
+    "height": 3280,
+    "license": "Public domain",
+    "artist": "en:NASA, en:STScI, en:WikiSky",
+    "credit": "http://wikisky.org/snapshot?img_size=&img_res=&ra=12.43665&de=12.94896&angle=0.04652&projection=tan&rotation=52.572&survey=astrophoto&img_id=905631&width=3280&height=3280&img_borders=0&interpolation=b"
+   }
+  ]
+ },
+ {
+  "messier": 87,
+  "wikidata": "Q14041",
+  "types": [
+   "galaxie elliptique",
+   "source radio",
+   "source astrophysique de rayons X",
+   "source d'infrarouge",
+   "galaxie la plus brillante de l'amas"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M87-full%20jpg.jpg"
+  ],
+  "labelFr": "M87",
+  "labelEn": "Messier 87",
+  "constFr": "Vierge",
+  "mag": "8.63",
+  "links": "65",
+  "dist": "53900000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M87-full jpg.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/M87-full_jpg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3854,
+    "height": 3815,
+    "license": "Public domain",
+    "artist": "Credits: NASA, ESA and the Hubble Heritage Team (STScI/AURA); Acknowledgment: P. Cote (Herzberg Institute of Astrophysics) and E. Baltz (Stanford University)",
+    "credit": "https://www.nasa.gov/feature/goddard/2017/messier-87"
+   }
+  ]
+ },
+ {
+  "messier": 88,
+  "wikidata": "Q14048",
+  "types": [
+   "galaxie spirale",
+   "galaxie de Seyfert de type 2"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M88s.jpg"
+  ],
+  "labelFr": "M88",
+  "labelEn": "Messier 88",
+  "constFr": "Chevelure de Bérénice",
+  "mag": "13.18",
+  "links": "53",
+  "dist": "65000000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M88s.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/M88s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1500,
+    "height": 1189,
+    "license": "CC BY-SA 3.0 us",
+    "artist": "Credit Line and Copyright Adam Block/Mount Lemmon SkyCenter/University of Arizona",
+    "credit": "http://www.caelumobservatory.com/gallery/m88.shtml"
+   }
+  ]
+ },
+ {
+  "messier": 89,
+  "wikidata": "Q14337",
+  "types": [
+   "galaxie elliptique",
+   "source radio",
+   "source astrophysique de rayons X",
+   "LINER"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%20089%20Hubble%20WikiSky.jpg"
+  ],
+  "labelFr": "M89",
+  "labelEn": "Messier 89",
+  "constFr": "Vierge",
+  "mag": "9.75",
+  "links": "54",
+  "dist": "51700000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier 089 Hubble WikiSky.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Messier_089_Hubble_WikiSky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3200,
+    "height": 3200,
+    "license": "Public domain",
+    "artist": "en:NASA, en:STScI, en:WikiSky",
+    "credit": "en:WikiSky's snapshot tool - [1]; underlying source here."
+   }
+  ]
+ },
+ {
+  "messier": 90,
+  "wikidata": "Q14343",
+  "types": [
+   "source de raie HI",
+   "source astrophysique de rayons X",
+   "galaxie anémique",
+   "galaxie de Seyfert de type 2",
+   "source d'infrarouge"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier90%20-%20SDSS%20DR14%20%28panorama%29.jpg"
+  ],
+  "labelFr": "M90",
+  "labelEn": "Messier 90",
+  "constFr": "Vierge",
+  "mag": "9.54",
+  "links": "55",
+  "dist": "60000000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier90 - SDSS DR14 (panorama).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Messier90_-_SDSS_DR14_%28panorama%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2000,
+    "height": 2000,
+    "license": "CC BY 4.0",
+    "artist": "Sloan Digital Sky Survey",
+    "credit": "http://skyserver.sdss.org/dr14/SkyServerWS/ImgCutout/getjpeg?TaskName=Skyserver.Chart.Image&ra=189.207567&dec=+13.162869&scale=0.42&width=2000&height=2000&opt=&query="
+   }
+  ]
+ },
+ {
+  "messier": 91,
+  "wikidata": "Q14344",
+  "types": [
+   "galaxie spirale",
+   "LINER",
+   "source de raie HI",
+   "source d'infrarouge"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M91s.jpg"
+  ],
+  "labelFr": "M91",
+  "labelEn": "Messier 91",
+  "constFr": "Chevelure de Bérénice",
+  "mag": "13.57",
+  "links": "54",
+  "dist": "55900000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M91s.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/M91s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1598,
+    "height": 1207,
+    "license": "CC BY-SA 3.0 us",
+    "artist": "Credit Line and Copyright Adam Block/Mount Lemmon SkyCenter/University of Arizona",
+    "credit": "http://www.caelumobservatory.com/gallery/m91.shtml / http://www.caelumobservatory.com/mlsc/m91s.jpg"
+   }
+  ]
+ },
+ {
+  "messier": 92,
+  "wikidata": "Q78262275",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier92%20-%20SDSS%20DR14%20%28panorama%29.jpg"
+  ],
+  "labelFr": "M92",
+  "labelEn": "Messier 92",
+  "constFr": "Hercule",
+  "mag": "6.52",
+  "links": "55",
+  "dist": "27000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier92 - SDSS DR14 (panorama).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Messier92_-_SDSS_DR14_%28panorama%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2048,
+    "height": 2048,
+    "license": "CC BY 4.0",
+    "artist": "Sloan Digital Sky Survey",
+    "credit": "http://skyserver.sdss.org/dr14/SkyServerWS/ImgCutout/getjpeg?TaskName=Skyserver.Chart.Image&ra=259.28079&dec=+43.13594&scale=0.3515625&width=2048&height=2048&opt=&query="
+   }
+  ]
+ },
+ {
+  "messier": 93,
+  "wikidata": "Q14347",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%20object%20093.jpg"
+  ],
+  "labelFr": "M93",
+  "labelEn": "Messier 93",
+  "constFr": "Poupe",
+  "mag": "6.2",
+  "links": "54",
+  "dist": "3380",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier object 093.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Messier_object_093.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 300,
+    "height": 300,
+    "license": "Public domain",
+    "artist": "",
+    "credit": ""
+   }
+  ]
+ },
+ {
+  "messier": 94,
+  "wikidata": "Q14349",
+  "types": [
+   "galaxie spirale",
+   "galaxie de Seyfert",
+   "source astrophysique de rayons X",
+   "source radio"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%2094.jpg"
+  ],
+  "labelFr": "M94",
+  "labelEn": "Messier 94",
+  "constFr": "Chiens de chasse",
+  "mag": "8.24",
+  "links": "56",
+  "dist": "16000000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier 94.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Messier_94.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1200,
+    "height": 1200,
+    "license": "CC BY-SA 3.0",
+    "artist": "R Jay Gabany (Blackbird Obs.)",
+    "credit": "original: http://www.cosmotography.com/images/small_new_m94.html enhanced: http://jean-baptiste-faure.blogspot.com/2012/01/m94-outer-disk-actively-engaged-in-star.html"
+   }
+  ]
+ },
+ {
+  "messier": 95,
+  "wikidata": "Q14351",
+  "types": [
+   "galaxie spirale barrée",
+   "source de raie HI",
+   "source d'infrarouge"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/The%20VLT%20goes%20lion%20hunting.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%2095%20%282026%29.jpg"
+  ],
+  "labelFr": "M95",
+  "labelEn": "Messier 95",
+  "constFr": "Lion",
+  "mag": "9.73",
+  "links": "54",
+  "dist": "309.8",
+  "distUnit": "parsec",
+  "photoInfo": [
+   {
+    "file": "File:The VLT goes lion hunting.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/The_VLT_goes_lion_hunting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2043,
+    "height": 2044,
+    "license": "CC BY 3.0",
+    "artist": "ESO",
+    "credit": "http://www.eso.org/public/images/potw1212a/"
+   },
+   {
+    "file": "File:Messier 95 (2026).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Messier_95_%282026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3990,
+    "height": 4034,
+    "license": "CC0",
+    "artist": "Image credit: NASA, ESA, J. Lee (STScI), and R. Chandar (University of Toledo); Image Processing: Gladys Kober (NASA/Catholic University of America)",
+    "credit": "https://www.flickr.com/photos/nasahubble/55155267246/"
+   }
+  ]
+ },
+ {
+  "messier": 96,
+  "wikidata": "Q14354",
+  "types": [
+   "galaxie spirale",
+   "source submillimétrique",
+   "source de raie HI",
+   "source d'infrarouge"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%203368%20ESO.jpg"
+  ],
+  "labelFr": "M96",
+  "labelEn": "Messier 96",
+  "constFr": "Lion",
+  "mag": "9.25",
+  "links": "54",
+  "dist": "34800000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:NGC 3368 ESO.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/NGC_3368_ESO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2045,
+    "height": 2044,
+    "license": "CC BY 3.0",
+    "artist": "ESO/Oleg Maliy",
+    "credit": "http://www.eso.org/public/images/potw1143a/"
+   }
+  ]
+ },
+ {
+  "messier": 97,
+  "wikidata": "Q14359",
+  "types": [
+   "nébuleuse planétaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Owl%20Nebula%20M97%20Goran%20Nilsson%20%26%20The%20Liverpool%20Telescope.jpg"
+  ],
+  "labelFr": "nébuleuse du Hibou",
+  "labelEn": "Owl Nebula",
+  "constFr": "Grande Ourse",
+  "mag": "15.777",
+  "links": "59",
+  "dist": "2600",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:The Owl Nebula M97 Goran Nilsson & The Liverpool Telescope.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/The_Owl_Nebula_M97_Goran_Nilsson_%26_The_Liverpool_Telescope.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1967,
+    "height": 1948,
+    "license": "CC BY-SA 4.0",
+    "artist": "Göran Nilsson & The Liverpool Telescope",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "messier": 98,
+  "wikidata": "Q14361",
+  "types": [
+   "galaxie spirale",
+   "source astrophysique de rayons X",
+   "LINER",
+   "source de raie HI",
+   "source d'infrarouge"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%2098.jpg"
+  ],
+  "labelFr": "M98",
+  "labelEn": "Messier 98",
+  "constFr": "Chevelure de Bérénice",
+  "mag": "10.14",
+  "links": "55",
+  "dist": "57500000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier 98.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Messier_98.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1020,
+    "height": 850,
+    "license": "CC BY 4.0",
+    "artist": "ESO Acknowledgements: Flickr user jbarring",
+    "credit": "http://www.eso.org/public/images/potw1636a/"
+   }
+  ]
+ },
+ {
+  "messier": 99,
+  "wikidata": "Q14364",
+  "types": [
+   "source astrophysique de rayons X",
+   "galaxie spirale de grand style",
+   "source submillimétrique",
+   "source de raie HI",
+   "source d'infrarouge"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M99s.jpg"
+  ],
+  "labelEn": "Messier 99",
+  "constFr": "Chevelure de Bérénice",
+  "mag": "9.87",
+  "links": "55",
+  "dist": "45000000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M99s.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/M99s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1189,
+    "height": 859,
+    "license": "CC BY-SA 3.0 us",
+    "artist": "Credit Line and Copyright Adam Block/Mount Lemmon SkyCenter/University of Arizona",
+    "credit": "http://www.caelumobservatory.com/gallery/m99.shtml"
+   }
+  ]
+ },
+ {
+  "messier": 100,
+  "wikidata": "Q14365",
+  "types": [
+   "galaxie spirale",
+   "source astrophysique de rayons X",
+   "noyau galactique actif",
+   "source de raie HI",
+   "source d'infrarouge"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%20100%20and%20Supernova%20SN%202006X.jpg"
+  ],
+  "labelEn": "Messier 100",
+  "constFr": "Chevelure de Bérénice",
+  "mag": "9.35",
+  "links": "56",
+  "dist": "45000000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier 100 and Supernova SN 2006X.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Messier_100_and_Supernova_SN_2006X.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1879,
+    "height": 1955,
+    "license": "CC BY 4.0",
+    "artist": "ESO/IDA/Danish 1.5 m/R. Gendler, J.-E. Ovaldsen, C. C. Thöne and C. Féron",
+    "credit": "http://www.eso.org/public/images/eso-m100/"
+   }
+  ]
+ },
+ {
+  "messier": 101,
+  "wikidata": "Q14371",
+  "types": [
+   "galaxie en interaction"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M101%20hires%20STScI-PRC2006-10a.jpg"
+  ],
+  "labelFr": "M101",
+  "labelEn": "Pinwheel Galaxy",
+  "constFr": "Grande Ourse",
+  "mag": "7.86",
+  "links": "66",
+  "dist": "27000000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M101 hires STScI-PRC2006-10a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/M101_hires_STScI-PRC2006-10a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 15852,
+    "height": 12392,
+    "license": "CC BY 4.0",
+    "artist": "Credit: Image: European Space Agency & NASA Acknowledgements: Project Investigators for the original Hubble data: K.D. Kuntz (GSFC), F. Bresolin (University of Hawaii), J. Trauger (JPL), J. Mould (NOAO), and Y.-H. Chu (University of Illinois, Urbana) Image processing: Davide De Martin (ESA/Hubble) CFHT image: Canada-France-Hawaii Telescope/J.-C. Cuillandre/Coelum NOAO image: George Jacoby, Bruce Bohannan, Mark Hanna/NOAO/AURA/NSF",
+    "credit": "https://esahubble.org/news/heic0602/ (direct link) See also: https://esahubble.org/images/heic0602a/"
+   }
+  ]
+ },
+ {
+  "messier": 102,
+  "wikidata": "Q14374",
+  "types": [
+   "galaxie lenticulaire",
+   "galaxie vue par la tranche"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Ngc5866%20hst%20big.png"
+  ],
+  "labelFr": "M102",
+  "labelEn": "Messier 102",
+  "constFr": "Dragon",
+  "mag": "9.89",
+  "links": "45",
+  "dist": "14.72",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:Ngc5866 hst big.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Ngc5866_hst_big.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3190,
+    "height": 3756,
+    "license": "Public domain",
+    "artist": "NASA, ESA, and The Hubble Heritage Team (STScI/AURA)",
+    "credit": "https://www.spacetelescope.org/images/opo0624a/ (direct link) http://hubblesite.org/newscenter/archive/releases/2006/24/image/a (direct link)"
+   }
+  ]
+ },
+ {
+  "messier": 103,
+  "wikidata": "Q14376",
+  "types": [
+   "amas ouvert"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%20object%20103.jpg"
+  ],
+  "labelFr": "M103",
+  "labelEn": "Messier 103",
+  "constFr": "Cassiopée",
+  "mag": "7.4",
+  "links": "54",
+  "dist": "8500",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier object 103.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Messier_object_103.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 314,
+    "height": 314,
+    "license": "Public domain",
+    "artist": "",
+    "credit": ""
+   }
+  ]
+ },
+ {
+  "messier": 104,
+  "wikidata": "Q91461627",
+  "types": [
+   "galaxie particulière",
+   "galaxie vue par la tranche"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M104%20ngc4594%20sombrero%20galaxy%20hi-res.jpg"
+  ],
+  "labelFr": "Galaxie du Sombrero",
+  "labelEn": "Sombrero Galaxy",
+  "constFr": "Vierge",
+  "mag": "8",
+  "links": "66",
+  "dist": "13",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:M104 ngc4594 sombrero galaxy hi-res.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/M104_ngc4594_sombrero_galaxy_hi-res.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 11472,
+    "height": 6429,
+    "license": "Public domain",
+    "artist": "NASA/ESA and The Hubble Heritage Team (STScI/AURA)",
+    "credit": "http://www.spacetelescope.org/images/opo0328a/ ([cdn.spacetelescope.org/archives/images/screen/opo0328a.jpg direct link]) http://hubblesite.org/newscenter/newsdesk/archive/releases/2003/28/image/a"
+   }
+  ]
+ },
+ {
+  "messier": 105,
+  "wikidata": "Q14377",
+  "types": [
+   "galaxie elliptique",
+   "LINER",
+   "source de raie HI"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier105%20-%20HST%20-%20Potw1901a.jpg"
+  ],
+  "labelFr": "M105",
+  "labelEn": "Messier 105",
+  "constFr": "Lion",
+  "mag": "9.76",
+  "links": "55",
+  "dist": "8.1",
+  "distUnit": "megaparsec",
+  "photoInfo": [
+   {
+    "file": "File:Messier105 - HST - Potw1901a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Messier105_-_HST_-_Potw1901a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 7572,
+    "height": 7676,
+    "license": "CC BY 4.0",
+    "artist": "Credit: ESA/Hubble & NASA, C. Sarazin et al.",
+    "credit": "https://www.spacetelescope.org/images/potw1901a/"
+   }
+  ]
+ },
+ {
+  "messier": 106,
+  "wikidata": "Q4658",
+  "types": [
+   "galaxie spirale",
+   "galaxie de Seyfert de type 2",
+   "maser astronomique",
+   "source astrophysique de rayons X"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%20106%20visible%20and%20infrared%20composite.jpg"
+  ],
+  "labelFr": "M106",
+  "labelEn": "Messier 106",
+  "constFr": "Chiens de chasse",
+  "mag": "8.41",
+  "links": "61",
+  "dist": "23800000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier 106 visible and infrared composite.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Messier_106_visible_and_infrared_composite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 7910,
+    "height": 6178,
+    "license": "Public domain",
+    "artist": "NASA, ESA, the Hubble Heritage Team (STScI/AURA), and R. Gendler (for the Hubble Heritage Team). Acknowledgment: J. GaBany",
+    "credit": "http://www.spacetelescope.org/news/heic1302/ (see also http://hubblesite.org/newscenter/archive/releases/2013/06/)"
+   }
+  ]
+ },
+ {
+  "messier": 107,
+  "wikidata": "Q4755",
+  "types": [
+   "amas globulaire"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Globular%20Cluster%20M%20107.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M107map.png",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%20107%20Hubble%20WikiSky.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/The%20globular%20star%20cluster%20Messier%20107.jpg"
+  ],
+  "labelFr": "M107",
+  "labelEn": "Messier 107",
+  "constFr": "Ophiuchus",
+  "mag": "8.85",
+  "links": "52",
+  "dist": "20550",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Globular Cluster M 107.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Globular_Cluster_M_107.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4103,
+    "height": 4189,
+    "license": "CC BY 3.0",
+    "artist": "ESA/Hubble & NASA",
+    "credit": "https://www.spacetelescope.org/images/potw1229a/"
+   },
+   {
+    "file": "File:M107map.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/M107map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 600,
+    "height": 526,
+    "license": "CC BY 3.0",
+    "artist": "Roberto Mura",
+    "credit": "Own work"
+   },
+   {
+    "file": "File:Messier 107 Hubble WikiSky.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Messier_107_Hubble_WikiSky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4200,
+    "height": 4200,
+    "license": "Public domain",
+    "artist": "en:NASA, en:STScI, en:WikiSky",
+    "credit": "en:WikiSky's snapshot tool - [1]"
+   },
+   {
+    "file": "File:The globular star cluster Messier 107.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/The_globular_star_cluster_Messier_107.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 7830,
+    "height": 7134,
+    "license": "CC BY 4.0",
+    "artist": "ESO/ESO Imaging Survey",
+    "credit": "http://www.eso.org/public/images/eso1048a/"
+   }
+  ]
+ },
+ {
+  "messier": 108,
+  "wikidata": "Q4751",
+  "types": [
+   "galaxie à sursaut de formation d'étoiles",
+   "galaxie vue par la tranche"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier108%20-%20SDSS%20DR%2014%20%28panorama%29.jpg"
+  ],
+  "labelFr": "M108",
+  "labelEn": "Messier 108",
+  "constFr": "Grande Ourse",
+  "mag": "7.041",
+  "links": "52",
+  "dist": "31000000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier108 - SDSS DR 14 (panorama).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Messier108_-_SDSS_DR_14_%28panorama%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2048,
+    "height": 1080,
+    "license": "CC BY 4.0",
+    "artist": "Sloan Digital Sky Survey",
+    "credit": "http://skyserver.sdss.org/dr14/SkyServerWS/ImgCutout/getjpeg?TaskName=Skyserver.Chart.Image&ra=167.879029&dec=+55.674122&scale=0.3515625&width=2048&height=1080&opt=&query="
+   }
+  ]
+ },
+ {
+  "messier": 109,
+  "wikidata": "Q4746",
+  "types": [
+   "galaxie spirale barrée"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier109%20-%20SDSS%20DR14%20%28panorama%29.jpg"
+  ],
+  "labelFr": "M109",
+  "labelEn": "Messier 109",
+  "constFr": "Grande Ourse",
+  "mag": "6.937",
+  "links": "55",
+  "dist": "85000000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:Messier109 - SDSS DR14 (panorama).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Messier109_-_SDSS_DR14_%28panorama%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2048,
+    "height": 1440,
+    "license": "CC BY 4.0",
+    "artist": "Sloan Digital Sky Survey",
+    "credit": "http://skyserver.sdss.org/dr14/SkyServerWS/ImgCutout/getjpeg?TaskName=Skyserver.Chart.Image&ra=179.399933&dec=+53.374519&scale=0.396&width=2048&height=1440&opt=&query="
+   }
+  ]
+ },
+ {
+  "messier": 110,
+  "wikidata": "Q4662",
+  "types": [
+   "galaxie naine elliptique"
+  ],
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M110%20-%20Noao-m110.jpg"
+  ],
+  "labelEn": "Messier 110",
+  "constFr": "Andromède",
+  "mag": "8.07",
+  "links": "59",
+  "dist": "2900000",
+  "distUnit": "light-year",
+  "photoInfo": [
+   {
+    "file": "File:M110 - Noao-m110.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/M110_-_Noao-m110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1700,
+    "height": 2000,
+    "license": "CC BY 4.0",
+    "artist": "Credit:NOIRLab/NSF/AURA",
+    "credit": "https://noirlab.edu/public/images/noao-m110/"
+   }
+  ]
+ }
+]

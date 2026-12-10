@@ -73,11 +73,22 @@ public class Card3DStudio : MonoBehaviour
         if (prismatic) SetEdgeColor(Color.HSVToRGB(Mathf.Repeat(Time.time * 0.12f, 1f), 0.5f, 1f));
     }
 
+    // Au repos : caméras éteintes, cartes filmées figées (sinon leur Canvas est reconstruit à chaque image pour rien)
+    // et images de rendu libérées (~70 Mo) ; elles sont recréées au prochain affichage.
     void SetCameras(bool on)
     {
         frontCamera.enabled = on;
         backCamera.enabled = on;
         viewCamera.enabled = on;
+        frontView.enabled = on;
+        backView.enabled = on;
+        frontView.GetComponentInParent<Canvas>().enabled = on;
+        backView.GetComponentInParent<Canvas>().enabled = on;
+        foreach (var c in new[] { frontCamera, backCamera, viewCamera })
+        {
+            if (on) c.targetTexture.Create();
+            else c.targetTexture.Release();
+        }
     }
 
     // Couleur de la tranche = couleur de la rareté (seulement le matériau n°2, sans copier le matériau)

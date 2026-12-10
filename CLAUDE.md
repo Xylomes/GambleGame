@@ -51,6 +51,14 @@ Canvas             (Screen Space - Camera, 1080×1920)
 - **Animations** : `Tween` (système maison : `Tween.Scale / Move / Fade / Punch / Delay`). **Sons** : `Sfx`, tous fabriqués par code. **Effets** : `Juice` (Shake, Flash, Burst, BloomPulse, HitStop…).
 - **Sauvegarde** : `Save.cs` (PlayerPrefs, clé `cielprofond_save_v2`). Enregistre `keys[]` + `counts[]` + `prismCounts[]` ; au chargement, les nombres sont remis dans l'ordre des cartes grâce aux clés (ajouter des cartes ne décale rien). Pendant la partie on utilise `counts[card.id]`. L'ancienne sauvegarde `v1` (cartes inventées) est ignorée.
 
+### Performances (règles à garder)
+- **Animer la transparence d'une image UI à chaque image : `graphic.canvasRenderer.SetAlpha(a)`**, pas `graphic.color` (changer `.color` reconstruit la forme à chaque image). Utilisé par `Starfield` (scintillement), `Juice` (particules : taille posée une fois puis `localScale`), `CardView.SetGlow`.
+- Ne pas réécrire un `Text` à chaque image : le faire seulement quand la valeur change (ex. `HomeScreen.Refresh`).
+- `Card3DStudio` au repos : caméras éteintes, cartes filmées et leurs Canvas désactivés, textures de rendu libérées (`Release`) ; recréées dans `Show`.
+- Textures de la carte 3D : faces `CardFront/CardBack` en `B10G11R11` (HDR sans transparence, le matériau est opaque), sans anti-crénelage, profondeur `D24S8` (le stencil sert aux masques UI) ; `Card3DView` reste en `RGBA16F` (transparence nécessaire) avec anti-crénelage ×2.
+- Bloom (`PostFX.asset`) en `Downscale = Quarter`.
+- Mesurer : dans l'éditeur, `EditorLoop` (~15 ms) est le temps de Unity lui-même, pas du jeu. Le compteur « GC Allocated In Frame » inclut l'éditeur : utiliser le Profiler (colonne GC Alloc du PlayerLoop) pour le jeu seul.
+
 ### Astuces pour tester avec Unity MCP
 - En mode Play, exécuter `Application.runInBackground = true;`, sinon le jeu avance à peine quand l'éditeur n'est pas au premier plan.
 - Si Unity recompile pendant le mode Play, les variables statiques sont remises à zéro (`GameManager.I` devient null) : arrêter et relancer le mode Play.
@@ -79,6 +87,23 @@ Canvas             (Screen Space - Camera, 1080×1920)
 
 - **10/12/2026** — **Bordure solaire intégrée au jeu (Supernova seulement)** : plasma qui coule dans le bord, filets dorés qui respirent, 4 étoiles qui scintillent aux coins, ajoutés sur la face avant filmée de `Card3DStudio` et pilotés par `SupernovaFX`. Textures déplacées de `Assets/Test3D/` vers `Assets/Card3D/`. Testé en mode Play (vue détaillée du Soleil : bordure visible, tout s'éteint à la fermeture). Visible seulement sur la carte 3D (vue détaillée, révélation dans le booster), pas sur les petites cartes 2D de la collection.
 - **10/12/2026** — **Bordure solaire sur toutes les cartes Supernova** (demande de l'utilisateur : la collection montrait encore l'ancien bord) : les 7 objets sont passés dans le prefab `Card`, animés par `CardView` (code retiré de `SupernovaFX`) ; les copies posées à la main (carte filmée de Main, scène de test) sont supprimées. Testé en mode Play : seul le Soleil l'a dans la grille, elle s'anime, et la vue 3D l'a toujours.
+- **10/12/2026** — **Ajout des 1000 cartes commencé** (arrêt à 16h30 demandé par l'utilisateur) : 1er lot = **catalogue de Messier (110 objets, set « Ciel profond »)**.
+  - `Tools/CardData/fetch_messier.py` → `catalog_messier.json` : les 110 objets lus sur Wikidata (nom FR, type, constellation, distance, magnitude, photo Commons, nombre de langues Wikipédia = célébrité, de 45 à 118). 110/110 trouvés, tous avec photo. 6 sans nom français (ex. M3 → garder « M3 »). Distances en unités mélangées (pc, kpc, Mpc, années-lumière) : à convertir en années-lumière.
+  - `Tools/CardData/check_licenses.py <catalogue>` : ajoute licence + auteur de chaque photo (API Commons). Résultat Messier : **43 domaine public/CC0, 34 CC BY, 34 CC BY-SA**.
+  - ✔ **Décidé (10/12/2026) : le jeu ne sera pas publié → les licences et crédits des photos ne sont pas un problème.** Toutes les photos (domaine public, CC BY, CC BY-SA) peuvent être utilisées, sans crédit sur la carte. On garde quand même les infos de crédit dans les données (gratuit, utile si un jour ça change).
+  - **Prochaines étapes** : `build_cards.py` doit lire les catalogues (stats auto : type, constellation, distance en a.-l. ; rareté selon les langues), écrire 110 phrases d'ambiance (pas copiées de Wikipédia), télécharger les photos, vérifier en planche-contact ; puis constellations, étoiles, exploration.
+  - Recherche par nom dans la collection : code écrit dans `CollectionScreen` (`SetSearch`, champ `searchField`), **pas encore de champ dans la scène** (à faire).
+- **10/12/2026** — **Préparation du jeu pour 1000 cartes (1re partie, arrêtée à 16h30 à la demande de l'utilisateur)** :
+  - Photos : script éditeur `Assets/Editor/CardPhotoImporter.cs` → toute photo de `Resources/Cards/Photos` est importée en **1024 px max**, compressée, sans mipmaps (automatique pour les futures photos).
+  - Mémoire : `Proc.Photo` ne garde plus que les **40 dernières photos** utilisées (`Resources.UnloadAsset` sur les plus anciennes).
+  - **Un set par carte** : champ `"set"` dans `cards.json` (écrit par `build_cards.py`), `CardDef.set` / `setNumber` / `SetCount`, `CardDatabase.Sets` et `InSet(set)`. Le bas de la carte, la vue détaillée et les silhouettes affichent le numéro **dans le set** (ex. 04/30). `CardDef.Number` reste le numéro dans le grand album. `CardDatabase.SetName` supprimé.
+  - **Collection** : bouton `Btn_Album` (scène, sous le titre, On Pressed → `CollectionScreen.NextSet`) qui passe du **grand album « TOUTES LES CARTES »** à chaque set, puis revient. Progression, barre et compteurs des filtres suivent l'album choisi. `Progress`, `ProgressBar`, `Filters` descendus de 90 px, grille raccourcie d'autant.
+  - Testé : compilation sans erreur, photos ≤ 1024 px, sets lus (Soleil 1/30, Éris 30/30), bouton d'album en mode Play (TOUTES LES CARTES → SYSTÈME SOLAIRE → retour).
+  - **Reste à faire** : recherche par nom, filtre par famille, tri ; vérifier la grille sur un vrai écran portrait (dans la Game view non portrait de l'éditeur, la 1re rangée de cartes dépasse en haut) ; scripts automatiques (catalogues → cartes, recherche de photos) ; raretés automatiques ; puis les cartes elles-mêmes.
+- **10/12/2026** — Préparation de l'ajout de **1000 cartes** : liste de ce qui bloque dans le code écrite dans l'idée 2 (« 7 bis »). Nouvelle idée 5 notée : version alternative ultra-rare des cartes les plus rares.
+- **10/12/2026** — **Nom du set et numéro de la carte lisibles** (ils étaient à moitié cachés sous le bord épais des cartes rares) : dans le prefab `Card`, `Set` et `Number` remontés à 28–50 px du bas (au-dessus du bord de 22), blancs à 90 % (avant 45 %) avec un contour noir (`Outline`). Testé en mode Play (Soleil en vue détaillée).
+- **10/12/2026** — **Bug corrigé : coin carré de la photo visible sur les cartes pleine carte** (Nébuleuse/Supernova, ex. Terre en 3D) : `FullArtGroup` du prefab `Card` coupait la photo en rectangle (`RectMask2D` seulement). Ajout d'un `Mask` arrondi invisible sur `FullArtGroup` (même sprite `Rounded` découpé que `Inner`) → la photo suit les coins arrondis. Testé en mode Play (Terre en 3D penchée : coins propres).
+- **10/12/2026** — **Optimisation** (demande de l'utilisateur : « que ça lag beaucoup moins ») : voir « Performances » plus haut. Mesuré au Profiler en mode Play (temps du jeu, hors éditeur) : accueil ~7,5 ms → ~0,7 ms par image (reconstruction UI 1,4 ms → ~0 ; attente GPU 3,9 ms → ~0) ; vue 3D < 3 ms ; booster ~1 ms en moyenne (un seul pic ~9 ms quand les 5 cartes apparaissent). Aucune allocation mémoire par image dans le jeu. Mémoire des textures 3D réduite (faces 2× plus légères, sans MSAA) et libérée au repos. Sauvegarde de l'utilisateur copiée avant le test du booster et remise après.
 - **10/12/2026** — **Rotation au doigt de la carte 3D : sens horizontal inversé** (demande de l'utilisateur : glisser à droite la tournait à gauche). Plusieurs essais dans `Card3DDisplay.OnDrag` (et `Card3DTest`). Réglage actuel (pas encore confirmé par l'utilisateur à la souris) : `drag += (-delta.x, delta.y)` → **la carte regarde là où va le doigt** (glisser à droite = elle regarde à droite ; glisser vers le bas = elle regarde vers le bas).
 - **10/12/2026** — **Bug corrigé : le halo passait devant la carte quand on la tourne** (la moitié qui part en arrière passait derrière le halo et les rayons). Correction : matériaux `FX_*` dessinés avant la carte (file 1990), déplacés de `Assets/Test3D/` vers `Assets/Card3D/`. 1er essai raté : la file réglée dans l'asset était remise à 3000 par URP au chargement → réglée au lancement dans `SupernovaFX.Awake`. Testé en mode Play (carte penchée en diagonale, et à moitié retournée à 60°) : plus rien devant.
 - **10/12/2026** — **Bug corrigé : scripts manquants** sur `HomeScreen/Floater` (`Bob` : le booster de l'accueil ne flottait pas) et `World/SafeArea` (zone sûre des écrans à encoche inactive). Cause : `Spinner`, `Bob`, `SafeArea` et `TiltInput` étaient tous dans `Misc.cs`, et Unity n'accroche un composant que si le fichier porte le nom de la classe. Correction : `Misc.cs` renommé `Spinner.cs` (même GUID, les `Spinner` restent branchés) + `Bob.cs`, `SafeArea.cs`, `TiltInput.cs` ; composants rebranchés avec leurs réglages. Testé en mode Play : le booster flotte, plus d'avertissement. **Règle : une classe MonoBehaviour = un fichier du même nom.**
@@ -200,6 +225,20 @@ Des boosters « tous sets » et des boosters de set précis (ex. booster *Systè
 2. **Étape 2 (~3 000 cartes)** : toutes les étoiles nommées par l'UAI, toutes les lunes connues, les plus beaux objets NGC/Caldwell, les exoplanètes célèbres, les missions spatiales, les astronautes (vrais noms et photos, décidé le 10/12/2026). Ajout de la recherche, des tris et du téléchargement des photos.
 3. **Étape 3 (10 000 cartes et plus)** : exoplanètes, astéroïdes et comètes nommés, en illustrations générées à partir des vraies données. Nouveaux sets publiés comme des « extensions » au fil du temps.
 
+**7 bis. Préparation du passage à 1000 cartes (10/12/2026)** — ce qui bloque aujourd'hui, vu dans le code :
+- **Poids des photos** : 30 photos importées en 2048 px max → ~1–4 Mo chacune dans l'appli. ×1000 = plusieurs Go. → Réimporter en **1024 px max** (la carte fait ~880 px à l'écran en vue 3D), compression mobile (ASTC). Même ainsi ~300–500 Mo : il faudra **téléchargement à la demande** (idée 2, point 6) ou une partie en illustrations générées.
+- **Mémoire** : `Proc.Photo` garde chaque photo chargée pour toujours (`photoCache`). En feuilletant 1000 cartes, tout reste en mémoire → crash sur téléphone. → Libérer les photos qui ne sont plus affichées (comme `artCache`, qui garde déjà un nombre limité d'illustrations).
+- **Collection** : grille 3×3 → 112 pages pour 1000 cartes. → Ajouter onglets par set, filtre par famille, recherche par nom, tri.
+- **Sets** : `cards.json` n'a qu'un seul set (`"set"` global, `CardDatabase.SetName`). → Le set doit devenir un champ de chaque carte (affiché en bas de la carte, numéro `n/total du set`).
+- **Fabrication des cartes** : `build_cards.py` liste les cartes à la main (une ligne par carte). OK pour 30, pas pour 1000. → Script qui lit les catalogues (Wikidata, listes UAI, Messier…) et écrit les stats automatiquement ; les phrases d'ambiance à écrire par lots.
+- **Photos** : `download.py` a un choix de photo écrit à la main par carte. → Recherche automatique (NASA Image Library, Wikimedia Commons avec licence lue par l'API), puis vérification rapide en planche-contact.
+- **Raretés** : choisies à la main. → Calcul automatique selon la célébrité (nombre de langues Wikipédia), puis ajustement pour garder 60/25/10/4/1 % du nombre de cartes.
+- ✔ **Décidé (10/12/2026) pour les 1000 cartes :**
+  - **Familles** : Étoiles + constellations, Ciel profond (Messier, NGC/Caldwell), Exploration (sondes, télescopes, stations, fusées, astronautes). **Lunes et petits corps (astéroïdes, comètes) : plus tard** (à garder en mémoire).
+  - **Photo réelle obligatoire** sur chaque carte (pas d'illustration générée). ⚠ Limite : la plupart des étoiles n'ont pas de vraie photo (ce sont des points) ; il faudra peut-être des photos du ciel autour de l'étoile, ou moins d'étoiles et plus de ciel profond/exploration pour atteindre 1000.
+  - **Sets** : un set par thème (chacun son album et son %), **et en plus un grand album avec toutes les cartes et son pourcentage total**.
+  - **Photos embarquées dans l'appli** (réduites à 1024 px, compression mobile). Téléchargement à la demande éventuellement plus tard.
+
 **8. Points juridiques à vérifier avant une sortie publique**
 - Respecter la licence de chaque photo, avec les crédits dans le jeu.
 - Ne pas utiliser les logos NASA/ESA. Ne pas laisser croire que le jeu est officiel ou soutenu par une agence spatiale.
@@ -219,3 +258,9 @@ Pouvoir stocker jusqu'à 10 boosters, et en recevoir un nouveau toutes les 10 mi
 *Ajoutée le 10/12/2026*
 Utiliser les cartes de sa collection pour se battre contre des bots (IA).
 - À définir : règles du combat (stats des cartes : attaque / défense / PV / coût ?), taille du deck, déroulé d'un tour, niveaux de difficulté des bots, récompenses (boosters, poussière…).
+
+### 5. Version alternative ultra-rare des cartes les plus rares — 💡
+*Ajoutée le 10/12/2026*
+Pour les cartes les plus rares, une **chance infime** de l'obtenir dans une **autre version** (ex. autre photo, autre style ou effet spécial).
+- À définir : quelles raretés (Supernova seulement ? Nébuleuse aussi ?), la chance exacte, à quoi ressemble l'« autre version », si elle compte à part dans la collection.
+- Existe déjà : la version **prismatique** (2 % de chance pour toutes les cartes, `RarityInfo.PrismaticChance`). La nouvelle version serait bien plus rare et réservée aux cartes les plus rares.

@@ -50,9 +50,8 @@ public class Starfield : MonoBehaviour
             s.pos.y -= s.speed * dt;
             if (s.pos.y < -AH * 0.5f) { s.pos.y += AH; s.pos.x = Random.Range(-0.5f, 0.5f) * AW; }
             s.rt.anchoredPosition = s.pos - tilt * (40f * s.depth);
-            var c = s.img.color;
-            c.a = s.baseA * (0.55f + 0.45f * Mathf.Sin(t * s.freq + s.phase));
-            s.img.color = c;
+            // Scintillement via l'alpha du CanvasRenderer : ne reconstruit pas la forme (changer .color la reconstruirait à chaque image)
+            s.img.canvasRenderer.SetAlpha(s.baseA * (0.55f + 0.45f * Mathf.Sin(t * s.freq + s.phase)));
         }
         for (int i = 0; i < clouds.Count; i++)
             clouds[i].anchoredPosition = cloudBase[i] + new Vector2(Mathf.Sin(t * 0.07f + i * 2f) * 120f, Mathf.Cos(t * 0.05f + i) * 90f) - tilt * 20f;

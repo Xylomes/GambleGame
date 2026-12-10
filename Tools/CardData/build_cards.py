@@ -114,7 +114,7 @@ for (key, name, family, rarity, visual, c1, c2, size, flavor, stats, credit) in 
     keys.add(key)
     cr = credits.get(key)
     cards.append({
-        "key": key, "name": name, "family": family, "rarity": rarity, "visual": visual,
+        "key": key, "set": SET, "name": name, "family": family, "rarity": rarity, "visual": visual,
         "c1": c1, "c2": c2, "size": size, "flavor": flavor,
         "stats": [{"label": l, "value": v} for l, v in stats],
         "photo": os.path.splitext(cr["photo"])[0] if cr else "",

@@ -15,12 +15,14 @@ public class HomeScreen : GameScreen
     [SerializeField] float packScale = 0.9f;
 
     int lastPacks = -1;
+    int lastSeconds, lastDust, lastOwned;   // textes réécrits seulement quand la valeur change (pas de texte neuf à chaque image)
     bool busy;
 
     protected override void OnShow()
     {
         busy = false;
         lastPacks = -1;
+        lastSeconds = lastDust = lastOwned = int.MinValue;
         pack.rt.localScale = Vector3.one * packScale;
         packBtn.baseScale = packScale;
         UpdateSoundButton();
@@ -51,11 +53,17 @@ public class HomeScreen : GameScreen
             openBtn.interactable = d.packs > 0;
             openBtn.SetColor(d.packs > 0 ? Gui.Gold : Gui.Grey);
         }
-        timerText.text = d.packs >= Save.MaxPacks
-            ? "Réserve de boosters pleine"
-            : "Prochain booster dans " + FormatTime(Save.TimeToNextPack);
-        dustText.text = d.dust.ToString();
-        collBtn.label.text = "COLLECTION  " + Save.UniqueOwned + "/" + CardDatabase.Count;
+        int seconds = d.packs >= Save.MaxPacks ? -1 : (int)Save.TimeToNextPack.TotalSeconds;
+        if (seconds != lastSeconds)
+        {
+            lastSeconds = seconds;
+            timerText.text = seconds < 0
+                ? "Réserve de boosters pleine"
+                : "Prochain booster dans " + FormatTime(Save.TimeToNextPack);
+        }
+        if (d.dust != lastDust) { lastDust = d.dust; dustText.text = d.dust.ToString(); }
+        int owned = Save.UniqueOwned;
+        if (owned != lastOwned) { lastOwned = owned; collBtn.label.text = "COLLECTION  " + owned + "/" + CardDatabase.Count; }
     }
 
     static string FormatTime(System.TimeSpan t) => ((int)t.TotalMinutes).ToString("00") + ":" + t.Seconds.ToString("00");

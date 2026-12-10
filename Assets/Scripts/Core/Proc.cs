@@ -304,6 +304,7 @@ public static class Proc
     // Appelé chaque frame : génère des illustrations pendant ~8 ms maximum
     public static void ProcessPending()
     {
+        if (pending.Count == 0) return;   // rien à faire : pas de chronomètre créé à chaque image
         var sw = System.Diagnostics.Stopwatch.StartNew();
         int done = 0;
         while (pending.Count > 0 && (done == 0 || sw.ElapsedMilliseconds < 8))
@@ -338,15 +339,30 @@ public static class Proc
     }
 
     // Vraie photo de la carte (Resources/Cards/Photos), ou null si elle n'en a pas
+    // On garde les 40 dernières photos utilisées ; les plus anciennes sont libérées (sinon, en feuilletant
+    // 1000 cartes, toutes resteraient en mémoire). Une photo libérée encore affichée est rechargée par Unity si besoin.
+    const int MaxCachedPhotos = 40;
     static readonly Dictionary<int, Texture2D> photoCache = new Dictionary<int, Texture2D>();
+    static readonly LinkedList<int> photoOrder = new LinkedList<int>();
+    static readonly Dictionary<int, LinkedListNode<int>> photoNodes = new Dictionary<int, LinkedListNode<int>>();
     public static Texture2D Photo(CardDef c)
     {
         if (!c.HasPhoto) return null;
+        if (photoNodes.TryGetValue(c.id, out var node)) photoOrder.Remove(node);
+        photoNodes[c.id] = photoOrder.AddLast(c.id);
         if (photoCache.TryGetValue(c.id, out var t) && t != null) return t;
         t = Resources.Load<Texture2D>(CardDatabase.PhotoFolder + c.photo);
         if (t == null) Debug.LogWarning("[Proc] Photo introuvable : Resources/" + CardDatabase.PhotoFolder + c.photo);
         else t.wrapMode = TextureWrapMode.Clamp;
         photoCache[c.id] = t;
+        while (photoOrder.Count > MaxCachedPhotos)
+        {
+            int old = photoOrder.First.Value;
+            photoOrder.RemoveFirst();
+            photoNodes.Remove(old);
+            if (photoCache.TryGetValue(old, out var tex) && tex != null) Resources.UnloadAsset(tex);
+            photoCache.Remove(old);
+        }
         return t;
     }
 

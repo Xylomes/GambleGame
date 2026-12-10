@@ -71,7 +71,7 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
         var d = Save.Data;
         string hex = ColorUtility.ToHtmlStringRGB(RarityInfo.GetColor(card.rarity));
         string head = "<color=#" + hex + ">" + RarityInfo.Name(card.rarity).ToUpper() + "</color>   ·   #"
-                    + card.Number.ToString("00") + "/" + CardDatabase.Count;
+                    + card.setNumber.ToString("00") + "/" + card.SetCount;
         if (Save.Owned(card.id) > 0)
         {
             string s = "Exemplaires : " + d.counts[card.id];

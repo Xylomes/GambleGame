@@ -25,6 +25,10 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
     [SerializeField] CardView cardPrefab;
     [Header("Boutons")]
     [SerializeField] JuicyButton ownedBtn;
+    [Tooltip("Bouton qui change d'album : grand album (toutes les cartes), puis un album par set")]
+    [SerializeField] JuicyButton setBtn;
+    [Tooltip("Champ de recherche par nom : son On Value Changed appelle SetSearch")]
+    [SerializeField] InputField searchField;
     [Tooltip("Filtres : TOUT, puis une puce par rareté")]
     [SerializeField] JuicyButton[] chips;
     [SerializeField] CardDetailPopup detailPopup;
@@ -32,6 +36,9 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
     RectTransform page;
     readonly List<CardDef> list = new List<CardDef>(); // cartes affichées (après filtres)
 
+    string search = "";      // recherche par nom (vide = pas de recherche)
+    static readonly System.Globalization.CompareInfo Compare = System.Globalization.CultureInfo.InvariantCulture.CompareInfo;
+    int setIndex = -1;        // -1 = grand album (toutes les cartes), sinon index dans CardDatabase.Sets
     int filter = -1;          // -1 = toutes les raretés
     bool ownedOnly;           // n'afficher que les cartes possédées
     int pageIndex;
@@ -43,6 +50,9 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
 
     protected override void OnShow()
     {
+        setIndex = -1;
+        search = "";
+        if (searchField != null) searchField.SetTextWithoutNotify("");
         filter = -1;
         ownedOnly = false;
         pageIndex = 0;
@@ -56,6 +66,8 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
     // ---------- Actions des boutons (réglées dans l'Inspector) ----------
 
     public void SetFilter(int f) { if (filter == f) return; filter = f; pageIndex = 0; RefreshAll(true); }
+    public void NextSet() { setIndex = setIndex + 1 >= CardDatabase.Sets.Count ? -1 : setIndex + 1; pageIndex = 0; RefreshAll(true); }
+    public void SetSearch(string s) { s = s.Trim(); if (s == search) return; search = s; pageIndex = 0; RefreshAll(false); }
     public void ToggleOwnedOnly() { ownedOnly = !ownedOnly; pageIndex = 0; RefreshAll(true); }
     public void Back() => GameManager.I.Show<HomeScreen>();
     public void PreviousPage() => GoTo(pageIndex - 1, -1);
@@ -68,15 +80,26 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
     {
         var d = Save.Data;
         list.Clear();
-        foreach (var c in CardDatabase.All)
+        var album = setIndex < 0 ? CardDatabase.All : CardDatabase.InSet(CardDatabase.Sets[setIndex]);
+        foreach (var c in album)
         {
             if (filter >= 0 && (int)c.rarity != filter) continue;
             if (ownedOnly && Save.Owned(c.id) == 0) continue;
+            // sans tenir compte des majuscules ni des accents : "eris" trouve "Éris"
+            if (search.Length > 0 && Compare.IndexOf(c.name, search, System.Globalization.CompareOptions.IgnoreCase | System.Globalization.CompareOptions.IgnoreNonSpace) < 0) continue;
             list.Add(c);
         }
         pageIndex = Mathf.Clamp(pageIndex, 0, PageCount - 1);
 
-        int owned = Save.UniqueOwned, total = CardDatabase.Count;
+        int owned = 0, total = album.Count;
+        var ownedOfRarity = new int[RarityInfo.Count];
+        var countOfRarity = new int[RarityInfo.Count];
+        foreach (var c in album)
+        {
+            countOfRarity[(int)c.rarity]++;
+            if (Save.Owned(c.id) > 0) { owned++; ownedOfRarity[(int)c.rarity]++; }
+        }
+        setBtn.label.text = setIndex < 0 ? "TOUTES LES CARTES" : CardDatabase.Sets[setIndex];
         progressText.text = owned + " / " + total + " cartes   ·   " + (100f * owned / total).ToString("0.0") + "%";
         dustText.text = d.dust.ToString();
         float from = animate ? 0f : barFill.sizeDelta.x, to = BarWidth * owned / total;
@@ -85,7 +108,7 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
         for (int i = 0; i < chips.Length; i++)
         {
             int r = i - 1;
-            if (r >= 0) chips[i].label.text = Save.UniqueOwnedOfRarity((Rarity)r) + "/" + CardDatabase.OfRarity((Rarity)r).Count;
+            if (r >= 0) chips[i].label.text = ownedOfRarity[r] + "/" + countOfRarity[r];
             bool sel = r == filter;
             chips[i].baseScale = sel ? 1.08f : 0.94f;
             chips[i].GetComponent<CanvasGroup>().alpha = sel ? 1f : 0.55f;

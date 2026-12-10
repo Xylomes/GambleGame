@@ -3,6 +3,7 @@
  "cards": [
   {
    "key": "star:sun",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Soleil",
    "family": "Étoile",
    "rarity": "Supernova",
@@ -32,6 +33,7 @@
   },
   {
    "key": "planet:mercury",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Mercure",
    "family": "Planète",
    "rarity": "Stellaire",
@@ -61,6 +63,7 @@
   },
   {
    "key": "planet:venus",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Vénus",
    "family": "Planète",
    "rarity": "Stellaire",
@@ -90,6 +93,7 @@
   },
   {
    "key": "planet:earth",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Terre",
    "family": "Planète",
    "rarity": "Supernova",
@@ -119,6 +123,7 @@
   },
   {
    "key": "moon:moon",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Lune",
    "family": "Lune de la Terre",
    "rarity": "Supernova",
@@ -148,6 +153,7 @@
   },
   {
    "key": "planet:mars",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Mars",
    "family": "Planète",
    "rarity": "Nébuleuse",
@@ -177,6 +183,7 @@
   },
   {
    "key": "moon:phobos",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Phobos",
    "family": "Lune de Mars",
    "rarity": "Poussière",
@@ -206,6 +213,7 @@
   },
   {
    "key": "moon:deimos",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Déimos",
    "family": "Lune de Mars",
    "rarity": "Poussière",
@@ -235,6 +243,7 @@
   },
   {
    "key": "dwarf:ceres",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Cérès",
    "family": "Planète naine",
    "rarity": "Lunaire",
@@ -264,6 +273,7 @@
   },
   {
    "key": "planet:jupiter",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Jupiter",
    "family": "Planète",
    "rarity": "Nébuleuse",
@@ -293,6 +303,7 @@
   },
   {
    "key": "moon:io",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Io",
    "family": "Lune de Jupiter",
    "rarity": "Lunaire",
@@ -322,6 +333,7 @@
   },
   {
    "key": "moon:europa",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Europe",
    "family": "Lune de Jupiter",
    "rarity": "Lunaire",
@@ -351,6 +363,7 @@
   },
   {
    "key": "moon:ganymede",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Ganymède",
    "family": "Lune de Jupiter",
    "rarity": "Lunaire",
@@ -380,6 +393,7 @@
   },
   {
    "key": "moon:callisto",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Callisto",
    "family": "Lune de Jupiter",
    "rarity": "Lunaire",
@@ -409,6 +423,7 @@
   },
   {
    "key": "planet:saturn",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Saturne",
    "family": "Planète",
    "rarity": "Nébuleuse",
@@ -438,6 +453,7 @@
   },
   {
    "key": "moon:mimas",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Mimas",
    "family": "Lune de Saturne",
    "rarity": "Poussière",
@@ -467,6 +483,7 @@
   },
   {
    "key": "moon:enceladus",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Encelade",
    "family": "Lune de Saturne",
    "rarity": "Lunaire",
@@ -496,6 +513,7 @@
   },
   {
    "key": "moon:rhea",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Rhéa",
    "family": "Lune de Saturne",
    "rarity": "Poussière",
@@ -525,6 +543,7 @@
   },
   {
    "key": "moon:titan",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Titan",
    "family": "Lune de Saturne",
    "rarity": "Stellaire",
@@ -554,6 +573,7 @@
   },
   {
    "key": "moon:iapetus",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Japet",
    "family": "Lune de Saturne",
    "rarity": "Poussière",
@@ -583,6 +603,7 @@
   },
   {
    "key": "planet:uranus",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Uranus",
    "family": "Planète",
    "rarity": "Stellaire",
@@ -612,6 +633,7 @@
   },
   {
    "key": "moon:miranda",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Miranda",
    "family": "Lune d'Uranus",
    "rarity": "Poussière",
@@ -641,6 +663,7 @@
   },
   {
    "key": "moon:titania",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Titania",
    "family": "Lune d'Uranus",
    "rarity": "Poussière",
@@ -670,6 +693,7 @@
   },
   {
    "key": "planet:neptune",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Neptune",
    "family": "Planète",
    "rarity": "Stellaire",
@@ -699,6 +723,7 @@
   },
   {
    "key": "moon:triton",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Triton",
    "family": "Lune de Neptune",
    "rarity": "Lunaire",
@@ -728,6 +753,7 @@
   },
   {
    "key": "dwarf:pluto",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Pluton",
    "family": "Planète naine",
    "rarity": "Stellaire",
@@ -757,6 +783,7 @@
   },
   {
    "key": "moon:charon",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Charon",
    "family": "Lune de Pluton",
    "rarity": "Lunaire",
@@ -786,6 +813,7 @@
   },
   {
    "key": "dwarf:haumea",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Hauméa",
    "family": "Planète naine",
    "rarity": "Poussière",
@@ -815,6 +843,7 @@
   },
   {
    "key": "dwarf:makemake",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Makémaké",
    "family": "Planète naine",
    "rarity": "Poussière",
@@ -844,6 +873,7 @@
   },
   {
    "key": "dwarf:eris",
+   "set": "SYSTÈME SOLAIRE",
    "name": "Éris",
    "family": "Planète naine",
    "rarity": "Poussière",

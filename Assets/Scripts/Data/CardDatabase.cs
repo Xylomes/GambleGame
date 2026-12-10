@@ -26,7 +26,10 @@ public class CardDef
     public CardStat[] stats = new CardStat[0];
     public string photo;    // nom de la photo dans Resources/Cards/Photos (vide = illustration générée)
     public string credit, license, source;   // crédits de la photo
-    public int Number => id + 1;
+    public string set;      // nom du set (album) de la carte, ex. "SYSTÈME SOLAIRE"
+    public int setNumber;   // numéro de la carte dans son set (1, 2, 3...)
+    public int Number => id + 1;   // numéro dans le grand album (toutes les cartes)
+    public int SetCount => CardDatabase.InSet(set).Count;
     public bool HasPhoto => !string.IsNullOrEmpty(photo);
     public bool FullArt => rarity >= Rarity.Nebuleuse;   // photo sur toute la carte (Nébuleuse, Supernova)
     public bool Is3D => rarity == Rarity.Supernova;      // carte en vraie 3D (Card3DDisplay) : seulement la rareté la plus rare
@@ -40,8 +43,9 @@ public static class CardDatabase
     public const string JsonPath = "Cards/cards";          // dans Resources
     public const string PhotoFolder = "Cards/Photos/";     // dans Resources
 
-    public static string SetName { get; private set; } = GameName;
     public static readonly List<CardDef> All = new List<CardDef>();
+    public static readonly List<string> Sets = new List<string>();   // noms des sets, dans l'ordre du fichier
+    static readonly Dictionary<string, List<CardDef>> bySet = new Dictionary<string, List<CardDef>>();
     static readonly Dictionary<string, CardDef> byKey = new Dictionary<string, CardDef>();
     static readonly List<CardDef>[] byRarity = new List<CardDef>[RarityInfo.Count];
 
@@ -49,7 +53,7 @@ public static class CardDatabase
     [Serializable] class JsonFile { public string set; public JsonCard[] cards; }
     [Serializable] class JsonCard
     {
-        public string key, name, family, rarity, visual, c1, c2, flavor, photo, credit, license, source;
+        public string key, set, name, family, rarity, visual, c1, c2, flavor, photo, credit, license, source;
         public float size;
         public CardStat[] stats;
     }
@@ -61,8 +65,8 @@ public static class CardDatabase
         else
         {
             var file = JsonUtility.FromJson<JsonFile>(asset.text);
-            if (!string.IsNullOrEmpty(file.set)) SetName = file.set;
-            foreach (var j in file.cards) AddFromJson(j);
+            // Chaque carte peut avoir son set ; sinon elle prend le set général du fichier
+            foreach (var j in file.cards) AddFromJson(j, string.IsNullOrEmpty(j.set) ? (file.set ?? GameName) : j.set);
         }
 
         // Listes par rareté, préparées une fois pour les tirages
@@ -73,7 +77,7 @@ public static class CardDatabase
         }
     }
 
-    static void AddFromJson(JsonCard j)
+    static void AddFromJson(JsonCard j, string set)
     {
         if (string.IsNullOrEmpty(j.key) || byKey.ContainsKey(j.key))
         {
@@ -90,11 +94,17 @@ public static class CardDatabase
         };
         All.Add(c);
         byKey[c.key] = c;
+        if (!bySet.TryGetValue(set, out var list)) { bySet[set] = list = new List<CardDef>(); Sets.Add(set); }
+        list.Add(c);
+        c.set = set;
+        c.setNumber = list.Count;
     }
 
     public static int Count => All.Count;
 
     public static List<CardDef> OfRarity(Rarity r) => byRarity[(int)r];
+
+    public static List<CardDef> InSet(string set) => set != null && bySet.TryGetValue(set, out var l) ? l : All;
 
     public static CardDef ByKey(string key) => key != null && byKey.TryGetValue(key, out var c) ? c : null;
 

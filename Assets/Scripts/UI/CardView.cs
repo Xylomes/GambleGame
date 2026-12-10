@@ -78,7 +78,8 @@ public class CardView : MonoBehaviour
         int r = (int)card.rarity;
         Color rc = RarityInfo.GetColor(card.rarity);
 
-        glow.color = new Color(rc.r, rc.g, rc.b, 0f);
+        glow.color = rc;
+        SetGlow(0f);
         ambientGlow = r >= 2 ? new[] { 0.2f, 0.35f, 0.55f }[r - 2] : 0f;
         if (prismatic) ambientGlow = Mathf.Max(ambientGlow, 0.4f);
 
@@ -138,8 +139,8 @@ public class CardView : MonoBehaviour
         innerLine.gameObject.SetActive(solar);
         foreach (var st in cornerStars) st.gameObject.SetActive(solar);
         flavorText.text = card.flavor;
-        setText.text = CardDatabase.SetName;
-        numberText.text = card.Number.ToString("00") + "/" + CardDatabase.Count;
+        setText.text = card.set;
+        numberText.text = card.setNumber.ToString("00") + "/" + card.SetCount;
 
         // Holo (Nébuleuse, Supernova, Prismatique) et reflet (Stellaire et plus)
         holo.color = new Color(1f, 1f, 1f, prismatic ? 0.3f : 0.18f);
@@ -179,7 +180,8 @@ public class CardView : MonoBehaviour
             });
     }
 
-    public void SetGlow(float a) { var c = glow.color; c.a = a; glow.color = c; }
+    // Alpha du CanvasRenderer : la lueur pulse sans reconstruire sa forme à chaque image
+    public void SetGlow(float a) => glow.canvasRenderer.SetAlpha(a);
 
     public void SetBackTint(Color c, float a) { c.a = a; backTint.color = c; }
 
