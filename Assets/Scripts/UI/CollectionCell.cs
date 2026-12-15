@@ -14,27 +14,33 @@ public class CollectionCell : MonoBehaviour
     [SerializeField] Image[] silhouetteStars = new Image[5];
     [SerializeField] GameObject countBadge;
     [SerializeField] Text countText;
+    [SerializeField] GameObject hyperBadge;       // petite étiquette « HYPER » : on possède la version Hyper de cette carte
     [SerializeField] JuicyButton button;
 
     public RectTransform rt => (RectTransform)transform;
 
-    public void Setup(CardDef card, CardView cardPrefab, System.Action onClick)
+    // hyperAlbum : album secret HYPER (seule la version Hyper compte)
+    public void Setup(CardDef card, CardView cardPrefab, System.Action onClick, bool hyperAlbum = false)
     {
         var d = Save.Data;
-        int count = d.counts[card.id], prism = d.prismCounts[card.id];
-        bool owned = count + prism > 0;
+        int count = d.counts[card.id], prism = d.prismCounts[card.id], hyper = d.hyperCounts[card.id];
+        int total = hyperAlbum ? hyper : count + prism + hyper;
+        bool owned = total > 0;
+        // Toujours la meilleure version possédée : la Hyper si on l'a
+        bool showHyper = hyper > 0;
 
         silhouette.SetActive(!owned);
-        countBadge.SetActive(count + prism > 1);
+        countBadge.SetActive(total > 1);
+        hyperBadge.SetActive(owned && showHyper && !hyperAlbum);   // inutile dans le filtre HYPER : elles le sont toutes
         if (owned)
         {
-            var cv = CardView.Spawn(cardPrefab, cardSlot, card, prism > 0, true);
+            var cv = CardView.Spawn(cardPrefab, cardSlot, card, !showHyper && prism > 0, true, showHyper);
             cv.rt.localScale = Vector3.one * (W / CardView.W);
-            countText.text = "x" + (count + prism);
+            countText.text = "x" + total;
         }
         else
         {
-            Color rc = RarityInfo.GetColor(card.rarity);
+            Color rc = hyperAlbum ? RarityInfo.HyperColor : RarityInfo.GetColor(card.rarity);
             silhouetteBorder.color = new Color(rc.r, rc.g, rc.b, 0.3f);
             silhouetteNumber.text = "#" + card.setNumber.ToString("00");
             int r = (int)card.rarity;

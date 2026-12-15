@@ -9,6 +9,8 @@ public class CardView : MonoBehaviour
 
     [System.NonSerialized] public CardDef card;
     [HideInInspector] public bool prismatic, faceUp;
+    [System.NonSerialized] public bool hyper;          // Hyper Supernova (bleu-blanc)
+    [System.NonSerialized] public float hyperBlend;    // 0 = Supernova normale, 1 = Hyper : plasma bleu et filets (transformation dans le booster)
     [HideInInspector] public Vector2 extraTilt;  // inclinaison ajoutée à la main (drag dans la vue détail)
     public bool useInputTilt = true;             // suit l'inclinaison du téléphone
 
@@ -24,7 +26,8 @@ public class CardView : MonoBehaviour
     [SerializeField] Text nameText, rarityText, flavorText, setText, numberText;
     [SerializeField] Image[] stars = new Image[5];   // une étoile par niveau de rareté
     [SerializeField] RawImage holo;
-    [SerializeField] Image shine;
+    [SerializeField] Image shine;                // reflet fin qui traverse la carte de temps en temps (pas lié à l'inclinaison)
+    [SerializeField] float shinePeriod = 4f;     // secondes entre deux passages
 
     [Header("Photo")]
     [SerializeField] AspectRatioFitter artFitter;      // la photo entre entière dans le cadre (sans être coupée)
@@ -36,6 +39,8 @@ public class CardView : MonoBehaviour
     [SerializeField] RawImage goldFoil;                // bord métallique (Nébuleuse, Supernova), teinté couleur de la rareté
     [Range(0f, 1f)]
     [SerializeField] float foilWhiten = 0.15f;         // 0 = couleur de la rareté pure, 1 = argent (texture MetalFoil, grise)
+    [SerializeField] Texture metalFoil;                // texture du bord des cartes rares (MetalFoil)
+    [SerializeField] Texture prismFoil;                // bord arc-en-ciel des cartes prismatiques (PrismFoil)
     [SerializeField] Image rarityBadge;                // étiquette sombre derrière « FAMILLE · RARETÉ »
     [SerializeField] Outline rarityBadgeOutline;       // contour de l'étiquette, couleur de la rareté
     [SerializeField] float rarityMaxWidth = 430f;      // le texte rétrécit s'il est plus large
@@ -51,6 +56,17 @@ public class CardView : MonoBehaviour
     [SerializeField] float plasmaScale = 0.55f;        // plus petit = volutes plus grandes
     [SerializeField] Color lineColor = new Color(1f, 0.85f, 0.45f);
 
+    [Header("Hyper Supernova (bleu-blanc)")]
+    [SerializeField] RawImage hyperPlasma;             // plasma bleu posé sur le plasma orange (sa transparence = hyperBlend)
+    [SerializeField] Material heatMaterial;            // photo qui ondule (shader CielProfond/UI Hyper Heat)
+    [SerializeField] Color hyperLineColor = new Color(0.75f, 0.92f, 1.3f);
+    [SerializeField] Color hyperStarColor = new Color(0.85f, 0.95f, 1f);
+    [SerializeField] RawImage backPlasma;              // dos : bord de plasma bleu
+    [SerializeField] RawImage backCracks;              // dos : fissures de lumière (shader CielProfond/UI Hyper Cracks)
+    [SerializeField] RectTransform backPattern;        // dos : motif, réduit pour épaissir le bord
+    [SerializeField] Image emblemGlow;
+    [SerializeField] float normalBackInset = 12f, hyperBackInset = 22f;
+
     [Header("Infos réelles")]
     [SerializeField] Text[] statLabels = new Text[3];  // ex. "Diamètre"
     [SerializeField] Text[] statValues = new Text[3];  // ex. "6 779 km"
@@ -60,20 +76,24 @@ public class CardView : MonoBehaviour
     [SerializeField] Image emblem, backTint;
 
     float ambientGlow, seed;
+    bool defaultsSaved;
+    Color[] cornerStarDefault;
+    Color emblemDefault, emblemGlowDefault, logoDefault;
 
     public RectTransform rt => (RectTransform)transform;
 
     // Crée une carte à partir du prefab
-    public static CardView Spawn(CardView prefab, Transform parent, CardDef card, bool prismatic, bool faceUp)
+    public static CardView Spawn(CardView prefab, Transform parent, CardDef card, bool prismatic, bool faceUp, bool hyper = false)
     {
         var cv = Instantiate(prefab, parent, false);
         cv.name = "Card_" + card.name;
-        cv.Setup(card, prismatic, faceUp);
+        cv.Setup(card, prismatic, faceUp, hyper);
         return cv;
     }
 
-    public void Setup(CardDef c, bool prism, bool up)
+    public void Setup(CardDef c, bool prism, bool up, bool hyperVersion = false)
     {
+        SaveDefaults();
         card = c; prismatic = prism; seed = Random.value * 10f;
         int r = (int)card.rarity;
         Color rc = RarityInfo.GetColor(card.rarity);
@@ -126,13 +146,14 @@ public class CardView : MonoBehaviour
         while (rarityText.preferredWidth > rarityMaxWidth && rarityText.fontSize > 12) rarityText.fontSize--;
         rarityBadgeOutline.effectColor = new Color(rc.r, rc.g, rc.b, 0.9f);
 
-        // Bord métallique pour les plus rares, teinté de la couleur de la rareté (le prismatique garde son bord arc-en-ciel)
-        goldFoil.gameObject.SetActive(full && !prismatic);
-        goldFoil.color = Color.Lerp(rc, Color.white, foilWhiten);
-        float border = full ? rareBorder : normalBorder;
+        // Bord métallique pour les plus rares, teinté de la couleur de la rareté ; bord arc-en-ciel épais pour toute carte prismatique
+        goldFoil.gameObject.SetActive(full || prismatic);
+        goldFoil.texture = prismatic ? prismFoil : metalFoil;
+        goldFoil.color = prismatic ? Color.white : Color.Lerp(rc, Color.white, foilWhiten);
+        float border = (full || prismatic) ? rareBorder : normalBorder;
         foreach (var r2 in new[] { innerRect, (RectTransform)fullArtGroup.transform })
         { r2.offsetMin = new Vector2(border, border); r2.offsetMax = new Vector2(-border, -border); }
-        if (full && !prismatic) goldFoil.material = Proc.Hdr(r >= (int)Rarity.Supernova ? 1.35f : 1.15f);
+        if (goldFoil.gameObject.activeSelf) goldFoil.material = Proc.Hdr(prismatic ? 1.2f : r >= (int)Rarity.Supernova ? 1.35f : 1.15f);
         bool solar = r >= (int)Rarity.Supernova && !prismatic;
         solarPlasma.gameObject.SetActive(solar);
         outerLine.gameObject.SetActive(solar);
@@ -143,10 +164,10 @@ public class CardView : MonoBehaviour
         numberText.text = card.setNumber.ToString("00") + "/" + card.SetCount;
 
         // Holo (Nébuleuse, Supernova, Prismatique) et reflet (Stellaire et plus)
-        holo.color = new Color(1f, 1f, 1f, prismatic ? 0.3f : 0.18f);
+        holo.color = new Color(1f, 1f, 1f, prismatic ? 0.14f : 0.18f);   // bandes arc-en-ciel légères : elles ternissaient la photo
         holo.enabled = r >= (int)Rarity.Nebuleuse || prismatic;
-        shine.color = new Color(1f, 1f, 1f, prismatic ? 0.5f : 0.15f + 0.1f * r);
-        shine.material = Proc.Hdr(1.6f + 0.3f * r); // le reflet scintille
+        shine.color = new Color(1f, 1f, 1f, prismatic ? 0.3f : 0.08f + 0.04f * r);   // discret : il cachait la carte sur téléphone
+        shine.material = Proc.Hdr(1.2f);
         shine.enabled = r >= (int)Rarity.Stellaire || prismatic;
 
         // ---------- Verso ----------
@@ -154,7 +175,62 @@ public class CardView : MonoBehaviour
         SetBackTint(Color.white, 0f);
 
         newBadge.SetActive(false);
+        ApplyHyper(hyperVersion);
         SetFace(up);
+    }
+
+    // Couleurs du prefab, pour pouvoir les remettre quand la carte n'est pas Hyper
+    void SaveDefaults()
+    {
+        if (defaultsSaved) return;
+        defaultsSaved = true;
+        cornerStarDefault = new Color[cornerStars.Length];
+        for (int i = 0; i < cornerStars.Length; i++) cornerStarDefault[i] = cornerStars[i].GetComponent<Graphic>().color;
+        emblemDefault = emblem.color;
+        emblemGlowDefault = emblemGlow.color;
+        logoDefault = logoText.color;
+    }
+
+    // Passe la carte en Hyper Supernova (ou la remet normale). Seulement pour une Supernova non prismatique.
+    public void SetHyper(bool on)
+    {
+        if (on == hyper) return;
+        if (on) ApplyHyper(true);
+        else Setup(card, prismatic, faceUp, false);
+    }
+
+    // Look « tout ou rien » de la Hyper : cadre, étoiles, étiquette, photo qui ondule, dos fissuré.
+    // Le plasma bleu et les filets, eux, suivent hyperBlend dans Update (pour la transformation).
+    void ApplyHyper(bool on)
+    {
+        hyper = on && card.rarity == Rarity.Supernova && !prismatic;
+        hyperBlend = hyper ? 1f : 0f;
+        bool solar = solarPlasma.gameObject.activeSelf;
+        hyperPlasma.gameObject.SetActive(solar);   // invisible tant que hyperBlend = 0
+        hyperPlasma.canvasRenderer.SetAlpha(hyperBlend);
+
+        fullArt.material = hyper ? heatMaterial : null;
+        for (int i = 0; i < cornerStars.Length; i++) cornerStars[i].GetComponent<Graphic>().color = hyper ? hyperStarColor : cornerStarDefault[i];
+        backPlasma.gameObject.SetActive(hyper);
+        backCracks.gameObject.SetActive(hyper);
+        float inset = hyper ? hyperBackInset : normalBackInset;
+        backPattern.offsetMin = new Vector2(inset, inset);
+        backPattern.offsetMax = new Vector2(-inset, -inset);
+        emblem.color = hyper ? hyperStarColor : emblemDefault;
+        emblemGlow.color = hyper ? new Color(RarityInfo.HyperColor.r, RarityInfo.HyperColor.g, RarityInfo.HyperColor.b, 0.7f) : emblemGlowDefault;
+        logoText.color = hyper ? Color.Lerp(RarityInfo.HyperColor, Color.white, 0.5f) : logoDefault;
+        if (!hyper) return;
+
+        Color hc = RarityInfo.HyperColor;
+        frame.color = hc;
+        glow.color = hc;
+        goldFoil.color = Color.Lerp(hc, Color.white, foilWhiten);
+        foreach (var s in stars) if (s.gameObject.activeSelf) s.color = hyperStarColor;
+        rarityText.text = rarityText.text.Replace("SUPERNOVA", "HYPER SUPERNOVA");
+        rarityText.color = Color.Lerp(hc, Color.white, 0.3f);
+        rarityText.fontSize = 18;
+        while (rarityText.preferredWidth > rarityMaxWidth && rarityText.fontSize > 12) rarityText.fontSize--;
+        rarityBadgeOutline.effectColor = new Color(hc.r, hc.g, hc.b, 0.9f);
     }
 
     public void SetFace(bool up)
@@ -193,25 +269,29 @@ public class CardView : MonoBehaviour
         {
             Vector2 tilt = extraTilt + (useInputTilt ? TiltInput.Value : Vector2.zero);
             if (holo.enabled) holo.uvRect = new Rect(tilt.x * 0.5f + t * 0.03f, tilt.y * 0.5f, 1.3f, 1.3f);
-            if (shine.enabled) shine.rectTransform.anchoredPosition = new Vector2(tilt.x * 420f + Mathf.Sin(t * 0.6f) * 50f, tilt.y * 100f);
-            if (prismatic) frame.color = Color.HSVToRGB(Mathf.Repeat(t * 0.12f, 1f), 0.4f, 1f);
-            if (goldFoil.gameObject.activeSelf) goldFoil.uvRect = new Rect(tilt.x * 0.6f + t * 0.05f, tilt.y * 0.6f, 1f, 1.4f); // reflets qui glissent
+            if (shine.enabled) shine.rectTransform.anchoredPosition = new Vector2(Mathf.Lerp(-700f, 700f, Mathf.Repeat(t / shinePeriod, 1f)), 0f);
+            if (goldFoil.gameObject.activeSelf) goldFoil.uvRect = new Rect(tilt.x * 0.6f + t * (prismatic ? 0.25f : 0.05f), tilt.y * 0.6f, 1f, 1.4f); // reflets qui glissent (l'arc-en-ciel tourne plus vite)
             if (ambientGlow > 0f) SetGlow(ambientGlow * (0.75f + 0.25f * Mathf.Sin(t * 2.5f)));
             if (solarPlasma.gameObject.activeSelf) AnimateSolarBorder(t);
         }
         else
         {
             emblem.rectTransform.localEulerAngles = new Vector3(0f, 0f, t * 15f);
+            if (hyper) backPlasma.uvRect = new Rect(t * plasmaFlow.x, t * plasmaFlow.y, plasmaScale, plasmaScale * 1.4f);
         }
     }
 
     // Bordure solaire : le plasma coule, les filets respirent, les étoiles scintillent
     void AnimateSolarBorder(float t)
     {
-        solarPlasma.uvRect = new Rect(t * plasmaFlow.x, t * plasmaFlow.y, plasmaScale, plasmaScale * 1.4f);
-        float lp = 0.8f + 0.2f * Mathf.Sin(t * 2.4f);
-        outerLine.color = lineColor * lp;
-        innerLine.color = lineColor * (1.8f - lp);
+        var uv = new Rect(t * plasmaFlow.x, t * plasmaFlow.y, plasmaScale, plasmaScale * 1.4f);
+        solarPlasma.uvRect = uv;
+        if (hyperBlend > 0f) hyperPlasma.uvRect = uv;
+        hyperPlasma.canvasRenderer.SetAlpha(hyperBlend);
+        float lp = 0.8f + 0.2f * Mathf.Sin(t * (hyperBlend > 0.5f ? 3.2f : 2.4f));
+        Color lc = Color.Lerp(lineColor, hyperLineColor, hyperBlend);
+        outerLine.color = lc * lp;
+        innerLine.color = lc * (1.8f - lp);
         for (int i = 0; i < cornerStars.Length; i++)
         {
             float s = 0.75f + 0.35f * Mathf.Sin(t * 3.1f + i * 1.9f);

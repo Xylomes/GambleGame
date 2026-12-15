@@ -31,6 +31,12 @@ public static class RarityInfo
     public const float PrismaticChance = 0.005f;
     public const int PrismaticDustMultiplier = 3;
 
+    // Hyper Supernova (idée 5) : 1 Supernova sur 50 sort en version Hyper (environ 1 tous les 770 boosters).
+    // Jamais prismatique en même temps, ne se fabrique pas. Look bleu-blanc (CardView, SupernovaFX).
+    public const float HyperChance = 1f / 50f;
+    public const int HyperDustMultiplier = 5;     // doublon d'une Hyper
+    public static readonly Color HyperColor = new Color(0.55f, 0.82f, 1f);   // bleu-blanc très chaud
+
     public static string Name(Rarity r) => Names[(int)r];
     public static Color GetColor(Rarity r) => Colors[(int)r];
 

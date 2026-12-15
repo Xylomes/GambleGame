@@ -35,7 +35,8 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
     [Tooltip("Bouton qui change le tri (On Pressed → NextSort) : numéro, rareté, nom")]
     [SerializeField] JuicyButton sortBtn;
     [Tooltip("Filtres : TOUT, puis une puce par rareté")]
-    [SerializeField] JuicyButton[] chips;
+    [SerializeField] JuicyButton[] chips;          // Tout, les 5 raretés, puis HYPER (caché tant qu'on n'a aucune Hyper Supernova)
+    [SerializeField] float chipSpacing = 170f, chipSpacingWithHyper = 147f, chipWidth = 160f, chipWidthWithHyper = 140f;
     [SerializeField] CardDetailPopup detailPopup;
 
     RectTransform page;
@@ -46,7 +47,8 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
     string search = "";      // recherche par nom (vide = pas de recherche)
     static readonly System.Globalization.CompareInfo Compare = System.Globalization.CultureInfo.InvariantCulture.CompareInfo;
     int setIndex = -1;        // -1 = grand album (toutes les cartes), sinon index dans CardDatabase.Sets
-    int filter = -1;          // -1 = toutes les raretés
+    int filter = -1;          // -1 = toutes les raretés, 0..4 = une rareté, HyperFilter = les Hyper Supernova
+    const int HyperFilter = 5;
     int kind;                 // 0 = tous les types, sinon index dans CardDatabase.Kinds
     int sort;                 // 0 = numéro, 1 = rareté (les plus rares d'abord), 2 = nom
     static readonly string[] SortNames = { "TRI : N°", "TRI : RARETÉ", "TRI : NOM" };
@@ -103,6 +105,10 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
 
     List<CardDef> Album => setIndex < 0 ? CardDatabase.All : CardDatabase.InSet(CardDatabase.Sets[setIndex]);
 
+    // Filtre HYPER : les Supernova de l'album, possédées seulement si on a leur version Hyper
+    bool HyperAlbum => filter == HyperFilter;
+    bool Has(CardDef c) => HyperAlbum ? Save.OwnsHyper(c.id) : Save.Owned(c.id) > 0;
+
     int KindCount(int k)
     {
         if (k == 0) return Album.Count;
@@ -128,9 +134,9 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
         var album = Album;
         foreach (var c in album)
         {
-            if (filter >= 0 && (int)c.rarity != filter) continue;
+            if (HyperAlbum ? c.rarity != Rarity.Supernova : filter >= 0 && (int)c.rarity != filter) continue;
             if (kind > 0 && c.kind != kind) continue;
-            if (ownedOnly && Save.Owned(c.id) == 0) continue;
+            if (ownedOnly && !Has(c)) continue;
             // sans tenir compte des majuscules ni des accents : "eris" trouve "Éris"
             if (search.Length > 0 && Compare.IndexOf(c.searchText, search, System.Globalization.CompareOptions.IgnoreCase | System.Globalization.CompareOptions.IgnoreNonSpace) < 0) continue;
             list.Add(c);
@@ -142,10 +148,12 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
         int owned = 0, total = album.Count;
         var ownedOfRarity = new int[RarityInfo.Count];
         var countOfRarity = new int[RarityInfo.Count];
+        int hyperOwned = 0;
         foreach (var c in album)
         {
             countOfRarity[(int)c.rarity]++;
             if (Save.Owned(c.id) > 0) { owned++; ownedOfRarity[(int)c.rarity]++; }
+            if (c.rarity == Rarity.Supernova && Save.OwnsHyper(c.id)) hyperOwned++;
         }
         setBtn.label.text = setIndex < 0 ? "TOUTES LES CARTES" : CardDatabase.Sets[setIndex];
         progressText.text = owned + " / " + total + " cartes   ·   " + (100f * owned / total).ToString("0.0") + "%";
@@ -153,10 +161,21 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
         float from = animate ? 0f : barFill.sizeDelta.x, to = BarWidth * owned / total;
         Tween.Run(barFill, Tween.ChOther, 0.9f, Ease.OutCubic, k => barFill.sizeDelta = new Vector2(Mathf.Lerp(from, to, k), 0f), null, animate ? 0.2f : 0f);
 
+        // Le bouton HYPER n'apparaît qu'après la 1re Hyper Supernova : les autres se resserrent pour lui faire de la place
+        bool showHyper = Save.UniqueHyper > 0;
+        float spacing = showHyper ? chipSpacingWithHyper : chipSpacing, width = showHyper ? chipWidthWithHyper : chipWidth;
+        int shown = showHyper ? chips.Length : chips.Length - 1;
         for (int i = 0; i < chips.Length; i++)
         {
             int r = i - 1;
-            if (r >= 0) chips[i].label.text = ownedOfRarity[r] + "/" + countOfRarity[r];
+            bool visible = i < shown;
+            chips[i].gameObject.SetActive(visible);
+            if (!visible) continue;
+            var crt = chips[i].RT;
+            crt.anchoredPosition = new Vector2((i - (shown - 1) * 0.5f) * spacing, crt.anchoredPosition.y);
+            crt.sizeDelta = new Vector2(width, crt.sizeDelta.y);
+            if (r == HyperFilter) chips[i].label.text = hyperOwned + "/" + countOfRarity[(int)Rarity.Supernova];
+            else if (r >= 0) chips[i].label.text = ownedOfRarity[r] + "/" + countOfRarity[r];
             bool sel = r == filter;
             chips[i].baseScale = sel ? 1.08f : 0.94f;
             chips[i].GetComponent<CanvasGroup>().alpha = sel ? 1f : 0.55f;
@@ -204,7 +223,8 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
             cell.name = "Cell_" + card.Number;
             var holder = cell.rt;
             holder.anchoredPosition = new Vector2((col - 1) * (CellW + GapX), (1 - row) * (CellH + GapY));
-            cell.Setup(card, cardPrefab, () => detailPopup.Open(card, () => RefreshAll(false)));
+            bool hyper = HyperAlbum;
+            cell.Setup(card, cardPrefab, () => detailPopup.Open(card, () => RefreshAll(false), hyper), hyper);
             if (pop)
             {
                 holder.localScale = Vector3.zero;

@@ -70,7 +70,7 @@ public static class BattleBots
             int ra = System.Array.IndexOf(FrontToBack, BattleStats.RoleOf(a.card));
             int rb = System.Array.IndexOf(FrontToBack, BattleStats.RoleOf(b.card));
             if (ra != rb) return ra.CompareTo(rb);
-            return BattleStats.For(b.card, b.prismatic).hp.CompareTo(BattleStats.For(a.card, a.prismatic).hp);
+            return BattleStats.For(b.card, b.prismatic, b.hyper).hp.CompareTo(BattleStats.For(a.card, a.prismatic, a.hyper).hp);
         });
         return sorted;
     }
@@ -118,7 +118,7 @@ public static class BattleBots
 
     static float Score(TeamCard t)
     {
-        var s = BattleStats.For(t.card, t.prismatic);
+        var s = BattleStats.For(t.card, t.prismatic, t.hyper);
         return s.hp * s.atk * (Battle.Powers.ContainsKey(t.card.key) ? 1.2f : 1f);
     }
 
@@ -128,7 +128,11 @@ public static class BattleBots
         var list = new List<TeamCard>();
         var d = Save.Data;
         foreach (var c in CardDatabase.All)
-            if (Save.Owned(c.id) > 0) list.Add(new TeamCard(c, d.prismCounts[c.id] > 0));
+            if (Save.Owned(c.id) > 0)
+            {
+                bool hyper = d.hyperCounts[c.id] > 0;   // la meilleure version qu'on possède
+                list.Add(new TeamCard(c, !hyper && d.prismCounts[c.id] > 0, hyper));
+            }
         return list;
     }
 }

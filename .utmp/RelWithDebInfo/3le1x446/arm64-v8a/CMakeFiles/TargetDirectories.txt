@@ -1,0 +1,8 @@
+G:/Fork/GambleGame/.utmp/RelWithDebInfo/3le1x446/arm64-v8a/CMakeFiles/edit_cache.dir
+G:/Fork/GambleGame/.utmp/RelWithDebInfo/3le1x446/arm64-v8a/CMakeFiles/rebuild_cache.dir
+G:/Fork/GambleGame/.utmp/RelWithDebInfo/3le1x446/arm64-v8a/GameActivity/CMakeFiles/game.dir
+G:/Fork/GambleGame/.utmp/RelWithDebInfo/3le1x446/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+G:/Fork/GambleGame/.utmp/RelWithDebInfo/3le1x446/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
+G:/Fork/GambleGame/.utmp/RelWithDebInfo/3le1x446/arm64-v8a/FramePacing/CMakeFiles/swappywrapper.dir
+G:/Fork/GambleGame/.utmp/RelWithDebInfo/3le1x446/arm64-v8a/FramePacing/CMakeFiles/edit_cache.dir
+G:/Fork/GambleGame/.utmp/RelWithDebInfo/3le1x446/arm64-v8a/FramePacing/CMakeFiles/rebuild_cache.dir

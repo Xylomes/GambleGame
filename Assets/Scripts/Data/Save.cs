@@ -19,6 +19,7 @@ public class SaveData
     public string[] keys = new string[0];
     public int[] counts = new int[0];       // exemplaires normaux de chaque carte
     public int[] prismCounts = new int[0];  // exemplaires prismatiques
+    public int[] hyperCounts = new int[0];  // exemplaires Hyper Supernova (ajouté le 15/12/2026)
     public int dust;                        // poussière d'étoile (monnaie)
     public int packs = 3;                   // boosters disponibles
     public long nextPackTime;               // date (ticks UTC) du prochain booster gratuit
@@ -29,6 +30,7 @@ public class SaveData
     public List<string> titles = new List<string>();          // titres gagnés contre les boss
     public List<string> specialPacks = new List<string>();    // boosters spéciaux en réserve (Booster.SpecialAlbum / SpecialRare)
     public int battlesWon, battlesLost;
+    public List<string> team = new List<string>();            // dernière équipe de combat (clés des cartes, la 1re devant)
 }
 
 // Sauvegarde locale (PlayerPrefs) + recharge des boosters gratuits
@@ -54,6 +56,7 @@ public static class Save
         int n = CardDatabase.Count;
         var counts = new int[n];
         var prism = new int[n];
+        var hyper = new int[n];
         var keys = data.keys ?? new string[0];
         for (int i = 0; i < keys.Length; i++)
         {
@@ -61,9 +64,11 @@ public static class Save
             if (card == null) continue; // carte qui n'existe plus : ignorée
             if (data.counts != null && i < data.counts.Length) counts[card.id] = data.counts[i];
             if (data.prismCounts != null && i < data.prismCounts.Length) prism[card.id] = data.prismCounts[i];
+            if (data.hyperCounts != null && i < data.hyperCounts.Length) hyper[card.id] = data.hyperCounts[i];
         }
         data.counts = counts;
         data.prismCounts = prism;
+        data.hyperCounts = hyper;
         data.keys = CurrentKeys();
         UpdatePackTimer();
     }
@@ -115,7 +120,14 @@ public static class Save
     public static TimeSpan TimeToNextPack =>
         Data.nextPackTime == 0 ? TimeSpan.Zero : TimeSpan.FromTicks(Math.Max(0, Data.nextPackTime - DateTime.UtcNow.Ticks));
 
-    public static int Owned(int id) => Data.counts[id] + Data.prismCounts[id];
+    public static int Owned(int id) => Data.counts[id] + Data.prismCounts[id] + Data.hyperCounts[id];
+    public static bool OwnsHyper(int id) => Data.hyperCounts[id] > 0;
+
+    // Nombre de cartes différentes possédées en version Hyper (0 = l'album HYPER est encore secret)
+    public static int UniqueHyper
+    {
+        get { int k = 0; foreach (var c in Data.hyperCounts) if (c > 0) k++; return k; }
+    }
 
     public static int UniqueOwned
     {

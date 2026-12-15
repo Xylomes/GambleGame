@@ -16,7 +16,8 @@ public struct TeamCard
 {
     public CardDef card;
     public bool prismatic;
-    public TeamCard(CardDef card, bool prismatic = false) { this.card = card; this.prismatic = prismatic; }
+    public bool hyper;   // Hyper Supernova : plus forte, pouvoir renforcé
+    public TeamCard(CardDef card, bool prismatic = false, bool hyper = false) { this.card = card; this.prismatic = prismatic; this.hyper = hyper; }
 }
 
 public enum BattleEventType { Buff, Attack, Hit, Dodge, Heal, KO, Power, Revive, Round, End }
@@ -34,12 +35,14 @@ public class Fighter
 {
     public int index, side, slot;          // side 0 = joueur, 1 = bot ; slot 0 = devant
     public CardDef card;
-    public bool prismatic;
+    public bool prismatic, hyper;
     public Role role;
     public int maxHp, hp;
     public float atk, spd;
     public bool Alive => hp > 0;
     public bool IsSupernova(string key) => card.key == key;
+    // Force d'un pouvoir : valeur normale, ou valeur renforcée pour une Hyper Supernova
+    public float P(float normal, float hyperValue) => hyper ? hyperValue : normal;
     // pour les pouvoirs
     public bool usedRevive, usedFirstStrike;
 }
@@ -167,10 +170,10 @@ public static class Battle
         {
             for (int i = 0; i < team.Count && i < TeamSize; i++)
             {
-                var s = BattleStats.For(team[i].card, team[i].prismatic);
+                var s = BattleStats.For(team[i].card, team[i].prismatic, team[i].hyper);
                 all.Add(new Fighter
                 {
-                    index = side * TeamSize + i, side = side, slot = i, card = team[i].card, prismatic = team[i].prismatic,
+                    index = side * TeamSize + i, side = side, slot = i, card = team[i].card, prismatic = team[i].prismatic, hyper = team[i].hyper,
                     role = s.role, maxHp = s.hp, hp = s.hp, atk = s.atk, spd = s.spd,
                 });
             }
@@ -211,7 +214,7 @@ public static class Battle
 
             // Pilotes : + attaque et vitesse pour les Tireurs (engins spatiaux)
             float pilots = 0f;
-            foreach (var f in team) if (f.role == Role.Pilote) pilots += f.card.key == "astronaut:armstrong" ? 2f : 1f;
+            foreach (var f in team) if (f.role == Role.Pilote) pilots += f.card.key == "astronaut:armstrong" ? f.P(2f, 3f) : 1f;
             if (pilots > 0f)
             {
                 bool any = false;
@@ -224,30 +227,30 @@ public static class Battle
             Fighter p;
             if ((p = Find(side, "constellation:uma")) != null)
             {
-                foreach (var f in team) { f.atk *= 1.05f; f.spd *= 1.1f; }
+                foreach (var f in team) { f.atk *= p.P(1.05f, 1.1f); f.spd *= p.P(1.1f, 1.2f); }
                 Power(p);
             }
             if ((p = Find(side, "astronaut:gagarin")) != null)
             {
-                foreach (var f in team) { f.spd *= 1.3f; f.atk *= 1.1f; }
+                foreach (var f in team) { f.spd *= p.P(1.3f, 1.5f); f.atk *= p.P(1.1f, 1.2f); }
                 Power(p);
             }
             if ((p = Find(side, "explo:iss")) != null)
             {
                 int astronauts = 0;
                 foreach (var f in team) if (f.role == Role.Pilote) astronauts++;
-                float k = 1.05f + 0.1f * astronauts;
+                float k = p.P(1.05f, 1.1f) + p.P(0.1f, 0.15f) * astronauts;
                 foreach (var f in team) { f.maxHp = Mathf.RoundToInt(f.maxHp * k); f.hp = f.maxHp; }
                 Power(p);
             }
             if ((p = Find(side, "astronaut:armstrong")) != null)
             {
-                foreach (var f in team) f.atk *= 1.1f;
+                foreach (var f in team) f.atk *= p.P(1.1f, 1.2f);
                 Power(p);
             }
             if ((p = Find(side, "moon:moon")) != null)
             {
-                foreach (var f in Team(1 - side)) f.spd *= 0.8f;
+                foreach (var f in Team(1 - side)) f.spd *= p.P(0.8f, 0.65f);
                 Power(p);
             }
         }
@@ -271,7 +274,7 @@ public static class Battle
             if (earth == null) return;
             bool any = false;
             foreach (var f in Team(side))
-                if (f.Alive && f.hp < f.maxHp) { if (!any) Power(earth); any = true; Heal(earth, f, Mathf.Max(1, Mathf.RoundToInt(f.maxHp * 0.04f))); }
+                if (f.Alive && f.hp < f.maxHp) { if (!any) Power(earth); any = true; Heal(earth, f, Mathf.Max(1, Mathf.RoundToInt(f.maxHp * earth.P(0.04f, 0.08f)))); }
         }
 
         // ---------- Tour d'une carte ----------
@@ -285,7 +288,7 @@ public static class Battle
                     {
                         bool healed = false;
                         foreach (var a in Team(f.side))
-                            if (a.Alive && a.hp < a.maxHp) { if (!healed) Power(f); healed = true; Heal(f, a, Mathf.RoundToInt(f.atk * HealPower)); }
+                            if (a.Alive && a.hp < a.maxHp) { if (!healed) Power(f); healed = true; Heal(f, a, Mathf.RoundToInt(f.atk * HealPower * f.P(1f, 1.5f))); }
                         if (healed) return;
                     }
                     else
@@ -301,7 +304,7 @@ public static class Battle
                     bool pleiades = f.card.key == "messier:m45";
                     int hits = pleiades ? 7 : SwarmHits;
                     if (pleiades) Power(f);
-                    for (int i = 0; i < hits && TeamAlive(foe); i++) Attack(f, Front(foe), pleiades ? 0.25f : SwarmHit);
+                    for (int i = 0; i < hits && TeamAlive(foe); i++) Attack(f, Front(foe), pleiades ? f.P(0.25f, 0.4f) : SwarmHit);
                     break;
 
                 case Role.Tireur:
@@ -316,7 +319,7 @@ public static class Battle
                         Fighter strong = null;
                         foreach (var e in Team(foe)) if (e.Alive && (strong == null || e.atk > strong.atk)) strong = e;
                         Power(f);
-                        Attack(f, strong, 1.4f);
+                        Attack(f, strong, f.P(1.4f, 1.8f));
                         break;
                     }
                     var target = Front(foe);
@@ -325,7 +328,7 @@ public static class Battle
                     {
                         Fighter behind = null;
                         foreach (var e in Team(foe)) if (e.Alive && e != target && (behind == null || e.slot < behind.slot)) behind = e;
-                        if (behind != null) Attack(f, behind, 0.35f);
+                        if (behind != null) Attack(f, behind, f.P(0.35f, 0.7f));
                     }
                     break;
             }
@@ -334,10 +337,11 @@ public static class Battle
         void Attack(Fighter src, Fighter dst, float mult)
         {
             if (dst == null || !dst.Alive) return;
-            if (src.card.key == "explo:apollo-11" && !src.usedFirstStrike) { src.usedFirstStrike = true; mult *= 2f; Power(src); }
+            if (src.card.key == "explo:apollo-11" && !src.usedFirstStrike) { src.usedFirstStrike = true; mult *= src.P(2f, 3f); Power(src); }
             bool sure = src.card.key == "explo:hubble";   // ne rate jamais, ignore l'armure
             Emit(BattleEventType.Attack, src.index, dst.index);
             if (!sure && dst.role == Role.Eclair && rng.NextDouble() < DodgeChance) { Emit(BattleEventType.Dodge, src.index, dst.index); return; }
+            if (sure) mult *= src.P(1f, 1.25f);   // Hubble Hyper : tirs encore plus précis
             float dmg = src.atk * mult * Rand(0.9f, 1.1f);
             if (!sure && dst.role == Role.Gardien) dmg *= GuardArmor;
             Damage(src, dst, Mathf.Max(1, Mathf.RoundToInt(dmg)));
@@ -366,13 +370,13 @@ public static class Battle
             {
                 f.usedRevive = true;
                 Power(f);
-                Revive(f, 0.5f);
+                Revive(f, f.P(0.5f, 1f));
                 return;
             }
             if (f.card.key == "star:sun")   // Explosion solaire
             {
                 Power(f);
-                int boom = Mathf.RoundToInt(f.atk * 3.5f);
+                int boom = Mathf.RoundToInt(f.atk * f.P(3.5f, 7f));
                 foreach (var e in new List<Fighter>(Team(1 - f.side))) if (e.Alive) Damage(f, e, boom);
             }
             var carina = Find(f.side, "caldwell:c92");   // Renaissance : une fois par combat
@@ -380,7 +384,7 @@ public static class Battle
             {
                 reviveUsed[f.side] = true;
                 Power(carina);
-                Revive(f, 1f / 3f);
+                Revive(f, carina.P(1f / 3f, 2f / 3f));
             }
         }
 

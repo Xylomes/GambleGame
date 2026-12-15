@@ -7,7 +7,8 @@ public class Sfx : MonoBehaviour
 {
     public static Sfx I;
     const int SR = 44100;
-    const string MuteKey = "sfx_muted";
+    const string MuteKey = "sfx_muted";          // ancien bouton SON / MUET (remplacé par le volume des effets)
+    const string SfxVolumeKey = "sfx_volume", MusicVolumeKey = "music_volume";
 
     readonly List<AudioSource> pool = new List<AudioSource>();
     AudioSource riser;
@@ -18,10 +19,18 @@ public class Sfx : MonoBehaviour
     AudioClip tearBig, flip, whoosh, thud, click, error, ding, dust, boom, shimmer, riserClip;
     AudioClip[] revealChimes; // un par rareté
 
-    public static bool Muted
+    // Volume des effets sonores (0..1), réglé dans l'écran Réglages. Appliqué à chaque son joué.
+    public static float Volume
     {
-        get => PlayerPrefs.GetInt(MuteKey, 0) == 1;
-        set { PlayerPrefs.SetInt(MuteKey, value ? 1 : 0); AudioListener.volume = value ? 0f : 1f; }
+        get => PlayerPrefs.GetFloat(SfxVolumeKey, PlayerPrefs.GetInt(MuteKey, 0) == 1 ? 0f : 1f);
+        set { PlayerPrefs.SetFloat(SfxVolumeKey, Mathf.Clamp01(value)); PlayerPrefs.Save(); }
+    }
+
+    // Volume de la musique (0..1). ⚠ Il n'y a pas encore de musique dans le jeu : le réglage est déjà enregistré.
+    public static float MusicVolume
+    {
+        get => PlayerPrefs.GetFloat(MusicVolumeKey, 0.7f);
+        set { PlayerPrefs.SetFloat(MusicVolumeKey, Mathf.Clamp01(value)); PlayerPrefs.Save(); }
     }
 
     // Les sons sont fabriqués par code au lancement. Les AudioSources sont sur l'objet "Audio" de la scène :
@@ -36,15 +45,21 @@ public class Sfx : MonoBehaviour
         if (pool.Count == 0) pool.Add(gameObject.AddComponent<AudioSource>());
         riser = riserSource != null ? riserSource : gameObject.AddComponent<AudioSource>();
         riser.playOnAwake = false;
-        AudioListener.volume = Muted ? 0f : 1f;
+        AudioListener.volume = 1f;   // (l'ancien bouton MUET coupait tout ici)
+        volume = Volume;
         Build();
     }
 
     // ---------- API ----------
 
+    float volume = 1f;   // copie de Volume (pas de lecture de PlayerPrefs à chaque son)
+    public static void SetVolume(float v) { Volume = v; if (I) { I.volume = Volume; I.riser.volume = Mathf.Min(I.riser.volume, I.volume); } }
+
     public static void Play(AudioClip clip, float volume = 1f, float pitch = 1f, float pitchRandom = 0.05f)
     {
         if (I == null || clip == null) return;
+        volume *= I.volume;
+        if (volume <= 0f) return;
         var s = I.pool[I.next];
         I.next = (I.next + 1) % I.pool.Count;
         s.clip = clip;
@@ -79,9 +94,18 @@ public class Sfx : MonoBehaviour
     {
         if (I == null || duration < 0.3f) return;
         I.riser.clip = I.riserClip;
-        I.riser.volume = volume;
+        I.riser.volume = volume * I.volume;
         I.riser.pitch = Mathf.Clamp(I.riserClip.length / duration, 0.5f, 3f);
         I.riser.Play();
+    }
+
+    // Explosion de la transformation en Hyper Supernova : boum grave + boum aigu + son prismatique
+    public static void Hyper()
+    {
+        if (!I) return;
+        Play(I.boom, 1f, 0.55f, 0f);
+        Play(I.boom, 0.6f, 1.7f, 0f);
+        Reveal(Rarity.Supernova, true);
     }
 
     public static void StopRiser() { if (I) I.riser.Stop(); }

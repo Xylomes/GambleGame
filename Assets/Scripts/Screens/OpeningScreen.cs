@@ -1,3 +1,4 @@
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
@@ -17,6 +18,12 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
     // Durée d'anticipation avant le retournement, par rareté
     static readonly float[] Anticipation = { 0.12f, 0.45f, 0.75f, 1.1f, 1.8f };
 
+    [Header("Hyper Supernova : elle sort comme une Supernova normale puis se transforme")]
+    [SerializeField] float hyperCalm = 2f;        // on croit avoir une Supernova normale
+    [SerializeField] float hyperAnomaly = 2.4f;   // le bleu gagne, éclairs, tremblement, clignotement
+    [SerializeField] float hyperAnomalyBlend = 0.55f;
+    [SerializeField] float hyperGlitch = 0.18f;   // chance par image de clignoter en bleu (fin de l'anomalie)
+
     [SerializeField] Image dim, rays;
     [SerializeField] Text hint, label, sublabel;
     [SerializeField] RectTransform stage;
@@ -24,6 +31,9 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
     [SerializeField] PackView packPrefab;
     [SerializeField] CardView cardPrefab;
     [SerializeField] Card3DDisplay card3D;   // Supernova : la carte se retourne et s'affiche en vraie 3D
+
+    // Booster spécial à ouvrir (n° dans SaveData.specialPacks), réglé par l'accueil juste avant d'afficher l'écran ; -1 = booster normal
+    public static int pendingSpecial = -1;
 
     State state = State.Busy;
     List<Pull> pulls;
@@ -47,6 +57,7 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
 
         // Remise à zéro (l'écran peut être rouvert avec "ENCORE !")
         state = State.Busy;
+        StopAllCoroutines();   // transformation Hyper en cours
         if (card3D != null) card3D.Detach();   // avant de détruire les cartes (elle peut être accrochée à l'une d'elles)
         foreach (Transform child in stage) if (child != rays.transform) Destroy(child.gameObject);
         cards.Clear();
@@ -66,9 +77,17 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
         pack.rt.localScale = Vector3.one * 0.3f;
         Tween.Scale(pack.rt, 1.1f, 0.5f, Ease.OutBack);
 
-        SetHint("Glisse ton doigt sur le booster\npour le déchirer");
-
-        pulls = Booster.Open();
+        if (pendingSpecial >= 0 && pendingSpecial < Save.Data.specialPacks.Count)
+        {
+            SetHint(Booster.SpecialName(Save.Data.specialPacks[pendingSpecial]) + "\nGlisse ton doigt pour le déchirer");
+            pulls = Booster.OpenSpecial(pendingSpecial);
+        }
+        else
+        {
+            SetHint("Glisse ton doigt sur le booster\npour le déchirer");
+            pulls = Booster.Open();
+        }
+        pendingSpecial = -1;
         state = State.Tear;
     }
 
@@ -221,12 +240,17 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
                 card3D.AttachTo(cv, false);
                 card3D.Flip(0.6f, () => Impact(cv, p), () =>
                 {
+                    if (p.hyper) { StartCoroutine(HyperTransformation(cv, p)); return; }
                     state = State.Shown;
                     ShowLabel(p, cv);
                     card3D.onTap = () => { if (state == State.Shown) DismissCurrent(); };
                 });
             }
-            else cv.Flip(0.34f, () => Impact(cv, p), () => { state = State.Shown; ShowLabel(p, cv); });
+            else
+            {
+                if (p.hyper) cv.SetHyper(true);   // sans carte 3D : pas de transformation
+                cv.Flip(0.34f, () => Impact(cv, p), () => { state = State.Shown; ShowLabel(p, cv); });
+            }
         });
     }
 
@@ -249,18 +273,86 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
         }
     }
 
-    void ShowLabel(Pull p, CardView cv)
+    // ---------- Hyper Supernova : transformation ----------
+    // 1) calme : la carte vient de sortir, c'est « juste » une Supernova (orange) ;
+    // 2) anomalie : le bleu gagne la couronne, la tranche et la bordure, des éclairs apparaissent,
+    //    ça tremble de plus en plus et la carte clignote entre orange et bleu ;
+    // 3) explosion : flash, la carte fait un tour sur elle-même, tout passe en Hyper, l'anneau apparaît.
+    IEnumerator HyperTransformation(CardView cv, Pull p)
     {
+        state = State.Busy;
+        var studio = card3D.Studio;
+        card3D.onTap = () => { };   // pas de retournement pendant la transformation
+
+        // 1) Calme
         Color rc = RarityInfo.GetColor(p.card.rarity);
-        label.text = (p.prismatic ? "PRISMATIQUE · " : "") + RarityInfo.Name(p.card.rarity).ToUpper();
-        label.color = p.prismatic ? Color.HSVToRGB(Random.value, 0.35f, 1f) : rc;
+        label.text = RarityInfo.Name(p.card.rarity).ToUpper();
+        label.color = rc;
         label.rectTransform.localScale = Vector3.zero;
         Tween.Scale(label.rectTransform, 1f, 0.45f, Ease.OutBack);
+        yield return new WaitForSeconds(hyperCalm);
 
-        sublabel.text = p.isNew ? "NOUVELLE CARTE !"
+        // 2) Anomalie
+        Sfx.StartRiser(hyperAnomaly, 1f);
+        Color hc = RarityInfo.HyperColor;
+        float t = 0f;
+        while (t < hyperAnomaly)
+        {
+            t += Time.deltaTime;
+            float k = Mathf.Clamp01(t / hyperAnomaly), k2 = k * k;
+            float blend = k2 * hyperAnomalyBlend;
+            if (k > 0.45f && Random.value < hyperGlitch * k) blend = 1f;   // la carte « clignote » en bleu
+            studio.SetHyperBlend(blend, k2);
+            Juice.Shake(Time.deltaTime * (0.4f + k2 * 3.5f));
+            if (Random.value < k2 * 0.06f) Juice.Flash(new Color(0.8f, 0.93f, 1f, 0.15f + 0.25f * k), 0.15f);
+            label.color = Color.Lerp(rc, hc, blend);
+            label.rectTransform.anchoredPosition = labelPos + Random.insideUnitCircle * (k2 * 14f);
+            if (rays.gameObject.activeSelf) { var c = Color.Lerp(rc, hc, k); c.a = rays.color.a; rays.color = c; }
+            yield return null;
+        }
+
+        // 3) Explosion
+        Sfx.StopRiser();
+        Sfx.Hyper();
+        label.rectTransform.anchoredPosition = labelPos;
+        studio.BecomeHyper();
+        cv.SetHyper(true);   // la petite carte 2D (rangée ensuite en bas) devient Hyper elle aussi
+        Juice.Flash(new Color(0.8f, 0.93f, 1f, 1f), 0.9f);
+        Juice.Shake(1f);
+        Juice.BloomPulse(6f);
+        Juice.HitStop(0.1f);
+        Juice.Vibrate();
+        Juice.Burst(card3D.rt.position, hc, 60, 1500f, 1.1f, 40f, 0f);
+        card3D.Spin(0.9f);
+        Tween.Run(studio, Tween.ChOther, 0.8f, Ease.OutBack, k => studio.SetRingGrow(k), null, 0.15f);
+        if (rays.gameObject.activeSelf)
+        {
+            rays.color = new Color(hc.r, hc.g, hc.b, 0.7f);
+            rays.rectTransform.localScale = Vector3.one * 0.5f;
+            Tween.Scale(rays.rectTransform, 1.3f, 0.6f, Ease.OutBack);
+        }
+        yield return new WaitForSeconds(0.35f);
+
+        state = State.Shown;
+        ShowLabel(p, cv);
+        card3D.onTap = () => { if (state == State.Shown) DismissCurrent(); };
+    }
+
+    void ShowLabel(Pull p, CardView cv)
+    {
+        Color rc = p.hyper ? RarityInfo.HyperColor : RarityInfo.GetColor(p.card.rarity);
+        label.text = p.hyper ? "HYPER SUPERNOVA !" : (p.prismatic ? "PRISMATIQUE · " : "") + RarityInfo.Name(p.card.rarity).ToUpper();
+        label.color = p.prismatic ? Color.HSVToRGB(Random.value, 0.35f, 1f) : rc;
+        label.rectTransform.localScale = Vector3.zero;
+        Tween.Scale(label.rectTransform, p.hyper ? 1.15f : 1f, 0.45f, Ease.OutBack);
+
+        // 1re Hyper de la partie : le bouton HYPER apparaît dans les filtres de la collection
+        bool newAlbum = p.hyper && p.dust == 0 && Save.UniqueHyper == 1;
+        sublabel.text = newAlbum ? "COLLECTION HYPER DÉBLOQUÉE !"
+            : p.isNew ? "NOUVELLE CARTE !"
             : p.dust > 0 ? "Doublon  ·  +" + p.dust + " poussière d'étoile"
             : "Nouvelle version !";
-        sublabel.color = p.isNew ? new Color(1f, 0.9f, 0.3f) : new Color(0.8f, 0.8f, 1f);
+        sublabel.color = newAlbum ? RarityInfo.HyperColor : p.isNew ? new Color(1f, 0.9f, 0.3f) : new Color(0.8f, 0.8f, 1f);
         sublabel.rectTransform.localScale = Vector3.zero;
         Tween.Scale(sublabel.rectTransform, 1f, 0.45f, Ease.OutBack, 0.1f);
 

@@ -18,6 +18,8 @@ public struct BattleReward
 public static class SkyMap
 {
     public const int LevelsPerZone = 10;
+    public const int CardsToUnlock = 50;   // cartes différentes à posséder pour pouvoir jouer au combat (demande de l'utilisateur)
+    public static bool Unlocked => Save.UniqueOwned >= CardsToUnlock;
     static readonly int[] PackLevels = { 3, 6, 9 };   // 1er passage : un booster normal
 
     // Titres gagnés en battant le boss d'une zone (sinon « Champion : <album> »)

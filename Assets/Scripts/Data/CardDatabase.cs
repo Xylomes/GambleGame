@@ -34,14 +34,14 @@ public class CardDef
     public int SetCount => CardDatabase.InSet(set).Count;
     public bool HasPhoto => !string.IsNullOrEmpty(photo);
     public bool FullArt => rarity >= Rarity.Nebuleuse;   // photo sur toute la carte (Nébuleuse, Supernova)
-    public bool Is3D => rarity == Rarity.Supernova;      // carte en vraie 3D (Card3DDisplay) : seulement la rareté la plus rare
+    public bool Is3D => true;   // toutes les cartes en vraie 3D (Card3DDisplay) depuis le 15/12/2026 (le faux effet 3D des cartes 2D déformait la photo) ; couronne et braises restent pour les Supernova (SupernovaFX)
 }
 
 // Toutes les cartes du jeu. Elles sont lues dans Assets/Resources/Cards/cards.json,
 // fabriqué par Tools/CardData/build_cards.py (pour ajouter des cartes : modifier ce script et le relancer).
 public static class CardDatabase
 {
-    public const string GameName = "CIEL PROFOND";
+    public const string GameName = "SUPERNOVA TCG";
     public const string JsonPath = "Cards/cards";          // dans Resources
     public const string PhotoFolder = "Cards/Photos/";     // dans Resources
 

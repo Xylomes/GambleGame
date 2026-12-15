@@ -6,26 +6,29 @@ using UnityEngine.UI;
 // Les boutons appellent les méthodes publiques ci-dessous (réglées dans l'Inspector, "On Pressed").
 public class HomeScreen : GameScreen
 {
-    [SerializeField] Text title;
+    [SerializeField] Graphic title;   // le logo (image Assets/Art/Logo/Logo.png, fabriquée par Tools/Logo/make_logo.py)
     [SerializeField] Text timerText, dustText, packCountText;
     [SerializeField] PackView pack;
     [SerializeField] RectTransform badge;
-    [SerializeField] JuicyButton openBtn, collBtn, packBtn, soundBtn;
-    [SerializeField] Color mutedColor = new Color(0.6f, 0.25f, 0.3f);
+    [SerializeField] JuicyButton openBtn, collBtn, packBtn;
     [SerializeField] float packScale = 0.9f;
+    [SerializeField] JuicyButton specialBtn;
+    [SerializeField] JuicyButton combatBtn;
+    [SerializeField] GameObject[] cheatButtons;   // +5 et +SPÉCIAUX : visibles seulement en cheat mode (Réglages)    // verrouillé tant qu'on n'a pas SkyMap.CardsToUnlock cartes différentes   // boosters spéciaux gagnés en combat (caché s'il n'y en a pas)
 
     int lastPacks = -1;
-    int lastSeconds, lastDust, lastOwned;   // textes réécrits seulement quand la valeur change (pas de texte neuf à chaque image)
+    int lastSeconds, lastDust, lastOwned, lastSpecial;   // textes réécrits seulement quand la valeur change (pas de texte neuf à chaque image)
     bool busy;
+    float messageUntil;   // un message remplace le minuteur jusqu'à ce moment
 
     protected override void OnShow()
     {
         busy = false;
         lastPacks = -1;
-        lastSeconds = lastDust = lastOwned = int.MinValue;
+        lastSeconds = lastDust = lastOwned = lastSpecial = int.MinValue;
         pack.rt.localScale = Vector3.one * packScale;
         packBtn.baseScale = packScale;
-        UpdateSoundButton();
+        foreach (var b in cheatButtons) b.SetActive(SettingsScreen.CheatMode);
         Refresh();
     }
 
@@ -54,7 +57,7 @@ public class HomeScreen : GameScreen
             openBtn.SetColor(d.packs > 0 ? Gui.Gold : Gui.Grey);
         }
         int seconds = d.packs >= Save.MaxPacks ? -1 : (int)Save.TimeToNextPack.TotalSeconds;
-        if (seconds != lastSeconds)
+        if (seconds != lastSeconds && Time.time >= messageUntil)
         {
             lastSeconds = seconds;
             timerText.text = seconds < 0
@@ -62,17 +65,24 @@ public class HomeScreen : GameScreen
                 : "Prochain booster dans " + FormatTime(Save.TimeToNextPack);
         }
         if (d.dust != lastDust) { lastDust = d.dust; dustText.text = d.dust.ToString(); }
+        if (d.specialPacks.Count != lastSpecial)
+        {
+            lastSpecial = d.specialPacks.Count;
+            specialBtn.gameObject.SetActive(lastSpecial > 0);
+            if (lastSpecial > 0) specialBtn.label.text = "BOOSTERS SPÉCIAUX  x" + lastSpecial;
+        }
         int owned = Save.UniqueOwned;
-        if (owned != lastOwned) { lastOwned = owned; collBtn.label.text = "COLLECTION  " + owned + "/" + CardDatabase.Count; }
+        if (owned != lastOwned)
+        {
+            lastOwned = owned;
+            collBtn.label.text = "COLLECTION  " + owned + "/" + CardDatabase.Count;
+            bool open = owned >= SkyMap.CardsToUnlock;
+            combatBtn.label.text = open ? "COMBAT" : "COMBAT   " + owned + "/" + SkyMap.CardsToUnlock + " cartes";
+            combatBtn.SetColor(open ? new Color(0.85f, 0.25f, 0.35f) : Gui.Grey);
+        }
     }
 
     static string FormatTime(System.TimeSpan t) => ((int)t.TotalMinutes).ToString("00") + ":" + t.Seconds.ToString("00");
-
-    void UpdateSoundButton()
-    {
-        soundBtn.label.text = Sfx.Muted ? "MUET" : "SON";
-        soundBtn.SetColor(Sfx.Muted ? mutedColor : Gui.Grey);
-    }
 
     // ---------- Actions des boutons ----------
 
@@ -101,15 +111,46 @@ public class HomeScreen : GameScreen
         Tween.Delay(this, 0.3f, () => GameManager.I.Show<OpeningScreen>());
     }
 
-    public void ShowCollection() => GameManager.I.Show<CollectionScreen>();
-
-    public void ToggleSound()
+    // Ouvre le 1er booster spécial de la réserve (gagné en combat)
+    public void OpenSpecial()
     {
-        Sfx.Muted = !Sfx.Muted;
-        UpdateSoundButton();
+        if (busy || Save.Data.specialPacks.Count == 0) return;
+        busy = true;
+        OpeningScreen.pendingSpecial = 0;
+        Juice.Flash(new Color(1f, 0.85f, 0.4f, 0.6f), 0.4f);
+        Juice.Burst(specialBtn.RT.position, Gui.Gold, 40, 1100f, 0.8f, 36f, -600f);
+        Sfx.Whoosh(0.8f);
+        Tween.Delay(this, 0.3f, () => GameManager.I.Show<OpeningScreen>());
     }
 
-    // TODO : bouton de test temporaire (+5 boosters), présent dans toutes les versions pour l'instant, à enlever plus tard
+    public void ShowSkyMap()
+    {
+        if (!SkyMap.Unlocked)
+        {
+            // Pas encore assez de cartes : le bouton frétille et le minuteur dit pourquoi
+            combatBtn.Wiggle();
+            timerText.text = "Il faut " + SkyMap.CardsToUnlock + " cartes différentes pour combattre (tu en as " + Save.UniqueOwned + ")";
+            messageUntil = Time.time + 3f;    // le minuteur revient après 3 s
+            lastSeconds = int.MinValue;
+            Tween.Punch(timerText.rectTransform, 0.2f, 0.4f);
+            return;
+        }
+        GameManager.I.Show<SkyMapScreen>();
+    }
+
+    public void ShowCollection() => GameManager.I.Show<CollectionScreen>();
+
+    public void ShowSettings() => GameManager.I.Show<SettingsScreen>();
+
+    // Boutons de triche (cheat mode, dans les Réglages)
+    public void AddDebugSpecialPacks()
+    {
+        var sets = CardDatabase.Sets;
+        Save.Data.specialPacks.Add(Booster.SpecialAlbum(sets[Random.Range(0, sets.Count)]));
+        Save.Data.specialPacks.Add(Booster.SpecialRare);
+        Save.Write();
+    }
+
     public void AddDebugPacks()
     {
         Save.Data.packs += 5;

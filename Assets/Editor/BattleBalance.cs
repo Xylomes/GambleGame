@@ -6,12 +6,12 @@ using UnityEngine;
 
 // Outil d'équilibrage du combat (éditeur seulement) : lance des centaines de combats simulés
 // et écrit un rapport dans Temp/battle_balance.txt.
-// Menu : Ciel Profond > Combat : équilibrage   (ou BattleBalance.Report() depuis Unity MCP)
+// Menu : Supernova TCG > Combat : équilibrage   (ou BattleBalance.Report() depuis Unity MCP)
 public static class BattleBalance
 {
     const int N = 400;   // combats par test
 
-    [MenuItem("Ciel Profond/Combat : équilibrage")]
+    [MenuItem("Supernova TCG/Combat : équilibrage")]
     static void Menu()
     {
         var r = Report();

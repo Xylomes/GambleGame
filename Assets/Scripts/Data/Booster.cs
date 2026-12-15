@@ -6,6 +6,7 @@ public struct Pull
 {
     public CardDef card;
     public bool prismatic;
+    public bool hyper;   // Hyper Supernova (jamais prismatique en même temps)
     public bool isNew;   // première fois qu'on possède cette carte
     public int dust;     // poussière gagnée si doublon
 }
@@ -14,6 +15,12 @@ public static class Booster
 {
     public const int CardsPerPack = 5;
     public const int PityThreshold = 10; // au bout de 10 boosters sans Nébuleuse+, la dernière carte en est une
+
+    // TEST : le prochain booster contient une Hyper Supernova (dernière carte). Remis à false après usage.
+    public static bool ForceHyper;
+    // TEST (console de debug) : rareté de la dernière carte du prochain booster, et version prismatique
+    public static Rarity? ForceRarity;
+    public static bool ForcePrism;
 
     // ---------- Boosters spéciaux (gagnés au combat, gardés dans SaveData.specialPacks) ----------
     // "album:<NOM DU SET>" : les 5 cartes viennent de cet album ; "rare" : au moins une Nébuleuse ou Supernova.
@@ -47,13 +54,20 @@ public static class Booster
         if (rarities.Exists(r => r >= Rarity.Nebuleuse)) d.pity = 0;
         else if (++d.pity >= PityThreshold) { rarities[CardsPerPack - 1] = Rarity.Nebuleuse; d.pity = 0; }
 
+        bool forceHyper = ForceHyper, forcePrism = ForcePrism;
+        ForceHyper = ForcePrism = false;
+        if (ForceRarity.HasValue) rarities[CardsPerPack - 1] = ForceRarity.Value;
+        ForceRarity = null;
+        if (forceHyper) rarities[CardsPerPack - 1] = Rarity.Supernova;
+
         // 3) Trier : la meilleure carte est révélée en dernier (suspense)
         rarities.Sort();
 
         // 4) Choisir les cartes et les ajouter à la collection
         var pulls = new List<Pull>();
-        foreach (var r in rarities)
+        for (int i = 0; i < rarities.Count; i++)
         {
+            var r = rarities[i];
             var pool = CardDatabase.OfRarity(r);
             if (onlySet != null)
             {
@@ -61,14 +75,15 @@ public static class Booster
                 if (inSet.Count > 0) pool = inSet;   // album sans carte de cette rareté : on prend dans toutes
             }
             var card = pool[Random.Range(0, pool.Count)];
-            bool prism = Random.value < RarityInfo.PrismaticChance;
+            bool hyper = r == Rarity.Supernova && (Random.value < RarityInfo.HyperChance || (forceHyper && i == rarities.Count - 1));
+            bool prism = !hyper && (Random.value < RarityInfo.PrismaticChance || (forcePrism && i == rarities.Count - 1));
 
-            var p = new Pull { card = card, prismatic = prism, isNew = Save.Owned(card.id) == 0 };
-            bool alreadyHaveThisVersion = prism ? d.prismCounts[card.id] > 0 : d.counts[card.id] > 0;
+            var p = new Pull { card = card, prismatic = prism, hyper = hyper, isNew = Save.Owned(card.id) == 0 };
+            bool alreadyHaveThisVersion = hyper ? d.hyperCounts[card.id] > 0 : prism ? d.prismCounts[card.id] > 0 : d.counts[card.id] > 0;
             if (alreadyHaveThisVersion)
-                p.dust = RarityInfo.DustOnDuplicate[(int)r] * (prism ? RarityInfo.PrismaticDustMultiplier : 1);
+                p.dust = RarityInfo.DustOnDuplicate[(int)r] * (hyper ? RarityInfo.HyperDustMultiplier : prism ? RarityInfo.PrismaticDustMultiplier : 1);
 
-            if (prism) d.prismCounts[card.id]++; else d.counts[card.id]++;
+            if (hyper) d.hyperCounts[card.id]++; else if (prism) d.prismCounts[card.id]++; else d.counts[card.id]++;
             d.dust += p.dust;
             pulls.Add(p);
         }

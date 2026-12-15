@@ -22,7 +22,8 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
     CardView cv;
     Vector2 tilt;
 
-    public void Open(CardDef c, System.Action onChangedCallback)
+    // hyperAlbum : ouverte depuis le filtre HYPER de la collection (montre la version Hyper, ne se fabrique pas)
+    public void Open(CardDef c, System.Action onChangedCallback, bool hyperAlbum = false)
     {
         card = c; onChanged = onChangedCallback;
         changed = busy = dragging = closing = false;
@@ -33,16 +34,19 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
         cg.blocksRaycasts = true;
 
         var d = Save.Data;
-        bool owned = Save.Owned(card.id) > 0;
+        bool owned = hyperAlbum ? Save.OwnsHyper(card.id) : Save.Owned(card.id) > 0;
+        // Version montrée : la meilleure qu'on possède (la Hyper si on l'a), et toujours la Hyper dans le filtre HYPER
+        bool hyper = d.hyperCounts[card.id] > 0;
+        showHyper = hyper || hyperAlbum;
         if (card3D != null) card3D.Detach();   // avant de détruire l'ancienne carte
         if (cv != null) Destroy(cv.gameObject);
-        cv = CardView.Spawn(cardPrefab, tiltRoot, card, d.prismCounts[card.id] > 0, false);
+        cv = CardView.Spawn(cardPrefab, tiltRoot, card, !hyper && d.prismCounts[card.id] > 0, false, hyper || hyperAlbum);
         tiltRoot.localScale = Vector3.one;
         tiltRoot.localEulerAngles = Vector3.zero;
         is3D = card.Is3D && card3D != null;
         if (is3D) card3D.AttachTo(cv, false);   // face cachée ; se retourne juste après si on la possède
 
-        craftBtn.gameObject.SetActive(!owned);
+        craftBtn.gameObject.SetActive(!owned && !hyperAlbum);   // une Hyper ne se fabrique pas
         if (!owned)
         {
             int cost = RarityInfo.CraftCost[(int)card.rarity];
@@ -66,16 +70,22 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
         }
     }
 
+    bool showHyper;   // la carte montrée est la version Hyper
+
     void UpdateInfo()
     {
         var d = Save.Data;
-        string hex = ColorUtility.ToHtmlStringRGB(RarityInfo.GetColor(card.rarity));
-        string head = "<color=#" + hex + ">" + RarityInfo.Name(card.rarity).ToUpper() + "</color>   ·   #"
+        string hex = ColorUtility.ToHtmlStringRGB(showHyper ? RarityInfo.HyperColor : RarityInfo.GetColor(card.rarity));
+        string head = "<color=#" + hex + ">" + (showHyper ? "HYPER SUPERNOVA" : RarityInfo.Name(card.rarity).ToUpper()) + "</color>   ·   #"
                     + card.setNumber.ToString("00") + "/" + card.SetCount;
-        if (Save.Owned(card.id) > 0)
+        if (showHyper && d.hyperCounts[card.id] == 0)
+            info.text = head + "\nPas encore découverte  ·  seulement dans les boosters";
+        else if (Save.Owned(card.id) > 0)
         {
-            string s = "Exemplaires : " + d.counts[card.id];
+            // toutes les versions possédées (la Hyper en bleu)
+            string s = d.counts[card.id] > 0 || d.prismCounts[card.id] > 0 || d.hyperCounts[card.id] == 0 ? "Exemplaires : " + d.counts[card.id] : "";
             if (d.prismCounts[card.id] > 0) s += "   ·   Prismatiques : " + d.prismCounts[card.id];
+            if (d.hyperCounts[card.id] > 0) s += (s.Length > 0 ? "   ·   " : "") + "<color=#8CD1FF>Hyper : " + d.hyperCounts[card.id] + "</color>";
             info.text = head + "\n" + s;
         }
         else info.text = head + "\nCarte pas encore découverte";
@@ -155,7 +165,7 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
     {
         if (cv == null || is3D) return;   // la carte 3D gère elle-même sa rotation au doigt
         if (!dragging) tilt = Vector2.Lerp(tilt, Vector2.zero, 1f - Mathf.Exp(-5f * Time.deltaTime));
-        cv.extraTilt = tilt * 1.5f;
+        cv.extraTilt = tilt * 0.3f;   // reflets qui suivent la carte (à 1,5 ils glissaient bien plus que la carte 2D ne tourne)
         // Faux effet 3D : on écrase la carte horizontalement selon l'angle
         tiltRoot.localScale = new Vector3(Mathf.Max(0.15f, Mathf.Cos(tilt.x * 1.2f)), 1f - Mathf.Abs(tilt.y) * 0.06f, 1f);
         tiltRoot.localEulerAngles = new Vector3(0f, 0f, -tilt.x * 6f);

@@ -17,6 +17,7 @@ public static class BattleStats
 {
     public const int BaseHp = 100, BaseAtk = 20, BaseSpd = 100;
     public const float PrismaticBonus = 0.10f;     // une carte prismatique est un peu plus forte
+    public const float HyperBonus = 0.30f;         // une Hyper Supernova : PV et attaque +30 % (et pouvoir renforcé, voir Battle)
     public const float Variation = 0.08f;          // ± 8 % par stat, selon la carte
 
     // Multiplicateur selon la rareté (Poussière → Supernova)
@@ -54,11 +55,11 @@ public static class BattleStats
         }
     }
 
-    public static FighterStats For(CardDef c, bool prismatic)
+    public static FighterStats For(CardDef c, bool prismatic, bool hyper = false)
     {
         var role = RoleOf(c);
         var m = RoleMult[(int)role];
-        float k = RarityMult[(int)c.rarity] * (prismatic ? 1f + PrismaticBonus : 1f);
+        float k = RarityMult[(int)c.rarity] * (hyper ? 1f + HyperBonus : prismatic ? 1f + PrismaticBonus : 1f);
         uint h = StableHash(c.key);
         return new FighterStats
         {

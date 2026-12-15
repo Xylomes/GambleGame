@@ -14,7 +14,7 @@ PlayerSettings:
   useOnDemandResources: 0
   accelerometerFrequency: 60
   companyName: DefaultCompany
-  productName: Ciel Profond
+  productName: Supernova TCG
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
@@ -314,40 +314,17 @@ PlayerSettings:
   androidAdaptiveIconVectorDrawableMonochrome: {fileID: 0}
   androidAdaptiveBannerVectorDrawableBackground: {fileID: 0}
   androidAdaptiveBannerVectorDrawableForeground: {fileID: 0}
-  m_BuildTargetIcons: []
+  m_BuildTargetIcons:
+  - m_BuildTarget: 
+    m_Icons:
+    - serializedVersion: 2
+      m_Icon: {fileID: 2800000, guid: 4accea11822de4b48bf23091f50a591a, type: 3}
+      m_Width: 128
+      m_Height: 128
+      m_Kind: 0
   m_BuildTargetPlatformIcons:
   - m_BuildTarget: Android
     m_Icons:
-    - m_Textures: []
-      m_Width: 432
-      m_Height: 432
-      m_Kind: 2
-      m_SubKind: 
-    - m_Textures: []
-      m_Width: 324
-      m_Height: 324
-      m_Kind: 2
-      m_SubKind: 
-    - m_Textures: []
-      m_Width: 216
-      m_Height: 216
-      m_Kind: 2
-      m_SubKind: 
-    - m_Textures: []
-      m_Width: 162
-      m_Height: 162
-      m_Kind: 2
-      m_SubKind: 
-    - m_Textures: []
-      m_Width: 108
-      m_Height: 108
-      m_Kind: 2
-      m_SubKind: 
-    - m_Textures: []
-      m_Width: 81
-      m_Height: 81
-      m_Kind: 2
-      m_SubKind: 
     - m_Textures: []
       m_Width: 192
       m_Height: 192
@@ -432,6 +409,54 @@ PlayerSettings:
       m_Width: 160
       m_Height: 90
       m_Kind: 3
+      m_SubKind: 
+    - m_Textures:
+      - {fileID: 2800000, guid: 0c89111215ff8c3498bcbed2cccbd9a0, type: 3}
+      - {fileID: 2800000, guid: d0e4fb356db2a3d4aa41e0cda7946871, type: 3}
+      - {fileID: 2800000, guid: d0e4fb356db2a3d4aa41e0cda7946871, type: 3}
+      m_Width: 432
+      m_Height: 432
+      m_Kind: 2
+      m_SubKind: 
+    - m_Textures:
+      - {fileID: 2800000, guid: 0c89111215ff8c3498bcbed2cccbd9a0, type: 3}
+      - {fileID: 2800000, guid: d0e4fb356db2a3d4aa41e0cda7946871, type: 3}
+      - {fileID: 2800000, guid: d0e4fb356db2a3d4aa41e0cda7946871, type: 3}
+      m_Width: 324
+      m_Height: 324
+      m_Kind: 2
+      m_SubKind: 
+    - m_Textures:
+      - {fileID: 2800000, guid: 0c89111215ff8c3498bcbed2cccbd9a0, type: 3}
+      - {fileID: 2800000, guid: d0e4fb356db2a3d4aa41e0cda7946871, type: 3}
+      - {fileID: 2800000, guid: d0e4fb356db2a3d4aa41e0cda7946871, type: 3}
+      m_Width: 216
+      m_Height: 216
+      m_Kind: 2
+      m_SubKind: 
+    - m_Textures:
+      - {fileID: 2800000, guid: 0c89111215ff8c3498bcbed2cccbd9a0, type: 3}
+      - {fileID: 2800000, guid: d0e4fb356db2a3d4aa41e0cda7946871, type: 3}
+      - {fileID: 2800000, guid: d0e4fb356db2a3d4aa41e0cda7946871, type: 3}
+      m_Width: 162
+      m_Height: 162
+      m_Kind: 2
+      m_SubKind: 
+    - m_Textures:
+      - {fileID: 2800000, guid: 0c89111215ff8c3498bcbed2cccbd9a0, type: 3}
+      - {fileID: 2800000, guid: d0e4fb356db2a3d4aa41e0cda7946871, type: 3}
+      - {fileID: 2800000, guid: d0e4fb356db2a3d4aa41e0cda7946871, type: 3}
+      m_Width: 108
+      m_Height: 108
+      m_Kind: 2
+      m_SubKind: 
+    - m_Textures:
+      - {fileID: 2800000, guid: 0c89111215ff8c3498bcbed2cccbd9a0, type: 3}
+      - {fileID: 2800000, guid: d0e4fb356db2a3d4aa41e0cda7946871, type: 3}
+      - {fileID: 2800000, guid: d0e4fb356db2a3d4aa41e0cda7946871, type: 3}
+      m_Width: 81
+      m_Height: 81
+      m_Kind: 2
       m_SubKind: 
   m_BuildTargetBatching: []
   m_UseLegacyStaticBatchingDefault: 1

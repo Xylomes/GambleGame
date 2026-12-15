@@ -50,7 +50,7 @@ public class Card3DTest : MonoBehaviour
         ShowCard(c);
     }
 
-    void ShowCard(CardDef c)
+    public void ShowCard(CardDef c)
     {
         cardKey = c.key;
         Current = c;
@@ -145,7 +145,17 @@ public class Card3DTest : MonoBehaviour
         cardRenderer.SetPropertyBlock(edgeBlock, 2);
     }
 
-    void Flip()
+    // Fait tourner la carte sur elle-même (n tours complets), sans changer de face ni lancer les étincelles
+    public void Spin(int turns)
+    {
+        flipFrom = flipAngle;
+        flipTo = Mathf.Round(flipAngle / 180f) * 180f + 360f * turns;
+        flipT = 0f;
+    }
+
+    public bool FaceUp => Mathf.RoundToInt(flipTo / 180f) % 2 == 0;
+
+    public void Flip()
     {
         flipFrom = flipAngle;
         flipTo = Mathf.Round(flipAngle / 180f) * 180f + 180f;

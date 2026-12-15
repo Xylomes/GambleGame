@@ -77,3 +77,6 @@ crashlytics-build.properties
 # End of https://www.toptal.com/developers/gitignore/api/unity
 # Photos en cours de téléchargement (Tools/CardData/download_messier.py)
 Tools/CardData/_download/
+
+# APK fabriqués pour le téléphone
+/Builds/

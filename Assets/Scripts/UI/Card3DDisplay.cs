@@ -2,7 +2,7 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
-// Affiche la carte 3D (filmée par Card3DStudio) dans l'interface. Réservé aux cartes Supernova (CardDef.Is3D).
+// Affiche la carte 3D (filmée par Card3DStudio) dans l'interface (toutes les cartes, CardDef.Is3D).
 // Objet Canvas/World/Card3DDisplay de la scène (désactivé au repos). Pour l'utiliser, un écran l'accroche
 // sur une carte 2D avec AttachTo(carte) : il prend sa place exacte (même position, même taille, mêmes animations),
 // puis Detach() le remet à sa place d'origine.
@@ -30,6 +30,7 @@ public class Card3DDisplay : MonoBehaviour, IPointerDownHandler, IDragHandler, I
     bool pressing, midDone;
 
     public RectTransform rt => (RectTransform)transform;
+    public Card3DStudio Studio => studio;
     public bool FaceUp => Mathf.Abs(Mathf.DeltaAngle(flipAngle, 0f)) < 90f;
 
     // Prend la place de la carte 2D "target" (la carte 2D est cachée, mais reste là pour les animations)
@@ -45,7 +46,7 @@ public class Card3DDisplay : MonoBehaviour, IPointerDownHandler, IDragHandler, I
         target.flipper.gameObject.SetActive(false);
 
         image.texture = studio.Output;
-        studio.Show(target.card, target.prismatic);
+        studio.Show(target.card, target.prismatic, target.hyper);
         drag = dragVel = Vector2.zero;
         pressing = false;
         flipAngle = flipTo = faceUp ? 0f : 180f;
@@ -85,6 +86,18 @@ public class Card3DDisplay : MonoBehaviour, IPointerDownHandler, IDragHandler, I
         flipMid = onMid;
         flipDone = onDone;
         midDone = false;
+    }
+
+    // La carte fait un tour complet sur elle-même (sans changer de face ni lancer les étincelles)
+    public void Spin(float duration, System.Action onDone = null)
+    {
+        flipFrom = flipAngle;
+        flipTo = Mathf.Round(flipAngle / 180f) * 180f + 360f;
+        flipT = 0f;
+        flipTime = duration;
+        flipMid = null;
+        flipDone = onDone;
+        midDone = true;
     }
 
     // ---------- Doigt ----------

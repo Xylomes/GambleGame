@@ -21,7 +21,6 @@ public class Card3DStudio : MonoBehaviour
     [SerializeField] MeshRenderer cardRenderer;       // matériau n°2 = la tranche
     [SerializeField] float edgeGlow = 0.45f;          // la tranche brille un peu de sa couleur (bloom)
     [Tooltip("Cache le faux reflet blanc de la carte 2D : en 3D, ce sont les vraies lumières qui font les reflets")]
-    [SerializeField] bool hideFlatShine = true;
 
     [Header("Effets Supernova (couronne, braises…)")]
     [SerializeField] SupernovaFX fx;
@@ -33,20 +32,16 @@ public class Card3DStudio : MonoBehaviour
 
     void Awake() => SetCameras(false);
 
-    public void Show(CardDef c, bool prism)
+    public void Show(CardDef c, bool prism, bool hyper = false)
     {
         prismatic = prism;
         frontView.useInputTilt = false;
         backView.useInputTilt = false;
-        frontView.Setup(c, prism, true);
-        backView.Setup(c, prism, false);
-        if (hideFlatShine)
-        {
-            var shine = frontView.transform.Find("Flipper/Front/Shine");
-            if (shine != null) shine.gameObject.SetActive(false);
-        }
+        frontView.Setup(c, prism, true, hyper);
+        backView.Setup(c, prism, false, hyper);
+        frontView.transform.Find("Flipper/Front/Shine").gameObject.SetActive(false);   // la carte 3D a ses vraies lumières : pas de reflet plat
         SetEdgeColor(RarityInfo.GetColor(c.rarity));
-        if (fx != null) fx.SetCard(c, prism);
+        if (fx != null) fx.SetCard(c, prism, hyper);
         SetCameras(true);
     }
 
@@ -55,6 +50,32 @@ public class Card3DStudio : MonoBehaviour
         if (fx != null) fx.SetCard(null, false);
         SetCameras(false);
     }
+
+    // ---------- Transformation Supernova → Hyper (ouverture d'un booster) ----------
+    // blend : 0 = Supernova, 1 = Hyper (couronne, tranche, plasma de la bordure, filets, éclairs) ;
+    // charge : la couronne gonfle et les éclairs s'accélèrent.
+    public void SetHyperBlend(float blend, float charge)
+    {
+        frontView.hyperBlend = blend;
+        if (fx != null) { fx.hyperBlend = blend; fx.charge = charge; }
+    }
+
+    // Explosion : tout le reste passe en Hyper d'un coup (cadre, étoiles, photo, dos, braises) ; l'anneau part de 0
+    public void BecomeHyper()
+    {
+        frontView.SetHyper(true);
+        backView.SetHyper(true);
+        if (fx != null)
+        {
+            fx.SetHyperLook(true);
+            fx.hyperBlend = 1f;
+            fx.charge = 0f;
+            fx.ringGrow = 0f;
+            fx.BigBurst(250);
+        }
+    }
+
+    public void SetRingGrow(float k) { if (fx != null) fx.ringGrow = k; }
 
     // Étincelles au retournement (Supernova)
     public void Burst()
