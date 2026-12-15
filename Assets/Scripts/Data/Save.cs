@@ -1,5 +1,14 @@
 using System;
+using System.Collections.Generic;
 using UnityEngine;
+
+// Progression du combat dans une zone de la carte du ciel (repérée par le nom de l'album)
+[Serializable]
+public class ZoneProgress
+{
+    public string set;
+    public int cleared;   // niveaux battus (0 à SkyMap.LevelsPerZone)
+}
 
 [Serializable]
 public class SaveData
@@ -15,6 +24,11 @@ public class SaveData
     public long nextPackTime;               // date (ticks UTC) du prochain booster gratuit
     public int pity;                        // boosters d'affilée sans Nébuleuse ou mieux
     public int packsOpened;
+    // Combat (ajouté le 15/12/2026 ; absent des anciennes sauvegardes → listes vides)
+    public List<ZoneProgress> zones = new List<ZoneProgress>();
+    public List<string> titles = new List<string>();          // titres gagnés contre les boss
+    public List<string> specialPacks = new List<string>();    // boosters spéciaux en réserve (Booster.SpecialAlbum / SpecialRare)
+    public int battlesWon, battlesLost;
 }
 
 // Sauvegarde locale (PlayerPrefs) + recharge des boosters gratuits
@@ -32,6 +46,9 @@ public static class Save
     {
         string json = PlayerPrefs.GetString(Key, "");
         data = string.IsNullOrEmpty(json) ? new SaveData() : JsonUtility.FromJson<SaveData>(json);
+        if (data.zones == null) data.zones = new List<ZoneProgress>();
+        if (data.titles == null) data.titles = new List<string>();
+        if (data.specialPacks == null) data.specialPacks = new List<string>();
 
         // Remet les exemplaires dans l'ordre actuel des cartes, grâce aux clés
         int n = CardDatabase.Count;

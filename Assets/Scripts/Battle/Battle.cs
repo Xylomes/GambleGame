@@ -1,0 +1,393 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+// Moteur du combat automatique (idée 4) : aucune interface ici, seulement les règles.
+// Battle.Run calcule tout le combat d'un coup et renvoie la liste des événements (attaques, soins, K.O....),
+// que l'écran de combat jouera ensuite en animation. Même graine = même combat (rejouable).
+//
+// Règles :
+// - 2 équipes de 5 cartes au plus. La carte n°1 est devant : c'est elle que l'ennemi frappe d'habitude.
+// - Début du combat : synergies (même type, même album), Guides, Pilotes, pouvoirs de départ des Supernova.
+// - Chaque manche, toutes les cartes vivantes agissent, de la plus rapide à la plus lente.
+// - Une équipe gagne quand toutes les cartes adverses sont K.O. Après MaxRounds manches : l'équipe qui a
+//   gardé le plus de PV (en %) gagne.
+
+public struct TeamCard
+{
+    public CardDef card;
+    public bool prismatic;
+    public TeamCard(CardDef card, bool prismatic = false) { this.card = card; this.prismatic = prismatic; }
+}
+
+public enum BattleEventType { Buff, Attack, Hit, Dodge, Heal, KO, Power, Revive, Round, End }
+
+public struct BattleEvent
+{
+    public BattleEventType type;
+    public int source, target;   // index du combattant (0..4 : joueur, 5..9 : bot), -1 = aucun
+    public int amount;           // dégâts, soin, n° de manche...
+    public string text;          // Buff / Power : texte à afficher
+    public override string ToString() => type + " " + source + "→" + target + " " + amount + (text != null ? " « " + text + " »" : "");
+}
+
+public class Fighter
+{
+    public int index, side, slot;          // side 0 = joueur, 1 = bot ; slot 0 = devant
+    public CardDef card;
+    public bool prismatic;
+    public Role role;
+    public int maxHp, hp;
+    public float atk, spd;
+    public bool Alive => hp > 0;
+    public bool IsSupernova(string key) => card.key == key;
+    // pour les pouvoirs
+    public bool usedRevive, usedFirstStrike;
+}
+
+public class BattleResult
+{
+    public int winner;                     // 0 = joueur, 1 = bot
+    public int rounds;
+    public Fighter[] fighters;             // état final (index 0..4 joueur, 5..9 bot)
+    public readonly List<BattleEvent> events = new List<BattleEvent>();
+}
+
+public static class Battle
+{
+    public const int MaxRounds = 40;
+    public const int TeamSize = 5;
+
+    // ---------- Chiffres d'équilibrage ----------
+    const float GuardArmor = 0.75f;          // Gardien : dégâts reçus × 0,75
+    const float DodgeChance = 0.20f;         // Éclair : 20 % de chances d'esquiver
+    const int SwarmHits = 3;                 // Essaim : 3 coups...
+    const float SwarmHit = 0.40f;            // ... de 40 % de l'attaque chacun
+    const float HealPower = 1.5f;            // Pouponnière : soin = 1,5 × attaque
+    const float GuideBuff = 0.10f;           // chaque Guide : +10 % d'attaque à toute l'équipe...
+    const float GuideMax = 0.25f;            // ... mais +25 % au plus
+    const float PilotBuff = 0.20f;           // chaque Pilote : +20 % attaque et vitesse aux Tireurs (engins)
+    static readonly float[] TypeSynergy = { 0f, 0f, 0.05f, 0.10f, 0.15f, 0.20f };   // n cartes du même type : + PV et attaque
+    static readonly float[] SetSynergy = { 0f, 0f, 0.04f, 0.08f, 0.12f, 0.15f };    // n cartes du même album : + PV et attaque (cumulé : +35 % au plus)
+    public static float TypeBonus(int n) => TypeSynergy[Mathf.Clamp(n, 0, TypeSynergy.Length - 1)];
+    public static float SetBonus(int n) => SetSynergy[Mathf.Clamp(n, 0, SetSynergy.Length - 1)];
+
+    // ---------- Pouvoirs des Supernova (clé → nom, effet) ----------
+    public static readonly Dictionary<string, string[]> Powers = new Dictionary<string, string[]>
+    {
+        { "star:sun",            new[] { "Explosion solaire", "Quand il est K.O., il explose et blesse toute l'équipe adverse." } },
+        { "planet:earth",        new[] { "Berceau de la vie", "À la fin de chaque manche, soigne un peu toute son équipe." } },
+        { "moon:moon",           new[] { "Marées", "Au début, ralentit toute l'équipe adverse." } },
+        { "comet:halley",        new[] { "Retour", "La première fois qu'elle est K.O., elle revient avec la moitié de ses PV." } },
+        { "constellation:uma",   new[] { "Boussole céleste", "Au début, + attaque et + vitesse pour toute son équipe." } },
+        { "constellation:ori",   new[] { "Le Chasseur", "Vise toujours l'ennemi le plus fort et le frappe plus durement." } },
+        { "messier:m31",         new[] { "Collision", "Ses coups touchent aussi la carte derrière sa cible." } },
+        { "messier:m45",         new[] { "Sept Sœurs", "Frappe 7 fois au lieu de 3." } },
+        { "caldwell:c63",        new[] { "Œil cosmique", "Soigne toute son équipe au lieu d'une seule carte." } },
+        { "caldwell:c92",        new[] { "Renaissance", "Une fois par combat, ramène un allié K.O. avec un tiers de ses PV." } },
+        { "explo:apollo-11",     new[] { "Un petit pas", "Sa première attaque fait 2 fois plus de dégâts." } },
+        { "explo:iss",           new[] { "Équipage", "Au début, + PV pour toute son équipe, encore plus avec des astronautes." } },
+        { "explo:hubble",        new[] { "Œil de l'espace", "Ses tirs ne ratent jamais et ignorent l'armure." } },
+        { "astronaut:gagarin",   new[] { "Poyekhali !", "Au début, + vitesse et + attaque pour toute son équipe." } },
+        { "astronaut:armstrong", new[] { "Premier pas", "Son bonus de Pilote compte double, et toute son équipe a + attaque." } },
+    };
+
+    // ---------- Combat ----------
+    public static BattleResult Run(IList<TeamCard> player, IList<TeamCard> bot, int seed)
+    {
+        var sim = new Sim(seed);
+        return sim.Run(player, bot);
+    }
+
+    class Sim
+    {
+        readonly System.Random rng;
+        readonly BattleResult res = new BattleResult();
+        readonly List<Fighter> all = new List<Fighter>();
+        readonly bool[] reviveUsed = new bool[2];   // Renaissance (Nébuleuse de la Carène) : une fois par équipe
+
+        public Sim(int seed) { rng = new System.Random(seed); }
+
+        float Rand(float a, float b) => a + (float)rng.NextDouble() * (b - a);
+        void Emit(BattleEventType t, int src, int dst, int amount = 0, string text = null) =>
+            res.events.Add(new BattleEvent { type = t, source = src, target = dst, amount = amount, text = text });
+
+        IEnumerable<Fighter> Team(int side) { foreach (var f in all) if (f.side == side) yield return f; }
+        bool TeamAlive(int side) { foreach (var f in Team(side)) if (f.Alive) return true; return false; }
+        Fighter Find(int side, string key) { foreach (var f in Team(side)) if (f.Alive && f.card.key == key) return f; return null; }
+
+        Fighter Front(int side)
+        {
+            Fighter best = null;
+            foreach (var f in Team(side)) if (f.Alive && (best == null || f.slot < best.slot)) best = f;
+            return best;
+        }
+
+        public BattleResult Run(IList<TeamCard> player, IList<TeamCard> bot)
+        {
+            Add(player, 0);
+            Add(bot, 1);
+            res.fighters = all.ToArray();
+            for (int side = 0; side < 2; side++) StartOfBattle(side);
+
+            int round = 0;
+            while (TeamAlive(0) && TeamAlive(1) && round < MaxRounds)
+            {
+                round++;
+                Emit(BattleEventType.Round, -1, -1, round);
+                // Ordre : la plus rapide d'abord ; égalité tirée au sort
+                var order = new List<Fighter>();
+                foreach (var f in all) if (f.Alive) order.Add(f);
+                var tie = new Dictionary<Fighter, double>();
+                foreach (var f in order) tie[f] = rng.NextDouble();
+                order.Sort((a, b) => a.spd != b.spd ? b.spd.CompareTo(a.spd) : tie[a].CompareTo(tie[b]));
+                foreach (var f in order)
+                {
+                    if (!f.Alive) continue;
+                    Act(f);
+                    if (!TeamAlive(0) || !TeamAlive(1)) break;
+                }
+                for (int side = 0; side < 2; side++) EndOfRound(side);
+            }
+
+            res.rounds = round;
+            if (TeamAlive(0) != TeamAlive(1)) res.winner = TeamAlive(0) ? 0 : 1;
+            else res.winner = HpShare(0) >= HpShare(1) ? 0 : 1;   // fin des manches : le plus de PV restants
+            Emit(BattleEventType.End, -1, -1, res.winner);
+            return res;
+        }
+
+        float HpShare(int side)
+        {
+            float hp = 0f, max = 0f;
+            foreach (var f in Team(side)) { hp += f.hp; max += f.maxHp; }
+            return max > 0f ? hp / max : 0f;
+        }
+
+        void Add(IList<TeamCard> team, int side)
+        {
+            for (int i = 0; i < team.Count && i < TeamSize; i++)
+            {
+                var s = BattleStats.For(team[i].card, team[i].prismatic);
+                all.Add(new Fighter
+                {
+                    index = side * TeamSize + i, side = side, slot = i, card = team[i].card, prismatic = team[i].prismatic,
+                    role = s.role, maxHp = s.hp, hp = s.hp, atk = s.atk, spd = s.spd,
+                });
+            }
+        }
+
+        // ---------- Début du combat ----------
+        void StartOfBattle(int side)
+        {
+            var team = new List<Fighter>(Team(side));
+            if (team.Count == 0) return;
+
+            // Synergies : même type, même album
+            var byRole = new Dictionary<Role, List<Fighter>>();
+            var bySet = new Dictionary<string, List<Fighter>>();
+            foreach (var f in team)
+            {
+                if (!byRole.TryGetValue(f.role, out var l)) byRole[f.role] = l = new List<Fighter>();
+                l.Add(f);
+                if (!bySet.TryGetValue(f.card.set, out var s)) bySet[f.card.set] = s = new List<Fighter>();
+                s.Add(f);
+            }
+            foreach (var kv in byRole)
+                if (TypeSynergy[kv.Value.Count] > 0f)
+                    Boost(kv.Value, TypeSynergy[kv.Value.Count], kv.Value.Count + " × " + BattleStats.RoleNames[(int)kv.Key].ToUpper());
+            foreach (var kv in bySet)
+                if (SetSynergy[kv.Value.Count] > 0f)
+                    Boost(kv.Value, SetSynergy[kv.Value.Count], kv.Value.Count + " × " + kv.Key);
+
+            // Guides : + attaque pour toute l'équipe
+            int guides = 0;
+            foreach (var f in team) if (f.role == Role.Guide) guides++;
+            if (guides > 0)
+            {
+                float g = Mathf.Min(GuideBuff * guides, GuideMax);
+                foreach (var f in team) f.atk *= 1f + g;
+                Emit(BattleEventType.Buff, team[0].index, -1, Mathf.RoundToInt(g * 100f), "GUIDES : + ATTAQUE");
+            }
+
+            // Pilotes : + attaque et vitesse pour les Tireurs (engins spatiaux)
+            float pilots = 0f;
+            foreach (var f in team) if (f.role == Role.Pilote) pilots += f.card.key == "astronaut:armstrong" ? 2f : 1f;
+            if (pilots > 0f)
+            {
+                bool any = false;
+                foreach (var f in team)
+                    if (f.role == Role.Tireur) { f.atk *= 1f + PilotBuff * pilots; f.spd *= 1f + PilotBuff * pilots; any = true; }
+                if (any) Emit(BattleEventType.Buff, team[0].index, -1, Mathf.RoundToInt(PilotBuff * pilots * 100f), "PILOTES : ENGINS BOOSTÉS");
+            }
+
+            // Pouvoirs de départ des Supernova
+            Fighter p;
+            if ((p = Find(side, "constellation:uma")) != null)
+            {
+                foreach (var f in team) { f.atk *= 1.05f; f.spd *= 1.1f; }
+                Power(p);
+            }
+            if ((p = Find(side, "astronaut:gagarin")) != null)
+            {
+                foreach (var f in team) { f.spd *= 1.3f; f.atk *= 1.1f; }
+                Power(p);
+            }
+            if ((p = Find(side, "explo:iss")) != null)
+            {
+                int astronauts = 0;
+                foreach (var f in team) if (f.role == Role.Pilote) astronauts++;
+                float k = 1.05f + 0.1f * astronauts;
+                foreach (var f in team) { f.maxHp = Mathf.RoundToInt(f.maxHp * k); f.hp = f.maxHp; }
+                Power(p);
+            }
+            if ((p = Find(side, "astronaut:armstrong")) != null)
+            {
+                foreach (var f in team) f.atk *= 1.1f;
+                Power(p);
+            }
+            if ((p = Find(side, "moon:moon")) != null)
+            {
+                foreach (var f in Team(1 - side)) f.spd *= 0.8f;
+                Power(p);
+            }
+        }
+
+        void Boost(List<Fighter> fs, float k, string text)
+        {
+            foreach (var f in fs)
+            {
+                f.maxHp = Mathf.RoundToInt(f.maxHp * (1f + k)); f.hp = f.maxHp;
+                f.atk *= 1f + k;
+            }
+            Emit(BattleEventType.Buff, fs[0].index, -1, Mathf.RoundToInt(k * 100f), text);
+        }
+
+        void Power(Fighter f) => Emit(BattleEventType.Power, f.index, -1, 0, Powers[f.card.key][0]);
+
+        // ---------- Fin de manche ----------
+        void EndOfRound(int side)
+        {
+            var earth = Find(side, "planet:earth");
+            if (earth == null) return;
+            bool any = false;
+            foreach (var f in Team(side))
+                if (f.Alive && f.hp < f.maxHp) { if (!any) Power(earth); any = true; Heal(earth, f, Mathf.Max(1, Mathf.RoundToInt(f.maxHp * 0.04f))); }
+        }
+
+        // ---------- Tour d'une carte ----------
+        void Act(Fighter f)
+        {
+            int foe = 1 - f.side;
+            switch (f.role)
+            {
+                case Role.Pouponniere:
+                    if (f.card.key == "caldwell:c63")   // Œil cosmique : soigne toute l'équipe
+                    {
+                        bool healed = false;
+                        foreach (var a in Team(f.side))
+                            if (a.Alive && a.hp < a.maxHp) { if (!healed) Power(f); healed = true; Heal(f, a, Mathf.RoundToInt(f.atk * HealPower)); }
+                        if (healed) return;
+                    }
+                    else
+                    {
+                        Fighter hurt = null;   // l'allié blessé le plus devant
+                        foreach (var a in Team(f.side)) if (a.Alive && a.hp < a.maxHp && (hurt == null || a.slot < hurt.slot)) hurt = a;
+                        if (hurt != null) { Heal(f, hurt, Mathf.RoundToInt(f.atk * HealPower)); return; }
+                    }
+                    Attack(f, Front(foe), 1f);   // personne à soigner : attaque
+                    break;
+
+                case Role.Essaim:
+                    bool pleiades = f.card.key == "messier:m45";
+                    int hits = pleiades ? 7 : SwarmHits;
+                    if (pleiades) Power(f);
+                    for (int i = 0; i < hits && TeamAlive(foe); i++) Attack(f, Front(foe), pleiades ? 0.25f : SwarmHit);
+                    break;
+
+                case Role.Tireur:
+                    Fighter weak = null;   // l'ennemi qui a le moins de PV
+                    foreach (var e in Team(foe)) if (e.Alive && (weak == null || e.hp < weak.hp)) weak = e;
+                    Attack(f, weak, 1f);
+                    break;
+
+                default:
+                    if (f.card.key == "constellation:ori")   // Le Chasseur : l'ennemi le plus fort, +40 %
+                    {
+                        Fighter strong = null;
+                        foreach (var e in Team(foe)) if (e.Alive && (strong == null || e.atk > strong.atk)) strong = e;
+                        Power(f);
+                        Attack(f, strong, 1.4f);
+                        break;
+                    }
+                    var target = Front(foe);
+                    Attack(f, target, 1f);
+                    if (f.card.key == "messier:m31")   // Collision : touche aussi la carte derrière
+                    {
+                        Fighter behind = null;
+                        foreach (var e in Team(foe)) if (e.Alive && e != target && (behind == null || e.slot < behind.slot)) behind = e;
+                        if (behind != null) Attack(f, behind, 0.35f);
+                    }
+                    break;
+            }
+        }
+
+        void Attack(Fighter src, Fighter dst, float mult)
+        {
+            if (dst == null || !dst.Alive) return;
+            if (src.card.key == "explo:apollo-11" && !src.usedFirstStrike) { src.usedFirstStrike = true; mult *= 2f; Power(src); }
+            bool sure = src.card.key == "explo:hubble";   // ne rate jamais, ignore l'armure
+            Emit(BattleEventType.Attack, src.index, dst.index);
+            if (!sure && dst.role == Role.Eclair && rng.NextDouble() < DodgeChance) { Emit(BattleEventType.Dodge, src.index, dst.index); return; }
+            float dmg = src.atk * mult * Rand(0.9f, 1.1f);
+            if (!sure && dst.role == Role.Gardien) dmg *= GuardArmor;
+            Damage(src, dst, Mathf.Max(1, Mathf.RoundToInt(dmg)));
+        }
+
+        void Damage(Fighter src, Fighter dst, int dmg)
+        {
+            dmg = Mathf.Min(dmg, dst.hp);
+            dst.hp -= dmg;
+            Emit(BattleEventType.Hit, src != null ? src.index : -1, dst.index, dmg);
+            if (dst.hp <= 0) KnockOut(dst);
+        }
+
+        void Heal(Fighter src, Fighter dst, int amount)
+        {
+            amount = Mathf.Min(amount, dst.maxHp - dst.hp);
+            if (amount <= 0) return;
+            dst.hp += amount;
+            Emit(BattleEventType.Heal, src.index, dst.index, amount);
+        }
+
+        void KnockOut(Fighter f)
+        {
+            Emit(BattleEventType.KO, -1, f.index);
+            if (f.card.key == "comet:halley" && !f.usedRevive)   // Retour : revient une fois
+            {
+                f.usedRevive = true;
+                Power(f);
+                Revive(f, 0.5f);
+                return;
+            }
+            if (f.card.key == "star:sun")   // Explosion solaire
+            {
+                Power(f);
+                int boom = Mathf.RoundToInt(f.atk * 3.5f);
+                foreach (var e in new List<Fighter>(Team(1 - f.side))) if (e.Alive) Damage(f, e, boom);
+            }
+            var carina = Find(f.side, "caldwell:c92");   // Renaissance : une fois par combat
+            if (carina != null && !reviveUsed[f.side])
+            {
+                reviveUsed[f.side] = true;
+                Power(carina);
+                Revive(f, 1f / 3f);
+            }
+        }
+
+        void Revive(Fighter f, float share)
+        {
+            f.hp = Mathf.Max(1, Mathf.RoundToInt(f.maxHp * share));
+            Emit(BattleEventType.Revive, -1, f.index, f.hp);
+        }
+    }
+}

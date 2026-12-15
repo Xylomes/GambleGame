@@ -28,6 +28,8 @@ public class CardDef
     public string credit, license, source;   // crédits de la photo
     public string set;      // nom du set (album) de la carte, ex. "SYSTÈME SOLAIRE"
     public int setNumber;   // numéro de la carte dans son set (1, 2, 3...)
+    public int kind;        // grand type pour le filtre de la collection (index dans CardDatabase.Kinds), calculé d'après la famille
+    public string searchText; // texte où cherche la recherche par nom : nom + numéro de catalogue (ex. "M31", "C14", "Messier 31")
     public int Number => id + 1;   // numéro dans le grand album (toutes les cartes)
     public int SetCount => CardDatabase.InSet(set).Count;
     public bool HasPhoto => !string.IsNullOrEmpty(photo);
@@ -98,6 +100,34 @@ public static class CardDatabase
         list.Add(c);
         c.set = set;
         c.setNumber = list.Count;
+        c.kind = KindOf(c.family);
+        c.searchText = c.name + " | " + ShortCode(c.key);
+        foreach (var s in c.stats) if (s.label == "Catalogue") c.searchText += " | " + s.value;
+    }
+
+    // ---------- Grands types (filtre de la collection) ----------
+    // 0 = tous les types ; les autres regroupent les ~50 familles des cartes.
+    public static readonly string[] Kinds =
+        { "TOUS LES TYPES", "PLANÈTES ET LUNES", "PETITS CORPS", "GALAXIES", "NÉBULEUSES", "AMAS D'ÉTOILES", "ENGINS SPATIAUX", "ASTRONAUTES", "CONSTELLATIONS" };
+
+    static int KindOf(string f)
+    {
+        if (f == "Lune d'astéroïde" || f == "Astéroïde" || f == "Objet de Kuiper" || f.StartsWith("Comète")) return 2;
+        if (f == "Étoile" || f.StartsWith("Planète") || f.StartsWith("Lune")) return 1;
+        if (f.StartsWith("Galaxie")) return 3;
+        if (f.StartsWith("Nébuleuse") || f == "Reste de supernova") return 4;
+        if (f.StartsWith("Amas") || f == "Nuage d'étoiles" || f == "Étoile double" || f == "Astérisme") return 5;
+        if (f.StartsWith("Constellation")) return 8;
+        if (f.EndsWith("naute") || f == "Touriste spatial" || f == "Astronaute privé") return 7;
+        return 6;   // tout le reste : sondes, fusées, télescopes, stations, rovers...
+    }
+
+    // "messier:m31" → "M31", "caldwell:c14" → "C14" (pour chercher par numéro de catalogue)
+    static string ShortCode(string key)
+    {
+        if (key.StartsWith("messier:")) return "M" + key.Substring(9);
+        if (key.StartsWith("caldwell:")) return "C" + key.Substring(10);
+        return "";
     }
 
     public static int Count => All.Count;

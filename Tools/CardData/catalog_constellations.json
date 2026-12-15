@@ -1,0 +1,2377 @@
+[
+ {
+  "key": "constellation:and",
+  "abbr": "And",
+  "wikidata": "Q9256",
+  "labelFr": "Andromède",
+  "labelEn": "Andromeda",
+  "latin": "Andromeda",
+  "area": "722",
+  "links": "100",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/AndromedaCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:AndromedaCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/AndromedaCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 429,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:ant",
+  "abbr": "Ant",
+  "wikidata": "Q10481",
+  "labelFr": "Machine pneumatique",
+  "labelEn": "Antlia",
+  "latin": "Antlia",
+  "area": "239",
+  "links": "89",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Antlia.jpg"
+  ],
+  "discoverer": [
+   "Nicolas-Louis de Lacaille"
+  ],
+  "date": "1752-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Antlia.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Constellation_Antlia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 640,
+    "height": 437,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:aps",
+  "abbr": "Aps",
+  "wikidata": "Q10506",
+  "labelFr": "Oiseau de paradis",
+  "labelEn": "Apus",
+  "latin": "Apus",
+  "area": "206",
+  "links": "84",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Apus.jpg"
+  ],
+  "discoverer": [
+   "Petrus Plancius"
+  ],
+  "date": "1598-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Apus.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Constellation_Apus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 424,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:aqr",
+  "abbr": "Aqr",
+  "wikidata": "Q10576",
+  "labelFr": "Verseau",
+  "labelEn": "Aquarius",
+  "latin": "Aquarius",
+  "area": "980",
+  "links": "101",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/AquariusCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:AquariusCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/AquariusCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 460,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work, http://www.AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:aql",
+  "abbr": "Aql",
+  "wikidata": "Q10586",
+  "labelFr": "Aigle",
+  "labelEn": "Aquila",
+  "latin": "Aquila",
+  "area": "652.5",
+  "links": "91",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/AquilaCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:AquilaCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/AquilaCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 640,
+    "height": 431,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:ara",
+  "abbr": "Ara",
+  "wikidata": "Q9253",
+  "labelFr": "Autel",
+  "labelEn": "Ara",
+  "latin": "Ara",
+  "area": "237",
+  "links": "84",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Ara.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Ara.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Constellation_Ara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 427,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:ari",
+  "abbr": "Ari",
+  "wikidata": "Q10584",
+  "labelFr": "Bélier",
+  "labelEn": "Aries",
+  "latin": "Aries",
+  "area": "441",
+  "links": "104",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/AriesCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:AriesCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/AriesCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 470,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work, http://www.AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:aur",
+  "abbr": "Aur",
+  "wikidata": "Q10476",
+  "labelFr": "Cocher",
+  "labelEn": "Auriga",
+  "latin": "Auriga",
+  "area": "657",
+  "links": "94",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/AurigaCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:AurigaCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/AurigaCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 640,
+    "height": 430,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:boo",
+  "abbr": "Boo",
+  "wikidata": "Q8667",
+  "labelFr": "Bouvier",
+  "labelEn": "Boötes",
+  "latin": "Boötes",
+  "area": "907",
+  "links": "94",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/BootesCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:BootesCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/BootesCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 424,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:cae",
+  "abbr": "Cae",
+  "wikidata": "Q10488",
+  "labelFr": "Burin",
+  "labelEn": "Caelum",
+  "latin": "Caelum",
+  "area": "125",
+  "links": "85",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Caelum.jpg"
+  ],
+  "discoverer": [
+   "Nicolas-Louis de Lacaille"
+  ],
+  "date": "1750-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Caelum.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Constellation_Caelum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 640,
+    "height": 425,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:cam",
+  "abbr": "Cam",
+  "wikidata": "Q8832",
+  "labelFr": "Girafe",
+  "labelEn": "Camelopardalis",
+  "latin": "Camelopardalis",
+  "area": "757",
+  "links": "85",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/CamelopardalisCC.jpg"
+  ],
+  "discoverer": [
+   "Petrus Plancius"
+  ],
+  "date": "1612-01-01",
+  "photoInfo": [
+   {
+    "file": "File:CamelopardalisCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/CamelopardalisCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 441,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:cnc",
+  "abbr": "Cnc",
+  "wikidata": "Q8849",
+  "labelFr": "Cancer",
+  "labelEn": "Cancer",
+  "latin": "Cancer",
+  "area": "506",
+  "links": "107",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/CancerCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:CancerCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/CancerCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 471,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work, https://www.AlltheSky.com/constellations/visualconstellations.html"
+   }
+  ]
+ },
+ {
+  "key": "constellation:cvn",
+  "abbr": "CVn",
+  "wikidata": "Q10452",
+  "labelFr": "Chiens de chasse",
+  "labelEn": "Canes Venatici",
+  "latin": "Canes Venatici",
+  "area": "465",
+  "links": "85",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/CanesVenaticiCC.jpg"
+  ],
+  "discoverer": [
+   "Gérard de Crémone",
+   "Johannes Hevelius"
+  ],
+  "date": "1687-01-01",
+  "photoInfo": [
+   {
+    "file": "File:CanesVenaticiCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/CanesVenaticiCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 427,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:cma",
+  "abbr": "CMa",
+  "wikidata": "Q10538",
+  "labelFr": "Grand Chien",
+  "labelEn": "Canis Major",
+  "latin": "Canis Major",
+  "area": "380",
+  "links": "97",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/CanisMajorCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:CanisMajorCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/CanisMajorCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 426,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:cmi",
+  "abbr": "CMi",
+  "wikidata": "Q9305",
+  "labelFr": "Petit Chien",
+  "labelEn": "Canis Minor",
+  "latin": "Canis Minor",
+  "area": "183",
+  "links": "89",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/CanisMinorCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:CanisMinorCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/CanisMinorCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 434,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:cap",
+  "abbr": "Cap",
+  "wikidata": "Q10535",
+  "labelFr": "Capricorne",
+  "labelEn": "Capricornus",
+  "latin": "Capricornus",
+  "area": "414",
+  "links": "107",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/CapricornusCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:CapricornusCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/CapricornusCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 640,
+    "height": 442,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work, http://www.AlltheSky.com http://www.allthesky.com/constellations/capricornus-d.html"
+   }
+  ]
+ },
+ {
+  "key": "constellation:car",
+  "abbr": "Car",
+  "wikidata": "Q10470",
+  "labelFr": "Carène",
+  "labelEn": "Carina",
+  "latin": "Carina",
+  "area": "494",
+  "links": "86",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Carina.jpg"
+  ],
+  "discoverer": [
+   "Nicolas-Louis de Lacaille"
+  ],
+  "date": "1763-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Carina.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Constellation_Carina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 422,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:cas",
+  "abbr": "Cas",
+  "wikidata": "Q10464",
+  "labelFr": "Cassiopée",
+  "labelEn": "Cassiopeia",
+  "latin": "Cassiopeia",
+  "area": "598",
+  "links": "91",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/CassiopeiaCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:CassiopeiaCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/CassiopeiaCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 427,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:cen",
+  "abbr": "Cen",
+  "wikidata": "Q8844",
+  "labelFr": "Centaure",
+  "labelEn": "Centaurus",
+  "latin": "Centaurus",
+  "area": "1060",
+  "links": "94",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Centaurus.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Centaurus.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Constellation_Centaurus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 427,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "constellation:cep",
+  "abbr": "Cep",
+  "wikidata": "Q10468",
+  "labelFr": "Céphée",
+  "labelEn": "Cepheus",
+  "latin": "Cepheus",
+  "area": "589",
+  "links": "88",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/CepheusCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:CepheusCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/CepheusCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 429,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:cet",
+  "abbr": "Cet",
+  "wikidata": "Q8839",
+  "labelFr": "Baleine",
+  "labelEn": "Cetus",
+  "latin": "Cetus",
+  "area": "1231",
+  "links": "87",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/CetusCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:CetusCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/CetusCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 640,
+    "height": 429,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:cha",
+  "abbr": "Cha",
+  "wikidata": "Q10457",
+  "labelFr": "Caméléon",
+  "labelEn": "Chamaeleon",
+  "latin": "Chamaeleon",
+  "area": "132",
+  "links": "83",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Chamaeleon.jpg"
+  ],
+  "discoverer": [
+   "Petrus Plancius"
+  ],
+  "date": "1597-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Chamaeleon.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Constellation_Chamaeleon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 640,
+    "height": 431,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:cir",
+  "abbr": "Cir",
+  "wikidata": "Q10508",
+  "labelFr": "Compas",
+  "labelEn": "Circinus",
+  "latin": "Circinus",
+  "area": "93",
+  "links": "80",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Circinus.jpg"
+  ],
+  "discoverer": [
+   "Nicolas-Louis de Lacaille"
+  ],
+  "date": "1756-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Circinus.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Constellation_Circinus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 426,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "{{own, AlltheSky.com}}"
+   }
+  ]
+ },
+ {
+  "key": "constellation:col",
+  "abbr": "Col",
+  "wikidata": "Q10425",
+  "labelFr": "Colombe",
+  "labelEn": "Columba",
+  "latin": "Columba",
+  "area": "270",
+  "links": "83",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Columba.jpg"
+  ],
+  "discoverer": [
+   "Petrus Plancius"
+  ],
+  "date": "1592-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Columba.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Constellation_Columba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 427,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:com",
+  "abbr": "Com",
+  "wikidata": "Q9285",
+  "labelFr": "Chevelure de Bérénice",
+  "labelEn": "Coma Berenices",
+  "latin": "Coma Berenices",
+  "area": "386.5",
+  "links": "89",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/ComaBerenicesCC.jpg"
+  ],
+  "discoverer": [
+   "Caspar Vopel",
+   "Conon de Samos"
+  ],
+  "date": "1536-01-01",
+  "photoInfo": [
+   {
+    "file": "File:ComaBerenicesCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/ComaBerenicesCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 640,
+    "height": 431,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:cra",
+  "abbr": "CrA",
+  "wikidata": "Q10413",
+  "labelFr": "Couronne australe",
+  "labelEn": "Corona Australis",
+  "latin": "Corona Australis",
+  "area": "128",
+  "links": "83",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Corona%20Australis.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Corona Australis.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Constellation_Corona_Australis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 428,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:crb",
+  "abbr": "CrB",
+  "wikidata": "Q10406",
+  "labelFr": "Couronne boréale",
+  "labelEn": "Corona Borealis",
+  "latin": "Corona Borealis",
+  "area": "179",
+  "links": "90",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/CoronaBorealisCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:CoronaBorealisCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/CoronaBorealisCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 424,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:crv",
+  "abbr": "Crv",
+  "wikidata": "Q10517",
+  "labelFr": "Corbeau",
+  "labelEn": "Corvus",
+  "latin": "Corvus",
+  "area": "184",
+  "links": "83",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/CorvusCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:CorvusCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/CorvusCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 429,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:crt",
+  "abbr": "Crt",
+  "wikidata": "Q9282",
+  "labelFr": "Coupe",
+  "labelEn": "Crater",
+  "latin": "Crater",
+  "area": "282",
+  "links": "83",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/CraterCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:CraterCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/CraterCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 436,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:cru",
+  "abbr": "Cru",
+  "wikidata": "Q10542",
+  "labelFr": "Croix du Sud",
+  "labelEn": "Crux",
+  "latin": "Crux",
+  "area": null,
+  "links": "96",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Crux.jpg"
+  ],
+  "discoverer": [
+   "Emery Molyneux",
+   "Petrus Plancius"
+  ],
+  "date": "1598-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Crux.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Constellation_Crux.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 640,
+    "height": 429,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:cyg",
+  "abbr": "Cyg",
+  "wikidata": "Q8921",
+  "labelFr": "Cygne",
+  "labelEn": "Cygnus",
+  "latin": "Cygnus",
+  "area": "804",
+  "links": "98",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/CygnusCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:CygnusCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/CygnusCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 435,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:del",
+  "abbr": "Del",
+  "wikidata": "Q9302",
+  "labelFr": "Dauphin",
+  "labelEn": "Delphinus",
+  "latin": "Delphinus",
+  "area": "189",
+  "links": "86",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/DelphinusCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:DelphinusCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/DelphinusCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 426,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:dor",
+  "abbr": "Dor",
+  "wikidata": "Q8837",
+  "labelFr": "Dorade",
+  "labelEn": "Dorado",
+  "latin": "Dorado",
+  "area": "179",
+  "links": "82",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Dorado.jpg"
+  ],
+  "discoverer": [
+   "Petrus Plancius"
+  ],
+  "date": "1598-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Dorado.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Constellation_Dorado.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 428,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:dra",
+  "abbr": "Dra",
+  "wikidata": "Q8675",
+  "labelFr": "Dragon",
+  "labelEn": "Draco",
+  "latin": "Draco",
+  "area": "1083",
+  "links": "91",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/DracoCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:DracoCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/DracoCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 428,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:equ",
+  "abbr": "Equ",
+  "wikidata": "Q10438",
+  "labelFr": "Petit Cheval",
+  "labelEn": "Equuleus",
+  "latin": "Equuleus",
+  "area": "72",
+  "links": "88",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/EquuleusCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:EquuleusCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/EquuleusCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 640,
+    "height": 428,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:eri",
+  "abbr": "Eri",
+  "wikidata": "Q10433",
+  "labelFr": "Éridan",
+  "labelEn": "Eridanus",
+  "latin": "Eridanus",
+  "area": "1138",
+  "links": "90",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Eridanus.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Eridanus.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Constellation_Eridanus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 344,
+    "height": 512,
+    "license": "CC BY-SA 4.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:for",
+  "abbr": "For",
+  "wikidata": "Q8913",
+  "labelFr": "Fourneau",
+  "labelEn": "Fornax",
+  "latin": "Fornax",
+  "area": "397.5",
+  "links": "85",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Fornax.jpg"
+  ],
+  "discoverer": [
+   "Nicolas-Louis de Lacaille"
+  ],
+  "date": "1756-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Fornax.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Constellation_Fornax.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 640,
+    "height": 429,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:gem",
+  "abbr": "Gem",
+  "wikidata": "Q8923",
+  "labelFr": "Gémeaux",
+  "labelEn": "Gemini",
+  "latin": "Gemini",
+  "area": "514",
+  "links": "112",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/GeminiCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:GeminiCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/GeminiCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 640,
+    "height": 431,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work, http://www.AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:gru",
+  "abbr": "Gru",
+  "wikidata": "Q10563",
+  "labelFr": "Grue",
+  "labelEn": "Grus",
+  "latin": "Grus",
+  "area": "365.5",
+  "links": "82",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Grus.jpg"
+  ],
+  "discoverer": [
+   "Petrus Plancius"
+  ],
+  "date": "1597-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Grus.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Constellation_Grus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 429,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:her",
+  "abbr": "Her",
+  "wikidata": "Q10448",
+  "labelFr": "Hercule",
+  "labelEn": "Hercules",
+  "latin": "Hercules",
+  "area": "1225",
+  "links": "90",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/HerculesCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:HerculesCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/HerculesCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 419,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:hor",
+  "abbr": "Hor",
+  "wikidata": "Q10574",
+  "labelFr": "Horloge",
+  "labelEn": "Horologium",
+  "latin": "Horologium",
+  "area": "249",
+  "links": "82",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Horologium.jpg"
+  ],
+  "discoverer": [
+   "Nicolas-Louis de Lacaille"
+  ],
+  "date": "1752-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Horologium.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Constellation_Horologium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 426,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:hya",
+  "abbr": "Hya",
+  "wikidata": "Q10578",
+  "labelFr": "Hydre",
+  "labelEn": "Hydra",
+  "latin": "Hydra",
+  "area": "1303",
+  "links": "89",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/HydraCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:HydraCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/HydraCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 428,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:hyi",
+  "abbr": "Hyi",
+  "wikidata": "Q10416",
+  "labelFr": "Hydre mâle",
+  "labelEn": "Hydrus",
+  "latin": "Hydrus",
+  "area": "243",
+  "links": "86",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Hydrus.jpg"
+  ],
+  "discoverer": [
+   "Petrus Plancius"
+  ],
+  "date": "1597-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Hydrus.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Constellation_Hydrus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 427,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:ind",
+  "abbr": "Ind",
+  "wikidata": "Q10450",
+  "labelFr": "Indien",
+  "labelEn": "Indus",
+  "latin": "Indus",
+  "area": "294",
+  "links": "82",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Indus.jpg"
+  ],
+  "discoverer": [
+   "Petrus Plancius"
+  ],
+  "date": "1597-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Indus.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Constellation_Indus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 640,
+    "height": 425,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:lac",
+  "abbr": "Lac",
+  "wikidata": "Q10430",
+  "labelFr": "Lézard",
+  "labelEn": "Lacerta",
+  "latin": "Lacerta",
+  "area": "201",
+  "links": "84",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/LacertaCC.jpg"
+  ],
+  "discoverer": [
+   "Johannes Hevelius"
+  ],
+  "date": "1687-01-01",
+  "photoInfo": [
+   {
+    "file": "File:LacertaCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/LacertaCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 431,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:leo",
+  "abbr": "Leo",
+  "wikidata": "Q8853",
+  "labelFr": "Lion",
+  "labelEn": "Leo",
+  "latin": "Leo",
+  "area": "947",
+  "links": "109",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/LeoCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:LeoCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/LeoCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 446,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work, http://www.AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:lmi",
+  "abbr": "LMi",
+  "wikidata": "Q10403",
+  "labelFr": "Petit Lion",
+  "labelEn": "Leo Minor",
+  "latin": "Leo Minor",
+  "area": "232",
+  "links": "83",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/LeoMinorCC.jpg"
+  ],
+  "discoverer": [
+   "Johannes Hevelius"
+  ],
+  "date": "1687-01-01",
+  "photoInfo": [
+   {
+    "file": "File:LeoMinorCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/LeoMinorCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 428,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:lep",
+  "abbr": "Lep",
+  "wikidata": "Q10446",
+  "labelFr": "Lièvre",
+  "labelEn": "Lepus",
+  "latin": "Lepus",
+  "area": "290",
+  "links": "89",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/LepusCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:LepusCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/LepusCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 430,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:lib",
+  "abbr": "Lib",
+  "wikidata": "Q10580",
+  "labelFr": "Balance",
+  "labelEn": "Libra",
+  "latin": "Libra",
+  "area": "538",
+  "links": "102",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/LibraCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:LibraCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/LibraCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 640,
+    "height": 444,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work, http://www.AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:lup",
+  "abbr": "Lup",
+  "wikidata": "Q10571",
+  "labelFr": "Loup",
+  "labelEn": "Lupus",
+  "latin": "Lupus",
+  "area": "334",
+  "links": "88",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Lupus.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Lupus.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Constellation_Lupus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 428,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:lyn",
+  "abbr": "Lyn",
+  "wikidata": "Q10443",
+  "labelFr": "Lynx",
+  "labelEn": "Lynx",
+  "latin": "Lynx",
+  "area": "545",
+  "links": "84",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Lynx.jpg"
+  ],
+  "discoverer": [
+   "Johannes Hevelius"
+  ],
+  "date": "1687-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Lynx.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Constellation_Lynx.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 427,
+    "height": 640,
+    "license": "CC BY-SA 4.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:lyr",
+  "abbr": "Lyr",
+  "wikidata": "Q10484",
+  "labelFr": "Lyre",
+  "labelEn": "Lyra",
+  "latin": "Lyra",
+  "area": "286.5",
+  "links": "94",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/LyraCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:LyraCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/LyraCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 640,
+    "height": 427,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:men",
+  "abbr": "Men",
+  "wikidata": "Q9289",
+  "labelFr": "Table",
+  "labelEn": "Mensa",
+  "latin": "Mensa",
+  "area": "153",
+  "links": "80",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Mensa.jpg"
+  ],
+  "discoverer": [
+   "Nicolas-Louis de Lacaille"
+  ],
+  "date": "1760-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Mensa.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Constellation_Mensa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 425,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:mic",
+  "abbr": "Mic",
+  "wikidata": "Q10492",
+  "labelFr": "Microscope",
+  "labelEn": "Microscopium",
+  "latin": "Microscopium",
+  "area": "209.5",
+  "links": "81",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Microscopium.jpg"
+  ],
+  "discoverer": [
+   "Nicolas-Louis de Lacaille"
+  ],
+  "date": "1751-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Microscopium.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Constellation_Microscopium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 424,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:mon",
+  "abbr": "Mon",
+  "wikidata": "Q10428",
+  "labelFr": "Licorne",
+  "labelEn": "Monoceros",
+  "latin": "Monoceros",
+  "area": "482",
+  "links": "86",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/MonocerosCC.jpg"
+  ],
+  "discoverer": [
+   "Petrus Plancius"
+  ],
+  "date": "1612-01-01",
+  "photoInfo": [
+   {
+    "file": "File:MonocerosCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/MonocerosCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 421,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:mus",
+  "abbr": "Mus",
+  "wikidata": "Q10435",
+  "labelFr": "Mouche",
+  "labelEn": "Musca",
+  "latin": "Musca",
+  "area": "138",
+  "links": "81",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Musca.jpg"
+  ],
+  "discoverer": [
+   "Nicolas-Louis de Lacaille",
+   "Petrus Plancius"
+  ],
+  "date": "1756-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Musca.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Constellation_Musca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 427,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:nor",
+  "abbr": "Nor",
+  "wikidata": "Q10582",
+  "labelFr": "Règle",
+  "labelEn": "Norma",
+  "latin": "Norma",
+  "area": "165",
+  "links": "79",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Norma.jpg"
+  ],
+  "discoverer": [
+   "Nicolas-Louis de Lacaille"
+  ],
+  "date": "1751-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Norma.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Constellation_Norma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 341,
+    "height": 512,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:oct",
+  "abbr": "Oct",
+  "wikidata": "Q10503",
+  "labelFr": "Octant",
+  "labelEn": "Octans",
+  "latin": "Octans",
+  "area": "291",
+  "links": "82",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Octans.jpg"
+  ],
+  "discoverer": [
+   "Nicolas-Louis de Lacaille"
+  ],
+  "date": "1752-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Octans.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Constellation_Octans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 426,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:oph",
+  "abbr": "Oph",
+  "wikidata": "Q8906",
+  "labelFr": "Ophiuchus",
+  "labelEn": "Ophiuchus",
+  "latin": "Ophiuchus",
+  "area": "948",
+  "links": "93",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/OphiuchusCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:OphiuchusCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/OphiuchusCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 420,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work, http://www.AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:ori",
+  "abbr": "Ori",
+  "wikidata": "Q8860",
+  "labelFr": "Orion",
+  "labelEn": "Orion",
+  "latin": "Orion",
+  "area": "594",
+  "links": "126",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/OrionCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:OrionCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/OrionCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 451,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:pav",
+  "abbr": "Pav",
+  "wikidata": "Q10515",
+  "labelFr": "Paon",
+  "labelEn": "Pavo",
+  "latin": "Pavo",
+  "area": "378",
+  "links": "81",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Pavo.jpg"
+  ],
+  "discoverer": [
+   "Petrus Plancius"
+  ],
+  "date": "1597-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Pavo.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Constellation_Pavo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 426,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:peg",
+  "abbr": "Peg",
+  "wikidata": "Q8864",
+  "labelFr": "Pégase",
+  "labelEn": "Pegasus",
+  "latin": "Pegasus",
+  "area": "1121",
+  "links": "91",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/PegasusCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:PegasusCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/PegasusCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 640,
+    "height": 426,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:per",
+  "abbr": "Per",
+  "wikidata": "Q10511",
+  "labelFr": "Persée",
+  "labelEn": "Perseus",
+  "latin": "Perseus",
+  "area": "615",
+  "links": "92",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/PerseusCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:PerseusCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/PerseusCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 427,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:phe",
+  "abbr": "Phe",
+  "wikidata": "Q10441",
+  "labelFr": "Phénix",
+  "labelEn": "Phoenix",
+  "latin": "Phoenix",
+  "area": "469",
+  "links": "83",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Phoenix.jpg"
+  ],
+  "discoverer": [
+   "Petrus Plancius"
+  ],
+  "date": "1597-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Phoenix.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Constellation_Phoenix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 428,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:pic",
+  "abbr": "Pic",
+  "wikidata": "Q10486",
+  "labelFr": "Peintre",
+  "labelEn": "Pictor",
+  "latin": "Pictor",
+  "area": "247",
+  "links": "81",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Pictor.jpg"
+  ],
+  "discoverer": [
+   "Nicolas-Louis de Lacaille"
+  ],
+  "date": "1756-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Pictor.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Constellation_Pictor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 429,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:psc",
+  "abbr": "Psc",
+  "wikidata": "Q8679",
+  "labelFr": "Poissons",
+  "labelEn": "Pisces",
+  "latin": "Pisces",
+  "area": "889",
+  "links": "101",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/PiscesCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:PiscesCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/PiscesCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 444,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work, http://www.AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:psa",
+  "abbr": "PsA",
+  "wikidata": "Q10409",
+  "labelFr": "Poisson austral",
+  "labelEn": "Piscis Austrinus",
+  "latin": "Piscis Austrinus",
+  "area": "245",
+  "links": "84",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/PiscisAustrinusCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:PiscisAustrinusCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/PiscisAustrinusCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 429,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:pup",
+  "abbr": "Pup",
+  "wikidata": "Q9251",
+  "labelFr": "Poupe",
+  "labelEn": "Puppis",
+  "latin": "Puppis",
+  "area": "673",
+  "links": "83",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/PuppisCC.jpg"
+  ],
+  "discoverer": [
+   "Nicolas-Louis de Lacaille"
+  ],
+  "date": "1763-01-01",
+  "photoInfo": [
+   {
+    "file": "File:PuppisCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/PuppisCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 425,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:pyx",
+  "abbr": "Pyx",
+  "wikidata": "Q10473",
+  "labelFr": "Boussole",
+  "labelEn": "Pyxis",
+  "latin": "Pyxis",
+  "area": "221",
+  "links": "79",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Pyxis.jpg"
+  ],
+  "discoverer": [
+   "Nicolas-Louis de Lacaille"
+  ],
+  "date": "1752-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Pyxis.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Constellation_Pyxis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 427,
+    "height": 640,
+    "license": "CC BY-SA 4.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:ret",
+  "abbr": "Ret",
+  "wikidata": "Q10498",
+  "labelFr": "Réticule",
+  "labelEn": "Reticulum",
+  "latin": "Reticulum",
+  "area": "114",
+  "links": "78",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Reticulum.jpg"
+  ],
+  "discoverer": [
+   "Nicolas-Louis de Lacaille"
+  ],
+  "date": "1750-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Reticulum.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Constellation_Reticulum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 640,
+    "height": 424,
+    "license": "CC BY-SA 4.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:sge",
+  "abbr": "Sge",
+  "wikidata": "Q10513",
+  "labelFr": "Flèche",
+  "labelEn": "Sagitta",
+  "latin": "Sagitta",
+  "area": "80",
+  "links": "84",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/SagittaCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:SagittaCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/SagittaCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 432,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:sgr",
+  "abbr": "Sgr",
+  "wikidata": "Q8866",
+  "labelFr": "Sagittaire",
+  "labelEn": "Sagittarius",
+  "latin": "Sagittarius",
+  "area": "867",
+  "links": "106",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/SagittariusCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:SagittariusCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/SagittariusCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 450,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work, http://www.AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:sco",
+  "abbr": "Sco",
+  "wikidata": "Q8865",
+  "labelFr": "Scorpion",
+  "labelEn": "Scorpius",
+  "latin": "Scorpius",
+  "area": "497",
+  "links": "105",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/ScorpiusCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:ScorpiusCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/ScorpiusCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 640,
+    "height": 428,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work, http://www.AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:scl",
+  "abbr": "Scl",
+  "wikidata": "Q9286",
+  "labelFr": "Sculpteur",
+  "labelEn": "Sculptor",
+  "latin": "Sculptor",
+  "area": "475",
+  "links": "83",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Sculptor.jpg"
+  ],
+  "discoverer": [
+   "Nicolas-Louis de Lacaille"
+  ],
+  "date": "1752-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Sculptor.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Constellation_Sculptor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 429,
+    "height": 640,
+    "license": "CC BY-SA 4.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:sct",
+  "abbr": "Sct",
+  "wikidata": "Q10529",
+  "labelFr": "Écu de Sobieski",
+  "labelEn": "Scutum",
+  "latin": "Scutum",
+  "area": "109",
+  "links": "82",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/ScutumCC.jpg"
+  ],
+  "discoverer": [
+   "Johannes Hevelius"
+  ],
+  "date": "1684-01-01",
+  "photoInfo": [
+   {
+    "file": "File:ScutumCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/ScutumCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 640,
+    "height": 430,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:ser",
+  "abbr": "Ser",
+  "wikidata": "Q8910",
+  "labelFr": "Serpent",
+  "labelEn": "Serpens",
+  "latin": "Serpens",
+  "area": "637",
+  "links": "84",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/SerpensCaudaCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:SerpensCaudaCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/SerpensCaudaCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 424,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:sex",
+  "abbr": "Sex",
+  "wikidata": "Q10525",
+  "labelFr": "Sextant",
+  "labelEn": "Sextans",
+  "latin": "Sextans",
+  "area": "314",
+  "links": "83",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/SextansCC.jpg"
+  ],
+  "discoverer": [
+   "Johannes Hevelius"
+  ],
+  "date": "1687-01-01",
+  "photoInfo": [
+   {
+    "file": "File:SextansCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/SextansCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 427,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:tau",
+  "abbr": "Tau",
+  "wikidata": "Q10570",
+  "labelFr": "Taureau",
+  "labelEn": "Taurus",
+  "latin": "Taurus",
+  "area": "797",
+  "links": "109",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/TaurusCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:TaurusCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/TaurusCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 429,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work, A Visual Guide to the Constellations"
+   }
+  ]
+ },
+ {
+  "key": "constellation:tel",
+  "abbr": "Tel",
+  "wikidata": "Q10546",
+  "labelFr": "Télescope",
+  "labelEn": "Telescopium",
+  "latin": "Telescopium",
+  "area": "251.5",
+  "links": "80",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Telescopium.jpg"
+  ],
+  "discoverer": [
+   "Nicolas-Louis de Lacaille"
+  ],
+  "date": "1751-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Telescopium.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Constellation_Telescopium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 425,
+    "height": 640,
+    "license": "CC BY-SA 4.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:tri",
+  "abbr": "Tri",
+  "wikidata": "Q10565",
+  "labelFr": "Triangle",
+  "labelEn": "Triangulum",
+  "latin": "Triangulum",
+  "area": "132",
+  "links": "85",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/TriangulumCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:TriangulumCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/TriangulumCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 640,
+    "height": 428,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:tra",
+  "abbr": "TrA",
+  "wikidata": "Q10422",
+  "labelFr": "Triangle austral",
+  "labelEn": "Triangulum Australe",
+  "latin": "Triangulum Australe",
+  "area": "110",
+  "links": "81",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Triangulum%20Australe.jpg"
+  ],
+  "discoverer": [
+   "Amerigo Vespucci",
+   "Petrus Plancius"
+  ],
+  "date": "1600-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Triangulum Australe.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Constellation_Triangulum_Australe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 425,
+    "height": 640,
+    "license": "CC BY-SA 4.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:tuc",
+  "abbr": "Tuc",
+  "wikidata": "Q10567",
+  "labelFr": "Toucan",
+  "labelEn": "Tucana",
+  "latin": "Tucana",
+  "area": "295",
+  "links": "82",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Tucana.jpg"
+  ],
+  "discoverer": [
+   "Petrus Plancius"
+  ],
+  "date": "1597-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Tucana.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Constellation_Tucana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 428,
+    "height": 640,
+    "license": "CC BY-SA 4.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:uma",
+  "abbr": "UMa",
+  "wikidata": "Q8918",
+  "labelFr": "Grande Ourse",
+  "labelEn": "Ursa Major",
+  "latin": "Ursa Major",
+  "area": "1280",
+  "links": "125",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/UrsaMajorCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:UrsaMajorCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/UrsaMajorCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 426,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:umi",
+  "abbr": "UMi",
+  "wikidata": "Q10478",
+  "labelFr": "Petite Ourse",
+  "labelEn": "Ursa Minor",
+  "latin": "Ursa Minor",
+  "area": "256",
+  "links": "107",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/UrsaMinorCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:UrsaMinorCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/UrsaMinorCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 427,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:vel",
+  "abbr": "Vel",
+  "wikidata": "Q10521",
+  "labelFr": "Voiles",
+  "labelEn": "Vela",
+  "latin": "Vela",
+  "area": "500",
+  "links": "84",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Vela.jpg"
+  ],
+  "discoverer": [
+   "Nicolas-Louis de Lacaille"
+  ],
+  "date": "1763-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Vela.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Constellation_Vela.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 640,
+    "height": 427,
+    "license": "CC BY-SA 4.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:vir",
+  "abbr": "Vir",
+  "wikidata": "Q8842",
+  "labelFr": "Vierge",
+  "labelEn": "Virgo",
+  "latin": "Virgo",
+  "area": "1294",
+  "links": "106",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/VirgoCC.jpg"
+  ],
+  "discoverer": [],
+  "date": "",
+  "photoInfo": [
+   {
+    "file": "File:VirgoCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/VirgoCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 443,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work, http://www.AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:vol",
+  "abbr": "Vol",
+  "wikidata": "Q10437",
+  "labelFr": "Poisson volant",
+  "labelEn": "Volans",
+  "latin": "Volans",
+  "area": "141.4",
+  "links": "81",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Constellation%20Volans.jpg"
+  ],
+  "discoverer": [
+   "Petrus Plancius"
+  ],
+  "date": "1597-01-01",
+  "photoInfo": [
+   {
+    "file": "File:Constellation Volans.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Constellation_Volans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 640,
+    "height": 425,
+    "license": "CC BY-SA 4.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "constellation:vul",
+  "abbr": "Vul",
+  "wikidata": "Q10519",
+  "labelFr": "Petit Renard",
+  "labelEn": "Vulpecula",
+  "latin": "Vulpecula",
+  "area": "268",
+  "links": "85",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/VulpeculaCC.jpg"
+  ],
+  "discoverer": [
+   "Johannes Hevelius"
+  ],
+  "date": "1683-01-01",
+  "photoInfo": [
+   {
+    "file": "File:VulpeculaCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/VulpeculaCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 426,
+    "height": 640,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work: AlltheSky.com"
+   }
+  ]
+ }
+]

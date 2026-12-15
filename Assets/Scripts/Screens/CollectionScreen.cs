@@ -4,7 +4,8 @@ using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
 // Album de collection paginé (9 cartes par page) :
-// progression, filtres par rareté, filtre "mes cartes", pages qu'on tourne au swipe ou avec les flèches.
+// progression, filtres par rareté, par type et "mes cartes", recherche par nom, tri,
+// pages qu'on tourne au swipe ou avec les flèches.
 // Mise en page : objet Canvas/World/SafeArea/Screens/CollectionScreen de la scène.
 // Les cases sont créées à partir du prefab CollectionCell.
 public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEndDragHandler
@@ -29,17 +30,26 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
     [SerializeField] JuicyButton setBtn;
     [Tooltip("Champ de recherche par nom : son On Value Changed appelle SetSearch")]
     [SerializeField] InputField searchField;
+    [Tooltip("Bouton qui change de type (On Pressed → NextKind) : tous, planètes et lunes, galaxies...")]
+    [SerializeField] JuicyButton kindBtn;
+    [Tooltip("Bouton qui change le tri (On Pressed → NextSort) : numéro, rareté, nom")]
+    [SerializeField] JuicyButton sortBtn;
     [Tooltip("Filtres : TOUT, puis une puce par rareté")]
     [SerializeField] JuicyButton[] chips;
     [SerializeField] CardDetailPopup detailPopup;
 
     RectTransform page;
+    RectTransform gridScale;   // grille de la page affichée, mise à l'échelle de la zone
+    Vector2 fitSize;           // taille de la zone utilisée pour cette échelle
     readonly List<CardDef> list = new List<CardDef>(); // cartes affichées (après filtres)
 
     string search = "";      // recherche par nom (vide = pas de recherche)
     static readonly System.Globalization.CompareInfo Compare = System.Globalization.CultureInfo.InvariantCulture.CompareInfo;
     int setIndex = -1;        // -1 = grand album (toutes les cartes), sinon index dans CardDatabase.Sets
     int filter = -1;          // -1 = toutes les raretés
+    int kind;                 // 0 = tous les types, sinon index dans CardDatabase.Kinds
+    int sort;                 // 0 = numéro, 1 = rareté (les plus rares d'abord), 2 = nom
+    static readonly string[] SortNames = { "TRI : N°", "TRI : RARETÉ", "TRI : NOM" };
     bool ownedOnly;           // n'afficher que les cartes possédées
     int pageIndex;
     float dragX;
@@ -54,6 +64,8 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
         search = "";
         if (searchField != null) searchField.SetTextWithoutNotify("");
         filter = -1;
+        kind = 0;
+        sort = 0;
         ownedOnly = false;
         pageIndex = 0;
         dragging = false;
@@ -66,7 +78,21 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
     // ---------- Actions des boutons (réglées dans l'Inspector) ----------
 
     public void SetFilter(int f) { if (filter == f) return; filter = f; pageIndex = 0; RefreshAll(true); }
-    public void NextSet() { setIndex = setIndex + 1 >= CardDatabase.Sets.Count ? -1 : setIndex + 1; pageIndex = 0; RefreshAll(true); }
+    public void NextSet()
+    {
+        setIndex = setIndex + 1 >= CardDatabase.Sets.Count ? -1 : setIndex + 1;
+        if (KindCount(kind) == 0) kind = 0;   // ce type n'existe pas dans le nouvel album
+        pageIndex = 0; RefreshAll(true);
+    }
+    // Passe au type suivant utile dans l'album choisi (qui a des cartes, mais pas toutes)
+    public void NextKind()
+    {
+        int k = kind, all = Album.Count;
+        do k = (k + 1) % CardDatabase.Kinds.Length; while (k != 0 && (KindCount(k) == 0 || KindCount(k) == all));
+        if (k == kind) { Sfx.Error(); kindBtn.Wiggle(); return; }   // album d'un seul type (ex. Astronautes)
+        kind = k; pageIndex = 0; RefreshAll(true);
+    }
+    public void NextSort() { sort = (sort + 1) % SortNames.Length; pageIndex = 0; RefreshAll(true); }
     public void SetSearch(string s) { s = s.Trim(); if (s == search) return; search = s; pageIndex = 0; RefreshAll(false); }
     public void ToggleOwnedOnly() { ownedOnly = !ownedOnly; pageIndex = 0; RefreshAll(true); }
     public void Back() => GameManager.I.Show<HomeScreen>();
@@ -75,20 +101,42 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
     public void Back10Pages() => GoTo(pageIndex - 10, -1);
     public void Forward10Pages() => GoTo(pageIndex + 10, 1);
 
+    List<CardDef> Album => setIndex < 0 ? CardDatabase.All : CardDatabase.InSet(CardDatabase.Sets[setIndex]);
+
+    int KindCount(int k)
+    {
+        if (k == 0) return Album.Count;
+        int n = 0;
+        foreach (var c in Album) if (c.kind == k) n++;
+        return n;
+    }
+
+    // Les plus rares d'abord, puis par numéro
+    static int ByRarity(CardDef a, CardDef b) => a.rarity != b.rarity ? b.rarity.CompareTo(a.rarity) : a.id.CompareTo(b.id);
+    // Ordre alphabétique sans tenir compte des accents ni des majuscules
+    static int ByName(CardDef a, CardDef b)
+    {
+        int r = Compare.Compare(a.name, b.name, System.Globalization.CompareOptions.IgnoreCase | System.Globalization.CompareOptions.IgnoreNonSpace);
+        return r != 0 ? r : a.id.CompareTo(b.id);
+    }
+
     // Recalcule la liste filtrée, l'en-tête, les filtres, et reconstruit la page courante
     void RefreshAll(bool animate)
     {
         var d = Save.Data;
         list.Clear();
-        var album = setIndex < 0 ? CardDatabase.All : CardDatabase.InSet(CardDatabase.Sets[setIndex]);
+        var album = Album;
         foreach (var c in album)
         {
             if (filter >= 0 && (int)c.rarity != filter) continue;
+            if (kind > 0 && c.kind != kind) continue;
             if (ownedOnly && Save.Owned(c.id) == 0) continue;
             // sans tenir compte des majuscules ni des accents : "eris" trouve "Éris"
-            if (search.Length > 0 && Compare.IndexOf(c.name, search, System.Globalization.CompareOptions.IgnoreCase | System.Globalization.CompareOptions.IgnoreNonSpace) < 0) continue;
+            if (search.Length > 0 && Compare.IndexOf(c.searchText, search, System.Globalization.CompareOptions.IgnoreCase | System.Globalization.CompareOptions.IgnoreNonSpace) < 0) continue;
             list.Add(c);
         }
+        if (sort == 1) list.Sort(ByRarity);
+        else if (sort == 2) list.Sort(ByName);
         pageIndex = Mathf.Clamp(pageIndex, 0, PageCount - 1);
 
         int owned = 0, total = album.Count;
@@ -115,6 +163,11 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
             Tween.Scale(chips[i].transform, chips[i].baseScale, 0.3f, Ease.OutBack);
         }
 
+        kindBtn.label.text = CardDatabase.Kinds[kind];
+        kindBtn.SetColor(kind > 0 ? Gui.Gold : Gui.Grey);
+        sortBtn.label.text = SortNames[sort];
+        sortBtn.SetColor(sort > 0 ? Gui.Gold : Gui.Grey);
+
         ownedBtn.label.text = ownedOnly ? "TOUTES" : "MES CARTES";
         ownedBtn.SetColor(ownedOnly ? Gui.Gold : Gui.Grey);
 
@@ -138,12 +191,9 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
         var old = page;
         page = Gui.Rect("Page", area).Stretch();
 
-        // Adapte la taille de la grille à l'écran
-        float gridW = Cols * CellW + (Cols - 1) * GapX, gridH = Rows * CellH + (Rows - 1) * GapY;
-        var size = area.rect.size;
-        float fit = (size.x > 0f && size.y > 0f) ? Mathf.Min(1.15f, size.x / gridW, size.y / gridH) : 1f;
         var grid = Gui.Rect("GridScale", page).Stretch();
-        grid.localScale = Vector3.one * fit;
+        gridScale = grid;
+        FitGrid();
 
         int start = pageIndex * PerPage;
         for (int k = 0; k < PerPage && start + k < list.Count; k++)
@@ -176,6 +226,21 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
                 Tween.Move(page, Vector2.zero, 0.3f, Ease.OutCubic);
             }
         }
+    }
+
+    // Adapte la taille de la grille à la zone. Refait si la zone change de taille
+    // (ex. la SafeArea se règle juste après l'ouverture de l'écran : sinon la grille dépassait en haut et en bas).
+    void FitGrid()
+    {
+        const float gridW = Cols * CellW + (Cols - 1) * GapX, gridH = Rows * CellH + (Rows - 1) * GapY;
+        fitSize = area.rect.size;
+        float fit = (fitSize.x > 0f && fitSize.y > 0f) ? Mathf.Min(1.15f, fitSize.x / gridW, fitSize.y / gridH) : 1f;
+        gridScale.localScale = Vector3.one * fit;
+    }
+
+    void LateUpdate()
+    {
+        if (gridScale != null && area.rect.size != fitSize) FitGrid();
     }
 
     // ---------- Swipe pour tourner les pages ----------

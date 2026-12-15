@@ -125,7 +125,7 @@ for (key, name, family, rarity, visual, c1, c2, size, flavor, stats, credit) in 
 
 # ---------- Set « CIEL PROFOND » : les 110 objets de Messier, lus dans catalog_messier.json ----------
 # Photos : download_photos.py messier (crédits dans credits_messier.json). Phrases : flavor_messier.json (écrites par nous).
-import html, re
+import html, re, unicodedata
 MESSIER_SET = "CIEL PROFOND"
 NAMES = {7: "Amas de Ptolémée", 24: "Nuage du Sagittaire", 44: "Amas de la Crèche", 57: "Nébuleuse de l'Anneau",
          63: "Galaxie du Tournesol", 64: "Galaxie de l'Œil noir", 76: "Petite Haltère", 81: "Galaxie de Bode",
@@ -155,7 +155,9 @@ def m_distance(m, o, fix=None):  # fix : distances corrigées (DIST_FIX pour Mes
     d, unit = (DIST_FIX if fix is None else fix).get(m) or (o.get("dist"), o.get("distUnit"))
     if not d: return None
     ly = float(d) * TO_LY[unit]
-    if ly >= 1e6: return ("%.1f" % (ly / 1e6)).replace(".0", "").replace(".", ",") + " millions d'a.-l."
+    if ly >= 1e6:
+        mil = round(ly / 1e6, 1)   # « million » reste au singulier sous 2 : 1,6 million, 2 millions
+        return ("%.1f" % mil).replace(".0", "").replace(".", ",") + (" million" if mil < 2 else " millions") + " d'a.-l."
     return "{:,} a.-l.".format(int(round(ly, -1 if ly < 1000 else -2))).replace(",", " ")
 
 def clean(s):
@@ -557,9 +559,84 @@ for o in astros:
         "source": cr["source"] if cr else "",
     })
 
+# ---------- Set « CONSTELLATIONS » : les 88 constellations officielles (catalog_constellations.json, fetch_constellations.py) ----------
+# Photos : download_photos.py constellations (credits_constellations.json) : presque toutes de la même série, un vrai ciel
+# nocturne avec les lignes de la constellation et son nom latin écrit dessus (choix de l'utilisateur, 15/12/2026).
+# Phrases : flavor_constellations.json (écrites par nous). Rangé juste après le Système solaire (voir SET_ORDER).
+CONST_SET = "CONSTELLATIONS"
+# Étoile la plus brillante de chaque constellation (écrite à la main)
+C_STAR = {
+ "And": "Alphératz", "Ant": "α Antliae", "Aps": "α Apodis", "Aqr": "Sadalsuud", "Aql": "Altaïr", "Ara": "β Arae",
+ "Ari": "Hamal", "Aur": "Capella", "Boo": "Arcturus", "Cae": "α Caeli", "Cam": "β Camelopardalis", "Cnc": "Tarf",
+ "CVn": "Cor Caroli", "CMa": "Sirius", "CMi": "Procyon", "Cap": "Deneb Algedi", "Car": "Canopus", "Cas": "Schedar",
+ "Cen": "Alpha du Centaure", "Cep": "Alderamin", "Cet": "Diphda", "Cha": "α Chamaeleontis", "Cir": "α Circini",
+ "Col": "Phact", "Com": "β Comae Berenices", "CrA": "Meridiana", "CrB": "Alphecca", "Crv": "Gienah", "Crt": "Labrum",
+ "Cru": "Acrux", "Cyg": "Deneb", "Del": "Rotanev", "Dor": "α Doradus", "Dra": "Eltanin", "Equ": "Kitalpha",
+ "Eri": "Achernar", "For": "Dalim", "Gem": "Pollux", "Gru": "Alnair", "Her": "Kornephoros", "Hor": "α Horologii",
+ "Hya": "Alphard", "Hyi": "β Hydri", "Ind": "α Indi", "Lac": "α Lacertae", "Leo": "Régulus", "LMi": "Praecipua",
+ "Lep": "Arneb", "Lib": "Zubeneschamali", "Lup": "α Lupi", "Lyn": "α Lyncis", "Lyr": "Véga", "Men": "α Mensae",
+ "Mic": "γ Microscopii", "Mon": "β Monocerotis", "Mus": "α Muscae", "Nor": "γ² Normae", "Oct": "ν Octantis",
+ "Oph": "Rasalhague", "Ori": "Rigel", "Pav": "Peacock", "Peg": "Enif", "Per": "Mirfak", "Phe": "Ankaa",
+ "Pic": "α Pictoris", "Psc": "Alpherg", "PsA": "Fomalhaut", "Pup": "Naos", "Pyx": "α Pyxidis", "Ret": "α Reticuli",
+ "Sge": "γ Sagittae", "Sgr": "Kaus Australis", "Sco": "Antarès", "Scl": "α Sculptoris", "Sct": "α Scuti",
+ "Ser": "Unukalhai", "Sex": "α Sextantis", "Tau": "Aldébaran", "Tel": "α Telescopii", "Tri": "β Trianguli",
+ "TrA": "Atria", "Tuc": "α Tucanae", "UMa": "Alioth", "UMi": "Étoile polaire", "Vel": "Regor", "Vir": "Spica",
+ "Vol": "β Volantis", "Vul": "Anser",
+}
+ZODIAC = {"Ari", "Tau", "Gem", "Cnc", "Leo", "Vir", "Lib", "Sco", "Sgr", "Cap", "Aqr", "Psc"}
+# Qui a créé la constellation : Wikidata (découvreur P61 + date P575), noms raccourcis ; sans découvreur = antiquité (Ptolémée).
+C_AUTHOR = {"Nicolas-Louis de Lacaille": "Lacaille", "Petrus Plancius": "Plancius", "Johannes Hevelius": "Hevelius"}
+C_ORIGIN_FIX = {"Com": "Vopel, 1536", "CVn": "Hevelius, 1687", "Mus": "Plancius, 1597", "TrA": "Plancius, 1597",
+                "Cru": "Plancius, 1598"}   # Wikidata donne plusieurs noms ou une date qui ne va pas
+C_AREA_FIX = {"Cru": 68}   # surface absente de Wikidata (degrés carrés)
+# Rareté : 2 Supernova, 4 Nébuleuse et 9 Stellaire choisies à la main (les plus connues), puis 22 Lunaire par célébrité.
+C2_RARITY_FIX = {"Ori": "Supernova", "UMa": "Supernova",
+                 "UMi": "Nébuleuse", "Cas": "Nébuleuse", "Cru": "Nébuleuse", "Sco": "Nébuleuse",
+                 **{a: "Stellaire" for a in ("Cyg", "Lyr", "Leo", "Tau", "Gem", "Sgr", "Cen", "And", "CMa")}}
+
+def thousands(n): return "{:,}".format(n).replace(",", " ")
+
+kcat = load("catalog_constellations.json")
+kflav = load("flavor_constellations.json")
+kcredits = {c["key"]: c for c in load("credits_constellations.json", [])}
+assert len(kcat) == 88 and all(o["abbr"] in C_STAR and o["abbr"] in kflav for o in kcat)
+karea = {o["abbr"]: round(float(o["area"])) if o["area"] else C_AREA_FIX[o["abbr"]] for o in kcat}
+krank = {a: i + 1 for i, a in enumerate(sorted(karea, key=lambda a: -karea[a]))}   # 1 = la plus grande
+kr = rarities(sorted([o for o in kcat if o["abbr"] not in C2_RARITY_FIX], key=lambda o: -int(o["links"])), [0, 0, 0, 22])
+
+# Rangées par nom français (sans tenir compte des accents)
+def fold(s): return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn").lower()
+for o in sorted(kcat, key=lambda o: fold(o["labelFr"])):
+    ab = o["abbr"]
+    key = o["key"]
+    assert key not in keys, "clé en double : " + key
+    keys.add(key)
+    if ab in C_ORIGIN_FIX: origin = C_ORIGIN_FIX[ab]
+    elif o["discoverer"]: origin = "%s, %s" % (C_AUTHOR.get(o["discoverer"][0], o["discoverer"][0]), o["date"][:4])
+    else: origin = "Antiquité"
+    r = krank[ab]
+    stats = [("Étoile principale", C_STAR[ab]), ("Surface", "%s deg² (%s)" % (thousands(karea[ab]), "1re" if r == 1 else "%de" % r)),
+             ("Origine", origin)]
+    cr = photo_credit(kcredits, key)
+    cards.append({
+        "key": key, "set": CONST_SET, "name": o["labelFr"],
+        "family": "Constellation du zodiaque" if ab in ZODIAC else "Constellation",
+        "rarity": C2_RARITY_FIX.get(ab) or kr[id(o)],
+        "visual": "Star", "c1": "AFC4FF", "c2": "1A2A5A", "size": 0.5, "flavor": kflav[ab],
+        "stats": [{"label": l, "value": v} for l, v in stats],
+        "photo": os.path.splitext(cr["photo"])[0] if cr else "",
+        "credit": clean(cr["artist"])[:200] if cr else "",
+        "license": cr["license"] if cr else "",
+        "source": cr["source"] if cr else "",
+    })
+
+# Ordre des albums (et des cartes dans le grand album) : du plus proche au plus lointain, puis l'exploration.
+SET_ORDER = [SET, CONST_SET, MESSIER_SET, CALDWELL_SET, EXPLO_SET, ASTRO_SET]
+cards.sort(key=lambda c: SET_ORDER.index(c["set"]))   # tri stable : l'ordre dans chaque set ne change pas
+
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 json.dump({"set": SET, "cards": cards}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 from collections import Counter
 print(len(cards), "cartes ->", os.path.normpath(OUT))
-for s in (SET, MESSIER_SET, CALDWELL_SET, EXPLO_SET, ASTRO_SET):
+for s in SET_ORDER:
     print(s, Counter(c["rarity"] for c in cards if c["set"] == s), "sans photo :", [c["key"] for c in cards if c["set"] == s and not c["photo"]])

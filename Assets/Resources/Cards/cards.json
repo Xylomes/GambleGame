@@ -2342,6 +2342,2646 @@
    "source": "https://commons.wikimedia.org/wiki/File:Comet-2IBorisov-HubbleST-20191016%20%28cropped%29.png"
   },
   {
+   "key": "constellation:aql",
+   "set": "CONSTELLATIONS",
+   "name": "Aigle",
+   "family": "Constellation",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "L'aigle de Zeus, avec Altaïr qui brille comme un œil.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Altaïr"
+    },
+    {
+     "label": "Surface",
+     "value": "652 deg² (22e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_aql",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:AquilaCC.jpg"
+  },
+  {
+   "key": "constellation:and",
+   "set": "CONSTELLATIONS",
+   "name": "Andromède",
+   "family": "Constellation",
+   "rarity": "Stellaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Une princesse enchaînée à un rocher, qui cache la galaxie la plus proche de la nôtre.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Alphératz"
+    },
+    {
+     "label": "Surface",
+     "value": "722 deg² (19e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_and",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:AndromedaCC.jpg"
+  },
+  {
+   "key": "constellation:ara",
+   "set": "CONSTELLATIONS",
+   "name": "Autel",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "L'autel sur lequel les dieux de l'Olympe se seraient juré fidélité.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "β Arae"
+    },
+    {
+     "label": "Surface",
+     "value": "237 deg² (63e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_ara",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Ara.jpg"
+  },
+  {
+   "key": "constellation:lib",
+   "set": "CONSTELLATIONS",
+   "name": "Balance",
+   "family": "Constellation du zodiaque",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "La balance de la justice, seul objet du zodiaque.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Zubeneschamali"
+    },
+    {
+     "label": "Surface",
+     "value": "538 deg² (29e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_lib",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:LibraCC.jpg"
+  },
+  {
+   "key": "constellation:cet",
+   "set": "CONSTELLATIONS",
+   "name": "Baleine",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Le monstre marin qui devait dévorer Andromède.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Diphda"
+    },
+    {
+     "label": "Surface",
+     "value": "1 231 deg² (4e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_cet",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:CetusCC.jpg"
+  },
+  {
+   "key": "constellation:ari",
+   "set": "CONSTELLATIONS",
+   "name": "Bélier",
+   "family": "Constellation du zodiaque",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Le bélier à la toison d'or, que Jason partit chercher avec les Argonautes.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Hamal"
+    },
+    {
+     "label": "Surface",
+     "value": "441 deg² (39e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_ari",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:AriesCC.jpg"
+  },
+  {
+   "key": "constellation:pyx",
+   "set": "CONSTELLATIONS",
+   "name": "Boussole",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "La boussole des marins, pour ne pas perdre le nord dans le ciel du Sud.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "α Pyxidis"
+    },
+    {
+     "label": "Surface",
+     "value": "221 deg² (65e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Lacaille, 1752"
+    }
+   ],
+   "photo": "constellation_pyx",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Pyxis.jpg"
+  },
+  {
+   "key": "constellation:boo",
+   "set": "CONSTELLATIONS",
+   "name": "Bouvier",
+   "family": "Constellation",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Le gardien des ourses, qui les suit autour du pôle depuis l'Antiquité.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Arcturus"
+    },
+    {
+     "label": "Surface",
+     "value": "907 deg² (13e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_boo",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:BootesCC.jpg"
+  },
+  {
+   "key": "constellation:cae",
+   "set": "CONSTELLATIONS",
+   "name": "Burin",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Le burin du graveur : une petite constellation discrète du ciel austral.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "α Caeli"
+    },
+    {
+     "label": "Surface",
+     "value": "125 deg² (81e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Lacaille, 1750"
+    }
+   ],
+   "photo": "constellation_cae",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Caelum.jpg"
+  },
+  {
+   "key": "constellation:cha",
+   "set": "CONSTELLATIONS",
+   "name": "Caméléon",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un petit caméléon caché tout près du pôle Sud du ciel.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "α Chamaeleontis"
+    },
+    {
+     "label": "Surface",
+     "value": "132 deg² (78e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Plancius, 1597"
+    }
+   ],
+   "photo": "constellation_cha",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Chamaeleon.jpg"
+  },
+  {
+   "key": "constellation:cnc",
+   "set": "CONSTELLATIONS",
+   "name": "Cancer",
+   "family": "Constellation du zodiaque",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un crabe discret, qui garde en son cœur l'amas de la Crèche.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Tarf"
+    },
+    {
+     "label": "Surface",
+     "value": "506 deg² (31e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_cnc",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:CancerCC.jpg"
+  },
+  {
+   "key": "constellation:cap",
+   "set": "CONSTELLATIONS",
+   "name": "Capricorne",
+   "family": "Constellation du zodiaque",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Mi-chèvre, mi-poisson : l'une des plus vieilles figures du ciel.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Deneb Algedi"
+    },
+    {
+     "label": "Surface",
+     "value": "414 deg² (40e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_cap",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:CapricornusCC.jpg"
+  },
+  {
+   "key": "constellation:car",
+   "set": "CONSTELLATIONS",
+   "name": "Carène",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "La quille d'un navire légendaire, et Canopus, 2e étoile la plus brillante.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Canopus"
+    },
+    {
+     "label": "Surface",
+     "value": "494 deg² (34e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Lacaille, 1763"
+    }
+   ],
+   "photo": "constellation_car",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Carina.jpg"
+  },
+  {
+   "key": "constellation:cas",
+   "set": "CONSTELLATIONS",
+   "name": "Cassiopée",
+   "family": "Constellation",
+   "rarity": "Nébuleuse",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un W géant près du pôle, qu'on voit toute l'année dans le ciel du Nord.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Schedar"
+    },
+    {
+     "label": "Surface",
+     "value": "598 deg² (25e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_cas",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:CassiopeiaCC.jpg"
+  },
+  {
+   "key": "constellation:cen",
+   "set": "CONSTELLATIONS",
+   "name": "Centaure",
+   "family": "Constellation",
+   "rarity": "Stellaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Le centaure qui abrite Alpha du Centaure, le système d'étoiles le plus proche.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Alpha du Centaure"
+    },
+    {
+     "label": "Surface",
+     "value": "1 060 deg² (9e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_cen",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Centaurus.jpg"
+  },
+  {
+   "key": "constellation:cep",
+   "set": "CONSTELLATIONS",
+   "name": "Céphée",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Le roi Céphée, mari de Cassiopée et père d'Andromède.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Alderamin"
+    },
+    {
+     "label": "Surface",
+     "value": "589 deg² (27e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_cep",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:CepheusCC.jpg"
+  },
+  {
+   "key": "constellation:com",
+   "set": "CONSTELLATIONS",
+   "name": "Chevelure de Bérénice",
+   "family": "Constellation",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "La chevelure d'une reine, offerte aux dieux et changée en étoiles.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "β Comae Berenices"
+    },
+    {
+     "label": "Surface",
+     "value": "386 deg² (42e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Vopel, 1536"
+    }
+   ],
+   "photo": "constellation_com",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:ComaBerenicesCC.jpg"
+  },
+  {
+   "key": "constellation:cvn",
+   "set": "CONSTELLATIONS",
+   "name": "Chiens de chasse",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Les deux chiens du Bouvier, qui cachent la galaxie du Tourbillon.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Cor Caroli"
+    },
+    {
+     "label": "Surface",
+     "value": "465 deg² (38e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Hevelius, 1687"
+    }
+   ],
+   "photo": "constellation_cvn",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:CanesVenaticiCC.jpg"
+  },
+  {
+   "key": "constellation:aur",
+   "set": "CONSTELLATIONS",
+   "name": "Cocher",
+   "family": "Constellation",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un conducteur de char qui porte une chèvre : Capella brille sur son épaule.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Capella"
+    },
+    {
+     "label": "Surface",
+     "value": "657 deg² (21e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_aur",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:AurigaCC.jpg"
+  },
+  {
+   "key": "constellation:col",
+   "set": "CONSTELLATIONS",
+   "name": "Colombe",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "La colombe qui revint à l'arche de Noé avec un rameau d'olivier.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Phact"
+    },
+    {
+     "label": "Surface",
+     "value": "270 deg² (54e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Plancius, 1592"
+    }
+   ],
+   "photo": "constellation_col",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Columba.jpg"
+  },
+  {
+   "key": "constellation:cir",
+   "set": "CONSTELLATIONS",
+   "name": "Compas",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Le compas des géomètres, l'une des plus petites constellations.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "α Circini"
+    },
+    {
+     "label": "Surface",
+     "value": "93 deg² (85e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Lacaille, 1756"
+    }
+   ],
+   "photo": "constellation_cir",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Circinus.jpg"
+  },
+  {
+   "key": "constellation:crv",
+   "set": "CONSTELLATIONS",
+   "name": "Corbeau",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Le corbeau d'Apollon, puni pour avoir menti.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Gienah"
+    },
+    {
+     "label": "Surface",
+     "value": "184 deg² (70e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_crv",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:CorvusCC.jpg"
+  },
+  {
+   "key": "constellation:crt",
+   "set": "CONSTELLATIONS",
+   "name": "Coupe",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "La coupe d'Apollon, posée sur le dos de l'Hydre.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Labrum"
+    },
+    {
+     "label": "Surface",
+     "value": "282 deg² (53e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_crt",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:CraterCC.jpg"
+  },
+  {
+   "key": "constellation:cra",
+   "set": "CONSTELLATIONS",
+   "name": "Couronne australe",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Une couronne d'étoiles posée aux pieds du Sagittaire.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Meridiana"
+    },
+    {
+     "label": "Surface",
+     "value": "128 deg² (80e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_cra",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Corona%20Australis.jpg"
+  },
+  {
+   "key": "constellation:crb",
+   "set": "CONSTELLATIONS",
+   "name": "Couronne boréale",
+   "family": "Constellation",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un demi-cercle d'étoiles : la couronne de la princesse Ariane.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Alphecca"
+    },
+    {
+     "label": "Surface",
+     "value": "179 deg² (72e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_crb",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:CoronaBorealisCC.jpg"
+  },
+  {
+   "key": "constellation:cru",
+   "set": "CONSTELLATIONS",
+   "name": "Croix du Sud",
+   "family": "Constellation",
+   "rarity": "Nébuleuse",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "La plus petite des 88 constellations, et la plus célèbre du ciel du Sud.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Acrux"
+    },
+    {
+     "label": "Surface",
+     "value": "68 deg² (88e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Plancius, 1598"
+    }
+   ],
+   "photo": "constellation_cru",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Crux.jpg"
+  },
+  {
+   "key": "constellation:cyg",
+   "set": "CONSTELLATIONS",
+   "name": "Cygne",
+   "family": "Constellation",
+   "rarity": "Stellaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un cygne qui vole le long de la Voie lactée, Deneb à la queue.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Deneb"
+    },
+    {
+     "label": "Surface",
+     "value": "804 deg² (16e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_cyg",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:CygnusCC.jpg"
+  },
+  {
+   "key": "constellation:del",
+   "set": "CONSTELLATIONS",
+   "name": "Dauphin",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un petit dauphin qui bondit hors de la Voie lactée.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Rotanev"
+    },
+    {
+     "label": "Surface",
+     "value": "189 deg² (69e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_del",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:DelphinusCC.jpg"
+  },
+  {
+   "key": "constellation:dor",
+   "set": "CONSTELLATIONS",
+   "name": "Dorade",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un poisson doré qui garde le Grand Nuage de Magellan.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "α Doradus"
+    },
+    {
+     "label": "Surface",
+     "value": "179 deg² (73e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Plancius, 1598"
+    }
+   ],
+   "photo": "constellation_dor",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Dorado.jpg"
+  },
+  {
+   "key": "constellation:dra",
+   "set": "CONSTELLATIONS",
+   "name": "Dragon",
+   "family": "Constellation",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un dragon qui s'enroule autour du pôle Nord céleste.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Eltanin"
+    },
+    {
+     "label": "Surface",
+     "value": "1 083 deg² (8e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_dra",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:DracoCC.jpg"
+  },
+  {
+   "key": "constellation:sct",
+   "set": "CONSTELLATIONS",
+   "name": "Écu de Sobieski",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un bouclier en l'honneur d'un roi de Pologne, couvert d'étoiles.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "α Scuti"
+    },
+    {
+     "label": "Surface",
+     "value": "109 deg² (84e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Hevelius, 1684"
+    }
+   ],
+   "photo": "constellation_sct",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:ScutumCC.jpg"
+  },
+  {
+   "key": "constellation:eri",
+   "set": "CONSTELLATIONS",
+   "name": "Éridan",
+   "family": "Constellation",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un fleuve d'étoiles qui coule d'Orion jusqu'au ciel du Sud.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Achernar"
+    },
+    {
+     "label": "Surface",
+     "value": "1 138 deg² (6e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_eri",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Eridanus.jpg"
+  },
+  {
+   "key": "constellation:sge",
+   "set": "CONSTELLATIONS",
+   "name": "Flèche",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Une petite flèche, tirée vers l'Aigle.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "γ Sagittae"
+    },
+    {
+     "label": "Surface",
+     "value": "80 deg² (86e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_sge",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:SagittaCC.jpg"
+  },
+  {
+   "key": "constellation:for",
+   "set": "CONSTELLATIONS",
+   "name": "Fourneau",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Le fourneau d'un chimiste : c'est là que Hubble a pris sa photo la plus profonde.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Dalim"
+    },
+    {
+     "label": "Surface",
+     "value": "398 deg² (41e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Lacaille, 1756"
+    }
+   ],
+   "photo": "constellation_for",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Fornax.jpg"
+  },
+  {
+   "key": "constellation:gem",
+   "set": "CONSTELLATIONS",
+   "name": "Gémeaux",
+   "family": "Constellation du zodiaque",
+   "rarity": "Stellaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Castor et Pollux, deux frères jumeaux qui brillent côte à côte.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Pollux"
+    },
+    {
+     "label": "Surface",
+     "value": "514 deg² (30e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_gem",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:GeminiCC.jpg"
+  },
+  {
+   "key": "constellation:cam",
+   "set": "CONSTELLATIONS",
+   "name": "Girafe",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Une immense girafe, si pâle qu'on la devine à peine.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "β Camelopardalis"
+    },
+    {
+     "label": "Surface",
+     "value": "757 deg² (18e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Plancius, 1612"
+    }
+   ],
+   "photo": "constellation_cam",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:CamelopardalisCC.jpg"
+  },
+  {
+   "key": "constellation:cma",
+   "set": "CONSTELLATIONS",
+   "name": "Grand Chien",
+   "family": "Constellation",
+   "rarity": "Stellaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Le grand chien d'Orion, avec Sirius, l'étoile la plus brillante de la nuit.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Sirius"
+    },
+    {
+     "label": "Surface",
+     "value": "380 deg² (43e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_cma",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:CanisMajorCC.jpg"
+  },
+  {
+   "key": "constellation:uma",
+   "set": "CONSTELLATIONS",
+   "name": "Grande Ourse",
+   "family": "Constellation",
+   "rarity": "Supernova",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "La Grande Casserole, qui montre le chemin de l'étoile Polaire.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Alioth"
+    },
+    {
+     "label": "Surface",
+     "value": "1 280 deg² (3e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_uma",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:UrsaMajorCC.jpg"
+  },
+  {
+   "key": "constellation:gru",
+   "set": "CONSTELLATIONS",
+   "name": "Grue",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Une grue au long cou, qui vole dans le ciel austral.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Alnair"
+    },
+    {
+     "label": "Surface",
+     "value": "366 deg² (45e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Plancius, 1597"
+    }
+   ],
+   "photo": "constellation_gru",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Grus.jpg"
+  },
+  {
+   "key": "constellation:her",
+   "set": "CONSTELLATIONS",
+   "name": "Hercule",
+   "family": "Constellation",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Le héros aux douze travaux, avec le plus bel amas d'étoiles du Nord.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Kornephoros"
+    },
+    {
+     "label": "Surface",
+     "value": "1 225 deg² (5e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_her",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:HerculesCC.jpg"
+  },
+  {
+   "key": "constellation:hor",
+   "set": "CONSTELLATIONS",
+   "name": "Horloge",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Une horloge à balancier, accrochée dans le ciel du Sud.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "α Horologii"
+    },
+    {
+     "label": "Surface",
+     "value": "249 deg² (58e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Lacaille, 1752"
+    }
+   ],
+   "photo": "constellation_hor",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Horologium.jpg"
+  },
+  {
+   "key": "constellation:hya",
+   "set": "CONSTELLATIONS",
+   "name": "Hydre",
+   "family": "Constellation",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un long serpent d'eau : la plus grande des 88 constellations.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Alphard"
+    },
+    {
+     "label": "Surface",
+     "value": "1 303 deg² (1re)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_hya",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:HydraCC.jpg"
+  },
+  {
+   "key": "constellation:hyi",
+   "set": "CONSTELLATIONS",
+   "name": "Hydre mâle",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un petit serpent d'eau, qui se faufile entre les deux Nuages de Magellan.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "β Hydri"
+    },
+    {
+     "label": "Surface",
+     "value": "243 deg² (61e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Plancius, 1597"
+    }
+   ],
+   "photo": "constellation_hyi",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Hydrus.jpg"
+  },
+  {
+   "key": "constellation:ind",
+   "set": "CONSTELLATIONS",
+   "name": "Indien",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un chasseur indien, imaginé par les navigateurs hollandais.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "α Indi"
+    },
+    {
+     "label": "Surface",
+     "value": "294 deg² (49e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Plancius, 1597"
+    }
+   ],
+   "photo": "constellation_ind",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Indus.jpg"
+  },
+  {
+   "key": "constellation:lac",
+   "set": "CONSTELLATIONS",
+   "name": "Lézard",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un petit lézard qui se faufile entre le Cygne et Andromède.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "α Lacertae"
+    },
+    {
+     "label": "Surface",
+     "value": "201 deg² (68e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Hevelius, 1687"
+    }
+   ],
+   "photo": "constellation_lac",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:LacertaCC.jpg"
+  },
+  {
+   "key": "constellation:mon",
+   "set": "CONSTELLATIONS",
+   "name": "Licorne",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Une licorne discrète, posée sur la Voie lactée d'hiver.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "β Monocerotis"
+    },
+    {
+     "label": "Surface",
+     "value": "482 deg² (35e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Plancius, 1612"
+    }
+   ],
+   "photo": "constellation_mon",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:MonocerosCC.jpg"
+  },
+  {
+   "key": "constellation:lep",
+   "set": "CONSTELLATIONS",
+   "name": "Lièvre",
+   "family": "Constellation",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un lièvre qui se cache aux pieds d'Orion le chasseur.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Arneb"
+    },
+    {
+     "label": "Surface",
+     "value": "290 deg² (51e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_lep",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:LepusCC.jpg"
+  },
+  {
+   "key": "constellation:leo",
+   "set": "CONSTELLATIONS",
+   "name": "Lion",
+   "family": "Constellation du zodiaque",
+   "rarity": "Stellaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un lion au repos, dont la tête dessine un point d'interrogation à l'envers.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Régulus"
+    },
+    {
+     "label": "Surface",
+     "value": "947 deg² (12e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_leo",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:LeoCC.jpg"
+  },
+  {
+   "key": "constellation:lup",
+   "set": "CONSTELLATIONS",
+   "name": "Loup",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un loup que le Centaure tient au bout de sa lance.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "α Lupi"
+    },
+    {
+     "label": "Surface",
+     "value": "334 deg² (46e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_lup",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Lupus.jpg"
+  },
+  {
+   "key": "constellation:lyn",
+   "set": "CONSTELLATIONS",
+   "name": "Lynx",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Il faut des yeux de lynx pour voir cette constellation très pâle.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "α Lyncis"
+    },
+    {
+     "label": "Surface",
+     "value": "545 deg² (28e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Hevelius, 1687"
+    }
+   ],
+   "photo": "constellation_lyn",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Lynx.jpg"
+  },
+  {
+   "key": "constellation:lyr",
+   "set": "CONSTELLATIONS",
+   "name": "Lyre",
+   "family": "Constellation",
+   "rarity": "Stellaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "La lyre d'Orphée, avec Véga, l'une des étoiles les plus brillantes.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Véga"
+    },
+    {
+     "label": "Surface",
+     "value": "286 deg² (52e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_lyr",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:LyraCC.jpg"
+  },
+  {
+   "key": "constellation:ant",
+   "set": "CONSTELLATIONS",
+   "name": "Machine pneumatique",
+   "family": "Constellation",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Une pompe à air du XVIIIe siècle, perdue au milieu des étoiles du Sud.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "α Antliae"
+    },
+    {
+     "label": "Surface",
+     "value": "239 deg² (62e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Lacaille, 1752"
+    }
+   ],
+   "photo": "constellation_ant",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Antlia.jpg"
+  },
+  {
+   "key": "constellation:mic",
+   "set": "CONSTELLATIONS",
+   "name": "Microscope",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un microscope, l'instrument qui ouvrit l'infiniment petit.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "γ Microscopii"
+    },
+    {
+     "label": "Surface",
+     "value": "210 deg² (66e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Lacaille, 1751"
+    }
+   ],
+   "photo": "constellation_mic",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Microscopium.jpg"
+  },
+  {
+   "key": "constellation:mus",
+   "set": "CONSTELLATIONS",
+   "name": "Mouche",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Une mouche juste sous la Croix du Sud.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "α Muscae"
+    },
+    {
+     "label": "Surface",
+     "value": "138 deg² (77e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Plancius, 1597"
+    }
+   ],
+   "photo": "constellation_mus",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Musca.jpg"
+  },
+  {
+   "key": "constellation:oct",
+   "set": "CONSTELLATIONS",
+   "name": "Octant",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un instrument de marin, qui contient le pôle Sud du ciel.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "ν Octantis"
+    },
+    {
+     "label": "Surface",
+     "value": "291 deg² (50e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Lacaille, 1752"
+    }
+   ],
+   "photo": "constellation_oct",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Octans.jpg"
+  },
+  {
+   "key": "constellation:aps",
+   "set": "CONSTELLATIONS",
+   "name": "Oiseau de paradis",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "L'oiseau de paradis, venu des récits des marins qui exploraient le Sud.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "α Apodis"
+    },
+    {
+     "label": "Surface",
+     "value": "206 deg² (67e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Plancius, 1598"
+    }
+   ],
+   "photo": "constellation_aps",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Apus.jpg"
+  },
+  {
+   "key": "constellation:oph",
+   "set": "CONSTELLATIONS",
+   "name": "Ophiuchus",
+   "family": "Constellation",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Le porteur de serpent, la 13e constellation que traverse le Soleil.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Rasalhague"
+    },
+    {
+     "label": "Surface",
+     "value": "948 deg² (11e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_oph",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:OphiuchusCC.jpg"
+  },
+  {
+   "key": "constellation:ori",
+   "set": "CONSTELLATIONS",
+   "name": "Orion",
+   "family": "Constellation",
+   "rarity": "Supernova",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Le chasseur géant, avec sa ceinture de trois étoiles alignées.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Rigel"
+    },
+    {
+     "label": "Surface",
+     "value": "594 deg² (26e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_ori",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:OrionCC.jpg"
+  },
+  {
+   "key": "constellation:pav",
+   "set": "CONSTELLATIONS",
+   "name": "Paon",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un paon qui fait la roue, dans le ciel du Sud.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Peacock"
+    },
+    {
+     "label": "Surface",
+     "value": "378 deg² (44e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Plancius, 1597"
+    }
+   ],
+   "photo": "constellation_pav",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Pavo.jpg"
+  },
+  {
+   "key": "constellation:peg",
+   "set": "CONSTELLATIONS",
+   "name": "Pégase",
+   "family": "Constellation",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Le cheval ailé, reconnaissable à son grand carré d'étoiles.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Enif"
+    },
+    {
+     "label": "Surface",
+     "value": "1 121 deg² (7e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_peg",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:PegasusCC.jpg"
+  },
+  {
+   "key": "constellation:pic",
+   "set": "CONSTELLATIONS",
+   "name": "Peintre",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Le chevalet du peintre, où brille une jeune étoile entourée d'un disque.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "α Pictoris"
+    },
+    {
+     "label": "Surface",
+     "value": "247 deg² (59e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Lacaille, 1756"
+    }
+   ],
+   "photo": "constellation_pic",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Pictor.jpg"
+  },
+  {
+   "key": "constellation:per",
+   "set": "CONSTELLATIONS",
+   "name": "Persée",
+   "family": "Constellation",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Le héros qui trancha la tête de Méduse et sauva Andromède.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Mirfak"
+    },
+    {
+     "label": "Surface",
+     "value": "615 deg² (24e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_per",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:PerseusCC.jpg"
+  },
+  {
+   "key": "constellation:equ",
+   "set": "CONSTELLATIONS",
+   "name": "Petit Cheval",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Le petit cheval, 2e plus petite constellation du ciel.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Kitalpha"
+    },
+    {
+     "label": "Surface",
+     "value": "72 deg² (87e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_equ",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:EquuleusCC.jpg"
+  },
+  {
+   "key": "constellation:cmi",
+   "set": "CONSTELLATIONS",
+   "name": "Petit Chien",
+   "family": "Constellation",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Le petit chien d'Orion : deux étoiles seulement, dont la brillante Procyon.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Procyon"
+    },
+    {
+     "label": "Surface",
+     "value": "183 deg² (71e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_cmi",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:CanisMinorCC.jpg"
+  },
+  {
+   "key": "constellation:lmi",
+   "set": "CONSTELLATIONS",
+   "name": "Petit Lion",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Le petit lion, un lionceau qui dort près de la Grande Ourse.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Praecipua"
+    },
+    {
+     "label": "Surface",
+     "value": "232 deg² (64e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Hevelius, 1687"
+    }
+   ],
+   "photo": "constellation_lmi",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:LeoMinorCC.jpg"
+  },
+  {
+   "key": "constellation:vul",
+   "set": "CONSTELLATIONS",
+   "name": "Petit Renard",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un petit renard, qui garde la nébuleuse de l'Haltère.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Anser"
+    },
+    {
+     "label": "Surface",
+     "value": "268 deg² (55e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Hevelius, 1683"
+    }
+   ],
+   "photo": "constellation_vul",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:VulpeculaCC.jpg"
+  },
+  {
+   "key": "constellation:umi",
+   "set": "CONSTELLATIONS",
+   "name": "Petite Ourse",
+   "family": "Constellation",
+   "rarity": "Nébuleuse",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "La Petite Ourse, avec l'étoile Polaire au bout de sa queue.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Étoile polaire"
+    },
+    {
+     "label": "Surface",
+     "value": "256 deg² (56e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_umi",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:UrsaMinorCC.jpg"
+  },
+  {
+   "key": "constellation:phe",
+   "set": "CONSTELLATIONS",
+   "name": "Phénix",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "L'oiseau qui renaît de ses cendres, dans le ciel austral.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Ankaa"
+    },
+    {
+     "label": "Surface",
+     "value": "469 deg² (37e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Plancius, 1597"
+    }
+   ],
+   "photo": "constellation_phe",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Phoenix.jpg"
+  },
+  {
+   "key": "constellation:psa",
+   "set": "CONSTELLATIONS",
+   "name": "Poisson austral",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Le poisson du Sud, qui boit l'eau versée par le Verseau.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Fomalhaut"
+    },
+    {
+     "label": "Surface",
+     "value": "245 deg² (60e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_psa",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:PiscisAustrinusCC.jpg"
+  },
+  {
+   "key": "constellation:vol",
+   "set": "CONSTELLATIONS",
+   "name": "Poisson volant",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un poisson volant, qui saute hors des mers du Sud.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "β Volantis"
+    },
+    {
+     "label": "Surface",
+     "value": "141 deg² (76e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Plancius, 1597"
+    }
+   ],
+   "photo": "constellation_vol",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Volans.jpg"
+  },
+  {
+   "key": "constellation:psc",
+   "set": "CONSTELLATIONS",
+   "name": "Poissons",
+   "family": "Constellation du zodiaque",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Deux poissons reliés par un ruban, nageant dans le zodiaque.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Alpherg"
+    },
+    {
+     "label": "Surface",
+     "value": "889 deg² (14e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_psc",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:PiscesCC.jpg"
+  },
+  {
+   "key": "constellation:pup",
+   "set": "CONSTELLATIONS",
+   "name": "Poupe",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "La poupe du navire des Argonautes, sur la Voie lactée.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Naos"
+    },
+    {
+     "label": "Surface",
+     "value": "673 deg² (20e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Lacaille, 1763"
+    }
+   ],
+   "photo": "constellation_pup",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:PuppisCC.jpg"
+  },
+  {
+   "key": "constellation:nor",
+   "set": "CONSTELLATIONS",
+   "name": "Règle",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "La règle et l'équerre de l'architecte, dans la Voie lactée du Sud.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "γ² Normae"
+    },
+    {
+     "label": "Surface",
+     "value": "165 deg² (74e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Lacaille, 1751"
+    }
+   ],
+   "photo": "constellation_nor",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Norma.jpg"
+  },
+  {
+   "key": "constellation:ret",
+   "set": "CONSTELLATIONS",
+   "name": "Réticule",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un réticule, la croix de visée d'un instrument d'astronome.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "α Reticuli"
+    },
+    {
+     "label": "Surface",
+     "value": "114 deg² (82e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Lacaille, 1750"
+    }
+   ],
+   "photo": "constellation_ret",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Reticulum.jpg"
+  },
+  {
+   "key": "constellation:sgr",
+   "set": "CONSTELLATIONS",
+   "name": "Sagittaire",
+   "family": "Constellation du zodiaque",
+   "rarity": "Stellaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un archer qui vise le cœur de notre Galaxie.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Kaus Australis"
+    },
+    {
+     "label": "Surface",
+     "value": "867 deg² (15e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_sgr",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:SagittariusCC.jpg"
+  },
+  {
+   "key": "constellation:sco",
+   "set": "CONSTELLATIONS",
+   "name": "Scorpion",
+   "family": "Constellation du zodiaque",
+   "rarity": "Nébuleuse",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un scorpion géant au cœur rouge : la supergéante Antarès.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Antarès"
+    },
+    {
+     "label": "Surface",
+     "value": "497 deg² (33e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_sco",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:ScorpiusCC.jpg"
+  },
+  {
+   "key": "constellation:scl",
+   "set": "CONSTELLATIONS",
+   "name": "Sculpteur",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "L'atelier du sculpteur, qui regarde loin de la Voie lactée.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "α Sculptoris"
+    },
+    {
+     "label": "Surface",
+     "value": "475 deg² (36e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Lacaille, 1752"
+    }
+   ],
+   "photo": "constellation_scl",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Sculptor.jpg"
+  },
+  {
+   "key": "constellation:ser",
+   "set": "CONSTELLATIONS",
+   "name": "Serpent",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "La seule constellation coupée en deux : la tête et la queue du serpent.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Unukalhai"
+    },
+    {
+     "label": "Surface",
+     "value": "637 deg² (23e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_ser",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:SerpensCaudaCC.jpg"
+  },
+  {
+   "key": "constellation:sex",
+   "set": "CONSTELLATIONS",
+   "name": "Sextant",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un sextant d'astronome, entre le Lion et l'Hydre.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "α Sextantis"
+    },
+    {
+     "label": "Surface",
+     "value": "314 deg² (47e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Hevelius, 1687"
+    }
+   ],
+   "photo": "constellation_sex",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:SextansCC.jpg"
+  },
+  {
+   "key": "constellation:men",
+   "set": "CONSTELLATIONS",
+   "name": "Table",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "La montagne de la Table, en Afrique du Sud : la seule montagne du ciel.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "α Mensae"
+    },
+    {
+     "label": "Surface",
+     "value": "153 deg² (75e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Lacaille, 1760"
+    }
+   ],
+   "photo": "constellation_men",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Mensa.jpg"
+  },
+  {
+   "key": "constellation:tau",
+   "set": "CONSTELLATIONS",
+   "name": "Taureau",
+   "family": "Constellation du zodiaque",
+   "rarity": "Stellaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un taureau à l'œil rouge, qui porte les Pléiades sur son épaule.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Aldébaran"
+    },
+    {
+     "label": "Surface",
+     "value": "797 deg² (17e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_tau",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:TaurusCC.jpg"
+  },
+  {
+   "key": "constellation:tel",
+   "set": "CONSTELLATIONS",
+   "name": "Télescope",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un télescope dans le ciel austral : bien rangé, mais très pâle.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "α Telescopii"
+    },
+    {
+     "label": "Surface",
+     "value": "252 deg² (57e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Lacaille, 1751"
+    }
+   ],
+   "photo": "constellation_tel",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Telescopium.jpg"
+  },
+  {
+   "key": "constellation:tuc",
+   "set": "CONSTELLATIONS",
+   "name": "Toucan",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un toucan au grand bec, qui garde le Petit Nuage de Magellan.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "α Tucanae"
+    },
+    {
+     "label": "Surface",
+     "value": "295 deg² (48e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Plancius, 1597"
+    }
+   ],
+   "photo": "constellation_tuc",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Tucana.jpg"
+  },
+  {
+   "key": "constellation:tri",
+   "set": "CONSTELLATIONS",
+   "name": "Triangle",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Trois étoiles en triangle, et une galaxie spirale voisine.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "β Trianguli"
+    },
+    {
+     "label": "Surface",
+     "value": "132 deg² (79e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_tri",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:TriangulumCC.jpg"
+  },
+  {
+   "key": "constellation:tra",
+   "set": "CONSTELLATIONS",
+   "name": "Triangle austral",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un triangle bien net d'étoiles, près du pôle Sud.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Atria"
+    },
+    {
+     "label": "Surface",
+     "value": "110 deg² (83e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Plancius, 1597"
+    }
+   ],
+   "photo": "constellation_tra",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Triangulum%20Australe.jpg"
+  },
+  {
+   "key": "constellation:aqr",
+   "set": "CONSTELLATIONS",
+   "name": "Verseau",
+   "family": "Constellation du zodiaque",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Un porteur d'eau qui verse sa cruche sur tout un coin du ciel.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Sadalsuud"
+    },
+    {
+     "label": "Surface",
+     "value": "980 deg² (10e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_aqr",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:AquariusCC.jpg"
+  },
+  {
+   "key": "constellation:vir",
+   "set": "CONSTELLATIONS",
+   "name": "Vierge",
+   "family": "Constellation du zodiaque",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "La 2e plus grande constellation, remplie de galaxies lointaines.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Spica"
+    },
+    {
+     "label": "Surface",
+     "value": "1 294 deg² (2e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Antiquité"
+    }
+   ],
+   "photo": "constellation_vir",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:VirgoCC.jpg"
+  },
+  {
+   "key": "constellation:vel",
+   "set": "CONSTELLATIONS",
+   "name": "Voiles",
+   "family": "Constellation",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "AFC4FF",
+   "c2": "1A2A5A",
+   "size": 0.5,
+   "flavor": "Les voiles du navire Argo, gonflées par le vent du Sud.",
+   "stats": [
+    {
+     "label": "Étoile principale",
+     "value": "Regor"
+    },
+    {
+     "label": "Surface",
+     "value": "500 deg² (32e)"
+    },
+    {
+     "label": "Origine",
+     "value": "Lacaille, 1763"
+    }
+   ],
+   "photo": "constellation_vel",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Vela.jpg"
+  },
+  {
    "key": "messier:m1",
    "set": "CIEL PROFOND",
    "name": "Nébuleuse du Crabe",
@@ -7007,7 +9647,7 @@
     },
     {
      "label": "Distance",
-     "value": "1,6 millions d'a.-l."
+     "value": "1,6 million d'a.-l."
     }
    ],
    "photo": "caldwell_c57",

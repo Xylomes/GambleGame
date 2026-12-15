@@ -32,7 +32,7 @@ Canvas             (Screen Space - Camera, 1080×1920)
  │   ├─ Card3DDisplay (désactivé : image qui affiche la carte 3D, accrochée sur une carte Supernova quand il le faut)
  │   └─ SafeArea / Screens
  │        ├─ HomeScreen        (titre, booster flottant, OUVRIR, COLLECTION, SON, bouton +5 temporaire)
- │        ├─ CollectionScreen  (progression, filtres par rareté, grille 3×3 paginée, flèches, MES CARTES, RETOUR)
+ │        ├─ CollectionScreen  (album, progression, filtres par rareté, recherche + TYPE + TRI, grille 3×3 paginée, flèches, MES CARTES, RETOUR)
  │        │    └─ CardDetail   (vue d'une carte en grand + bouton CRÉER)
  │        └─ OpeningScreen     (Stage où apparaissent le booster et les cartes, textes, ENCORE / CONTINUER)
  └─ FX             (flash blanc + particules, par-dessus tout)
@@ -49,6 +49,11 @@ Canvas             (Screen Space - Camera, 1080×1920)
 - **Images de l'interface** : PNG dans `Assets/Resources/UI` (Rounded, Circle, Glow, Sparkle, Rays, Shine, Ring, Holo, CardBack, PackArt, Crimp, BgGradient). `Proc.Rounded` etc. les chargent, et les génèrent par code si le fichier manque.
 - **Brillance / bloom** : matériaux `Assets/Materials/UI_HDR_x*.mat` (couleur > blanc). `Proc.Hdr(x)` en crée à la volée pour les valeurs qui changent selon la rareté.
 - **Animations** : `Tween` (système maison : `Tween.Scale / Move / Fade / Punch / Delay`). **Sons** : `Sfx`, tous fabriqués par code. **Effets** : `Juice` (Shake, Flash, Burst, BloomPulse, HitStop…).
+- **Combat (moteur seulement, pas encore d'écran)** : `Assets/Scripts/Battle/`. `BattleStats.For(carte, prismatique)` donne PV / Attaque / Vitesse = base × rareté × rôle (± 8 % selon la clé de la carte) ; rôle = grand type (`RoleOf`). `Battle.Run(équipeJoueur, équipeBot, graine)` joue tout le combat d'un coup et renvoie la liste des événements (`BattleEvent` : Buff, Attack, Hit, Dodge, Heal, KO, Power, Revive, Round, End ; combattants 0..4 = joueur, 5..9 = bot) que l'écran de combat animera. Même graine = même combat. Pouvoirs des Supernova : `Battle.Powers` (clé → nom, effet) + code dans `Battle.Sim`. **Tous les chiffres d'équilibrage sont en haut de `BattleStats` et de `Battle`.** Outil d'équilibrage : menu **Ciel Profond > Combat : équilibrage** (`Assets/Editor/BattleBalance.cs`, rapport dans `Temp/battle_balance.txt`). ⚠ Une nouvelle Supernova n'a pas de pouvoir tant qu'on ne l'ajoute pas dans `Battle.Powers` (le rapport le signale).
+  - **Bots** (`BattleBots`) : `TeamFor(zone, niveau)` = 5 cartes de l'album de la zone, toujours les mêmes pour un niveau (graine fixe) ; difficulté en « points » (1 point = une carte monte d'une rareté, 0 à 20) : `ZoneStart` / `ZoneEnd` (courbe qui monte vite puis lentement, plafond 18), boss = une Supernova de l'album + 1 point. `Arrange` range une équipe (Gardien devant, Pouponnière derrière). `BestTeam` = équipe conseillée (essaie toutes les équipes de 5 parmi les 10 meilleures cartes, synergies comprises). `OwnedCards` = cartes du joueur.
+  - **Carte du ciel** (`SkyMap`) : une zone par album (ordre des albums), 10 niveaux, le 10e = boss. `LevelUnlocked`, `ZoneUnlocked`, `Cleared`. `Win(zone, niveau)` enregistre et donne les récompenses (`BattleReward`) : poussière (10 + 2 × difficulté, ×3 au 1er passage) ; 1er passage des niveaux 3, 6, 9 : un booster ; 1er passage du boss : titre (`SkyMap.Title`) + booster de l'album + booster rare. `Lose()` compte les défaites.
+  - **Sauvegarde** : `SaveData.zones` (progression par nom d'album), `titles`, `specialPacks` (boosters spéciaux en réserve), `battlesWon/Lost`. Les anciennes sauvegardes se chargent (listes vides).
+  - **Boosters spéciaux** (`Booster`) : `Open(album, rare)` ; `OpenSpecial(i)` ouvre le n° i de la réserve ; textes `"album:<SET>"` / `"rare"` (`SpecialAlbum`, `SpecialRare`, `SpecialName`).
 - **Sauvegarde** : `Save.cs` (PlayerPrefs, clé `cielprofond_save_v2`). Enregistre `keys[]` + `counts[]` + `prismCounts[]` ; au chargement, les nombres sont remis dans l'ordre des cartes grâce aux clés (ajouter des cartes ne décale rien). Pendant la partie on utilise `counts[card.id]`. L'ancienne sauvegarde `v1` (cartes inventées) est ignorée.
 
 ### Performances (règles à garder)
@@ -140,19 +145,46 @@ Canvas             (Screen Space - Camera, 1080×1920)
   - Testé en mode Play : 421 cartes, aucune sans photo, aucune au-dessus de 1024 px, 5 albums, Carène en 3D (92/109), 1000 boosters tirés (26 % de Caldwell, les 421 cartes sortent). Sauvegarde de l'utilisateur copiée avant et remise après.
   - Restent moyennes : beaucoup d'amas ouverts (juste des étoiles sur fond noir, c'est leur aspect réel) ; C108 (NGC 4372) presque noire ; C53 (Galaxie du Fuseau) avec un encadré en rayons X dans un coin.
 
+- **15/12/2026** — **Collection plus pratique** (421 cartes = 47 pages) : nouvelle rangée sous les filtres de rareté, dans la scène :
+  - `SearchField` (InputField, On Value Changed → `CollectionScreen.SetSearch`) : cherche dans le nom **et le numéro de catalogue** (`CardDef.searchText` : « m31 », « C14 », « Caldwell 14 »), sans tenir compte des accents ni des majuscules.
+  - `Btn_Type` (→ `NextKind`) : 7 grands types qui regroupent les ~50 familles (`CardDatabase.Kinds`, `KindOf`, champ `CardDef.kind`) : planètes et lunes (48), petits corps (30), galaxies (75), nébuleuses (41), amas d'étoiles (103), engins spatiaux (78), astronautes (46). Ne propose que les types utiles dans l'album choisi.
+  - `Btn_Tri` (→ `NextSort`) : numéro, rareté (les plus rares d'abord), nom (A→Z).
+  - Bouton doré = filtre ou tri actif. Tout se remet à zéro en ouvrant la collection.
+  - Haut de l'écran remonté (titre, album, progression, filtres) pour faire de la place ; la grille ne perd que 45 px.
+  - **Bug corrigé : la grille dépassait en haut et en bas** : sa taille était calculée avant que `SafeArea` règle l'écran. `CollectionScreen.FitGrid` la recalcule quand la zone change (`LateUpdate`).
+  - **Bug corrigé : `SafeArea`** envoyait toute l'interface hors de l'écran dans l'éditeur (`Screen.safeArea` 1080×2160 pour une Game view de 321×531) : zone bornée à l'écran, recalculée aussi quand l'écran change de taille.
+  - Testé en mode Play (types, tris, recherche, album Astronautes, captures). Sauvegarde de l'utilisateur copiée avant et remise après.
+
+- **15/12/2026** — **Constellations (88 cartes, set « CONSTELLATIONS », rangé après Système solaire)** : **fini et dans le jeu (509 cartes, 6 albums)**. Style choisi par l'utilisateur : les photos de Wikidata **telles quelles** (vrai ciel nocturne, lignes de la constellation et nom latin écrits dessus, presque toutes de la même série, CC BY-SA, ~435×640 px). `fetch_constellations.py` (88 abréviations officielles → clé `constellation:ori` ; le Cancer n'est que « constellation du zodiaque » dans Wikidata, d'où les 2 types dans la requête ; `PHOTO_FIX` : Cancer, Cygne). `build_cards.py` : `C_STAR` (étoile la plus brillante, écrite à la main), surface + rang, origine (Wikidata, `C_ORIGIN_FIX`), famille « Constellation » / « Constellation du zodiaque », rareté 2 / 4 / 9 choisies à la main + 22 Lunaire par célébrité ; cartes rangées par nom français ; `SET_ORDER` range les albums (les numéros du grand album ont changé, pas la sauvegarde). Nouveau type « CONSTELLATIONS » dans le filtre de la collection. Phrases dans `flavor_constellations.json`.
+  - Photos : `download_photos.py constellations` (toutes petites, donc passage lent : 1 min entre deux photos), 88/88 sans blocage en ~1 h 15. Planche-contact : style uniforme, tout est lisible. 22 photos sont en largeur (dont Croix du Sud et Scorpion, en pleine carte : recadrées). Serpent : la photo ne montre que la queue (« Serpens Cauda »).
+  - Testé en mode Play : album 88/88, Croix du Sud en pleine carte, Orion en 3D (couronne + bordure solaire), 1000 boosters tirés (17 % de constellations, les 88 sortent). Sauvegarde de l'utilisateur copiée avant et remise après.
+- **15/12/2026** — « million » au singulier sous 2 (`m_distance` : « 1,6 million d'a.-l. »).
+- **15/12/2026** — **Combat (idée 4) : règles décidées avec l'utilisateur, puis moteur écrit** (voir « Comment ça marche » et l'idée 4). Équilibrage par simulation (~8 000 combats) : en équipes mélangées, chaque rôle gagne 45–51 % ; une rareté au-dessus gagne ~80 % ; chaque Supernova (+ 4 Stellaire) bat une équipe avec une Nébuleuse 62–87 % du temps ; 9 manches en moyenne ; avec le Gardien devant, la même équipe gagne à tous les coups (l'ordre compte). Pas encore d'écran.
+
+- **15/12/2026** — **Combat, 2e partie : bots, carte du ciel, récompenses, boosters spéciaux** (toujours sans écran ; voir « Comment ça marche »). Synergies réduites (même type +20 % max, même album +15 % max) : les bots d'un seul album les cumulaient (+55 %) et battaient même 5 Supernova. Difficulté réglée par simulation (joueur moyen sur 10 collections après k boosters, équipe conseillée) : zone 1 commencée vers 10 boosters, son boss battu ~7 fois sur 10 vers 50 ; zones 2 à 4 entre 25 et 100 ; Exploration et Astronautes = fin de jeu (~1 victoire sur 2 avec 100 à 400 boosters). Testé sur une sauvegarde de test : 10 niveaux, récompenses, titre, déblocage de la zone suivante, booster d'album (5 cartes du Système solaire), booster rare (50/50 avec une Nébuleuse ou mieux), ancienne sauvegarde chargée sans erreur. Sauvegarde de l'utilisateur copiée avant et remise après.
+
 ## À faire / points ouverts
-- **Pour reprendre (arrêt le 10/12/2026 au soir, à la demande de l'utilisateur)** : 421 cartes en 5 albums, tout est testé et dans le jeu. Prochaines collections possibles (proposées à l'utilisateur) :
-  - **Constellations** (88, liste officielle) : photos du ciel nocturne, qualité inégale, style différent des autres cartes.
+- **Écran Réglages (idée 6, demandé par l'utilisateur le 15/12/2026)** : bouton Réglages sur l'accueil → écran dans la scène `Main` avec curseur **volume musique** (musique de fond à ajouter, il n'y en a pas encore), curseur **volume effets sonores**, et en dessous une **boîte de texte de commandes de debug** où l'utilisateur tape par exemple `/give hyper` (exemple donné par l'utilisateur) pour tester sans attendre la chance. Voir l'idée 6 pour la liste des commandes proposées.
+- **Hyper Supernova (idée 5, tout est décidé, rien n'est codé)** — liste de travail :
+  1. **Tirage** : dans `Booster`, une Supernova a 1 chance sur 50 d'être Hyper (environ 1 tous les 770 boosters) ; jamais prismatique en même temps ; ne se fabrique pas.
+  2. **Sauvegarde** : nouveau tableau (ex. `hyperCounts`), rangé par clé comme `prismCounts` ; les anciennes sauvegardes se chargent.
+  3. **Look (le plus important)** :
+     - feu **bleu-blanc très chaud** à la place de l'orange : bordure solaire (`SolarPlasma`, filets, étoiles des coins), couronne et halo de `SupernovaFX`, tranche de la carte 3D ;
+     - **plus d'effets** : couronne plus grande, plus de braises, éclairs ou anneau qui tourne autour de la carte ;
+     - **photo animée** : scintillement ou ondulation de chaleur sur la photo ;
+     - **révélation spéciale** dans le booster : fort tremblement, flash, son unique, texte « HYPER SUPERNOVA ! » (avant ou pendant le retournement 3D).
+  4. **Album secret « HYPER »** : invisible tant qu'on n'a aucune Hyper ; apparaît dès la 1re (« Nouvel album découvert : HYPER ») ; les 15 Supernova en version Hyper, silhouettes pour celles qui manquent, son propre % ; ne change pas le % des autres albums.
+  5. **Combat** : PV et attaque +30 % (au lieu de +10 % pour le prismatique) et pouvoir unique renforcé (`BattleStats`, `Battle.Sim`) ; vérifier avec l'outil d'équilibrage.
+- **Pour reprendre (15/12/2026)** : 509 cartes en 6 albums, tout est testé et dans le jeu. Combat : moteur + bots + carte du ciel + récompenses écrits, **il manque les écrans** (voir idée 4). Prochaine collection possible :
   - **Étoiles célèbres** (~50 : Sirius, Bételgeuse, Véga, Polaris…) : difficile, une étoile n'est qu'un point sur une photo (photos du ciel autour ?).
   - Méthode qui marche : liste (Wikidata) → `check_licenses.py` → `download_photos.py <nom> grandes` puis `download_photos.py <nom>` → planche-contact dans Unity (`execute_code`, image dans `Temp/Screenshots`) → `build_cards.py` → test en mode Play (sauvegarde copiée avant, remise après). Surveillance du téléchargement : **une seule alerte à la fin ou si bloqué** (demande de l'utilisateur, pour économiser des tokens ; pas de message toutes les 2 min).
+- 🐞 **Bug à corriger plus tard (signalé par l'utilisateur le 15/12/2026)** : dans la vue détaillée d'une carte **2D** (ex. Mars, Nébuleuse pleine carte), quand on glisse à la souris de droite à gauche, **ce qui est sur la photo bouge beaucoup plus que la carte** : effet bizarre. **Pas de problème sur les cartes 3D (Supernova)** (vérifié par l'utilisateur). Cause probable (pas vérifiée) : la carte 2D ne fait que s'écraser (`CardDetailPopup.Update` : faux effet 3D par `tiltRoot.localScale`), alors que `cv.extraTilt = tilt × 1,5` fait glisser fort le calque holographique (`CardView.Update` : `holo.uvRect` décalé de tilt × 0,5 → jusqu'à 75 % de la texture) et le reflet `shine` (tilt × 420 px → jusqu'à 630 px). Piste : réduire ces décalages dans la vue 2D (ex. `extraTilt = tilt × 0,3`), ou les lier à l'écrasement de la carte.
 - **Photos à améliorer** : C108 NGC 4372 presque noire (la recherche Commons a été refusée, réessayer) ; C53 Galaxie du Fuseau avec un encadré en rayons X ; comète de Halley (pleine carte : on voit les bords de la photo, chercher une photo plus haute) ; Pallas, Hygie, Šteins, Borrelly floues ; M40, M73, M93, M103 très petites ; Saliout 1 (timbre), Herschel (pas le télescope) ; Savitskaïa, Haigneré, Yang Liwei moyennes.
-- **À relire par l'utilisateur** (écrit par Claude de mémoire, pas revérifié une par une) : phrases et stats de `flavor_messier.json`, `flavor_exploration.json`, `flavor_caldwell.json`, tables `SOLAR2`, `ASTRO`, `C_NAMES`, `C_DIST` de `build_cards.py`.
-- Petit détail : les distances s'écrivent « 1,6 millions d'a.-l. » (`m_distance`) ; en français correct, « million » reste au singulier sous 2.
-- Collection : champ de recherche par nom à poser dans la scène (le code `CollectionScreen.SetSearch` existe) ; filtre par famille, tri ; vérifier la grille sur un vrai écran portrait.
+- **À relire par l'utilisateur** (écrit par Claude de mémoire, pas revérifié une par une) : phrases et stats de `flavor_messier.json`, `flavor_exploration.json`, `flavor_caldwell.json`, `flavor_constellations.json`, tables `SOLAR2`, `ASTRO`, `C_NAMES`, `C_DIST`, `C_STAR` de `build_cards.py`.
+- Collection : vérifier sur un vrai téléphone (clavier qui s'ouvre pour la recherche, grille en portrait). Idées possibles : tri « obtenues récemment » (il faudrait enregistrer la date d'obtention dans la sauvegarde).
 - Enlever le bouton de test « +5 » (`Btn_Debug+5 (TEMPORAIRE)` dans HomeScreen, méthode `HomeScreen.AddDebugPacks`) avant une sortie.
 - L'écran « Crédits photos » (dans la scène Main, avec les crédits de `cards.json`) : pas urgent, le jeu ne sera pas publié.
 - Astronautes avec vrais noms/photos : vérifier le droit à l'image avant une sortie publique (pas un problème tant que le jeu n'est pas publié).
-- Rien n'a été commité depuis le commit `4d8de6f` : tout le travail de la soirée (Caldwell, astronautes, Système solaire, Exploration…) est seulement sur le disque.
 
 ---
 
@@ -295,13 +327,72 @@ Pouvoir stocker jusqu'à 10 boosters, et en recevoir un nouveau toutes les 10 mi
 - Fait : `MaxPacks = 10` et `PackInterval = 10 min` dans `Assets/Scripts/Data/Save.cs` (avant : 3 max, un toutes les 4 min).
 - Le bouton de test « +5 » de l'accueil (`HomeScreen.cs`) est gardé **dans toutes les versions** pour l'instant → **à enlever plus tard**.
 
-### 4. Système de combat contre des bots — 💡
-*Ajoutée le 10/12/2026*
+### 4. Système de combat contre des bots — 🚧
+*Ajoutée le 10/12/2026 · règles décidées le 15/12/2026*
 Utiliser les cartes de sa collection pour se battre contre des bots (IA).
-- À définir : règles du combat (stats des cartes : attaque / défense / PV / coût ?), taille du deck, déroulé d'un tour, niveaux de difficulté des bots, récompenses (boosters, poussière…).
+- ✔ **Décidé (15/12/2026) :**
+  - **Combat automatique** : on prépare son équipe, puis le combat se joue tout seul en animation (on regarde).
+  - **Équipe de 5 cartes** : le joueur choisit les cartes **et leur ordre** (la 1re, devant, prend les coups) ; **bonus de synergie** quand plusieurs cartes sont du même type ou du même album.
+  - **Stats de combat = rareté + type** (pas les vraies données, qui ne se comparent pas d'un album à l'autre). Les cartes rares sont plus fortes, chaque type a son style.
+  - **Pas de niveaux de cartes** : une carte a toujours la même force ; les doubles restent pour la poussière. **Seule exception : une carte prismatique est un peu plus forte** (ex. +10 %).
+  - **Progression : une carte du ciel à niveaux**, de plus en plus durs, avec un **boss** au bout de chaque zone. Le 1er passage d'un niveau rapporte plus.
+  - **Récompenses** : poussière d'étoile, boosters, **titres spéciaux** (boss) et **boosters spéciaux** : booster d'un album (5 cartes d'un album choisi) et booster garanti rare (au moins une Nébuleuse ou Supernova).
+- ✔ **Proposition de Claude, validée par l'utilisateur le 15/12/2026** (les chiffres restent à équilibrer) :
+  - Stats : **PV**, **Attaque**, **Vitesse** (qui frappe en premier). Base selon la rareté : Poussière ×1, Lunaire ×1,15, Stellaire ×1,3, Nébuleuse ×1,5, Supernova ×1,75 ; prismatique +10 %. Petite variation par carte (calculée à partir de sa clé, toujours la même) pour que deux cartes de même rareté et même type ne soient pas identiques.
+  - Rôle de chaque type (`CardDatabase.Kinds`) :
+    - Planètes et lunes = **Gardien** : beaucoup de PV, protège l'équipe.
+    - Petits corps = **Éclair** : très rapides, peu de PV (les comètes frappent les premières).
+    - Galaxies = **Colosse** : PV et attaque élevés, mais lentes.
+    - Nébuleuses = **Pouponnière** : soignent l'allié de devant.
+    - Amas d'étoiles = **Essaim** : plusieurs petits coups.
+    - Constellations = **Guide** : augmentent l'attaque de toute l'équipe au début du combat.
+    - Engins spatiaux = **Tireur** : visent la carte la plus faible, même au fond.
+    - Astronautes = **Pilote** : bonus aux engins spatiaux de l'équipe.
+  - Chaque **Supernova** a un pouvoir unique (ex. le Soleil explose quand il est K.O. et blesse toute l'équipe adverse).
+  - Synergies : 2 / 3 / 4 cartes du même type ou du même album → bonus de plus en plus fort.
+  - Carte du ciel : zones = albums (Système solaire, Constellations, Ciel profond…), ~10 niveaux par zone, boss = une Supernova de l'album. Les bots utilisent les cartes de l'album de leur zone.
+- ✅ **Moteur écrit et équilibré une 1re fois (15/12/2026)** : `Assets/Scripts/Battle/` (voir « Comment ça marche »).
+- ✅ **Bots, carte du ciel, récompenses et boosters spéciaux écrits (15/12/2026)**, sans écran.
+- **Prochaine étape : les écrans dans la scène `Main`** : carte du ciel (zones, niveaux, cadenas), préparation de l'équipe (choisir 5 cartes, ordre, synergies affichées, bouton « équipe conseillée »), combat animé à partir des événements de `Battle.Run`, récompenses ; ouvrir les boosters spéciaux depuis l'accueil ; afficher les titres.
+- Reste à définir : limite de combats par jour (énergie ?) ou non, où on voit les titres. Équilibrage fin en jouant.
 
-### 5. Version alternative ultra-rare des cartes les plus rares — 💡
+### 5. Version alternative ultra-rare des cartes les plus rares — 📋
 *Ajoutée le 10/12/2026*
 Pour les cartes les plus rares, une **chance infime** de l'obtenir dans une **autre version** (ex. autre photo, autre style ou effet spécial).
 - À définir : quelles raretés (Supernova seulement ? Nébuleuse aussi ?), la chance exacte, à quoi ressemble l'« autre version », si elle compte à part dans la collection.
 - Existe déjà : la version **prismatique** (0,5 % de chance par carte depuis le 10/12/2026, avant 2 %, `RarityInfo.PrismaticChance`). La nouvelle version serait bien plus rare et réservée aux cartes les plus rares.
+- 📋 **« Hyper Supernova »** (proposée par l'utilisateur, décidée le 15/12/2026) : une sorte de prismatique réservée aux Supernova, hyper rare et très forte contre les bots.
+  - ✔ **Chance : 1 Supernova sur 50** est Hyper. ⚠ Corrigé le 15/12/2026 : ça fait environ **1 Hyper tous les 770 boosters** (et non 200 comme annoncé quand l'utilisateur a choisi : une Supernova sort environ 1 fois tous les 15 boosters, pas tous les 4). ✔ Reconfirmé par l'utilisateur : on garde 1 sur 50 (hyper rare voulu).
+  - ✔ **Pas de cumul** : une Supernova est soit normale, soit prismatique, soit Hyper (l'Hyper remplace le prismatique).
+  - ✔ **Combat : PV et attaque +30 %** (au lieu de +10 % pour le prismatique) **et pouvoir unique renforcé** (ex. le Soleil explose deux fois plus fort, la comète de Halley revient à 100 % de ses PV) ; à écrire dans `BattleStats` / `Battle.Sim`, puis à vérifier avec l'outil d'équilibrage.
+  - ✔ **Look** (tout à la fois) : feu **bleu-blanc très chaud** (bordure solaire et couronne bleu-blanc au lieu d'orange) ; **plus d'effets** (couronne plus grande, plus de braises, éclairs ou anneau qui tourne autour de la carte) ; **révélation spéciale** dans le booster (fort tremblement, flash, son unique, texte « HYPER SUPERNOVA ! ») ; **photo animée** (scintillement ou ondulation de chaleur sur la photo).
+  - ✔ **Collection : un album secret « HYPER »** (changé par l'utilisateur le 15/12/2026, remplace « comptée à part ») : un album à part avec les 15 Supernova en version Hyper, et son propre %. **Il est invisible tant qu'on n'a aucune Hyper** (le bouton d'album ne le propose pas, les albums normaux ne changent pas) ; **dès qu'on obtient la 1re Hyper dans un booster, l'album apparaît** (moment à mettre en scène : « Nouvel album découvert : HYPER »). Dedans, les Hyper pas encore obtenues sont des silhouettes. Le % des albums normaux et du grand album ne change pas. Sauvegarde : nouveau tableau, comme `prismCounts` (ex. `hyperCounts`).
+  - ✔ **Pas de fabrication** : elle sort seulement des boosters, par chance.
+
+### 6. Écran Réglages avec une console de debug — 📋
+*Ajoutée le 15/12/2026 (demande de l'utilisateur)*
+✔ **Précisé par l'utilisateur (15/12/2026)** : un simple **bouton Réglages** sur l'accueil (remplace le bouton SON), qui ouvre un écran (dans la scène `Main`) avec, de haut en bas :
+- **Volume de la musique** (curseur) — ⚠ il faut d'abord **ajouter une musique de fond** au jeu (il n'y en a pas : tous les sons actuels sont des effets fabriqués par code dans `Sfx`) ;
+- **Volume des effets sonores (SFX)** (curseur) ;
+- volumes enregistrés dans la sauvegarde ;
+- **en dessous : la boîte de texte de commandes de debug** : on tape une commande (ex. `/give hyper`, exemple de l'utilisateur) puis Entrée, et le jeu l'exécute ; une ligne de réponse s'affiche en dessous (« OK : … » ou « Commande inconnue »).
+- Commandes proposées par Claude (à valider) :
+  - `/give hyper` : donne une Hyper Supernova (au hasard, ou `/give hyper sun` pour une précise) ;
+  - `/give <clé ou nom>` : donne une carte (ex. `/give planet:mars`) ; `/give all` : toute la collection ;
+  - `/pack hyper` : le prochain booster contient une Hyper Supernova (pour tester la révélation spéciale) ;
+  - `/packs <n>` : ajoute n boosters (remplacerait le bouton « +5 » temporaire de l'accueil) ;
+  - `/dust <n>` : ajoute de la poussière d'étoile ;
+  - `/pack supernova` ou `/pack prism` : force la rareté ou la version du prochain booster ;
+  - `/win <zone> <niveau>` : gagne un niveau de la carte du ciel ;
+  - `/reset` : remet la sauvegarde à zéro (avec confirmation).
+- À décider : la console doit-elle rester dans la version finale (cachée) ou seulement dans les versions de test ?
+
+### 7. Changer le nom du jeu — 💡
+*Ajoutée le 15/12/2026 (demande de l'utilisateur : « Ciel Profond » ne lui plaît pas)*
+L'utilisateur choisira plus tard. Idées proposées par Claude :
+- **Courts et percutants** : *Astralis*, *Nébula*, *Orbites*, *Céleste*, *Supernova !*
+- **Qui disent « cartes de l'espace »** : *Cosmocartes*, *Astrodeck*, *Starpack*, *Cosmodex*, *Atlas Stellaire*
+- **Qui racontent la collection** : *Cosmos en poche*, *Poussière d'étoiles*, *Chasseurs d'étoiles*, *L'Univers en cartes*, *Collectionneurs de cosmos*
+- **Clin d'œil aux boosters** : *Pluie d'étoiles*, *Boosters cosmiques*, *Big Bang Pack*
+- À vérifier avant de choisir : que le nom n'est pas déjà pris par un autre jeu ou une appli (stores Google et Apple), et qu'il tient sur l'écran d'accueil du téléphone (~12 lettres).
+- ⚠ Ce qui change si on renomme : le titre de l'accueil (scène `Main`), le nom du produit dans Unity (Project Settings), ce fichier. **Ne pas changer la clé de sauvegarde** `cielprofond_save_v2` (sinon les joueurs perdent leur partie) ni les noms de fichiers/dossiers.
