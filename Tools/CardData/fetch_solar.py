@@ -68,7 +68,10 @@ ITEMS = [
 PHOTO_FIX = {
  "asteroid:vesta": "Vesta Full-Frame.jpg",
  "asteroid:ryugu": "Asteroid Ryugu (ann19006a).jpg",
- "asteroid:hygiea": "SPHERE image of Hygiea.jpg",
+ "asteroid:hygiea": "SPHERE image of Hygiea (eso1918a).jpg",
+ "asteroid:pallas": "Pallas - Potw2008a.jpg",
+ "asteroid:steins": "2867 Steins.jpg",
+ "comet:halley": "Halley's comet (halley gpo 386001-cc).tiff",   # en hauteur : remplit la pleine carte
  "asteroid:didymos": "Last image showing all of Didymos & Dimorphos by DART (cropped).png",
  "asteroid:eros": "Eros - PIA02923 (color).jpg",
  "asteroid:toutatis": "Asteroid 4179 Toutatis close-up.jpg",

@@ -18,6 +18,8 @@ public class Sfx : MonoBehaviour
     AudioClip[] tearGrains;
     AudioClip tearBig, flip, whoosh, thud, click, error, ding, dust, boom, shimmer, riserClip;
     AudioClip[] revealChimes; // un par rareté
+    AudioClip hyperBlast, zap;                                         // Hyper Supernova
+    AudioClip hit, swing, dodge, heal, ko, revive, power, victory, defeat, round;   // combat
 
     // Volume des effets sonores (0..1), réglé dans l'écran Réglages. Appliqué à chaque son joué.
     public static float Volume
@@ -26,16 +28,24 @@ public class Sfx : MonoBehaviour
         set { PlayerPrefs.SetFloat(SfxVolumeKey, Mathf.Clamp01(value)); PlayerPrefs.Save(); }
     }
 
-    // Volume de la musique (0..1). ⚠ Il n'y a pas encore de musique dans le jeu : le réglage est déjà enregistré.
+    // Volume de la musique (0..1), réglé dans l'écran Réglages. Appliqué tout de suite à la musique qui joue.
     public static float MusicVolume
     {
         get => PlayerPrefs.GetFloat(MusicVolumeKey, 0.7f);
-        set { PlayerPrefs.SetFloat(MusicVolumeKey, Mathf.Clamp01(value)); PlayerPrefs.Save(); }
+        set { PlayerPrefs.SetFloat(MusicVolumeKey, Mathf.Clamp01(value)); PlayerPrefs.Save(); if (I) I.ApplyMusicVolume(); }
     }
 
     // Les sons sont fabriqués par code au lancement. Les AudioSources sont sur l'objet "Audio" de la scène :
     // les 12 premières servent aux bruitages, "riser" (réglé dans l'Inspector) à la montée de tension.
     [SerializeField] AudioSource riserSource;
+
+    [Header("Musique de fond (objet Audio/Music : AudioSource en boucle, clip réglé dans l'Inspector)")]
+    [SerializeField] AudioSource musicSource;
+    [Tooltip("Volume de la musique quand le curseur est à 100 %")]
+    [SerializeField] float musicMaxVolume = 0.45f;
+    [Tooltip("La musique baisse pendant les grosses révélations (0 = coupée, 1 = pas de changement)")]
+    [SerializeField] float musicDuck = 0.35f;
+    float duckTarget = 1f, duck = 1f;
 
     void Awake()
     {
@@ -48,6 +58,27 @@ public class Sfx : MonoBehaviour
         AudioListener.volume = 1f;   // (l'ancien bouton MUET coupait tout ici)
         volume = Volume;
         Build();
+        if (musicSource != null)
+        {
+            musicSource.loop = true;
+            ApplyMusicVolume();
+            musicSource.Play();
+        }
+    }
+
+    void ApplyMusicVolume()
+    {
+        if (musicSource != null) musicSource.volume = MusicVolume * musicMaxVolume * duck;
+    }
+
+    // Baisse la musique (révélation épique, transformation Hyper) ; false = elle remonte doucement
+    public static void DuckMusic(bool on) { if (I) I.duckTarget = on ? I.musicDuck : 1f; }
+
+    void Update()
+    {
+        if (Mathf.Approximately(duck, duckTarget)) return;
+        duck = Mathf.MoveTowards(duck, duckTarget, Time.unscaledDeltaTime * (duckTarget < duck ? 1.5f : 0.4f));
+        ApplyMusicVolume();
     }
 
     // ---------- API ----------
@@ -99,14 +130,29 @@ public class Sfx : MonoBehaviour
         I.riser.Play();
     }
 
-    // Explosion de la transformation en Hyper Supernova : boum grave + boum aigu + son prismatique
+    // Explosion de la transformation en Hyper Supernova : son unique (grondement qui plonge, éclairs,
+    // accord de cristal bleu-blanc) + la fanfare Supernova jouée plus aiguë
     public static void Hyper()
     {
         if (!I) return;
-        Play(I.boom, 1f, 0.55f, 0f);
-        Play(I.boom, 0.6f, 1.7f, 0f);
-        Reveal(Rarity.Supernova, true);
+        Play(I.hyperBlast, 1f, 1f, 0f);
+        Play(I.revealChimes[4], 0.55f, 1.26f, 0f);
     }
+
+    // Petit arc électrique (anomalie de la transformation Hyper)
+    public static void Zap() { if (I) Play(I.zap, 0.35f, 1f, 0.25f); }
+
+    // ---------- Combat ----------
+    public static void Hit(bool enemy) { if (I) Play(I.hit, 0.7f, enemy ? 1.15f : 0.95f, 0.12f); }   // un coup (plus aigu sur l'adversaire)
+    public static void Swing(bool enemy) { if (I) Play(I.swing, 0.45f, enemy ? 0.9f : 1.1f, 0.1f); } // la carte fonce
+    public static void Dodge() { if (I) Play(I.dodge, 0.5f, 1f, 0.1f); }
+    public static void Heal() { if (I) Play(I.heal, 0.5f, 1f, 0.05f); }
+    public static void KO() { if (I) Play(I.ko, 0.8f, 1f, 0.08f); }
+    public static void Revive() { if (I) Play(I.revive, 0.7f, 1f, 0f); }
+    public static void Power() { if (I) Play(I.power, 0.85f, 1f, 0f); }      // pouvoir d'une Supernova
+    public static void Round() { if (I) Play(I.round, 0.35f, 1f, 0.02f); }   // « MANCHE n »
+    public static void Victory() { if (I) Play(I.victory, 0.85f, 1f, 0f); }
+    public static void Defeat() { if (I) Play(I.defeat, 0.7f, 1f, 0f); }
 
     public static void StopRiser() { if (I) I.riser.Stop(); }
 
@@ -127,6 +173,20 @@ public class Sfx : MonoBehaviour
     }
 
     static float[] Buf(float seconds) => new float[Mathf.CeilToInt(seconds * SR)];
+
+    // Note « cuivrée » (harmoniques qui s'éteignent plus vite que la fondamentale) : fanfares de combat
+    static void AddBrass(float[] d, float start, float freq, float amp, float length)
+    {
+        int s0 = (int)(start * SR), n = (int)(length * SR);
+        for (int i = s0; i < d.Length && i < s0 + n; i++)
+        {
+            float t = (i - s0) / (float)SR;
+            float env = Mathf.Min(1f, t * 60f) * Mathf.Min(1f, (length - t) * 8f) * (0.8f + 0.2f * Mathf.Exp(-t * 6f));
+            float w = 2f * Mathf.PI * freq * t * (1f + 0.003f * Mathf.Sin(2f * Mathf.PI * 5.5f * t));
+            float bright = Mathf.Exp(-t * 2.5f);
+            d[i] += amp * env * (Mathf.Sin(w) + (0.5f * Mathf.Sin(2f * w) + 0.3f * Mathf.Sin(3f * w) + 0.15f * Mathf.Sin(4f * w)) * (0.4f + 0.6f * bright));
+        }
+    }
 
     // Note de clochette (sinus + harmoniques, décroissance exponentielle)
     static void AddBell(float[] d, float start, float freq, float amp, float decay)
@@ -277,6 +337,9 @@ public class Sfx : MonoBehaviour
             riserClip = Clip("Riser", d);
         }
 
+        BuildHyper();
+        BuildBattle();
+
         // Révélations : arpèges en gamme pentatonique, de plus en plus longs selon la rareté
         float[] scale = { 523f, 587f, 659f, 784f, 880f, 1046f, 1175f, 1318f, 1568f, 1760f, 2093f };
         revealChimes = new AudioClip[RarityInfo.Count];
@@ -306,6 +369,160 @@ public class Sfx : MonoBehaviour
             for (int k = 0; k < scale.Length; k++) AddBell(d, 0.6f + k * 0.04f, scale[scale.Length - 1 - k], 0.35f, 5f);
             foreach (int k in new[] { 0, 2, 3, 5, 7, 10 }) AddBell(d, 1.1f, scale[k], 0.5f, 1.2f);
             revealChimes[4] = Clip("Reveal4", d);
+        }
+    }
+
+    // ---------- Hyper Supernova ----------
+    void BuildHyper()
+    {
+        // Explosion : grondement qui plonge + crépitement électrique + « zip » qui descend + accord de cristal
+        {
+            var d = Buf(3.5f); float ph = 0f, phz = 0f, lp = 0f, hp = 0f, gate = 0f;
+            for (int i = 0; i < d.Length; i++)
+            {
+                float t = i / (float)SR;
+                ph += 2f * Mathf.PI * Mathf.Lerp(90f, 26f, Mathf.Min(1f, t * 1.2f)) / SR;
+                float sub = Mathf.Sin(ph) * Mathf.Exp(-t * 1.6f) * 1.1f;
+                float n = Noise(); lp += 0.5f * (n - lp); hp = n - lp;   // bruit aigu
+                if (i % 300 == 0) gate = rng.NextDouble() < Mathf.Lerp(0.8f, 0.1f, Mathf.Min(1f, t / 1.4f)) ? 1f : 0f;
+                float crackle = hp * gate * Mathf.Exp(-t * 2.2f) * 0.7f;
+                phz += 2f * Mathf.PI * Mathf.Lerp(3200f, 180f, Mathf.Min(1f, t / 0.35f)) / SR;
+                float zip = Mathf.Sin(phz + 3f * Mathf.Sin(phz * 0.5f)) * (t < 0.4f ? Mathf.Exp(-t * 5f) : 0f) * 0.35f;
+                d[i] = sub + crackle + zip;
+            }
+            // cristal : accord de mi majeur très aigu, légèrement désaccordé (miroitement)
+            foreach (float f in new[] { 1318.5f, 1661.2f, 1975.5f, 2637f, 3322.4f })
+            {
+                AddBell(d, 0.12f, f, 0.22f, 1.1f);
+                AddBell(d, 0.12f, f * 1.004f, 0.18f, 1.3f);
+            }
+            hyperBlast = Clip("HyperBlast", d);
+        }
+
+        // Petit arc électrique
+        {
+            var d = Buf(0.16f); float lp = 0f, gate = 1f;
+            for (int i = 0; i < d.Length; i++)
+            {
+                float t = i / (float)SR;
+                if (i % 120 == 0) gate = rng.NextDouble() < 0.6 ? 1f : 0.1f;
+                float n = Noise(); lp += 0.6f * (n - lp);
+                float buzz = Mathf.Sign(Mathf.Sin(2f * Mathf.PI * 95f * t)) * 0.3f;
+                d[i] = ((n - lp) + buzz) * gate * Mathf.Min(1f, t * 3000f) * Mathf.Exp(-t * 22f);
+            }
+            zap = Clip("Zap", d);
+        }
+    }
+
+    // ---------- Combat ----------
+    void BuildBattle()
+    {
+        // Coup : claquement + choc grave (punchy)
+        {
+            var d = Buf(0.25f); float ph = 0f, lp = 0f;
+            for (int i = 0; i < d.Length; i++)
+            {
+                float t = i / (float)SR;
+                ph += 2f * Mathf.PI * Mathf.Lerp(220f, 55f, Mathf.Min(1f, t / 0.12f)) / SR;
+                float n = Noise(); lp += 0.3f * (n - lp);
+                d[i] = Mathf.Sin(ph) * Mathf.Exp(-t * 22f) + lp * Mathf.Exp(-t * 60f) * 1.2f + (n - lp) * Mathf.Exp(-t * 140f) * 0.5f;
+            }
+            hit = Clip("Hit", d);
+        }
+
+        // Élan : souffle court qui monte
+        {
+            var d = Buf(0.22f); float lp = 0f;
+            for (int i = 0; i < d.Length; i++)
+            {
+                float t = i / (float)SR, k = t / 0.22f;
+                float n = Noise(); lp += Mathf.Lerp(0.05f, 0.3f, k) * (n - lp);
+                d[i] = lp * Mathf.Sin(Mathf.PI * k) * Mathf.Sin(Mathf.PI * k);
+            }
+            swing = Clip("Swing", d);
+        }
+
+        // Esquive : « fwip » rapide et aigu
+        {
+            var d = Buf(0.18f); float lp = 0f, ph = 0f;
+            for (int i = 0; i < d.Length; i++)
+            {
+                float t = i / (float)SR, k = t / 0.18f;
+                float n = Noise(); lp += 0.35f * (n - lp);
+                ph += 2f * Mathf.PI * Mathf.Lerp(600f, 2400f, k) / SR;
+                d[i] = (lp * 0.7f + Mathf.Sin(ph) * 0.25f) * Mathf.Sin(Mathf.PI * k);
+            }
+            dodge = Clip("Dodge", d);
+        }
+
+        // Soin : 3 notes douces qui montent + souffle léger
+        { var d = Buf(0.9f); AddBell(d, 0f, 784f, 0.6f, 5f); AddBell(d, 0.07f, 988f, 0.6f, 5f); AddBell(d, 0.14f, 1175f, 0.7f, 4f); heal = Clip("Heal", d); }
+
+        // K.O. : craquement + ton qui tombe
+        {
+            var d = Buf(0.8f); float ph = 0f, lp = 0f;
+            for (int i = 0; i < d.Length; i++)
+            {
+                float t = i / (float)SR;
+                ph += 2f * Mathf.PI * Mathf.Lerp(420f, 70f, Mathf.Min(1f, t / 0.6f)) / SR;
+                float n = Noise(); lp += 0.15f * (n - lp);
+                float tone = (Mathf.Sin(ph) + 0.4f * Mathf.Sign(Mathf.Sin(ph))) * Mathf.Exp(-t * 3.5f) * 0.6f;
+                float crunch = lp * Mathf.Exp(-t * 12f) * 2f;
+                d[i] = tone + crunch;
+            }
+            ko = Clip("KO", d);
+        }
+
+        // Retour (comète de Halley) : glissando qui monte + clochette
+        {
+            var d = Buf(1.0f); float ph = 0f;
+            for (int i = 0; i < d.Length; i++)
+            {
+                float t = i / (float)SR;
+                ph += 2f * Mathf.PI * Mathf.Lerp(200f, 900f, Mathf.Min(1f, t / 0.4f)) / SR;
+                d[i] = Mathf.Sin(ph) * Mathf.Min(1f, t * 50f) * (t < 0.45f ? 0.4f : 0.4f * Mathf.Exp(-(t - 0.45f) * 12f));
+            }
+            AddBell(d, 0.38f, 1318f, 0.8f, 4f); AddBell(d, 0.38f, 1975f, 0.5f, 4f);
+            revive = Clip("Revive", d);
+        }
+
+        // Pouvoir de Supernova : montée qui explose en accord brillant
+        {
+            var d = Buf(2f); float ph = 0f, lp = 0f;
+            for (int i = 0; i < d.Length; i++)
+            {
+                float t = i / (float)SR;
+                float n = Noise(); lp += Mathf.Lerp(0.02f, 0.35f, Mathf.Min(1f, t / 0.45f)) * (n - lp);
+                ph += 2f * Mathf.PI * Mathf.Lerp(150f, 600f, Mathf.Min(1f, t / 0.45f)) / SR;
+                float swell = t < 0.45f ? (lp * 0.6f + Mathf.Sin(ph) * 0.3f) * (t / 0.45f) : 0f;
+                float hitT = t - 0.45f;
+                float impact = hitT > 0f ? Mathf.Sin(2f * Mathf.PI * 60f * hitT) * Mathf.Exp(-hitT * 6f) * 0.8f : 0f;
+                d[i] = swell + impact;
+            }
+            foreach (float f in new[] { 523f, 659f, 784f, 1046f, 1318f }) AddBrass(d, 0.45f, f, 0.18f, 1.3f);
+            for (int k = 0; k < 12; k++) AddBell(d, 0.45f + (float)rng.NextDouble() * 0.6f, 2000f + (float)rng.NextDouble() * 2500f, 0.12f, 9f);
+            power = Clip("Power", d);
+        }
+
+        // Manche : petit gong
+        { var d = Buf(0.8f); AddBell(d, 0f, 392f, 0.8f, 5f); AddBell(d, 0f, 588f, 0.3f, 7f); round = Clip("Round", d); }
+
+        // Victoire : fanfare (do - mi - sol - do, puis accord tenu)
+        {
+            var d = Buf(2.4f);
+            float[] notes = { 523f, 659f, 784f, 1046f };
+            for (int k = 0; k < notes.Length; k++) AddBrass(d, k * 0.13f, notes[k], 0.55f, k < 3 ? 0.14f : 0.3f);
+            foreach (float f in new[] { 523f, 659f, 784f, 1046f }) AddBrass(d, 0.62f, f, 0.32f, 1.5f);
+            for (int k = 0; k < 10; k++) AddBell(d, 0.62f + k * 0.05f, 1568f + k * 150f, 0.15f, 6f);
+            victory = Clip("Victory", d);
+        }
+
+        // Défaite : trois notes qui descendent, en mineur
+        {
+            var d = Buf(1.8f);
+            float[] notes = { 440f, 392f, 330f };
+            for (int k = 0; k < notes.Length; k++) AddBrass(d, k * 0.3f, notes[k] * 0.5f, 0.5f, k < 2 ? 0.28f : 1.1f);
+            defeat = Clip("Defeat", d);
         }
     }
 }

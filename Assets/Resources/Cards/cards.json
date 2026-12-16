@@ -1527,9 +1527,9 @@
     }
    ],
    "photo": "asteroid_pallas",
-   "credit": "Credit: ESO/Vernazza et al.",
-   "license": "CC BY 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Potw1749a%20Pallas%20crop.png"
+   "credit": "Credit: ESO/M. Marsset et al./MISTRAL algorithm (ONERA/CNRS)",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pallas%20-%20Potw2008a.jpg"
   },
   {
    "key": "asteroid:hygiea",
@@ -1559,7 +1559,7 @@
    "photo": "asteroid_hygiea",
    "credit": "ESO/P. Vernazza et al./MISTRAL algorithm (ONERA/CNRS)",
    "license": "CC BY 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:SPHERE%20image%20of%20Hygiea.jpg"
+   "source": "https://commons.wikimedia.org/wiki/File:SPHERE%20image%20of%20Hygiea%20%28eso1918a%29.jpg"
   },
   {
    "key": "asteroid:gaspra",
@@ -1827,9 +1827,9 @@
     }
    ],
    "photo": "asteroid_steins",
-   "credit": "ESA 2008 MPS for OSIRIS Team MPS/UPD/LAM/IAA/RSSD/INTA/UPM/DASP/IDA; processing by T. Stryk.",
-   "license": "CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:2867%20%C5%A0teins%20by%20Rosetta%20%28reprocessed%29.png"
+   "credit": "ESA/OSIRIS Team MPS/UPD/LAM/IAA/RSSD/INTA/UPM/DASP/IDA",
+   "license": "CC BY-SA 3.0 igo",
+   "source": "https://commons.wikimedia.org/wiki/File:2867%20Steins.jpg"
   },
   {
    "key": "asteroid:didymos",
@@ -1977,9 +1977,9 @@
     }
    ],
    "photo": "comet_halley",
-   "credit": "NASA/W. Liller",
-   "license": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Lspn%20comet%20halley.jpg"
+   "credit": "ESO",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Halley%27s%20comet%20%28halley%20gpo%20386001-cc%29.tiff"
   },
   {
    "key": "comet:hale-bopp",
@@ -6069,9 +6069,9 @@
     }
    ],
    "photo": "messier_m40",
-   "credit": "",
-   "license": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Messier%20object%2040.jpg"
+   "credit": "NOIRLab/NSF/AURA",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:M40%20%28Winnecke%204%29%20%28noao-m40%29.jpg"
   },
   {
    "key": "messier:m41",
@@ -6951,9 +6951,9 @@
     }
    ],
    "photo": "messier_m73",
-   "credit": "Two Micron All Sky Survey (2MASS), a joint project of the University of Massachusetts and the Infrared Processing and Analysis Center/California Institute of Technology, funded by the National Aeronau",
-   "license": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Messier%20073%202MASS.jpg"
+   "credit": "REU program/NOIRLab/NSF/AURA",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:M73%2C%20NGC%206994%20%28noao-m73%29.jpg"
   },
   {
    "key": "messier:m74",
@@ -7487,9 +7487,9 @@
     }
    ],
    "photo": "messier_m93",
-   "credit": "",
-   "license": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Messier%20object%20093.jpg"
+   "credit": "NOIRLab/NSF/AURA",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:M93%2C%20NGC%202447%20%28noao-m93%29.jpg"
   },
   {
    "key": "messier:m94",
@@ -7755,9 +7755,9 @@
     }
    ],
    "photo": "messier_m103",
-   "credit": "",
-   "license": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Messier%20object%20103.jpg"
+   "credit": "Hillary Mathis, N.A.Sharp/NOIRLab/NSF/AURA",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:M103%2C%20NGC%20581%20%28noao-m103%29.jpg"
   },
   {
    "key": "messier:m104",
@@ -9531,9 +9531,9 @@
     }
    ],
    "photo": "caldwell_c53",
-   "credit": "Image credit: X-ray: NASA/CXC/Univ. of Alabama/K. Wong et al; Optical: ESO/VLT",
-   "license": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:NGC%203115.jpg"
+   "credit": "NASA Hubble Space Telescope",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Caldwell%2053%20%2850291843072%29.jpg"
   },
   {
    "key": "caldwell:c54",
@@ -11181,9 +11181,9 @@
     }
    ],
    "photo": "caldwell_c108",
-   "credit": "Roberto Mura",
-   "license": "CC0",
-   "source": "https://commons.wikimedia.org/wiki/File:NGC%204372%20in%20Musca.jpg"
+   "credit": "NASA Hubble Space Telescope",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Caldwell%20108%20%2850289541328%29.jpg"
   },
   {
    "key": "caldwell:c109",
@@ -11675,9 +11675,9 @@
     }
    ],
    "photo": "explo_salyut-1",
-   "credit": "USSR Post",
+   "credit": "NASA",
    "license": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:1972%20CPA%204112.jpg"
+   "source": "https://commons.wikimedia.org/wiki/File:Salyut%201%20and%20Soyuz%20drawing.png"
   },
   {
    "key": "explo:skylab",
@@ -14111,9 +14111,9 @@
     }
    ],
    "photo": "astronaut_savitskaya",
-   "credit": "Mikhail Klimentyev / Russian Presidential Press and Information Office",
-   "license": "CC BY 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Svetlana%20Savitskaya%2C%207%20December%202018.jpg"
+   "credit": "Espace Lollini",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Savitskaya%20welding.jpg"
   },
   {
    "key": "astronaut:chretien",
@@ -14501,9 +14501,9 @@
     }
    ],
    "photo": "astronaut_haignere",
-   "credit": "Pierre-Yves Beaudouin",
+   "credit": "Nicolas Richoffer",
    "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:20140927%20Femmes%20de%20science%20-%20Claudie%20Haigner%C3%A9%2002.jpg"
+   "source": "https://commons.wikimedia.org/wiki/File:Claudie%20Haigner%C3%A9%202009.jpg"
   },
   {
    "key": "astronaut:wakata",
@@ -14651,9 +14651,9 @@
     }
    ],
    "photo": "astronaut_yang-liwei",
-   "credit": "Dyor",
-   "license": "CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Yang%20Liwei.jpg"
+   "credit": "中国新闻社",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Shenzhou%205%20walkout%20Yang%20Liwei.png"
   },
   {
    "key": "astronaut:wang-yaping",

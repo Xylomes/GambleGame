@@ -62,6 +62,11 @@ public class Juice : MonoBehaviour
     // Gèle le jeu une fraction de seconde pour donner du poids à un impact
     public static void HitStop(float seconds) { if (I) I.hitStopUntil = Mathf.Max(I.hitStopUntil, Time.unscaledTime + seconds); }
 
+    // Ralenti (scale = vitesse du jeu) pendant quelques secondes réelles, puis la vitesse revient en douceur (0,25 s)
+    public static void SlowMo(float scale, float seconds) { if (I) { I.slowScale = scale; I.slowUntil = Time.unscaledTime + seconds; } }
+    float slowUntil = -1f, slowScale = 1f;
+    const float SlowRamp = 0.25f;
+
     public static void Flash(Color c, float duration)
     {
         if (!I) return;
@@ -192,7 +197,11 @@ public class Juice : MonoBehaviour
     void Update()
     {
         // Hit-stop : on ralentit quasiment tout le jeu
-        Time.timeScale = Time.unscaledTime < hitStopUntil ? 0.02f : 1f;
+        float now = Time.unscaledTime;
+        Time.timeScale = now < hitStopUntil ? 0.02f
+            : now < slowUntil ? slowScale
+            : now < slowUntil + SlowRamp ? Mathf.Lerp(slowScale, 1f, (now - slowUntil) / SlowRamp)
+            : 1f;
 
         float dt = Time.deltaTime;
         for (int i = live.Count - 1; i >= 0; i--)

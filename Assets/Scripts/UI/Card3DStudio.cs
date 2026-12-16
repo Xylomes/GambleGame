@@ -26,7 +26,8 @@ public class Card3DStudio : MonoBehaviour
     [SerializeField] SupernovaFX fx;
 
     MaterialPropertyBlock edgeBlock;
-    bool prismatic;
+    bool prismatic, shownHyper;
+    CardDef shownCard;
 
     public Texture Output => viewCamera.targetTexture;
 
@@ -35,6 +36,8 @@ public class Card3DStudio : MonoBehaviour
     public void Show(CardDef c, bool prism, bool hyper = false)
     {
         prismatic = prism;
+        shownCard = c;
+        shownHyper = hyper;
         frontView.useInputTilt = false;
         backView.useInputTilt = false;
         frontView.Setup(c, prism, true, hyper);
@@ -43,6 +46,17 @@ public class Card3DStudio : MonoBehaviour
         SetEdgeColor(RarityInfo.GetColor(c.rarity));
         if (fx != null) fx.SetCard(c, prism, hyper);
         SetCameras(true);
+    }
+
+    // Éclairs orange sur le dos d'une Supernova (vue détaillée, révélation épique ; Show les enlève)
+    public void SetSupernovaCracks(bool on, float progress = 1.05f, float light = 1f) => backView.SetSupernovaCracks(on, progress, light);
+
+    // Couronne, braises… éteintes pendant l'anticipation de la révélation épique, rallumées à l'impact
+    public void SetFxEnabled(bool on)
+    {
+        if (fx == null) return;
+        if (on) fx.SetCard(shownCard, prismatic, shownHyper);
+        else fx.SetCard(null, false);
     }
 
     public void Hide()

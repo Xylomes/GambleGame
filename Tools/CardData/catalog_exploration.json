@@ -594,7 +594,7 @@
   "labelEn": "Salyut 1",
   "links": "43",
   "images": [
-   "http://commons.wikimedia.org/wiki/Special:FilePath/1972%20CPA%204112.jpg"
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Salyut%201%20and%20Soyuz%20drawing.png"
   ],
   "date": "1971-04-19",
   "operators": [],
@@ -606,13 +606,13 @@
   ],
   "photoInfo": [
    {
-    "file": "File:1972 CPA 4112.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/1972_CPA_4112.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 1247,
-    "height": 889,
+    "file": "File:Salyut 1 and Soyuz drawing.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Salyut_1_and_Soyuz_drawing.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2080,
+    "height": 1466,
     "license": "Public domain",
-    "artist": "USSR Post",
-    "credit": "Scanned 600 dpi by User Matsievsky from personal collection"
+    "artist": "NASA",
+    "credit": "http://ston.jsc.nasa.gov/collections/TRS/_techrep/RP1357.pdf"
    }
   ]
  },

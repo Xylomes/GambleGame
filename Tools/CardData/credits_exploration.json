@@ -166,14 +166,14 @@
  },
  {
   "key": "explo:salyut-1",
-  "photo": "explo_salyut-1.jpg",
-  "file": "1972 CPA 4112.jpg",
+  "photo": "explo_salyut-1.png",
+  "file": "Salyut 1 and Soyuz drawing.png",
   "license": "Public domain",
-  "artist": "USSR Post",
-  "credit": "Scanned 600 dpi by User Matsievsky from personal collection",
-  "source": "https://commons.wikimedia.org/wiki/File:1972%20CPA%204112.jpg",
-  "w": 1247,
-  "h": 889
+  "artist": "NASA",
+  "credit": "http://ston.jsc.nasa.gov/collections/TRS/_techrep/RP1357.pdf",
+  "source": "https://commons.wikimedia.org/wiki/File:Salyut%201%20and%20Soyuz%20drawing.png",
+  "w": 2080,
+  "h": 1466
  },
  {
   "key": "explo:skylab",

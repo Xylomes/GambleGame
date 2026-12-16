@@ -34,7 +34,11 @@ public class GameManager : MonoBehaviour
     {
         Show(firstScreen);
         StartCoroutine(PrewarmArt());
+        PackNotifications.Init();
     }
+
+    // Jeu en arrière-plan : programme la notification « 10 boosters prêts » ; retour : l'annule
+    void OnApplicationPause(bool paused) => PackNotifications.OnPause(paused);
 
     // Change d'écran avec un fondu
     public void Show<T>() where T : GameScreen

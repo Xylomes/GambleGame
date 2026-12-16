@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 07227d9a80ccac5469ccc179e4070859
+guid: dc44b8721e5fd2f48bb97f7e2f368db7
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8279470196779015313
-    second: astronaut_yang-liwei_0
+      213: -9145112133914759456
+    second: PackFront_Glow_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -74,7 +74,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 1024
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: astronaut_yang-liwei_0
+      name: PackFront_Glow_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1280
-        height: 1920
+        width: 1024
+        height: 1463
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 19c5277074696e270800000000000000
-      internalID: 8279470196779015313
+      spriteID: 0ee65e297f8061180800000000000000
+      internalID: -9145112133914759456
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      astronaut_yang-liwei_0: 8279470196779015313
+      PackFront_Glow_0: -9145112133914759456
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

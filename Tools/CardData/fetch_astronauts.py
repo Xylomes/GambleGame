@@ -66,6 +66,9 @@ PHOTO_FIX = {
  "astronaut:titov": "Gherman Titov 1961 (cropped).jpg",
  "astronaut:mccandless": "Bruce McCandless II during EVA in 1984.jpg",
  "astronaut:tereshkova": "RIAN archive 612748 Valentina Tereshkova.jpg",
+ "astronaut:savitskaya": "Savitskaya welding.jpg",   # 1re sortie dans l'espace d'une femme (1984)
+ "astronaut:haignere": "Claudie Haigneré 2009.jpg",
+ "astronaut:yang-liwei": "Shenzhou 5 walkout Yang Liwei.png",
 }
 
 if __name__ == "__main__":

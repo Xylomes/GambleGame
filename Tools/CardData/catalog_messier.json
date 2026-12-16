@@ -1245,7 +1245,7 @@
    "étoile double"
   ],
   "images": [
-   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%20object%2040.jpg"
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M40%20%28Winnecke%204%29%20%28noao-m40%29.jpg"
   ],
   "labelEn": "Messier 40",
   "constFr": "Grande Ourse",
@@ -1255,13 +1255,13 @@
   "distUnit": "light-year",
   "photoInfo": [
    {
-    "file": "File:Messier object 40.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Messier_object_40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 150,
-    "height": 150,
-    "license": "Public domain",
-    "artist": "",
-    "credit": ""
+    "file": "File:M40 (Winnecke 4) (noao-m40).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/M40_%28Winnecke_4%29_%28noao-m40%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1600,
+    "height": 1600,
+    "license": "CC BY 4.0",
+    "artist": "NOIRLab/NSF/AURA",
+    "credit": "M40 (Winnecke 4)"
    }
   ]
  },
@@ -2232,7 +2232,7 @@
    "astérisme"
   ],
   "images": [
-   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%20073%202MASS.jpg"
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M73%2C%20NGC%206994%20%28noao-m73%29.jpg"
   ],
   "labelFr": "M73",
   "labelEn": "Messier 73",
@@ -2241,13 +2241,13 @@
   "links": "54",
   "photoInfo": [
    {
-    "file": "File:Messier 073 2MASS.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Messier_073_2MASS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 192,
-    "height": 199,
-    "license": "Public domain",
-    "artist": "Two Micron All Sky Survey (2MASS), a joint project of the University of Massachusetts and the Infrared Processing and Analysis Center/California Institute of Technology, funded by the National Aeronautics and Space Administration and the National Science Foundation.",
-    "credit": "2MASS Atlas Image Gallery: The Messier Catalog"
+    "file": "File:M73, NGC 6994 (noao-m73).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/M73%2C_NGC_6994_%28noao-m73%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1800,
+    "height": 1800,
+    "license": "CC BY 4.0",
+    "artist": "REU program/NOIRLab/NSF/AURA",
+    "credit": "M73, NGC 6994"
    }
   ]
  },
@@ -2858,7 +2858,7 @@
    "amas ouvert"
   ],
   "images": [
-   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%20object%20093.jpg"
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M93%2C%20NGC%202447%20%28noao-m93%29.jpg"
   ],
   "labelFr": "M93",
   "labelEn": "Messier 93",
@@ -2869,13 +2869,13 @@
   "distUnit": "light-year",
   "photoInfo": [
    {
-    "file": "File:Messier object 093.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Messier_object_093.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 300,
-    "height": 300,
-    "license": "Public domain",
-    "artist": "",
-    "credit": ""
+    "file": "File:M93, NGC 2447 (noao-m93).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/M93%2C_NGC_2447_%28noao-m93%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1600,
+    "height": 1100,
+    "license": "CC BY 4.0",
+    "artist": "NOIRLab/NSF/AURA",
+    "credit": "M93, NGC 2447"
    }
   ]
  },
@@ -3167,7 +3167,7 @@
    "amas ouvert"
   ],
   "images": [
-   "http://commons.wikimedia.org/wiki/Special:FilePath/Messier%20object%20103.jpg"
+   "http://commons.wikimedia.org/wiki/Special:FilePath/M103%2C%20NGC%20581%20%28noao-m103%29.jpg"
   ],
   "labelFr": "M103",
   "labelEn": "Messier 103",
@@ -3178,13 +3178,13 @@
   "distUnit": "light-year",
   "photoInfo": [
    {
-    "file": "File:Messier object 103.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Messier_object_103.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 314,
-    "height": 314,
-    "license": "Public domain",
-    "artist": "",
-    "credit": ""
+    "file": "File:M103, NGC 581 (noao-m103).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/M103%2C_NGC_581_%28noao-m103%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1700,
+    "height": 1700,
+    "license": "CC BY 4.0",
+    "artist": "Hillary Mathis, N.A.Sharp/NOIRLab/NSF/AURA",
+    "credit": "M103, NGC 581"
    }
   ]
  },

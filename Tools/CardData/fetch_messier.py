@@ -15,12 +15,17 @@ NAME = sys.argv[1] if len(sys.argv) > 1 else "messier"
 CAT_ID, CODE_RE, COUNT, KEY = CATALOGS[NAME]
 OUT = os.path.join(HERE, "catalog_%s.json" % NAME)
 # Photos de Wikidata remplacées après la planche-contact (presque noires, texte écrit dessus, image en rayons X…)
-PHOTO_FIX = {"caldwell": {
+# Photos remplacées le 16/12/2026 (trop petites, presque noires, encadré en rayons X)
+PHOTO_FIX = {"messier": {
+    40: "M40 (Winnecke 4) (noao-m40).jpg", 73: "M73, NGC 6994 (noao-m73).jpg",
+    93: "M93, NGC 2447 (noao-m93).jpg", 103: "M103, NGC 581 (noao-m103).jpg"},
+ "caldwell": {
     1: "NGC 188, Caldwell 1 (noao0906a).jpg", 29: "Caldwell 29 (50191857313).jpg", 35: "NGC 4889 HST.png",
-    41: "The Hyades star cluster (noirlab2018e).jpg", 53: "NGC 3115.jpg", 58: "Caldwell 58 (50193004227).jpg",
+    41: "The Hyades star cluster (noirlab2018e).jpg", 53: "Caldwell 53 (50291843072).jpg", 58: "Caldwell 58 (50193004227).jpg",
     75: "NGC 6124 DECaPS DR2.jpg", 76: "NGC 6231 AOFPK.jpg", 85: "O Velorum Cluster iTelescope.png",
     89: "Caldwell 89 (50328205511).jpg", 91: "Eso1439a.jpg", 95: "NGC 6025 DECaPS DR2.jpg",
-    96: "Caldwell 96 (50327623248).jpg", 97: "Star cluster NGC 3766.jpg"}}.get(NAME, {})
+    96: "Caldwell 96 (50327623248).jpg", 97: "Star cluster NGC 3766.jpg",
+    108: "Caldwell 108 (50289541328).jpg"}}.get(NAME, {})
 UA = "CielProfondCardTool/0.1 (card game asset research)"
 
 QUERY = """

@@ -431,13 +431,13 @@
  {
   "key": "messier:m40",
   "photo": "messier_m40.jpg",
-  "file": "Messier object 40.jpg",
-  "license": "Public domain",
-  "artist": "",
-  "credit": "",
-  "source": "https://commons.wikimedia.org/wiki/File:Messier%20object%2040.jpg",
-  "w": 150,
-  "h": 150
+  "file": "M40 (Winnecke 4) (noao-m40).jpg",
+  "license": "CC BY 4.0",
+  "artist": "NOIRLab/NSF/AURA",
+  "credit": "M40 (Winnecke 4)",
+  "source": "https://commons.wikimedia.org/wiki/File:M40%20%28Winnecke%204%29%20%28noao-m40%29.jpg",
+  "w": 1600,
+  "h": 1600
  },
  {
   "key": "messier:m41",
@@ -794,13 +794,13 @@
  {
   "key": "messier:m73",
   "photo": "messier_m73.jpg",
-  "file": "Messier 073 2MASS.jpg",
-  "license": "Public domain",
-  "artist": "Two Micron All Sky Survey (2MASS), a joint project of the University of Massachusetts and the Infrared Processing and Analysis Center/California Institute of Technology, funded by the National Aeronau",
-  "credit": "2MASS Atlas Image Gallery: The Messier Catalog",
-  "source": "https://commons.wikimedia.org/wiki/File:Messier%20073%202MASS.jpg",
-  "w": 192,
-  "h": 199
+  "file": "M73, NGC 6994 (noao-m73).jpg",
+  "license": "CC BY 4.0",
+  "artist": "REU program/NOIRLab/NSF/AURA",
+  "credit": "M73, NGC 6994",
+  "source": "https://commons.wikimedia.org/wiki/File:M73%2C%20NGC%206994%20%28noao-m73%29.jpg",
+  "w": 1800,
+  "h": 1800
  },
  {
   "key": "messier:m74",
@@ -1014,13 +1014,13 @@
  {
   "key": "messier:m93",
   "photo": "messier_m93.jpg",
-  "file": "Messier object 093.jpg",
-  "license": "Public domain",
-  "artist": "",
-  "credit": "",
-  "source": "https://commons.wikimedia.org/wiki/File:Messier%20object%20093.jpg",
-  "w": 300,
-  "h": 300
+  "file": "M93, NGC 2447 (noao-m93).jpg",
+  "license": "CC BY 4.0",
+  "artist": "NOIRLab/NSF/AURA",
+  "credit": "M93, NGC 2447",
+  "source": "https://commons.wikimedia.org/wiki/File:M93%2C%20NGC%202447%20%28noao-m93%29.jpg",
+  "w": 1600,
+  "h": 1100
  },
  {
   "key": "messier:m94",
@@ -1124,13 +1124,13 @@
  {
   "key": "messier:m103",
   "photo": "messier_m103.jpg",
-  "file": "Messier object 103.jpg",
-  "license": "Public domain",
-  "artist": "",
-  "credit": "",
-  "source": "https://commons.wikimedia.org/wiki/File:Messier%20object%20103.jpg",
-  "w": 314,
-  "h": 314
+  "file": "M103, NGC 581 (noao-m103).jpg",
+  "license": "CC BY 4.0",
+  "artist": "Hillary Mathis, N.A.Sharp/NOIRLab/NSF/AURA",
+  "credit": "M103, NGC 581",
+  "source": "https://commons.wikimedia.org/wiki/File:M103%2C%20NGC%20581%20%28noao-m103%29.jpg",
+  "w": 1700,
+  "h": 1700
  },
  {
   "key": "messier:m104",

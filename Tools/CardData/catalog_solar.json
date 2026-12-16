@@ -644,7 +644,7 @@
   "labelEn": "2 Pallas",
   "links": "94",
   "images": [
-   "http://commons.wikimedia.org/wiki/Special:FilePath/Potw1749a%20Pallas%20crop.png"
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Pallas%20-%20Potw2008a.jpg"
   ],
   "date": "1802-03-28",
   "operators": [],
@@ -656,13 +656,13 @@
   ],
   "photoInfo": [
    {
-    "file": "File:Potw1749a Pallas crop.png",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Potw1749a_Pallas_crop.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 314,
-    "height": 316,
-    "license": "CC BY 4.0",
-    "artist": "Credit: ESO/Vernazza et al.",
-    "credit": "cropped from File:Potw1749a.tif, which was obtained from https://www.eso.org/public/images/potw1749a/"
+    "file": "File:Pallas - Potw2008a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Pallas_-_Potw2008a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1540,
+    "height": 768,
+    "license": "CC BY-SA 4.0",
+    "artist": "Credit: ESO/M. Marsset et al./MISTRAL algorithm (ONERA/CNRS)",
+    "credit": "https://www.eso.org/public/images/potw2008a/"
    }
   ]
  },
@@ -675,7 +675,7 @@
   "labelEn": "10 Hygiea",
   "links": "81",
   "images": [
-   "http://commons.wikimedia.org/wiki/Special:FilePath/SPHERE%20image%20of%20Hygiea.jpg"
+   "http://commons.wikimedia.org/wiki/Special:FilePath/SPHERE%20image%20of%20Hygiea%20%28eso1918a%29.jpg"
   ],
   "date": "1849-04-12",
   "operators": [],
@@ -687,13 +687,13 @@
   ],
   "photoInfo": [
    {
-    "file": "File:SPHERE image of Hygiea.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/SPHERE_image_of_Hygiea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 1100,
-    "height": 1100,
+    "file": "File:SPHERE image of Hygiea (eso1918a).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/SPHERE_image_of_Hygiea_%28eso1918a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2490,
+    "height": 1602,
     "license": "CC BY 4.0",
     "artist": "ESO/P. Vernazza et al./MISTRAL algorithm (ONERA/CNRS)",
-    "credit": "https://www.eso.org/public/images/eso1918a/"
+    "credit": "This media was produced by the European Southern Observatory (ESO), under the identifier eso1918a This tag does not indicate the copyright status of the attached work. A normal copyright tag is still "
    }
   ]
  },
@@ -933,20 +933,20 @@
   "labelEn": "2867 Šteins",
   "links": "48",
   "images": [
-   "http://commons.wikimedia.org/wiki/Special:FilePath/2867%20%C5%A0teins%20by%20Rosetta%20%28reprocessed%29.png"
+   "http://commons.wikimedia.org/wiki/Special:FilePath/2867%20Steins.jpg"
   ],
   "date": "1969-11-04",
   "operators": [],
   "mass": [],
   "photoInfo": [
    {
-    "file": "File:2867 Šteins by Rosetta (reprocessed).png",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/2867_%C5%A0teins_by_Rosetta_%28reprocessed%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 450,
-    "height": 450,
-    "license": "CC BY-SA 2.0",
-    "artist": "ESA 2008 MPS for OSIRIS Team MPS/UPD/LAM/IAA/RSSD/INTA/UPM/DASP/IDA; processing by T. Stryk.",
-    "credit": "https://www.flickr.com/photos/europeanspaceagency/8484725481/"
+    "file": "File:2867 Steins.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/2867_Steins.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1000,
+    "height": 1000,
+    "license": "CC BY-SA 3.0 igo",
+    "artist": "ESA/OSIRIS Team MPS/UPD/LAM/IAA/RSSD/INTA/UPM/DASP/IDA",
+    "credit": "https://www.esa.int/ESA_Multimedia/Images/2014/10/Asteroid_Steins_a_diamond_in_space"
    }
   ]
  },
@@ -1068,7 +1068,7 @@
   "labelEn": "Halley's Comet",
   "links": "104",
   "images": [
-   "http://commons.wikimedia.org/wiki/Special:FilePath/Lspn%20comet%20halley.jpg"
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Halley%27s%20comet%20%28halley%20gpo%20386001-cc%29.tiff"
   ],
   "date": "0466-00-00",
   "operators": [],
@@ -1080,13 +1080,13 @@
   ],
   "photoInfo": [
    {
-    "file": "File:Lspn comet halley.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Lspn_comet_halley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 1492,
-    "height": 1036,
-    "license": "Public domain",
-    "artist": "NASA/W. Liller",
-    "credit": "NSSDC's Photo Gallery (NASA): http://nssdc.gsfc.nasa.gov/photo_gallery/photogallery-comets.html http://nssdc.gsfc.nasa.gov/image/planetary/comet/lspn_comet_halley1.jpg"
+    "file": "File:Halley's comet (halley gpo 386001-cc).tiff",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Halley%27s_comet_%28halley_gpo_386001-cc%29.tiff?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2475,
+    "height": 3595,
+    "license": "CC BY 4.0",
+    "artist": "ESO",
+    "credit": "This media was produced by the European Southern Observatory (ESO), under the identifier halley_gpo_386001-cc This tag does not indicate the copyright status of the attached work. A normal copyright t"
    }
   ]
  },

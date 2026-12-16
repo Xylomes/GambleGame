@@ -211,13 +211,13 @@
  {
   "key": "astronaut:savitskaya",
   "photo": "astronaut_savitskaya.jpg",
-  "file": "Svetlana Savitskaya, 7 December 2018.jpg",
-  "license": "CC BY 4.0",
-  "artist": "Mikhail Klimentyev / Russian Presidential Press and Information Office",
-  "credit": "Reception celebrating Heroes of Fatherland Day at kremlin.ru (1,880 × 1,160 image)",
-  "source": "https://commons.wikimedia.org/wiki/File:Svetlana%20Savitskaya%2C%207%20December%202018.jpg",
-  "w": 578,
-  "h": 743
+  "file": "Savitskaya welding.jpg",
+  "license": "Public domain",
+  "artist": "Espace Lollini",
+  "credit": "https://www.flickr.com/photos/193097691@N07/54727758457/",
+  "source": "https://commons.wikimedia.org/wiki/File:Savitskaya%20welding.jpg",
+  "w": 3500,
+  "h": 3156
  },
  {
   "key": "astronaut:chretien",
@@ -354,13 +354,13 @@
  {
   "key": "astronaut:haignere",
   "photo": "astronaut_haignere.jpg",
-  "file": "20140927 Femmes de science - Claudie Haigneré 02.jpg",
+  "file": "Claudie Haigneré 2009.jpg",
   "license": "CC BY-SA 4.0",
-  "artist": "Pierre-Yves Beaudouin",
+  "artist": "Nicolas Richoffer",
   "credit": "Own work",
-  "source": "https://commons.wikimedia.org/wiki/File:20140927%20Femmes%20de%20science%20-%20Claudie%20Haigner%C3%A9%2002.jpg",
-  "w": 1692,
-  "h": 2509
+  "source": "https://commons.wikimedia.org/wiki/File:Claudie%20Haigner%C3%A9%202009.jpg",
+  "w": 4256,
+  "h": 2832
  },
  {
   "key": "astronaut:wakata",
@@ -408,14 +408,14 @@
  },
  {
   "key": "astronaut:yang-liwei",
-  "photo": "astronaut_yang-liwei.jpg",
-  "file": "Yang Liwei.jpg",
-  "license": "CC BY-SA 3.0",
-  "artist": "Dyor",
-  "credit": "Own work",
-  "source": "https://commons.wikimedia.org/wiki/File:Yang%20Liwei.jpg",
-  "w": 3264,
-  "h": 4896
+  "photo": "astronaut_yang-liwei.png",
+  "file": "Shenzhou 5 walkout Yang Liwei.png",
+  "license": "CC BY 3.0",
+  "artist": "中国新闻社",
+  "credit": "https://www.youtube.com/watch?v=2hBOP7Wq96Q",
+  "source": "https://commons.wikimedia.org/wiki/File:Shenzhou%205%20walkout%20Yang%20Liwei.png",
+  "w": 1948,
+  "h": 1432
  },
  {
   "key": "astronaut:wang-yaping",

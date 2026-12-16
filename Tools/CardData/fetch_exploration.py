@@ -107,6 +107,7 @@ PHOTO_FIX = {
  "explo:venera-7": "Venera-7 spuskaemiy apparat.jpg",
  "explo:vostok-1": "Vostok 1 after landing.jpg",
  "explo:herschel": "Celebrating Herschel's legacy ESA383761.jpg",
+ "explo:salyut-1": "Salyut 1 and Soyuz drawing.png",
  "explo:chandrayaan-3": "Chandrayaan 3 Vikram lander stereo (53167467822) crop.png",
 }
 

@@ -13,6 +13,9 @@ public class SettingsScreen : GameScreen
     [SerializeField] Slider sfxSlider;
     [SerializeField] Text musicValue, sfxValue;
 
+    [Header("Notification quand les 10 boosters sont prêts (PackNotifications)")]
+    [SerializeField] Toggle notifToggle;
+
     [Header("Cheat mode : boutons de triche sur l'accueil")]
     [SerializeField] Toggle cheatToggle;
 
@@ -34,7 +37,16 @@ public class SettingsScreen : GameScreen
     [SerializeField] RectTransform helpList;           // les lignes sont créées ici à partir du modèle
     [SerializeField] JuicyButton helpRowTemplate;      // modèle d'une ligne (désactivé) : enfants "Syntax" et "Desc"
 
+    [Header("Crédits (bouton CRÉDITS) : le texte du jeu est dans CreditsPanel/.../Content/Intro, les photos sont ajoutées par code")]
+    [SerializeField] GameObject creditsPanel;
+    [SerializeField] RectTransform creditsWindow;
+    [SerializeField] ScrollRect creditsScroll;
+    [SerializeField] Text creditsSectionTemplate;   // modèle d'un titre d'album (désactivé)
+    [SerializeField] Text creditsBodyTemplate;      // modèle d'un bloc de lignes (désactivé)
+    [SerializeField] int creditsLinesPerBlock = 40; // un Text ne peut pas contenir trop de lettres : on coupe en blocs
+
     readonly List<string> lines = new List<string>();
+    bool creditsBuilt;
     float lastSfxTest;
 
     protected override void OnShow()
@@ -43,8 +55,10 @@ public class SettingsScreen : GameScreen
         sfxSlider.SetValueWithoutNotify(Sfx.Volume);
         UpdateValues();
         cheatToggle.SetIsOnWithoutNotify(CheatMode);
+        notifToggle.SetIsOnWithoutNotify(PackNotifications.Enabled);
         commandField.SetTextWithoutNotify("");
         helpPanel.SetActive(false);
+        creditsPanel.SetActive(false);
         if (lines.Count == 0) Print("Tape une commande puis Entrée, ou touche COMMANDES pour les voir toutes.");
     }
 
@@ -63,6 +77,8 @@ public class SettingsScreen : GameScreen
     }
 
     public void SetCheatMode(bool on) { CheatMode = on; Sfx.Click(); }
+
+    public void SetNotifications(bool on) { PackNotifications.Enabled = on; Sfx.Click(); }
 
     public void SetSfxVolume(float v)
     {
@@ -117,6 +133,62 @@ public class SettingsScreen : GameScreen
                 commandField.ActivateInputField();
                 Tween.Delay(this, 0.05f, () => commandField.MoveTextEnd(false));   // curseur à la fin, prêt à compléter
             };
+        }
+    }
+
+    // Bouton CRÉDITS : fenêtre qui défile avec les crédits du jeu puis ceux de chaque photo, album par album
+    public void ShowCredits()
+    {
+        if (!creditsBuilt) BuildCredits();
+        creditsPanel.SetActive(true);
+        creditsPanel.transform.SetAsLastSibling();
+        creditsScroll.verticalNormalizedPosition = 1f;
+        creditsWindow.localScale = Vector3.one * 0.8f;
+        Tween.Scale(creditsWindow, 1f, 0.35f, Ease.OutBack);
+    }
+
+    public void HideCredits() => creditsPanel.SetActive(false);
+
+    void BuildCredits()
+    {
+        creditsBuilt = true;
+        creditsSectionTemplate.gameObject.SetActive(false);
+        creditsBodyTemplate.gameObject.SetActive(false);
+        var content = creditsSectionTemplate.transform.parent;
+        var sb = new System.Text.StringBuilder();
+        foreach (var set in CardDatabase.Sets)
+        {
+            var cards = CardDatabase.InSet(set);
+            var title = Instantiate(creditsSectionTemplate, content, false);
+            title.name = "Section " + set;
+            title.text = set + "  <size=26><color=#B3B3D9>(" + cards.Count + " photos)</color></size>";
+            title.gameObject.SetActive(true);
+            for (int i = 0; i < cards.Count; i += creditsLinesPerBlock)
+            {
+                sb.Clear();
+                for (int k = i; k < Mathf.Min(i + creditsLinesPerBlock, cards.Count); k++)
+                {
+                    var c = cards[k];
+                    if (sb.Length > 0) sb.Append('\n');
+                    sb.Append("<b>").Append(c.name).Append("</b>  ");
+                    sb.Append(string.IsNullOrEmpty(c.credit) ? "auteur inconnu" : c.credit);
+                    if (!string.IsNullOrEmpty(c.license)) sb.Append("  <color=#8F8FB8>· ").Append(License(c.license)).Append("</color>");
+                }
+                var body = Instantiate(creditsBodyTemplate, content, false);
+                body.name = "Photos " + set + " " + (i / creditsLinesPerBlock + 1);
+                body.text = sb.ToString();
+                body.gameObject.SetActive(true);
+            }
+        }
+    }
+
+    static string License(string l)
+    {
+        switch (l)
+        {
+            case "Public domain": return "domaine public";
+            case "Attribution": return "attribution";
+            default: return l;
         }
     }
 

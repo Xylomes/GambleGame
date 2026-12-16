@@ -891,6 +891,7 @@ MonoBehaviour:
   hyperStarColor: {r: 0.85, g: 0.95, b: 1, a: 1}
   backPlasma: {fileID: 4280888665485033860}
   backCracks: {fileID: 2641284465485246210}
+  supernovaCracksMaterial: {fileID: 2100000, guid: 33f0c9c08e9701d4e9603ffd1a4ff980, type: 2}
   backPattern: {fileID: 6782812602133668889}
   emblemGlow: {fileID: 2471221176975663682}
   normalBackInset: 12

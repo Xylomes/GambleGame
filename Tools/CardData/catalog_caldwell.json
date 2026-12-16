@@ -1469,7 +1469,7 @@
    "galaxie vue par la tranche"
   ],
   "images": [
-   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%203115.jpg"
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Caldwell%2053%20%2850291843072%29.jpg"
   ],
   "key": "caldwell:c53",
   "constFr": "Sextant",
@@ -1479,13 +1479,13 @@
   "distUnit": "megaparsec",
   "photoInfo": [
    {
-    "file": "File:NGC 3115.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/NGC_3115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 3600,
-    "height": 3193,
-    "license": "Public domain",
-    "artist": "Image credit: X-ray: NASA/CXC/Univ. of Alabama/K. Wong et al; Optical: ESO/VLT",
-    "credit": "http://www.nasa.gov/mission_pages/chandra/multimedia/photo-H-11-248.html"
+    "file": "File:Caldwell 53 (50291843072).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Caldwell_53_%2850291843072%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 13488,
+    "height": 8163,
+    "license": "CC BY 2.0",
+    "artist": "NASA Hubble Space Telescope",
+    "credit": "Caldwell 53"
    }
   ]
  },
@@ -3009,7 +3009,7 @@
    "amas globulaire"
   ],
   "images": [
-   "http://commons.wikimedia.org/wiki/Special:FilePath/NGC%204372%20in%20Musca.jpg"
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Caldwell%20108%20%2850289541328%29.jpg"
   ],
   "key": "caldwell:c108",
   "constFr": "Mouche",
@@ -3017,13 +3017,13 @@
   "links": "35",
   "photoInfo": [
    {
-    "file": "File:NGC 4372 in Musca.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/NGC_4372_in_Musca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 2202,
-    "height": 2028,
-    "license": "CC0",
-    "artist": "Roberto Mura",
-    "credit": "http://it.wikipedia.org/wiki/File:NGC_4372_in_Musca.jpg"
+    "file": "File:Caldwell 108 (50289541328).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Caldwell_108_%2850289541328%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3994,
+    "height": 4017,
+    "license": "CC BY 2.0",
+    "artist": "NASA Hubble Space Telescope",
+    "credit": "Caldwell 108"
    }
   ]
  },

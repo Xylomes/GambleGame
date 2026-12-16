@@ -63,6 +63,8 @@ public class CardView : MonoBehaviour
     [SerializeField] Color hyperStarColor = new Color(0.85f, 0.95f, 1f);
     [SerializeField] RawImage backPlasma;              // dos : bord de plasma bleu
     [SerializeField] RawImage backCracks;              // dos : fissures de lumière (shader CielProfond/UI Hyper Cracks)
+    [Tooltip("Dos d'une Supernova dans la vue détaillée : éclairs orange (même shader, autre couleur)")]
+    [SerializeField] Material supernovaCracksMaterial;
     [SerializeField] RectTransform backPattern;        // dos : motif, réduit pour épaissir le bord
     [SerializeField] Image emblemGlow;
     [SerializeField] float normalBackInset = 12f, hyperBackInset = 22f;
@@ -212,6 +214,9 @@ public class CardView : MonoBehaviour
         fullArt.material = hyper ? heatMaterial : null;
         for (int i = 0; i < cornerStars.Length; i++) cornerStars[i].GetComponent<Graphic>().color = hyper ? hyperStarColor : cornerStarDefault[i];
         backPlasma.gameObject.SetActive(hyper);
+        if (cracksMaterial == null) cracksMaterial = backCracks.material;
+        backCracks.material = cracksMaterial;   // (les éclairs orange de SetSupernovaCracks sont enlevés)
+        backCracks.canvasRenderer.SetAlpha(1f);
         backCracks.gameObject.SetActive(hyper);
         float inset = hyper ? hyperBackInset : normalBackInset;
         backPattern.offsetMin = new Vector2(inset, inset);
@@ -231,6 +236,25 @@ public class CardView : MonoBehaviour
         rarityText.fontSize = 18;
         while (rarityText.preferredWidth > rarityMaxWidth && rarityText.fontSize > 12) rarityText.fontSize--;
         rarityBadgeOutline.effectColor = new Color(hc.r, hc.g, hc.b, 0.9f);
+    }
+
+    // Éclairs orange sur le dos d'une Supernova : vue détaillée de la collection, et révélation épique du booster
+    // (ils poussent pendant l'anticipation : progress 0..1,05 ; light = lumière). Remis à zéro par Setup.
+    Material cracksMaterial;          // matériau d'origine (fissures bleues de la Hyper)
+    Material supernovaCracksInstance; // copie : l'asset SupernovaCracks.mat ne change pas
+    public void SetSupernovaCracks(bool on, float progress = 1.05f, float light = 1f)
+    {
+        if (card == null || hyper || supernovaCracksMaterial == null) return;
+        bool show = on && card.rarity == Rarity.Supernova;
+        if (cracksMaterial == null) cracksMaterial = backCracks.material;
+        if (backCracks.gameObject.activeSelf != show) backCracks.gameObject.SetActive(show);
+        if (!show) { backCracks.material = cracksMaterial; return; }
+        if (supernovaCracksInstance == null) supernovaCracksInstance = new Material(supernovaCracksMaterial);
+        if (backCracks.material != supernovaCracksInstance) backCracks.material = supernovaCracksInstance;
+        supernovaCracksInstance.SetFloat("_Progress", progress);
+        var m = backCracks.materialForRendering;   // copie faite par le Mask du dos
+        if (m != supernovaCracksInstance) m.SetFloat("_Progress", progress);
+        backCracks.canvasRenderer.SetAlpha(light);
     }
 
     public void SetFace(bool up)

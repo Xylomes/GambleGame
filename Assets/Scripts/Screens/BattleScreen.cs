@@ -97,6 +97,7 @@ public class BattleScreen : GameScreen
                 case BattleEventType.Round:
                     roundText.text = "MANCHE " + e.amount;
                     Tween.Punch(roundText.rectTransform, 0.25f, 0.3f);
+                    Sfx.Round();
                     yield return Wait(0.25f);
                     break;
                 case BattleEventType.Buff:
@@ -107,7 +108,7 @@ public class BattleScreen : GameScreen
                     var f = View(e.source);
                     if (f != null) { Juice.Burst(f.rt.position, goldColor, 30, 900f, 0.6f, 34f, 0f); Tween.Punch(f.rt, 0.2f, 0.4f); }
                     Juice.Flash(new Color(1f, 0.9f, 0.6f, 0.35f), 0.3f);
-                    Sfx.Reveal(Rarity.Supernova, false);
+                    Sfx.Power();
                     string name = f != null ? f.Card.card.name.ToUpper() : "";
                     yield return Banner(name + "\n" + e.text, goldColor, null);
                     break;
@@ -123,14 +124,14 @@ public class BattleScreen : GameScreen
                     Popup(t, "-" + e.amount, damageColor, 1f);
                     Tween.Punch(t.rt, 0.12f, 0.25f);
                     Juice.Shake(t.Enemy ? 0.08f : 0.12f);
-                    Sfx.Thud();
+                    Sfx.Hit(t.Enemy);
                     yield return Wait(stepTime * 0.4f);
                     break;
                 }
                 case BattleEventType.Dodge:
                 {
                     var t = View(e.target);
-                    if (t != null) { Popup(t, "ESQUIVE", Color.white, 0.8f); Sfx.Whoosh(1.6f); }
+                    if (t != null) { Popup(t, "ESQUIVE", Color.white, 0.8f); Sfx.Dodge(); }
                     yield return Wait(stepTime * 0.4f);
                     break;
                 }
@@ -141,7 +142,7 @@ public class BattleScreen : GameScreen
                     t.SetHp(t.Hp + e.amount);
                     Popup(t, "+" + e.amount, healColor, 1f);
                     Juice.Burst(t.rt.position, healColor, 10, 300f, 0.5f, 24f, 300f);
-                    Sfx.Dust();
+                    Sfx.Heal();
                     yield return Wait(stepTime * 0.5f);
                     break;
                 }
@@ -153,7 +154,7 @@ public class BattleScreen : GameScreen
                     t.SetKO(true);
                     Juice.Burst(t.rt.position, t.Enemy ? damageColor : new Color(0.6f, 0.6f, 0.8f), 25, 800f, 0.6f, 30f, -600f);
                     Juice.Shake(0.25f);
-                    Sfx.TearBig();
+                    Sfx.KO();
                     yield return Wait(stepTime);
                     break;
                 }
@@ -165,7 +166,7 @@ public class BattleScreen : GameScreen
                     t.SetHp(e.amount);
                     Popup(t, "RETOUR !", goldColor, 1.1f);
                     Juice.Burst(t.rt.position, goldColor, 30, 700f, 0.7f, 30f, 200f);
-                    Sfx.Ding();
+                    Sfx.Revive();
                     yield return Wait(stepTime);
                     break;
                 }
@@ -185,7 +186,7 @@ public class BattleScreen : GameScreen
         a.transform.parent.SetAsLastSibling();   // passe devant les autres cartes
         Vector2 to = a.rt.parent.InverseTransformPoint(t.rt.position);
         float d = stepTime * 0.35f / Speed;
-        Sfx.Whoosh(a.Enemy ? 0.9f : 1.1f);
+        Sfx.Swing(a.Enemy);
         Tween.Move(a.rt, to * 0.55f, d, Ease.InBack);
         yield return Wait(stepTime * 0.35f);
         Tween.Move(a.rt, Vector2.zero, d * 1.5f, Ease.OutCubic);
@@ -262,7 +263,7 @@ public class BattleScreen : GameScreen
             Juice.Flash(new Color(1f, 0.9f, 0.5f, 0.5f), 0.5f);
             Juice.Burst(resultTitle.rectTransform.position, goldColor, 60, 1300f, 1f, 40f, -500f);
             Juice.BloomPulse(1.5f);
-            Sfx.Reveal(Rarity.Nebuleuse, false);
+            Sfx.Victory();
         }
         else
         {
@@ -270,7 +271,7 @@ public class BattleScreen : GameScreen
             resultTitle.text = "DÉFAITE";
             resultTitle.color = new Color(1f, 0.4f, 0.35f);
             resultText.text = "Essaie une autre équipe, ou un autre ordre :\nle Gardien devant, la Pouponnière derrière.\nOuvre des boosters pour trouver des cartes plus fortes.";
-            Sfx.Error();
+            Sfx.Defeat();
             Juice.Shake(0.3f);
         }
         resultPanel.gameObject.SetActive(true);

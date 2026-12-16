@@ -44,7 +44,11 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
         tiltRoot.localScale = Vector3.one;
         tiltRoot.localEulerAngles = Vector3.zero;
         is3D = card.Is3D && card3D != null;
-        if (is3D) card3D.AttachTo(cv, false);   // face cachée ; se retourne juste après si on la possède
+        if (is3D)
+        {
+            card3D.AttachTo(cv, false);   // face cachée ; se retourne juste après si on la possède
+            card3D.Studio.SetSupernovaCracks(true);   // Supernova : éclairs orange sur le dos
+        }
 
         craftBtn.gameObject.SetActive(!owned && !hyperAlbum);   // une Hyper ne se fabrique pas
         if (!owned)

@@ -221,25 +221,25 @@
  },
  {
   "key": "asteroid:pallas",
-  "photo": "asteroid_pallas.png",
-  "file": "Potw1749a Pallas crop.png",
-  "license": "CC BY 4.0",
-  "artist": "Credit: ESO/Vernazza et al.",
-  "credit": "cropped from File:Potw1749a.tif, which was obtained from https://www.eso.org/public/images/potw1749a/",
-  "source": "https://commons.wikimedia.org/wiki/File:Potw1749a%20Pallas%20crop.png",
-  "w": 314,
-  "h": 316
+  "photo": "asteroid_pallas.jpg",
+  "file": "Pallas - Potw2008a.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Credit: ESO/M. Marsset et al./MISTRAL algorithm (ONERA/CNRS)",
+  "credit": "https://www.eso.org/public/images/potw2008a/",
+  "source": "https://commons.wikimedia.org/wiki/File:Pallas%20-%20Potw2008a.jpg",
+  "w": 1540,
+  "h": 768
  },
  {
   "key": "asteroid:hygiea",
   "photo": "asteroid_hygiea.jpg",
-  "file": "SPHERE image of Hygiea.jpg",
+  "file": "SPHERE image of Hygiea (eso1918a).jpg",
   "license": "CC BY 4.0",
   "artist": "ESO/P. Vernazza et al./MISTRAL algorithm (ONERA/CNRS)",
-  "credit": "https://www.eso.org/public/images/eso1918a/",
-  "source": "https://commons.wikimedia.org/wiki/File:SPHERE%20image%20of%20Hygiea.jpg",
-  "w": 1100,
-  "h": 1100
+  "credit": "This media was produced by the European Southern Observatory (ESO), under the identifier eso1918a This tag does not indicate the copyright status of the attached work. A normal copyright tag is still ",
+  "source": "https://commons.wikimedia.org/wiki/File:SPHERE%20image%20of%20Hygiea%20%28eso1918a%29.jpg",
+  "w": 2490,
+  "h": 1602
  },
  {
   "key": "asteroid:gaspra",
@@ -331,14 +331,14 @@
  },
  {
   "key": "asteroid:steins",
-  "photo": "asteroid_steins.png",
-  "file": "2867 Šteins by Rosetta (reprocessed).png",
-  "license": "CC BY-SA 2.0",
-  "artist": "ESA 2008 MPS for OSIRIS Team MPS/UPD/LAM/IAA/RSSD/INTA/UPM/DASP/IDA; processing by T. Stryk.",
-  "credit": "https://www.flickr.com/photos/europeanspaceagency/8484725481/",
-  "source": "https://commons.wikimedia.org/wiki/File:2867%20%C5%A0teins%20by%20Rosetta%20%28reprocessed%29.png",
-  "w": 450,
-  "h": 450
+  "photo": "asteroid_steins.jpg",
+  "file": "2867 Steins.jpg",
+  "license": "CC BY-SA 3.0 igo",
+  "artist": "ESA/OSIRIS Team MPS/UPD/LAM/IAA/RSSD/INTA/UPM/DASP/IDA",
+  "credit": "https://www.esa.int/ESA_Multimedia/Images/2014/10/Asteroid_Steins_a_diamond_in_space",
+  "source": "https://commons.wikimedia.org/wiki/File:2867%20Steins.jpg",
+  "w": 1000,
+  "h": 1000
  },
  {
   "key": "asteroid:didymos",
@@ -387,13 +387,13 @@
  {
   "key": "comet:halley",
   "photo": "comet_halley.jpg",
-  "file": "Lspn comet halley.jpg",
-  "license": "Public domain",
-  "artist": "NASA/W. Liller",
-  "credit": "NSSDC's Photo Gallery (NASA): http://nssdc.gsfc.nasa.gov/photo_gallery/photogallery-comets.html http://nssdc.gsfc.nasa.gov/image/planetary/comet/lspn_comet_halley1.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Lspn%20comet%20halley.jpg",
-  "w": 1492,
-  "h": 1036
+  "file": "Halley's comet (halley gpo 386001-cc).tiff",
+  "license": "CC BY 4.0",
+  "artist": "ESO",
+  "credit": "This media was produced by the European Southern Observatory (ESO), under the identifier halley_gpo_386001-cc This tag does not indicate the copyright status of the attached work. A normal copyright t",
+  "source": "https://commons.wikimedia.org/wiki/File:Halley%27s%20comet%20%28halley%20gpo%20386001-cc%29.tiff",
+  "w": 2475,
+  "h": 3595
  },
  {
   "key": "comet:hale-bopp",

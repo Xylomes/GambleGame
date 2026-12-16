@@ -574,13 +574,13 @@
  {
   "key": "caldwell:c53",
   "photo": "caldwell_c53.jpg",
-  "file": "NGC 3115.jpg",
-  "license": "Public domain",
-  "artist": "Image credit: X-ray: NASA/CXC/Univ. of Alabama/K. Wong et al; Optical: ESO/VLT",
-  "credit": "http://www.nasa.gov/mission_pages/chandra/multimedia/photo-H-11-248.html",
-  "source": "https://commons.wikimedia.org/wiki/File:NGC%203115.jpg",
-  "w": 3600,
-  "h": 3193
+  "file": "Caldwell 53 (50291843072).jpg",
+  "license": "CC BY 2.0",
+  "artist": "NASA Hubble Space Telescope",
+  "credit": "Caldwell 53",
+  "source": "https://commons.wikimedia.org/wiki/File:Caldwell%2053%20%2850291843072%29.jpg",
+  "w": 13488,
+  "h": 8163
  },
  {
   "key": "caldwell:c54",
@@ -1179,13 +1179,13 @@
  {
   "key": "caldwell:c108",
   "photo": "caldwell_c108.jpg",
-  "file": "NGC 4372 in Musca.jpg",
-  "license": "CC0",
-  "artist": "Roberto Mura",
-  "credit": "http://it.wikipedia.org/wiki/File:NGC_4372_in_Musca.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:NGC%204372%20in%20Musca.jpg",
-  "w": 2202,
-  "h": 2028
+  "file": "Caldwell 108 (50289541328).jpg",
+  "license": "CC BY 2.0",
+  "artist": "NASA Hubble Space Telescope",
+  "credit": "Caldwell 108",
+  "source": "https://commons.wikimedia.org/wiki/File:Caldwell%20108%20%2850289541328%29.jpg",
+  "w": 3994,
+  "h": 4017
  },
  {
   "key": "caldwell:c109",

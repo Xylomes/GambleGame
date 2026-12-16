@@ -31,6 +31,15 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
     [SerializeField] PackView packPrefab;
     [SerializeField] CardView cardPrefab;
     [SerializeField] Card3DDisplay card3D;   // Supernova : la carte se retourne et s'affiche en vraie 3D
+    [Tooltip("Révélation épique des Nébuleuse et Supernova (objet EpicFX de la scène)")]
+    [SerializeField] EpicReveal epic;
+
+    [Header("Compteur : où on en est dans le booster (objet Counter de la scène)")]
+    [SerializeField] RectTransform counter;
+    [SerializeField] Text counterText;            // « CARTE 2 / 5 », puis « DERNIÈRE CARTE ! »
+    [SerializeField] Image[] counterDots;         // un point par carte : couleur de la rareté une fois retournée
+    [SerializeField] Color dotWaiting = new Color(1f, 1f, 1f, 0.22f);
+    [SerializeField] Color lastCardColor = new Color(1f, 0.85f, 0.35f);
 
     // Booster spécial à ouvrir (n° dans SaveData.specialPacks), réglé par l'accueil juste avant d'afficher l'écran ; -1 = booster normal
     public static int pendingSpecial = -1;
@@ -66,10 +75,12 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
         rays.gameObject.SetActive(false);
         var dc = dim.color; dc.a = dimAlpha; dim.color = dc;
         Juice.SetVignette(0f);
+        if (epic != null) epic.ResetAll();
         ResetText(label, labelPos);
         ResetText(sublabel, sublabelPos);
         continueBtn.gameObject.SetActive(false);
         againBtn.gameObject.SetActive(false);
+        counter.gameObject.SetActive(false);
 
         pack = Instantiate(packPrefab, stage, false);
         pack.name = "Pack";
@@ -104,6 +115,44 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
         var c = hint.color;
         c.a = hintAlpha * (0.6f + 0.4f * Mathf.Sin(Time.time * 4f));
         hint.color = c;
+
+        // Le point de la carte à retourner respire (localScale : pas de reconstruction de l'UI)
+        if (counter.gameObject.activeSelf && index < counterDots.Length && state == State.Reveal && index < cards.Count)
+            counterDots[index].rectTransform.localScale = Vector3.one * (1.25f + 0.2f * Mathf.Sin(Time.time * 6f));
+    }
+
+    // ---------- Compteur ----------
+
+    void ShowCounter()
+    {
+        for (int i = 0; i < counterDots.Length; i++)
+        {
+            counterDots[i].gameObject.SetActive(i < cards.Count);
+            counterDots[i].color = dotWaiting;
+            counterDots[i].rectTransform.localScale = Vector3.one;
+        }
+        counter.gameObject.SetActive(true);
+        PopIn(counter, 0f);
+        UpdateCounter();
+    }
+
+    void UpdateCounter()
+    {
+        bool last = index == cards.Count - 1;
+        counterText.text = last && cards.Count > 1 ? "DERNIÈRE CARTE !" : "CARTE " + (index + 1) + " / " + cards.Count;
+        counterText.color = last && cards.Count > 1 ? lastCardColor : Color.white;
+        if (index < counterDots.Length) counterDots[index].color = Color.white;
+        Tween.Punch(counterText.rectTransform, last ? 0.25f : 0.12f, 0.35f);
+    }
+
+    // La carte n° i vient d'être retournée : son point prend la couleur de sa rareté
+    void MarkDot(int i, Pull p)
+    {
+        if (i >= counterDots.Length) return;
+        var dot = counterDots[i];
+        dot.color = p.hyper ? RarityInfo.HyperColor : p.prismatic ? Color.HSVToRGB(Random.value, 0.4f, 1f) : RarityInfo.GetColor(p.card.rarity);
+        dot.rectTransform.localScale = Vector3.one;
+        Tween.Punch(dot.rectTransform, 0.6f, 0.4f);
     }
 
     void SetHint(string s) { hint.text = s; hintAlpha = string.IsNullOrEmpty(s) ? 0f : 1f; }
@@ -197,7 +246,7 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
 
         // Le sachet vide tombe hors de l'écran
         Tween.Move(pack.rt, pack.rt.anchoredPosition + new Vector2(0f, -1600f), 0.6f, Ease.InBack, 0.45f, () => Destroy(pack.gameObject));
-        Tween.Delay(this, 1.25f, () => { state = State.Reveal; SetHint("Touche la carte pour la retourner"); });
+        Tween.Delay(this, 1.25f, () => { state = State.Reveal; SetHint("Touche la carte pour la retourner"); ShowCounter(); });
     }
 
     // ---------- 2) Révéler ----------
@@ -211,6 +260,7 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
         int r = (int)p.card.rarity;
         Color rc = p.prismatic ? Color.white : RarityInfo.GetColor(p.card.rarity);
         cv.rt.SetAsLastSibling();
+        if (IsEpic(p)) { StartCoroutine(EpicRevealRoutine(cv, p)); return; }
 
         float antic = Anticipation[r];
         if (p.prismatic) antic = Mathf.Max(antic, 0.9f);
@@ -254,9 +304,34 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
         });
     }
 
+    // Nébuleuse et Supernova : révélation épique (EpicReveal), la carte est en 3D dès l'anticipation
+    bool IsEpic(Pull p) => epic != null && card3D != null && p.card.Is3D && epic.Handles(p);
+
+    IEnumerator EpicRevealRoutine(CardView cv, Pull p)
+    {
+        var studio = card3D.Studio;
+        card3D.AttachTo(cv, false);        // de dos : les fissures (Supernova) poussent sur le vrai dos 3D
+        studio.SetFxEnabled(false);        // la couronne ne s'allume qu'à l'impact
+        yield return epic.Anticipate(cv, studio, p);
+        card3D.Flip(0.6f, () =>
+        {
+            studio.SetFxEnabled(true);
+            studio.Burst();
+            Impact(cv, p);
+        }, () =>
+        {
+            if (p.hyper) { StartCoroutine(HyperTransformation(cv, p)); return; }
+            state = State.Shown;
+            ShowLabel(p, cv);
+            card3D.onTap = () => { if (state == State.Shown) DismissCurrent(); };
+        });
+    }
+
     void Impact(CardView cv, Pull p)
     {
+        if (!p.hyper) MarkDot(index, p);   // Hyper : le point passe en bleu après la transformation (sinon ça la gâcherait)
         cv.SetBackTint(Color.white, 0f);
+        if (IsEpic(p)) { epic.Impact(cv, p, card3D.Studio); return; }
         Sfx.StopRiser();
         Juice.RevealFX(cv.rt, p.card.rarity, p.prismatic);
 
@@ -304,10 +379,12 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
             if (k > 0.45f && Random.value < hyperGlitch * k) blend = 1f;   // la carte « clignote » en bleu
             studio.SetHyperBlend(blend, k2);
             Juice.Shake(Time.deltaTime * (0.4f + k2 * 3.5f));
-            if (Random.value < k2 * 0.06f) Juice.Flash(new Color(0.8f, 0.93f, 1f, 0.15f + 0.25f * k), 0.15f);
+            if (Random.value < k2 * 0.06f) { Juice.Flash(new Color(0.8f, 0.93f, 1f, 0.15f + 0.25f * k), 0.15f); Sfx.Zap(); }
+            else if (Random.value < 0.015f + k2 * 0.05f) Sfx.Zap();   // la carte grésille
             label.color = Color.Lerp(rc, hc, blend);
             label.rectTransform.anchoredPosition = labelPos + Random.insideUnitCircle * (k2 * 14f);
             if (rays.gameObject.activeSelf) { var c = Color.Lerp(rc, hc, k); c.a = rays.color.a; rays.color = c; }
+            if (epic != null) epic.SetTint(Color.Lerp(rc, hc, k));
             yield return null;
         }
 
@@ -334,6 +411,7 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
         yield return new WaitForSeconds(0.35f);
 
         state = State.Shown;
+        MarkDot(index, p);
         ShowLabel(p, cv);
         card3D.onTap = () => { if (state == State.Shown) DismissCurrent(); };
     }
@@ -344,7 +422,7 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
         label.text = p.hyper ? "HYPER SUPERNOVA !" : (p.prismatic ? "PRISMATIQUE · " : "") + RarityInfo.Name(p.card.rarity).ToUpper();
         label.color = p.prismatic ? Color.HSVToRGB(Random.value, 0.35f, 1f) : rc;
         label.rectTransform.localScale = Vector3.zero;
-        Tween.Scale(label.rectTransform, p.hyper ? 1.15f : 1f, 0.45f, Ease.OutBack);
+        Tween.Scale(label.rectTransform, p.hyper || IsEpic(p) ? 1.15f : 1f, 0.45f, Ease.OutBack);
 
         // 1re Hyper de la partie : le bouton HYPER apparaît dans les filtres de la collection
         bool newAlbum = p.hyper && p.dust == 0 && Save.UniqueHyper == 1;
@@ -384,6 +462,7 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
         Tween.Scale(label.rectTransform, 0f, 0.15f, Ease.InQuad);
         Tween.Scale(sublabel.rectTransform, 0f, 0.15f, Ease.InQuad);
         Tween.Fade(dim, 0.35f, 0.3f);
+        if (epic != null) epic.Release();
         if (rays.gameObject.activeSelf)
             Tween.Fade(rays, 0f, 0.3f, null, 0f, () => rays.gameObject.SetActive(false));
 
@@ -394,8 +473,13 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
             Tween.Move(next.rt, Center, 0.3f, Ease.OutBack);
             Tween.Rotate(next.rt, 0f, 0.3f);
             Tween.Delay(this, 0.3f, () => { state = State.Reveal; SetHint("Touche la carte pour la retourner"); });
+            UpdateCounter();
         }
-        else Tween.Delay(this, 0.45f, ShowSummary);
+        else
+        {
+            Tween.Scale(counter, 0f, 0.25f, Ease.InBack, 0f, () => counter.gameObject.SetActive(false));
+            Tween.Delay(this, 0.45f, ShowSummary);
+        }
     }
 
     // ---------- 3) Récapitulatif ----------

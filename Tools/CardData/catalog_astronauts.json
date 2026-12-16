@@ -716,7 +716,7 @@
   "labelEn": "Svetlana Savitskaya",
   "links": "69",
   "images": [
-   "http://commons.wikimedia.org/wiki/Special:FilePath/Svetlana%20Savitskaya%2C%207%20December%202018.jpg"
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Savitskaya%20welding.jpg"
   ],
   "date": "",
   "operators": [],
@@ -729,13 +729,13 @@
   ],
   "photoInfo": [
    {
-    "file": "File:Svetlana Savitskaya, 7 December 2018.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Svetlana_Savitskaya%2C_7_December_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 578,
-    "height": 743,
-    "license": "CC BY 4.0",
-    "artist": "Mikhail Klimentyev / Russian Presidential Press and Information Office",
-    "credit": "Reception celebrating Heroes of Fatherland Day at kremlin.ru (1,880 × 1,160 image)"
+    "file": "File:Savitskaya welding.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Savitskaya_welding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3500,
+    "height": 3156,
+    "license": "Public domain",
+    "artist": "Espace Lollini",
+    "credit": "https://www.flickr.com/photos/193097691@N07/54727758457/"
    }
   ]
  },
@@ -1152,10 +1152,7 @@
   "labelEn": "Claudie Haigneré",
   "links": "34",
   "images": [
-   "http://commons.wikimedia.org/wiki/Special:FilePath/20140927%20Femmes%20de%20science%20-%20Claudie%20Haigner%C3%A9%2002.jpg",
-   "http://commons.wikimedia.org/wiki/Special:FilePath/HaignereClaudie.jpg",
-   "http://commons.wikimedia.org/wiki/Special:FilePath/Claudie%20Haigner%C3%A9.jpg",
-   "http://commons.wikimedia.org/wiki/Special:FilePath/Claudie%20Haigner%C3%A9%20%E2%80%93%201er%20f%C3%A9vrier%202014.jpg"
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Claudie%20Haigner%C3%A9%202009.jpg"
   ],
   "date": "",
   "operators": [],
@@ -1168,39 +1165,12 @@
   ],
   "photoInfo": [
    {
-    "file": "File:20140927 Femmes de science - Claudie Haigneré 02.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/20140927_Femmes_de_science_-_Claudie_Haigner%C3%A9_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 1692,
-    "height": 2509,
+    "file": "File:Claudie Haigneré 2009.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Claudie_Haigner%C3%A9_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 4256,
+    "height": 2832,
     "license": "CC BY-SA 4.0",
-    "artist": "Pierre-Yves Beaudouin",
-    "credit": "Own work"
-   },
-   {
-    "file": "File:HaignereClaudie.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HaignereClaudie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 453,
-    "height": 467,
-    "license": "Public domain",
-    "artist": "Frank Leuband",
-    "credit": "Own work"
-   },
-   {
-    "file": "File:Claudie Haigneré.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Claudie_Haigner%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 1600,
-    "height": 1067,
-    "license": "CC BY-SA 3.0",
-    "artist": "Olivier Ezratty",
-    "credit": "http://picasaweb.google.fr/Olivier.Ezratty/SeminaireNumeriqueGrandEmpruntSept2009#5381627717016101346"
-   },
-   {
-    "file": "File:Claudie Haigneré – 1er février 2014.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Claudie_Haigner%C3%A9_%E2%80%93_1er_f%C3%A9vrier_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 3520,
-    "height": 2640,
-    "license": "CC BY-SA 3.0",
-    "artist": "Wikinade",
+    "artist": "Nicolas Richoffer",
     "credit": "Own work"
    }
   ]
@@ -1362,7 +1332,7 @@
   "labelEn": "Yang Liwei",
   "links": "53",
   "images": [
-   "http://commons.wikimedia.org/wiki/Special:FilePath/Yang%20Liwei.jpg"
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Shenzhou%205%20walkout%20Yang%20Liwei.png"
   ],
   "date": "",
   "operators": [],
@@ -1375,13 +1345,13 @@
   ],
   "photoInfo": [
    {
-    "file": "File:Yang Liwei.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Yang_Liwei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 3264,
-    "height": 4896,
-    "license": "CC BY-SA 3.0",
-    "artist": "Dyor",
-    "credit": "Own work"
+    "file": "File:Shenzhou 5 walkout Yang Liwei.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Shenzhou_5_walkout_Yang_Liwei.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1948,
+    "height": 1432,
+    "license": "CC BY 3.0",
+    "artist": "中国新闻社",
+    "credit": "https://www.youtube.com/watch?v=2hBOP7Wq96Q"
    }
   ]
  },

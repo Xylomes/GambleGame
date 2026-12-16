@@ -1,10 +1,13 @@
 fileFormatVersion: 2
-guid: 7f86168069547c44c94d7af6481e0c79
+guid: 763d4f23c15f66c45a4d3dc64b227cd4
 TextureImporter:
   internalIDToNameTable:
   - first:
       213: -5721002081709828476
     second: explo_salyut-1_0
+  - first:
+      213: 8568912721980622919
+    second: explo_salyut-1_1
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -118,10 +121,10 @@ TextureImporter:
       name: explo_salyut-1_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 1247
-        height: 889
+        x: 21
+        y: 17
+        width: 872
+        height: 697
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -132,6 +135,28 @@ TextureImporter:
       bones: []
       spriteID: 4865a68faeaea90b0800000000000000
       internalID: -5721002081709828476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explo_salyut-1_1
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 598
+        width: 519
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7480bf878b4eae670800000000000000
+      internalID: 8568912721980622919
       vertices: []
       indices: 
       edges: []
@@ -151,6 +176,7 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       explo_salyut-1_0: -5721002081709828476
+      explo_salyut-1_1: 8568912721980622919
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
