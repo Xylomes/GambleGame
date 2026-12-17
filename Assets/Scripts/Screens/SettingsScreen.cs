@@ -27,6 +27,8 @@ public class SettingsScreen : GameScreen
     }
 
     [Header("Commandes de debug")]
+    [Tooltip("Objets de la console (titre, champ, OK, COMMANDES, réponses) : visibles seulement en cheat mode")]
+    [SerializeField] GameObject[] consoleObjects;
     [SerializeField] InputField commandField;
     [SerializeField] Text output;              // dernières réponses (la plus récente en bas)
     [SerializeField] int maxLines = 16;
@@ -55,6 +57,7 @@ public class SettingsScreen : GameScreen
         sfxSlider.SetValueWithoutNotify(Sfx.Volume);
         UpdateValues();
         cheatToggle.SetIsOnWithoutNotify(CheatMode);
+        ShowConsole(CheatMode);
         notifToggle.SetIsOnWithoutNotify(PackNotifications.Enabled);
         commandField.SetTextWithoutNotify("");
         helpPanel.SetActive(false);
@@ -76,7 +79,9 @@ public class SettingsScreen : GameScreen
         UpdateValues();
     }
 
-    public void SetCheatMode(bool on) { CheatMode = on; Sfx.Click(); }
+    public void SetCheatMode(bool on) { CheatMode = on; ShowConsole(on); Sfx.Click(); }
+
+    void ShowConsole(bool on) { foreach (var o in consoleObjects) o.SetActive(on); }
 
     public void SetNotifications(bool on) { PackNotifications.Enabled = on; Sfx.Click(); }
 

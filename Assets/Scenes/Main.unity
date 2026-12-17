@@ -3321,6 +3321,11 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 4921178367820639000, guid: 6a23ad2a52a2ca141a22533e75daa3ba, type: 3}
   m_PrefabInstance: {fileID: 73273622}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &73273624 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 970706421202989331, guid: 6a23ad2a52a2ca141a22533e75daa3ba, type: 3}
+  m_PrefabInstance: {fileID: 73273622}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &73840565
 GameObject:
   m_ObjectHideFlags: 0
@@ -11869,35 +11874,35 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 74
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 20.5
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 55
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -4.75
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7714191018043573489, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 110
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7714191018043573489, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 30
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8643207050238059531, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_Pivot.x
@@ -15957,6 +15962,12 @@ MonoBehaviour:
   sfxValue: {fileID: 2006625357}
   notifToggle: {fileID: 1635041349}
   cheatToggle: {fileID: 1264285614}
+  consoleObjects:
+  - {fileID: 804443373}
+  - {fileID: 2123373267}
+  - {fileID: 277575564}
+  - {fileID: 73273624}
+  - {fileID: 14856869}
   commandField: {fileID: 277575565}
   output: {fileID: 763973615}
   maxLines: 16
@@ -17149,35 +17160,35 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 74
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 20.5
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 55
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -4.75
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7714191018043573489, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 110
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7714191018043573489, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 30
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8643207050238059531, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_Pivot.x
@@ -18504,7 +18515,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &915445568
 RectTransform:
   m_ObjectHideFlags: 0
@@ -23197,7 +23208,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "CHEAT MODE  <size=26><color=#B3B3D9>(boutons +5 et +2 SP\xC9 sur l'accueil)</color></size>"
+  m_Text: "CHEAT MODE  <size=26><color=#B3B3D9>(console de debug, +5 et +2 SP\xC9 sur l'accueil)</color></size>"
 --- !u!222 &1255380604
 CanvasRenderer:
   m_ObjectHideFlags: 0

@@ -1,0 +1,219 @@
+# Boîte à idées
+
+Chaque idée : date, description, statut.
+Statuts : 💡 à creuser · 📋 validée (à faire) · 🚧 en cours · ✅ faite · ❌ abandonnée
+
+## Idées
+
+### 1. Plus de cartes — 💡
+*Ajoutée le 10/12/2026*
+Rajouter encore plus de cartes au jeu.
+- État actuel : 614 vraies cartes en 7 albums (17/12/2026, + NGC). Les cartes inventées ont été supprimées le 10/12/2026.
+- → Le plan pour ajouter des milliers de cartes **réelles** est détaillé dans l'idée 2.
+
+### 2. Cartes d'objets spatiaux réels, avec de vraies photos — 🚧
+*Ajoutée le 10/12/2026 · précisée le 10/12/2026*
+On garde le thème espace, mais les cartes représentent de **vrais objets de l'espace**, illustrés par de **vraies photos** (au lieu des illustrations générées par code) :
+- **Vraies constellations** : Orion, Grande Ourse, Cassiopée, Scorpion…
+- **Vraies étoiles** : Sirius, Bételgeuse, Véga, Polaris, Proxima du Centaure…
+- **Vraies planètes** : Mercure, Vénus, Terre, Mars, Jupiter, Saturne, Uranus, Neptune (+ planètes naines : Pluton, Cérès…)
+- **Vrais satellites naturels (lunes)** : la Lune, Europe, Io, Titan, Encelade, Phobos…
+- **Satellites artificiels / engins spatiaux** : ISS, Hubble, James Webb, Voyager, Spoutnik…
+- **Astronautes** : ex. Youri Gagarine, Neil Armstrong, Thomas Pesquet…
+- Notes techniques :
+  - Photos : la plupart des images NASA sont dans le domaine public ; ESA / ESO souvent en licence CC BY (citer la source). Importer comme textures et remplacer `Proc.Art(card)` / `Proc.RequestArt` par la photo de la carte.
+  - Raretés : voir le plan ci-dessous (rareté selon la célébrité de l'objet).
+  - Astronautes = vraies personnes : vérifier le droit d'utiliser leur nom/visage dans un jeu (la NASA interdit de suggérer une caution officielle). Choix fait : vrais noms et photos (voir plus bas).
+- ✔ **Décidé (10/12/2026) : les cartes réelles REMPLACENT les cartes inventées.**
+  - Les 1000 cartes générées (`CardGenerator.cs`) disparaîtront, ainsi que les 30 cartes faites à la main (confirmé plus bas).
+  - Le nom du jeu « Ciel Profond » peut rester.
+  - Le système de raretés, les boosters, la poussière, le craft et le game feel sont gardés tels quels.
+  - ~~Sauvegardes existantes converties en poussière ou en boosters~~ → remplacé par la décision plus bas : **on repart à zéro**.
+- ✔ **Décidé (10/12/2026, 2e série de questions) :**
+  - Les **30 cartes faites à la main sont aussi remplacées** : tout devient réel.
+  - **Astronautes : vrais noms et vraies photos.** ⚠ Vérifier le droit à l'image avant une sortie publique (voir point 8 du plan).
+  - **Sauvegardes : on repart à zéro** (pas de conversion), car le jeu n'est pas encore sorti.
+  - **Première étape = petit test d'environ 30 cartes (système solaire)** pour valider tout le système (JSON, photos, identifiants stables, crédits) avant de grossir.
+  - Contenu du test : Soleil, 8 planètes, 5 planètes naines, ~16 lunes principales.
+  - **Pour le test, on enlève TOUTES les cartes actuelles** (les 1000 générées + les 30 faites à la main) : le jeu ne contient plus que les ~30 vraies cartes.
+  - **Affichage de la photo** : dans le cadre actuel pour les cartes peu rares ; **pleine carte avec effet holographique pour les plus rares** (Nébuleuse et Supernova).
+  - Sur chaque carte : **2-3 stats réelles + une phrase/anecdote** écrite par nous. Pas de crédit sur la carte : les crédits vont dans un écran « Crédits photos » (photos NASA, domaine public).
+  - **Photos** : Claude les cherche et les télécharge (NASA, domaine public) puis les importe dans Unity.
+
+#### Plan de travail : ajouter ÉNORMÉMENT de cartes réelles (plusieurs milliers)
+
+**Le principe :** on ne tape pas les cartes à la main. Un **script hors du jeu** télécharge les vraies données dans des catalogues scientifiques publics, fabrique un fichier de cartes, et le jeu lit ce fichier. On peut ainsi passer de 100 à 10 000 cartes sans toucher au code du jeu.
+
+**1. D'où viennent les objets (et combien il y en a)** — chiffres approximatifs, à revérifier :
+
+| Famille | Source des données | Nombre possible |
+|---|---|---|
+| Constellations | Liste officielle de l'UAI (Union astronomique internationale) | 88 |
+| Planètes + planètes naines | NASA / UAI | 8 + ~5 |
+| Lunes (satellites naturels) | NASA JPL (Saturne seule en a plus de 270) | plusieurs centaines |
+| Étoiles nommées | Liste officielle des noms d'étoiles de l'UAI | ~500 |
+| Autres étoiles | Catalogues HYG / Hipparcos / Yale Bright Star | des milliers |
+| Nébuleuses, amas, galaxies | Catalogues Messier (110), Caldwell (109), NGC (~7 800) | des milliers |
+| Exoplanètes | NASA Exoplanet Archive | plus de 6 000 |
+| Astéroïdes et comètes nommés | Minor Planet Center / JPL | plus de 20 000 |
+| Satellites artificiels, sondes, télescopes, stations | Wikidata, catalogue NASA NSSDCA | plusieurs centaines |
+| Astronautes | Wikidata | ~700 personnes allées dans l'espace |
+
+→ Potentiel : **plus de 30 000 cartes**. On n'a pas besoin de tout prendre d'un coup.
+
+**2. Les photos**
+- **Sources** : NASA Image Library (domaine public, avec une API), ESA/Hubble et ESA/Webb (CC BY 4.0), ESO (CC BY 4.0), Wikimedia Commons (licence à vérifier image par image, l'API la donne).
+- **Le problème** : seule une petite partie des objets a une vraie belle photo (planètes, lunes principales, nébuleuses célèbres, sondes, astronautes). La plupart des étoiles, exoplanètes et astéroïdes n'en ont pas : ce sont des points lumineux, ou on ne les a jamais photographiés.
+- **La solution** : **photo réelle quand elle existe, sinon illustration générée à partir des vraies données**. Par exemple, la couleur d'une étoile vient de sa vraie température (Bételgeuse rouge, Rigel bleue), et la taille dessinée vient de sa vraie taille. Le générateur d'illustrations actuel (`Proc.cs`) sert déjà à ça.
+- Ça fait aussi une rareté naturelle : une carte avec une vraie photo est plus « spéciale ».
+- **Crédits obligatoires** : écran « Crédits photos » dans le jeu. Pour le test, les photos sont NASA (domaine public), donc pas de crédit sur les cartes (décidé). Si on utilise plus tard des photos ESA/ESO/Wikimedia en CC BY, il faudra revoir ça : le crédit doit être bien visible, peut-être sur la carte.
+
+**3. Ce qu'on met sur chaque carte (vraies infos)**
+- Nom (en français quand il existe), famille, rareté, photo/illustration.
+- 2-3 stats réelles selon la famille : distance, taille, température, nombre de lunes, date de découverte ou de lancement, découvreur, nationalité de l'astronaute, durée passée dans l'espace…
+- Une phrase d'ambiance ou anecdote. **Attention** : ne pas recopier Wikipédia (sa licence oblige à partager le jeu sous la même licence). On écrit nos propres phrases à partir des données : modèles de phrases, ou rédaction assistée puis relue.
+- Ces stats serviront plus tard au **système de combat** (idée 4) : par exemple la masse donne l'attaque et la taille les PV.
+
+**4. Rareté = célébrité de l'objet**
+- On mesure la célébrité automatiquement, par exemple avec le nombre de langues dans lesquelles l'objet a une page Wikipédia (donnée fournie par Wikidata).
+- Les objets très célèbres sont les plus rares et les plus désirables : Terre, Lune, Saturne, Soleil, ISS, James Webb, Neil Armstrong, Gagarine, M87*, Voie lactée → **Supernova / Nébuleuse**.
+- Les objets peu connus (astéroïde numéro 12 345, exoplanète obscure) sont la masse des cartes → **Poussière / Lunaire**.
+- On garde les taux actuels (60 / 25 / 10 / 4 / 1 %).
+- Quelques cartes « événements » ultra-rares possibles : Apollo 11, premier trou noir photographié, Spoutnik 1…
+
+**5. Organisation en sets (extensions)**
+Avec des milliers de cartes, un seul album serait décourageant. On découpe en sets, chacun avec son album, son % de complétion et une récompense quand il est complété :
+- *Système solaire* (planètes, lunes, Soleil)
+- *Constellations* (les 88)
+- *Étoiles célèbres*
+- *Ciel profond* (Messier, NGC : nébuleuses, galaxies, amas)
+- *Exploration* (sondes, télescopes, stations, fusées, astronautes)
+- *Exoplanètes*
+- *Petits corps* (astéroïdes, comètes)
+
+Des boosters « tous sets » et des boosters de set précis (ex. booster *Système solaire*).
+
+**6. Ce qu'il faut changer dans le jeu (technique)**
+- **Fichier de cartes externe** : `CardDatabase` lit un fichier JSON (généré par le script) au lieu des lignes `Add(...)` dans le code.
+- **Identifiants stables** : chaque carte a un identifiant texte qui ne change jamais (ex. `planet:mars`, `star:HIP27989`, `astronaut:gagarin`). La sauvegarde stocke ces identifiants au lieu des numéros actuels, sinon ajouter des cartes décale tout. Pas de conversion des anciennes sauvegardes : on repart à zéro (nouvelle clé de sauvegarde).
+- **Poids de l'appli** : 10 000 photos embarquées = plusieurs centaines de Mo, trop lourd pour un téléphone. Solution :
+  - petites miniatures (ou rien) embarquées dans l'appli ;
+  - photo en bonne qualité téléchargée depuis un serveur la première fois qu'on obtient ou qu'on ouvre la carte, puis gardée sur le téléphone (Unity Addressables en mode distant, ou téléchargement simple avec cache) ;
+  - les illustrations générées ne pèsent rien.
+- **Collection** : avec autant de cartes, il faut une **barre de recherche**, des onglets par set, des tris (numéro, rareté, nom, récentes), et des filtres par famille.
+- **Booster** : tirage par set et par rareté ; le système de pitié reste le même.
+
+**7. Étapes proposées**
+1. **Étape 1 (~300 cartes, toutes avec photo)** : système solaire complet (planètes, planètes naines, lunes principales, Soleil), 88 constellations, ~50 étoiles célèbres, les 110 objets de Messier, ~40 sondes/télescopes/stations célèbres. Mise en place du fichier JSON, des identifiants stables, des sets et de l'écran de crédits.
+2. **Étape 2 (~3 000 cartes)** : toutes les étoiles nommées par l'UAI, toutes les lunes connues, les plus beaux objets NGC/Caldwell, les exoplanètes célèbres, les missions spatiales, les astronautes (vrais noms et photos, décidé le 10/12/2026). Ajout de la recherche, des tris et du téléchargement des photos.
+3. **Étape 3 (10 000 cartes et plus)** : exoplanètes, astéroïdes et comètes nommés, en illustrations générées à partir des vraies données. Nouveaux sets publiés comme des « extensions » au fil du temps.
+
+**7 bis. Préparation du passage à 1000 cartes (10/12/2026)** — ce qui bloque aujourd'hui, vu dans le code :
+- **Poids des photos** : 30 photos importées en 2048 px max → ~1–4 Mo chacune dans l'appli. ×1000 = plusieurs Go. → Réimporter en **1024 px max** (la carte fait ~880 px à l'écran en vue 3D), compression mobile (ASTC). Même ainsi ~300–500 Mo : il faudra **téléchargement à la demande** (idée 2, point 6) ou une partie en illustrations générées.
+- **Mémoire** : `Proc.Photo` garde chaque photo chargée pour toujours (`photoCache`). En feuilletant 1000 cartes, tout reste en mémoire → crash sur téléphone. → Libérer les photos qui ne sont plus affichées (comme `artCache`, qui garde déjà un nombre limité d'illustrations).
+- **Collection** : grille 3×3 → 112 pages pour 1000 cartes. → Ajouter onglets par set, filtre par famille, recherche par nom, tri.
+- **Sets** : `cards.json` n'a qu'un seul set (`"set"` global, `CardDatabase.SetName`). → Le set doit devenir un champ de chaque carte (affiché en bas de la carte, numéro `n/total du set`).
+- **Fabrication des cartes** : `build_cards.py` liste les cartes à la main (une ligne par carte). OK pour 30, pas pour 1000. → Script qui lit les catalogues (Wikidata, listes UAI, Messier…) et écrit les stats automatiquement ; les phrases d'ambiance à écrire par lots.
+- **Photos** : `download.py` a un choix de photo écrit à la main par carte. → Recherche automatique (NASA Image Library, Wikimedia Commons avec licence lue par l'API), puis vérification rapide en planche-contact.
+- **Raretés** : choisies à la main. → Calcul automatique selon la célébrité (nombre de langues Wikipédia), puis ajustement pour garder 60/25/10/4/1 % du nombre de cartes.
+- ✔ **Décidé (10/12/2026) pour les 1000 cartes :**
+  - **Familles** : Étoiles + constellations, Ciel profond (Messier, NGC/Caldwell), Exploration (sondes, télescopes, stations, fusées, astronautes). **Lunes et petits corps (astéroïdes, comètes) : plus tard** (à garder en mémoire).
+  - **Photo réelle obligatoire** sur chaque carte (pas d'illustration générée). ⚠ Limite : la plupart des étoiles n'ont pas de vraie photo (ce sont des points) ; il faudra peut-être des photos du ciel autour de l'étoile, ou moins d'étoiles et plus de ciel profond/exploration pour atteindre 1000.
+  - **Sets** : un set par thème (chacun son album et son %), **et en plus un grand album avec toutes les cartes et son pourcentage total**.
+  - **Photos embarquées dans l'appli** (réduites à 1024 px, compression mobile). Téléchargement à la demande éventuellement plus tard.
+
+**8. Points juridiques à vérifier avant une sortie publique**
+- Respecter la licence de chaque photo, avec les crédits dans le jeu.
+- Ne pas utiliser les logos NASA/ESA. Ne pas laisser croire que le jeu est officiel ou soutenu par une agence spatiale.
+- **Astronautes** (choix fait : vrais noms et photos) : ce sont de vraies personnes. Utiliser leur nom et leur visage dans un jeu commercial peut demander leur accord (droit à l'image), surtout pour les personnes vivantes. À vérifier avant la sortie ; options de repli si besoin :
+  - se limiter aux missions et aux engins ;
+  - faire des cartes « hommage » sans photo de visage ;
+  - créer des astronautes fictifs ;
+  - demander conseil à un juriste avant la sortie.
+
+### 3. Boosters : réserve de 10 max, un nouveau toutes les 10 min — ✅
+*Ajoutée le 10/12/2026 · faite le 10/12/2026*
+Pouvoir stocker jusqu'à 10 boosters, et en recevoir un nouveau toutes les 10 minutes.
+- Fait : `MaxPacks = 10` et `PackInterval = 10 min` dans `Assets/Scripts/Data/Save.cs` (avant : 3 max, un toutes les 4 min).
+- Le bouton de test « +5 » de l'accueil (`HomeScreen.cs`) est gardé **dans toutes les versions** pour l'instant → **à enlever plus tard**.
+
+### 4. Système de combat contre des bots — ✅ (jouable depuis le 15/12/2026, équilibrage à faire en jouant)
+*Ajoutée le 10/12/2026 · règles décidées le 15/12/2026*
+Utiliser les cartes de sa collection pour se battre contre des bots (IA).
+- ✔ **Décidé (15/12/2026) :**
+  - **Combat automatique** : on prépare son équipe, puis le combat se joue tout seul en animation (on regarde).
+  - **Équipe de 5 cartes** : le joueur choisit les cartes **et leur ordre** (la 1re, devant, prend les coups) ; **bonus de synergie** quand plusieurs cartes sont du même type ou du même album.
+  - **Stats de combat = rareté + type** (pas les vraies données, qui ne se comparent pas d'un album à l'autre). Les cartes rares sont plus fortes, chaque type a son style.
+  - **Pas de niveaux de cartes** : une carte a toujours la même force ; les doubles restent pour la poussière. **Seule exception : une carte prismatique est un peu plus forte** (ex. +10 %).
+  - **Progression : une carte du ciel à niveaux**, de plus en plus durs, avec un **boss** au bout de chaque zone. Le 1er passage d'un niveau rapporte plus.
+  - **Récompenses** : poussière d'étoile, boosters, **titres spéciaux** (boss) et **boosters spéciaux** : booster d'un album (5 cartes d'un album choisi) et booster garanti rare (au moins une Nébuleuse ou Supernova).
+- ✔ **Proposition de Claude, validée par l'utilisateur le 15/12/2026** (les chiffres restent à équilibrer) :
+  - Stats : **PV**, **Attaque**, **Vitesse** (qui frappe en premier). Base selon la rareté : Poussière ×1, Lunaire ×1,15, Stellaire ×1,3, Nébuleuse ×1,5, Supernova ×1,75 ; prismatique +10 %. Petite variation par carte (calculée à partir de sa clé, toujours la même) pour que deux cartes de même rareté et même type ne soient pas identiques.
+  - Rôle de chaque type (`CardDatabase.Kinds`) :
+    - Planètes et lunes = **Gardien** : beaucoup de PV, protège l'équipe.
+    - Petits corps = **Éclair** : très rapides, peu de PV (les comètes frappent les premières).
+    - Galaxies = **Colosse** : PV et attaque élevés, mais lentes.
+    - Nébuleuses = **Pouponnière** : soignent l'allié de devant.
+    - Amas d'étoiles = **Essaim** : plusieurs petits coups.
+    - Constellations = **Guide** : augmentent l'attaque de toute l'équipe au début du combat.
+    - Engins spatiaux = **Tireur** : visent la carte la plus faible, même au fond.
+    - Astronautes = **Pilote** : bonus aux engins spatiaux de l'équipe.
+  - Chaque **Supernova** a un pouvoir unique (ex. le Soleil explose quand il est K.O. et blesse toute l'équipe adverse).
+  - Synergies : 2 / 3 / 4 cartes du même type ou du même album → bonus de plus en plus fort.
+  - Carte du ciel : zones = albums (Système solaire, Constellations, Ciel profond…), ~10 niveaux par zone, boss = une Supernova de l'album. Les bots utilisent les cartes de l'album de leur zone.
+- ✅ **Moteur écrit et équilibré une 1re fois (15/12/2026)** : `Assets/Scripts/Battle/` (voir « Comment ça marche »).
+- ✅ **Bots, carte du ciel, récompenses et boosters spéciaux écrits (15/12/2026)**, sans écran.
+- ✅ **Écrans faits (15/12/2026)** : carte du ciel, préparation de l'équipe, combat animé, récompenses, boosters spéciaux depuis l'accueil. Combat débloqué à 50 cartes différentes.
+- ✅ Titres : fenêtre TITRES sur la carte du ciel (16/12/2026).
+- Reste à définir : limite de combats par jour (énergie ?) ou non. Équilibrage fin en jouant.
+
+### 5. Version alternative ultra-rare des cartes les plus rares — ✅ (Hyper Supernova, 15/12/2026)
+*Ajoutée le 10/12/2026*
+Pour les cartes les plus rares, une **chance infime** de l'obtenir dans une **autre version** (ex. autre photo, autre style ou effet spécial).
+- À définir : quelles raretés (Supernova seulement ? Nébuleuse aussi ?), la chance exacte, à quoi ressemble l'« autre version », si elle compte à part dans la collection.
+- Existe déjà : la version **prismatique** (0,5 % de chance par carte depuis le 10/12/2026, avant 2 %, `RarityInfo.PrismaticChance`). La nouvelle version serait bien plus rare et réservée aux cartes les plus rares.
+- 📋 **« Hyper Supernova »** (proposée par l'utilisateur, décidée le 15/12/2026) : une sorte de prismatique réservée aux Supernova, hyper rare et très forte contre les bots.
+  - ✔ **Chance : 1 Supernova sur 50** est Hyper. ⚠ Corrigé le 15/12/2026 : ça fait environ **1 Hyper tous les 770 boosters** (et non 200 comme annoncé quand l'utilisateur a choisi : une Supernova sort environ 1 fois tous les 15 boosters, pas tous les 4). ✔ Reconfirmé par l'utilisateur : on garde 1 sur 50 (hyper rare voulu).
+  - ✔ **Pas de cumul** : une Supernova est soit normale, soit prismatique, soit Hyper (l'Hyper remplace le prismatique).
+  - ✔ **Combat : PV et attaque +30 %** (au lieu de +10 % pour le prismatique) **et pouvoir unique renforcé** (ex. le Soleil explose deux fois plus fort, la comète de Halley revient à 100 % de ses PV) ; à écrire dans `BattleStats` / `Battle.Sim`, puis à vérifier avec l'outil d'équilibrage.
+  - ✔ **Look** (tout à la fois) : feu **bleu-blanc très chaud** (bordure solaire et couronne bleu-blanc au lieu d'orange) ; **plus d'effets** (couronne plus grande, plus de braises, éclairs ou anneau qui tourne autour de la carte) ; **révélation spéciale** dans le booster (fort tremblement, flash, son unique, texte « HYPER SUPERNOVA ! ») ; **photo animée** (scintillement ou ondulation de chaleur sur la photo).
+  - ✔ **Collection : un album secret « HYPER »** (changé par l'utilisateur le 15/12/2026, remplace « comptée à part ») : un album à part avec les 15 Supernova en version Hyper, et son propre %. **Il est invisible tant qu'on n'a aucune Hyper** (le bouton d'album ne le propose pas, les albums normaux ne changent pas) ; **dès qu'on obtient la 1re Hyper dans un booster, l'album apparaît** (moment à mettre en scène : « Nouvel album découvert : HYPER »). Dedans, les Hyper pas encore obtenues sont des silhouettes. Le % des albums normaux et du grand album ne change pas. Sauvegarde : nouveau tableau, comme `prismCounts` (ex. `hyperCounts`).
+  - ✔ **Pas de fabrication** : elle sort seulement des boosters, par chance.
+
+### 6. Écran Réglages avec une console de debug — ✅ (15/12/2026 ; musique ajoutée le 16/12/2026)
+*Ajoutée le 15/12/2026 (demande de l'utilisateur)*
+✔ **Précisé par l'utilisateur (15/12/2026)** : un simple **bouton Réglages** sur l'accueil (remplace le bouton SON), qui ouvre un écran (dans la scène `Main`) avec, de haut en bas :
+- **Volume de la musique** (curseur) — ⚠ il faut d'abord **ajouter une musique de fond** au jeu (il n'y en a pas : tous les sons actuels sont des effets fabriqués par code dans `Sfx`) ;
+- **Volume des effets sonores (SFX)** (curseur) ;
+- volumes enregistrés dans la sauvegarde ;
+- **en dessous : la boîte de texte de commandes de debug** : on tape une commande (ex. `/give hyper`, exemple de l'utilisateur) puis Entrée, et le jeu l'exécute ; une ligne de réponse s'affiche en dessous (« OK : … » ou « Commande inconnue »).
+- Commandes proposées par Claude (à valider) :
+  - `/give hyper` : donne une Hyper Supernova (au hasard, ou `/give hyper sun` pour une précise) ;
+  - `/give <clé ou nom>` : donne une carte (ex. `/give planet:mars`) ; `/give all` : toute la collection ;
+  - `/pack hyper` : le prochain booster contient une Hyper Supernova (pour tester la révélation spéciale) ;
+  - `/packs <n>` : ajoute n boosters (remplacerait le bouton « +5 » temporaire de l'accueil) ;
+  - `/dust <n>` : ajoute de la poussière d'étoile ;
+  - `/pack supernova` ou `/pack prism` : force la rareté ou la version du prochain booster ;
+  - `/win <zone> <niveau>` : gagne un niveau de la carte du ciel ;
+  - `/reset` : remet la sauvegarde à zéro (avec confirmation).
+- ✔ **Décidé (17/12/2026)** : la console de debug n'est visible que si la case **CHEAT MODE** est cochée (sinon cachée, comme les boutons +5 / +2 SPÉ).
+
+### 7. Changer le nom du jeu — ✅ « Supernova TCG » (choisi par l'utilisateur le 15/12/2026)
+*Ajoutée le 15/12/2026 (demande de l'utilisateur : « Ciel Profond » ne lui plaît pas)*
+L'utilisateur choisira plus tard. Idées proposées par Claude :
+- **Courts et percutants** : *Astralis*, *Nébula*, *Orbites*, *Céleste*, *Supernova !*
+- **Qui disent « cartes de l'espace »** : *Cosmocartes*, *Astrodeck*, *Starpack*, *Cosmodex*, *Atlas Stellaire*
+- **Qui racontent la collection** : *Cosmos en poche*, *Poussière d'étoiles*, *Chasseurs d'étoiles*, *L'Univers en cartes*, *Collectionneurs de cosmos*
+- **Clin d'œil aux boosters** : *Pluie d'étoiles*, *Boosters cosmiques*, *Big Bang Pack*
+- À vérifier avant de choisir : que le nom n'est pas déjà pris par un autre jeu ou une appli (stores Google et Apple), et qu'il tient sur l'écran d'accueil du téléphone (~12 lettres).
+- ⚠ Ce qui change si on renomme : le titre de l'accueil (scène `Main`), le nom du produit dans Unity (Project Settings), ce fichier. **Ne pas changer la clé de sauvegarde** `cielprofond_save_v2` (sinon les joueurs perdent leur partie) ni les noms de fichiers/dossiers.
+
+### 8. Ouverture d'un booster : montrer combien de cartes il reste — ✅ (16/12/2026 : « CARTE n / 5 » + 5 points, voir le Journal)
+*Ajoutée le 16/12/2026 (demande de l'utilisateur, après le test sur téléphone)*
+Pendant l'ouverture d'un booster, afficher combien de cartes il reste à retourner, pour savoir où on en est.
+- Idées de présentation (à choisir) :
+  - un compteur « 2/5 » ou « Encore 3 cartes » en haut ou en bas de `OpeningScreen` ;
+  - 5 petits points ou 5 petits dos de carte qui s'allument / disparaissent à chaque carte retournée ;
+  - la pile du booster qui diminue visiblement (cartes empilées derrière celle qu'on regarde).
+- Bonus possible : la dernière carte annoncée (« Dernière carte ! »), pour faire monter le suspense.
+- À faire dans la scène (objet dans `OpeningScreen`, mis à jour par `OpeningScreen` à chaque carte), pas par code.

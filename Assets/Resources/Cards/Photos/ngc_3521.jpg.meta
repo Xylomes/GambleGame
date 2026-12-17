@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 8de9f77c3d5292541b57e647d55c7fcd
+guid: 64a718b06f0c00a43808bce78ebbc573
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4514278296253280056
-    second: planet_saturn_0
+      213: -5555149404007556733
+    second: ngc_3521_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: planet_saturn_0
+      name: ngc_3521_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1280
-        height: 512
+        width: 904
+        height: 650
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8c05196aecf0a51c0800000000000000
-      internalID: -4514278296253280056
+      spriteID: 38918ebac0528e2b0800000000000000
+      internalID: -5555149404007556733
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      planet_saturn_0: -4514278296253280056
+      ngc_3521_0: -5555149404007556733
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

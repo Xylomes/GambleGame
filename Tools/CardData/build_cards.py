@@ -407,6 +407,65 @@ for o in ccat:
         "source": cr["source"] if cr else "",
     })
 
+# ---------- Set « NGC » : objets NGC célèbres absents de Messier et Caldwell (catalog_ngc.json, fetch_messier.py ngc) ----------
+# Photos : download_photos.py ngc (credits_ngc.json). Phrases : flavor_ngc.json (écrites par nous).
+NGC_SET = "NGC"
+N_NAMES = {281: "Nébuleuse Pac-Man", 292: "Petit Nuage de Magellan", 1499: "Nébuleuse Californie", 2024: "Nébuleuse de la Flamme",
+    6537: "Nébuleuse de l'Araignée rouge", 6334: "Nébuleuse de la Patte de Chat", 6357: "Nébuleuse du Homard",
+    2359: "Casque de Thor", 2174: "Nébuleuse de la Tête de Singe", 7380: "Nébuleuse du Sorcier", 3324: "Falaises cosmiques",
+    2264: "Amas de l'Arbre de Noël", 1579: "Trifide du Nord", 6188: "Dragons de l'Autel", 3576: "Nébuleuse de la Statue de la Liberté",
+    3918: "Nébuleuse de la Planète bleue", 6210: "Nébuleuse de la Tortue", 6751: "Nébuleuse de l'Œil qui brille",
+    6369: "Nébuleuse du Petit Fantôme", 7026: "Nébuleuse du Cheeseburger", 1514: "Nébuleuse de la Boule de cristal",
+    7008: "Nébuleuse du Fœtus", 1535: "Œil de Cléopâtre", 3628: "Galaxie du Hamburger", 2683: "Galaxie OVNI", 1316: "Fornax A",
+    1365: "Grande spirale barrée", 1566: "Galaxie de la Danseuse espagnole", 7320: "Quintette de Stephan (NGC 7320)",
+    7742: "Galaxie de l'Œuf au plat", 4676: "Galaxies des Souris", 4622: "Galaxie à rebours", 6872: "Galaxie du Condor",
+    4567: "Jumelles siamoises", 4151: "Œil de Sauron", 2442: "Galaxie du Crochet", 4656: "Galaxie de la Crosse de hockey",
+    5907: "Galaxie de l'Écharde", 404: "Fantôme de Mirach", 2080: "Nébuleuse de la Tête de fantôme", 7789: "Rose de Caroline"}
+# Familles que les types de Wikidata donnent mal (ou pas du tout)
+N_FAMILY = {281: "Nébuleuse", 290: "Amas ouvert", 346: "Amas ouvert", 1316: "Galaxie lenticulaire", 2024: "Nébuleuse",
+    2467: "Nébuleuse", 3077: "Galaxie irrégulière", 3324: "Nébuleuse", 3628: "Galaxie spirale", 4013: "Galaxie spirale",
+    4656: "Galaxie spirale", 4676: "Galaxies en collision", 520: "Galaxies en collision", 5253: "Galaxie naine",
+    6240: "Galaxies en collision", 6334: "Nébuleuse", 6559: "Nébuleuse", 6814: "Galaxie spirale", 7129: "Nébuleuse",
+    7380: "Nébuleuse", 7742: "Galaxie spirale", 1313: "Galaxie spirale", 1850: "Amas globulaire", 1866: "Amas globulaire",
+    2080: "Nébuleuse", 602: "Amas ouvert", 1333: "Nébuleuse", 2264: "Amas ouvert", 6886: "Nébuleuse planétaire"}
+# Distances absentes de Wikidata (années-lumière, valeurs courantes arrondies)
+N_DIST = {n: (d, "light-year") for n, d in {290: 200000, 602: 200000, 604: 2.7e6, 1333: 1000, 1579: 2100, 1850: 160000,
+    1866: 160000, 1999: 1500, 2023: 1500, 2024: 1400, 2080: 160000, 2174: 6400, 2359: 12000, 5315: 7000, 6164: 4200,
+    6188: 4000, 6334: 5500, 6357: 5500, 6537: 3000, 6559: 5000, 6820: 6000, 6914: 6000}.items()}
+# Rareté : 2 Supernova et 5 Nébuleuse choisies à la main, puis 11 / 27 (objets qui ont un nom d'abord), le reste Poussière.
+N_RARITY_FIX = {292: "Supernova", 3324: "Supernova", 1300: "Nébuleuse", 2024: "Nébuleuse", 2359: "Nébuleuse",
+    4993: "Nébuleuse", 4676: "Nébuleuse"}
+
+ncat = load("catalog_ngc.json")
+nflav = load("flavor_ngc.json")
+ncredits = {c["key"]: c for c in load("credits_ngc.json", [])}
+nrank = sorted([o for o in ncat if o["ngc"] not in N_RARITY_FIX], key=lambda o: (o["ngc"] not in N_NAMES, -int(o["links"]), o["ngc"]))
+nr = rarities(nrank, [0, 0, 11, 27])
+N_RARITY = {o["ngc"]: nr[id(o)] for o in nrank}
+N_RARITY.update(N_RARITY_FIX)
+assert all(str(o["ngc"]) in nflav for o in ncat), "phrase manquante dans flavor_ngc.json"
+
+for o in sorted(ncat, key=lambda o: o["ngc"]):   # rangées par numéro NGC
+    n = o["ngc"]
+    key = o["key"]
+    assert key not in keys, "clé en double : " + key
+    keys.add(key)
+    family = m_family(n, o.get("types", []), N_FAMILY)
+    visual, c1, c2 = next(v for k, v in LOOK.items() if family.startswith(k))
+    stats = ([("Catalogue", "NGC %d" % n)] if n in N_NAMES else []) + [("Constellation", o["constFr"])]
+    dist = m_distance(n, o, N_DIST)
+    if dist: stats.append(("Distance", dist))
+    cr = photo_credit(ncredits, key)
+    cards.append({
+        "key": key, "set": NGC_SET, "name": N_NAMES.get(n) or "NGC %d" % n, "family": family, "rarity": N_RARITY[n],
+        "visual": visual, "c1": c1, "c2": c2, "size": 0.7, "flavor": nflav[str(n)],
+        "stats": [{"label": l, "value": v} for l, v in stats],
+        "photo": os.path.splitext(cr["photo"])[0] if cr else "",
+        "credit": clean(cr["artist"])[:200] if cr else "",
+        "license": cr["license"] if cr else "",
+        "source": cr["source"] if cr else "",
+    })
+
 # ---------- Set « EXPLORATION » : engins spatiaux, lus dans catalog_exploration.json (fetch_exploration.py) ----------
 # Photos : download_photos.py exploration (crédits dans credits_exploration.json). Phrases : flavor_exploration.json.
 EXPLO_SET = "EXPLORATION"
@@ -527,7 +586,7 @@ ASTRO = {
  "isaacman": ("Jared Isaacman", "États-Unis", "2021", "Il a mené le premier équipage 100 % civil, puis la première sortie spatiale privée."),
 }
 TIME_FIX = {"whitson": "695 jours", "isaacman": "8 jours"}   # Wikidata pas à jour (vols Axiom, Polaris Dawn)
-ASTRO_RARITY_FIX = {"pesquet": "Stellaire"}   # très connu en France, peu de langues Wikipédia
+ASTRO_RARITY_FIX = {"pesquet": "Supernova"}   # très connu en France, peu de langues Wikipédia (Supernova : demande de l'utilisateur, 17/12/2026)
 
 def space_time(t):
     if not t or t[0]["unit"] != "Q7727": return None   # Q7727 = minute
@@ -631,7 +690,7 @@ for o in sorted(kcat, key=lambda o: fold(o["labelFr"])):
     })
 
 # Ordre des albums (et des cartes dans le grand album) : du plus proche au plus lointain, puis l'exploration.
-SET_ORDER = [SET, CONST_SET, MESSIER_SET, CALDWELL_SET, EXPLO_SET, ASTRO_SET]
+SET_ORDER = [SET, CONST_SET, MESSIER_SET, CALDWELL_SET, NGC_SET, EXPLO_SET, ASTRO_SET]
 cards.sort(key=lambda c: SET_ORDER.index(c["set"]))   # tri stable : l'ordre dans chaque set ne change pas
 
 os.makedirs(os.path.dirname(OUT), exist_ok=True)

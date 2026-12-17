@@ -29,6 +29,7 @@ public static class SkyMap
         { "CONSTELLATIONS", "Maître des constellations" },
         { "CIEL PROFOND", "Explorateur du ciel profond" },
         { "CALDWELL", "Chasseur du ciel austral" },
+        { "NGC", "Cartographe des galaxies" },
         { "EXPLORATION", "Commandant de mission" },
         { "ASTRONAUTES", "Légende de l'espace" },
     };
@@ -55,7 +56,8 @@ public static class SkyMap
         return z != null ? z.cleared : 0;
     }
 
-    public static bool ZoneUnlocked(int zone) => zone == 0 || Cleared(zone - 1) >= LevelsPerZone;
+    // Cleared(zone) > 0 : une zone déjà commencée reste ouverte si un nouvel album est inséré avant elle
+    public static bool ZoneUnlocked(int zone) => zone == 0 || Cleared(zone - 1) >= LevelsPerZone || Cleared(zone) > 0;
     public static bool LevelUnlocked(int zone, int level) => ZoneUnlocked(zone) && level <= Cleared(zone) + 1;
 
     static ZoneProgress Find(string set)

@@ -449,7 +449,7 @@
    "photo": "planet_saturn",
    "credit": "NASA / JPL-Caltech / SSI (Cassini), couleurs G. Ugarkovic",
    "license": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png"
+   "source": "https://commons.wikimedia.org/wiki/File:Saturn_with_auroras.jpg"
   },
   {
    "key": "moon:mimas",
@@ -11216,6 +11216,2900 @@
    "source": "https://commons.wikimedia.org/wiki/File:Caldwell%20109.jpg"
   },
   {
+   "key": "ngc:281",
+   "set": "NGC",
+   "name": "Nébuleuse Pac-Man",
+   "family": "Nébuleuse",
+   "rarity": "Stellaire",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Une bouche grande ouverte de gaz rose : on dirait un Pac-Man prêt à manger les étoiles.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 281"
+    },
+    {
+     "label": "Constellation",
+     "value": "Cassiopée"
+    },
+    {
+     "label": "Distance",
+     "value": "9 500 a.-l."
+    }
+   ],
+   "photo": "ngc_281",
+   "credit": "Chuck Ayoub",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:PacMan%20Nebula%2C%20NGC%20281.jpg"
+  },
+  {
+   "key": "ngc:290",
+   "set": "NGC",
+   "name": "NGC 290",
+   "family": "Amas ouvert",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "BFD8FF",
+   "c2": "3A5A9A",
+   "size": 0.7,
+   "flavor": "Une boîte à bijoux d'étoiles bleues dans le Petit Nuage de Magellan.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Toucan"
+    },
+    {
+     "label": "Distance",
+     "value": "200 000 a.-l."
+    }
+   ],
+   "photo": "ngc_290",
+   "credit": "ESA & NASA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC290.jpg"
+  },
+  {
+   "key": "ngc:292",
+   "set": "NGC",
+   "name": "Petit Nuage de Magellan",
+   "family": "Galaxie naine",
+   "rarity": "Supernova",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Une petite galaxie voisine, visible à l'œil nu depuis l'hémisphère Sud.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 292"
+    },
+    {
+     "label": "Constellation",
+     "value": "Toucan"
+    },
+    {
+     "label": "Distance",
+     "value": "192 900 a.-l."
+    }
+   ],
+   "photo": "ngc_292",
+   "credit": "Akira Fujii",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Globular%20cluster%2047%20Tucanae%20and%20the%20Small%20Magellanic%20Cloud%20%28ground-based%20image%29%20%28heic0616e%29.jpg"
+  },
+  {
+   "key": "ngc:346",
+   "set": "NGC",
+   "name": "NGC 346",
+   "family": "Amas ouvert",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "BFD8FF",
+   "c2": "3A5A9A",
+   "size": 0.7,
+   "flavor": "Le plus brillant berceau d'étoiles du Petit Nuage de Magellan.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Toucan"
+    },
+    {
+     "label": "Distance",
+     "value": "210 000 a.-l."
+    }
+   ],
+   "photo": "ngc_346",
+   "credit": "NASA, ESA and A. Nota (ESA/STScI, STScI/AURA)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Ngc346.jpg"
+  },
+  {
+   "key": "ngc:404",
+   "set": "NGC",
+   "name": "Fantôme de Mirach",
+   "family": "Galaxie lenticulaire",
+   "rarity": "Stellaire",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Collée à l'étoile Mirach, elle disparaît dans sa lumière : le Fantôme de Mirach.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 404"
+    },
+    {
+     "label": "Constellation",
+     "value": "Andromède"
+    },
+    {
+     "label": "Distance",
+     "value": "9,8 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_404",
+   "credit": "en:NASA, en:STScI, en:WikiSky",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%20404%20Hubble.jpg"
+  },
+  {
+   "key": "ngc:520",
+   "set": "NGC",
+   "name": "NGC 520",
+   "family": "Galaxies en collision",
+   "rarity": "Lunaire",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Deux galaxies en pleine collision, mélangées en un seul nuage tordu.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Poissons"
+    },
+    {
+     "label": "Distance",
+     "value": "123 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_520",
+   "credit": "NASA, ESA, the Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration, and B. Whitmore (STScI)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Hubble%20Interacting%20Galaxy%20NGC%20520%20%282008-04-24%29.jpg"
+  },
+  {
+   "key": "ngc:602",
+   "set": "NGC",
+   "name": "NGC 602",
+   "family": "Amas ouvert",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "BFD8FF",
+   "c2": "3A5A9A",
+   "size": 0.7,
+   "flavor": "De jeunes étoiles dans un nid de gaz, au bord du Petit Nuage de Magellan.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Hydre mâle"
+    },
+    {
+     "label": "Distance",
+     "value": "200 000 a.-l."
+    }
+   ],
+   "photo": "ngc_602",
+   "credit": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)-ESA/Hubble Collaboration",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC602.jpg"
+  },
+  {
+   "key": "ngc:604",
+   "set": "NGC",
+   "name": "NGC 604",
+   "family": "Nébuleuse",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Une région de naissance d'étoiles si grande qu'on la voit dans une autre galaxie.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Triangle"
+    },
+    {
+     "label": "Distance",
+     "value": "2,7 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_604",
+   "credit": "Hui Yang (University of Illinois) and NASA/ESA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Nursery%20of%20New%20Stars%20-%20GPN-2000-000972.jpg"
+  },
+  {
+   "key": "ngc:1232",
+   "set": "NGC",
+   "name": "NGC 1232",
+   "family": "Galaxie spirale",
+   "rarity": "Poussière",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Une immense galaxie spirale vue de face, avec une petite compagne qui l'approche.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Éridan"
+    },
+    {
+     "label": "Distance",
+     "value": "71,9 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_1232",
+   "credit": "ESO/IDA/Danish 1.5 m/R.Gendler and A. Hornstrup.",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Spiral%20Galaxy%20NGC%201232.jpg"
+  },
+  {
+   "key": "ngc:1277",
+   "set": "NGC",
+   "name": "NGC 1277",
+   "family": "Galaxie lenticulaire",
+   "rarity": "Poussière",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Une galaxie fossile : ses étoiles n'ont presque pas changé depuis des milliards d'années.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Persée"
+    },
+    {
+     "label": "Distance",
+     "value": "220,9 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_1277",
+   "credit": "NASA / ESA / Andrew C. Fabian / Remco C. E. van den Bosch (MPIA)",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%201277%20viewed%20by%20Hubble.jpg"
+  },
+  {
+   "key": "ngc:1300",
+   "set": "NGC",
+   "name": "NGC 1300",
+   "family": "Galaxie spirale",
+   "rarity": "Nébuleuse",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "La galaxie spirale barrée parfaite : une barre d'étoiles et deux grands bras.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Éridan"
+    },
+    {
+     "label": "Distance",
+     "value": "61,3 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_1300",
+   "credit": "NASA, ESA, and The Hubble Heritage Team STScI/AURA)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Hubble2005-01-barred-spiral-galaxy-NGC1300.jpg"
+  },
+  {
+   "key": "ngc:1313",
+   "set": "NGC",
+   "name": "NGC 1313",
+   "family": "Galaxie spirale",
+   "rarity": "Poussière",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Une galaxie tordue en pleine flambée de naissances d'étoiles.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Réticule"
+    },
+    {
+     "label": "Distance",
+     "value": "13,7 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_1313",
+   "credit": "ESO, Henri Boffin",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Phot-43a-06.jpg"
+  },
+  {
+   "key": "ngc:1316",
+   "set": "NGC",
+   "name": "Fornax A",
+   "family": "Galaxie lenticulaire",
+   "rarity": "Stellaire",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Une galaxie géante qui en a avalé d'autres, et qui crache des ondes radio.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 1316"
+    },
+    {
+     "label": "Constellation",
+     "value": "Fourneau"
+    },
+    {
+     "label": "Distance",
+     "value": "56,9 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_1316",
+   "credit": "Image: NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Fornax%20A%20%281532654%29.tiff"
+  },
+  {
+   "key": "ngc:1333",
+   "set": "NGC",
+   "name": "NGC 1333",
+   "family": "Nébuleuse",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Un nid de poussière où des centaines de bébés étoiles sont en train de naître.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Persée"
+    },
+    {
+     "label": "Distance",
+     "value": "1 000 a.-l."
+    }
+   ],
+   "photo": "ngc_1333",
+   "credit": "NASA, ESA, STScI",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hubble%20celebrates%20its%2033rd%20anniversary%20with%20NGC%201333%20%28heic2304a%29.jpg"
+  },
+  {
+   "key": "ngc:1365",
+   "set": "NGC",
+   "name": "Grande spirale barrée",
+   "family": "Galaxie spirale",
+   "rarity": "Stellaire",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "La grande galaxie spirale barrée du Fourneau, deux fois plus large que la nôtre.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 1365"
+    },
+    {
+     "label": "Constellation",
+     "value": "Fourneau"
+    },
+    {
+     "label": "Distance",
+     "value": "55,4 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_1365",
+   "credit": "ESO",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Phot-08a-99-hires.jpg"
+  },
+  {
+   "key": "ngc:1433",
+   "set": "NGC",
+   "name": "NGC 1433",
+   "family": "Galaxie spirale",
+   "rarity": "Poussière",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Une galaxie barrée avec un anneau intérieur, comme un œil qui nous fixe.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Horloge"
+    },
+    {
+     "label": "Distance",
+     "value": "50,2 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_1433",
+   "credit": "ESA/Hubble & NASA Acknowledgements: D. Calzetti (UMass) and the LEGUS Team",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:A%20galaxy%20with%20a%20glowing%20heart.jpg"
+  },
+  {
+   "key": "ngc:1491",
+   "set": "NGC",
+   "name": "NGC 1491",
+   "family": "Nébuleuse",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Une vague de gaz éclairée par une seule étoile géante, au bord d'un nuage sombre.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Persée"
+    },
+    {
+     "label": "Distance",
+     "value": "10 800 a.-l."
+    }
+   ],
+   "photo": "ngc_1491",
+   "credit": "Credit Line and Copyright Adam Block/Mount Lemmon SkyCenter/University of Arizona",
+   "license": "CC BY-SA 3.0 us",
+   "source": "https://commons.wikimedia.org/wiki/File:N1491s.jpg"
+  },
+  {
+   "key": "ngc:1499",
+   "set": "NGC",
+   "name": "Nébuleuse Californie",
+   "family": "Nébuleuse",
+   "rarity": "Stellaire",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Elle a la forme de la Californie, mais elle mesure 100 années-lumière de long.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 1499"
+    },
+    {
+     "label": "Constellation",
+     "value": "Persée"
+    },
+    {
+     "label": "Distance",
+     "value": "1 300 a.-l."
+    }
+   ],
+   "photo": "ngc_1499",
+   "credit": "Hewholooks",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:California%20Neb%202007.jpg"
+  },
+  {
+   "key": "ngc:1512",
+   "set": "NGC",
+   "name": "NGC 1512",
+   "family": "Galaxie spirale",
+   "rarity": "Poussière",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Un anneau bleu d'étoiles toutes neuves entoure son cœur doré.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Horloge"
+    },
+    {
+     "label": "Distance",
+     "value": "42,4 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_1512",
+   "credit": "Credit: Dark Energy Survey/DOE/FNAL/DECam/CTIO/NOIRLab/NSF/AURA Image processing: T.A. Rector (University of Alaska Anchorage/NSF’s NOIRLab), J. Miller (Gemini Observatory/NSF’s NOIRLab), M. Zamani &",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC1510%2C%20NGC%201512%20-%20Noirlab2210a.jpg"
+  },
+  {
+   "key": "ngc:1514",
+   "set": "NGC",
+   "name": "Nébuleuse de la Boule de cristal",
+   "family": "Nébuleuse planétaire",
+   "rarity": "Lunaire",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Une boule de cristal de gaz, avec une étoile double en son centre.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 1514"
+    },
+    {
+     "label": "Constellation",
+     "value": "Taureau"
+    },
+    {
+     "label": "Distance",
+     "value": "2 500 a.-l."
+    }
+   ],
+   "photo": "ngc_1514",
+   "credit": "International Gemini Observatory/NOIRLab/NSF/AURA Image Processing: J. Miller & M. Rodriguez (International Gemini Observatory/NSF NOIRLab), T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), D",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%201514-%20The%20Crystal%20Ball%20Nebula%20%28noirlab2613a%29.jpg"
+  },
+  {
+   "key": "ngc:1535",
+   "set": "NGC",
+   "name": "Œil de Cléopâtre",
+   "family": "Nébuleuse planétaire",
+   "rarity": "Lunaire",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Un œil bleu entouré d'un halo : on l'appelle l'Œil de Cléopâtre.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 1535"
+    },
+    {
+     "label": "Constellation",
+     "value": "Éridan"
+    },
+    {
+     "label": "Distance",
+     "value": "7 500 a.-l."
+    }
+   ],
+   "photo": "ngc_1535",
+   "credit": "Credit Line and Copyright Adam Block/Mount Lemmon SkyCenter/University of Arizona",
+   "license": "CC BY-SA 3.0 us",
+   "source": "https://commons.wikimedia.org/wiki/File:N1535s.jpg"
+  },
+  {
+   "key": "ngc:1566",
+   "set": "NGC",
+   "name": "Galaxie de la Danseuse espagnole",
+   "family": "Galaxie spirale",
+   "rarity": "Lunaire",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Ses bras tournoient comme la robe d'une danseuse espagnole.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 1566"
+    },
+    {
+     "label": "Constellation",
+     "value": "Dorade"
+    },
+    {
+     "label": "Distance",
+     "value": "21,6 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_1566",
+   "credit": "Credit: Dark Energy Survey/DOE/FNAL/DECam/CTIO/NOIRLab/NSF/AURA Image processing: T.A. Rector (University of Alaska Anchorage/NSF’s NOIRLab), J. Miller (Gemini Observatory/NSF’s NOIRLab), M. Zamani &",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC1566%20-%20Noirlab2208a.jpg"
+  },
+  {
+   "key": "ngc:1569",
+   "set": "NGC",
+   "name": "NGC 1569",
+   "family": "Galaxie naine",
+   "rarity": "Poussière",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Une galaxie naine en pleine fièvre : elle fabrique des étoiles à toute vitesse.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Girafe"
+    },
+    {
+     "label": "Distance",
+     "value": "6,5 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_1569",
+   "credit": "ESA, NASA and P. Anders (Göttingen University Galaxy Evolution Group, Germany",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%201569.jpg"
+  },
+  {
+   "key": "ngc:1579",
+   "set": "NGC",
+   "name": "Trifide du Nord",
+   "family": "Nébuleuse",
+   "rarity": "Lunaire",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Une petite cousine de la Trifide, rouge et bleue, cachée dans Persée.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 1579"
+    },
+    {
+     "label": "Constellation",
+     "value": "Persée"
+    },
+    {
+     "label": "Distance",
+     "value": "2 100 a.-l."
+    }
+   ],
+   "photo": "ngc_1579",
+   "credit": "Original uploader was Roberto Mura at it.wikipedia",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:N1579atlas.jpg"
+  },
+  {
+   "key": "ngc:1672",
+   "set": "NGC",
+   "name": "NGC 1672",
+   "family": "Galaxie spirale",
+   "rarity": "Poussière",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Une galaxie spirale barrée, piquetée de régions roses où naissent des étoiles.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Dorade"
+    },
+    {
+     "label": "Distance",
+     "value": "59 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_1672",
+   "credit": "Credit: Dark Energy Survey/DOE/FNAL/DECam/CTIO/NOIRLab/NSF/AURA Image processing: T.A. Rector (University of Alaska Anchorage/NSF’s NOIRLab), J. Miller (Gemini Observatory/NSF’s NOIRLab), M. Zamani &",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC1672%20-%20Iotw2205a.jpg"
+  },
+  {
+   "key": "ngc:1808",
+   "set": "NGC",
+   "name": "NGC 1808",
+   "family": "Galaxie spirale",
+   "rarity": "Poussière",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Une galaxie spirale dont le cœur bouillonne de naissances d'étoiles.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Colombe"
+    },
+    {
+     "label": "Distance",
+     "value": "22,2 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_1808",
+   "credit": "Dark Energy Survey/DOE/FNAL/DECam/CTIO/NOIRLab/NSF/AURA",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The%20Many%20Layers%20of%20NGC%201808%20%28iotw2320a%29.jpg"
+  },
+  {
+   "key": "ngc:1850",
+   "set": "NGC",
+   "name": "NGC 1850",
+   "family": "Amas globulaire",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "FFE9B0",
+   "c2": "8A6A30",
+   "size": 0.7,
+   "flavor": "Un amas double, jeune et brillant, dans le Grand Nuage de Magellan.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Dorade"
+    },
+    {
+     "label": "Distance",
+     "value": "160 000 a.-l."
+    }
+   ],
+   "photo": "ngc_1850",
+   "credit": "ESA, NASA and Martino Romaniello (European Southern Observatory, Germany)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC1850.jpg"
+  },
+  {
+   "key": "ngc:1866",
+   "set": "NGC",
+   "name": "NGC 1866",
+   "family": "Amas globulaire",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "FFE9B0",
+   "c2": "8A6A30",
+   "size": 0.7,
+   "flavor": "Un amas jeune et serré, comme une boule de diamants dans le Grand Nuage de Magellan.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Dorade"
+    },
+    {
+     "label": "Distance",
+     "value": "160 000 a.-l."
+    }
+   ],
+   "photo": "ngc_1866",
+   "credit": "Fabian RRRR",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%201866%20hst%2008151%2002%2051%20R814%20G%20B555.png"
+  },
+  {
+   "key": "ngc:1999",
+   "set": "NGC",
+   "name": "NGC 1999",
+   "family": "Nébuleuse",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Un trou noir dans le gaz ? Non : un trou en forme de serrure, vide de poussière.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Orion"
+    },
+    {
+     "label": "Distance",
+     "value": "1 500 a.-l."
+    }
+   ],
+   "photo": "ngc_1999",
+   "credit": "NASA and The Hubble Heritage Team (STScI)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Ngc1999.jpg"
+  },
+  {
+   "key": "ngc:2022",
+   "set": "NGC",
+   "name": "NGC 2022",
+   "family": "Nébuleuse planétaire",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Un petit anneau de gaz perdu dans Orion, loin des grandes nébuleuses.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Orion"
+    },
+    {
+     "label": "Distance",
+     "value": "8 200 a.-l."
+    }
+   ],
+   "photo": "ngc_2022",
+   "credit": "",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC2022.jpg"
+  },
+  {
+   "key": "ngc:2023",
+   "set": "NGC",
+   "name": "NGC 2023",
+   "family": "Nébuleuse",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Une bulle bleue de poussière, éclairée par une étoile jeune d'Orion.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Orion"
+    },
+    {
+     "label": "Distance",
+     "value": "1 500 a.-l."
+    }
+   ],
+   "photo": "ngc_2023",
+   "credit": "ESA/Hubble & NASA",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset%20Glow%20in%20Orion.jpg"
+  },
+  {
+   "key": "ngc:2024",
+   "set": "NGC",
+   "name": "Nébuleuse de la Flamme",
+   "family": "Nébuleuse",
+   "rarity": "Nébuleuse",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Juste à côté de la Tête de Cheval, un feu de gaz traversé de veines sombres.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 2024"
+    },
+    {
+     "label": "Constellation",
+     "value": "Orion"
+    },
+    {
+     "label": "Distance",
+     "value": "1 400 a.-l."
+    }
+   ],
+   "photo": "ngc_2024",
+   "credit": "ESO/J. Emerson/VISTA. Acknowledgment: Cambridge Astronomical Survey Unit",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The%20hidden%20fires%20of%20the%20Flame%20Nebula.jpg"
+  },
+  {
+   "key": "ngc:2080",
+   "set": "NGC",
+   "name": "Nébuleuse de la Tête de fantôme",
+   "family": "Nébuleuse",
+   "rarity": "Lunaire",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Une nébuleuse du Grand Nuage de Magellan qui ressemble à une tête de fantôme.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 2080"
+    },
+    {
+     "label": "Constellation",
+     "value": "Dorade"
+    },
+    {
+     "label": "Distance",
+     "value": "160 000 a.-l."
+    }
+   ],
+   "photo": "ngc_2080",
+   "credit": "ESA, NASA, & Mohammad Heydari-Malayeri (Observatoire de Paris, France)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC2080.jpg"
+  },
+  {
+   "key": "ngc:2158",
+   "set": "NGC",
+   "name": "NGC 2158",
+   "family": "Amas ouvert",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "BFD8FF",
+   "c2": "3A5A9A",
+   "size": 0.7,
+   "flavor": "Un amas lointain et serré, juste à côté de l'amas M35.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Gémeaux"
+    },
+    {
+     "label": "Distance",
+     "value": "27 600 a.-l."
+    }
+   ],
+   "photo": "ngc_2158",
+   "credit": "Two Micron All Sky Survey project",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%202158.jpg"
+  },
+  {
+   "key": "ngc:2174",
+   "set": "NGC",
+   "name": "Nébuleuse de la Tête de Singe",
+   "family": "Nébuleuse",
+   "rarity": "Lunaire",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Vue de loin, cette nébuleuse d'Orion ressemble au profil d'un singe.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 2174"
+    },
+    {
+     "label": "Constellation",
+     "value": "Orion"
+    },
+    {
+     "label": "Distance",
+     "value": "6 400 a.-l."
+    }
+   ],
+   "photo": "ngc_2174",
+   "credit": "astrophotography_andy",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Monkey%20Head%20Nebula.jpg"
+  },
+  {
+   "key": "ngc:2207",
+   "set": "NGC",
+   "name": "NGC 2207",
+   "family": "Galaxie spirale",
+   "rarity": "Poussière",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Deux galaxies qui commencent à se frôler, comme deux yeux dans la nuit.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Grand Chien"
+    },
+    {
+     "label": "Distance",
+     "value": "124,9 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_2207",
+   "credit": "NASA/ESA and The Hubble Heritage Team (STScI)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC2207%2BIC2163.jpg"
+  },
+  {
+   "key": "ngc:2264",
+   "set": "NGC",
+   "name": "Amas de l'Arbre de Noël",
+   "family": "Amas ouvert",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "BFD8FF",
+   "c2": "3A5A9A",
+   "size": 0.7,
+   "flavor": "Un amas en forme de sapin de Noël, avec un cône sombre au sommet.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 2264"
+    },
+    {
+     "label": "Constellation",
+     "value": "Licorne"
+    },
+    {
+     "label": "Distance",
+     "value": "2 500 a.-l."
+    }
+   ],
+   "photo": "ngc_2264",
+   "credit": "ESO",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%202264%20by%20ESO.jpg"
+  },
+  {
+   "key": "ngc:2346",
+   "set": "NGC",
+   "name": "NGC 2346",
+   "family": "Nébuleuse planétaire",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Une étoile double a soufflé deux ailes de gaz : un papillon dans la Licorne.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Licorne"
+    },
+    {
+     "label": "Distance",
+     "value": "4 500 a.-l."
+    }
+   ],
+   "photo": "ngc_2346",
+   "credit": "AURA/STScI/NASA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC2346.jpg"
+  },
+  {
+   "key": "ngc:2359",
+   "set": "NGC",
+   "name": "Casque de Thor",
+   "family": "Nébuleuse",
+   "rarity": "Nébuleuse",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Une étoile furieuse a soufflé ce casque à cornes digne d'un dieu viking.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 2359"
+    },
+    {
+     "label": "Constellation",
+     "value": "Grand Chien"
+    },
+    {
+     "label": "Distance",
+     "value": "12 000 a.-l."
+    }
+   ],
+   "photo": "ngc_2359",
+   "credit": "Credit: SSRO/PROMPT/CTIO",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC2359%20-%20Noaoann10014a.jpg"
+  },
+  {
+   "key": "ngc:2371",
+   "set": "NGC",
+   "name": "NGC 2371",
+   "family": "Nébuleuse planétaire",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Deux lobes de gaz de part et d'autre d'une étoile mourante, comme une cacahuète.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Gémeaux"
+    },
+    {
+     "label": "Distance",
+     "value": "5 100 a.-l."
+    }
+   ],
+   "photo": "ngc_2371",
+   "credit": "The Hubble image was created from HST data from proposal 11093: K. Noll, H. Bond, C. Christian. L. Frattare, F. Hamilton, Z. Levay, M. Mutchler, W. Januszewski (Hubble Heritage Team/STScI)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%202371HST.jpg"
+  },
+  {
+   "key": "ngc:2440",
+   "set": "NGC",
+   "name": "NGC 2440",
+   "family": "Nébuleuse planétaire",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Au centre brûle l'une des étoiles les plus chaudes jamais mesurées.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Poupe"
+    },
+    {
+     "label": "Distance",
+     "value": "4 400 a.-l."
+    }
+   ],
+   "photo": "ngc_2440",
+   "credit": "NASA, ESA, and K. Noll (STScI)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%202440%20by%20HST.jpg"
+  },
+  {
+   "key": "ngc:2442",
+   "set": "NGC",
+   "name": "Galaxie du Crochet",
+   "family": "Galaxie spirale",
+   "rarity": "Stellaire",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Un bras tordu en forme de crochet, déformé par une ancienne rencontre.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 2442"
+    },
+    {
+     "label": "Constellation",
+     "value": "Poisson volant"
+    },
+    {
+     "label": "Distance",
+     "value": "60,4 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_2442",
+   "credit": "ESO/IDA/Danish 1.5 m/R. Gendler, J.-E. Ovaldsen, C. C. Thöne and C. Féron",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ngc2442%20potw.jpg"
+  },
+  {
+   "key": "ngc:2467",
+   "set": "NGC",
+   "name": "NGC 2467",
+   "family": "Nébuleuse",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Un mélange de jeunes amas et de gaz brillant, au fond de la Poupe.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Poupe"
+    },
+    {
+     "label": "Distance",
+     "value": "4 400 a.-l."
+    }
+   ],
+   "photo": "ngc_2467",
+   "credit": "ESO",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%202467%20and%20Surroundings.jpg"
+  },
+  {
+   "key": "ngc:2683",
+   "set": "NGC",
+   "name": "Galaxie OVNI",
+   "family": "Galaxie spirale",
+   "rarity": "Stellaire",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Vue presque de profil, elle ressemble à une soucoupe volante.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 2683"
+    },
+    {
+     "label": "Constellation",
+     "value": "Lynx"
+    },
+    {
+     "label": "Distance",
+     "value": "25 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_2683",
+   "credit": "Credit Line and Copyright Adam Block/Mount Lemmon SkyCenter/University of Arizona",
+   "license": "CC BY-SA 3.0 us",
+   "source": "https://commons.wikimedia.org/wiki/File:N2683s.jpg"
+  },
+  {
+   "key": "ngc:2808",
+   "set": "NGC",
+   "name": "NGC 2808",
+   "family": "Amas globulaire",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "FFE9B0",
+   "c2": "8A6A30",
+   "size": 0.7,
+   "flavor": "Un amas globulaire où trois générations d'étoiles vivent ensemble.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Carène"
+    },
+    {
+     "label": "Distance",
+     "value": "31 300 a.-l."
+    }
+   ],
+   "photo": "ngc_2808",
+   "credit": "NASA, ESA, A. Sarajedini (University of Florida) and G. Piotto (University of Padua (Padova))",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%202808%20HST.jpg"
+  },
+  {
+   "key": "ngc:2818",
+   "set": "NGC",
+   "name": "NGC 2818",
+   "family": "Nébuleuse planétaire",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Une nébuleuse planétaire perdue au milieu d'un amas d'étoiles, ou juste devant ?",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Boussole"
+    },
+    {
+     "label": "Distance",
+     "value": "6 500 a.-l."
+    }
+   ],
+   "photo": "ngc_2818",
+   "credit": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%202818%20by%20the%20Hubble%20Space%20Telescope.jpg"
+  },
+  {
+   "key": "ngc:2841",
+   "set": "NGC",
+   "name": "NGC 2841",
+   "family": "Galaxie spirale",
+   "rarity": "Poussière",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Des bras pleins de petites touffes de gaz, autour d'un cœur jaune et calme.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Grande Ourse"
+    },
+    {
+     "label": "Distance",
+     "value": "46 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_2841",
+   "credit": "NASA/JPL-Caltech",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Spiral%20Galaxy%20NGC%202841.jpg"
+  },
+  {
+   "key": "ngc:2899",
+   "set": "NGC",
+   "name": "NGC 2899",
+   "family": "Nébuleuse planétaire",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Deux ailes de gaz rouge très fines, sculptées par une étoile qui s'éteint.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Voiles"
+    },
+    {
+     "label": "Distance",
+     "value": "3 300 a.-l."
+    }
+   ],
+   "photo": "ngc_2899",
+   "credit": "solomon from USA",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%202899.png"
+  },
+  {
+   "key": "ngc:2997",
+   "set": "NGC",
+   "name": "NGC 2997",
+   "family": "Galaxie spirale",
+   "rarity": "Poussière",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Une grande spirale vue de face, au cœur entouré d'un collier d'amas.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Machine pneumatique"
+    },
+    {
+     "label": "Distance",
+     "value": "22,8 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_2997",
+   "credit": "ESO",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%202997%20ESO.jpg"
+  },
+  {
+   "key": "ngc:3077",
+   "set": "NGC",
+   "name": "NGC 3077",
+   "family": "Galaxie irrégulière",
+   "rarity": "Poussière",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Une petite galaxie secouée par ses grandes voisines, M81 et M82.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Grande Ourse"
+    },
+    {
+     "label": "Distance",
+     "value": "12,8 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_3077",
+   "credit": "ESA/Hubble & NASA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%203077%20%28HST%29.jpg"
+  },
+  {
+   "key": "ngc:3184",
+   "set": "NGC",
+   "name": "NGC 3184",
+   "family": "Galaxie spirale",
+   "rarity": "Poussière",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Une spirale vue de face où l'on a déjà vu exploser plusieurs supernovas.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Grande Ourse"
+    },
+    {
+     "label": "Distance",
+     "value": "28,4 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_3184",
+   "credit": "Sloan Digital Sky Survey",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC3184%20-%20SDSS%20DR14%20%28panorama%29.jpg"
+  },
+  {
+   "key": "ngc:3310",
+   "set": "NGC",
+   "name": "NGC 3310",
+   "family": "Galaxie spirale",
+   "rarity": "Poussière",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Elle a dû avaler une petite galaxie : son cœur forme des étoiles à toute allure.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Grande Ourse"
+    },
+    {
+     "label": "Distance",
+     "value": "55,6 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_3310",
+   "credit": "NASA and The Hubble Heritage Team (STScI/AURA)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%203310.jpg"
+  },
+  {
+   "key": "ngc:3314",
+   "set": "NGC",
+   "name": "NGC 3314",
+   "family": "Galaxie spirale",
+   "rarity": "Poussière",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Deux galaxies parfaitement alignées : l'une se voit à travers l'autre.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Hydre"
+    },
+    {
+     "label": "Distance",
+     "value": "217,6 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_3314",
+   "credit": "NASA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Galactic%20Silhouettes.jpg"
+  },
+  {
+   "key": "ngc:3324",
+   "set": "NGC",
+   "name": "Falaises cosmiques",
+   "family": "Nébuleuse",
+   "rarity": "Supernova",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Le télescope James Webb y a vu des falaises de gaz hautes de plusieurs années-lumière.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 3324"
+    },
+    {
+     "label": "Constellation",
+     "value": "Carène"
+    },
+    {
+     "label": "Distance",
+     "value": "7 500 a.-l."
+    }
+   ],
+   "photo": "ngc_3324",
+   "credit": "Image: National Aeronautics and Space Administration (a U.S. federal government agency; https://www.nasa.gov/) European space agency (https://www.esa.int/), Canadian Space Agency (https://www.asc-csa.",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Cosmic%20Cliffs%20in%20the%20Carina%20Nebula%20-%20left.png"
+  },
+  {
+   "key": "ngc:3521",
+   "set": "NGC",
+   "name": "NGC 3521",
+   "family": "Galaxie spirale",
+   "rarity": "Poussière",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Une spirale toute duveteuse, aux bras courts et nombreux.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Lion"
+    },
+    {
+     "label": "Distance",
+     "value": "43 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_3521",
+   "credit": "R. Jay GaBany",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%203521-%20the%20Bubble%20galaxy.jpg"
+  },
+  {
+   "key": "ngc:3576",
+   "set": "NGC",
+   "name": "Nébuleuse de la Statue de la Liberté",
+   "family": "Nébuleuse",
+   "rarity": "Lunaire",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Un nuage de gaz brillant qui rappelle la Statue de la Liberté, flambeau levé.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 3576"
+    },
+    {
+     "label": "Constellation",
+     "value": "Carène"
+    },
+    {
+     "label": "Distance",
+     "value": "8 200 a.-l."
+    }
+   ],
+   "photo": "ngc_3576",
+   "credit": "ESO",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:ESO-NGC%203576-phot-17b-08-normal.jpg"
+  },
+  {
+   "key": "ngc:3603",
+   "set": "NGC",
+   "name": "NGC 3603",
+   "family": "Nébuleuse",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "L'un des amas les plus massifs de notre Galaxie, entouré de gaz qu'il éclaire.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Carène"
+    },
+    {
+     "label": "Distance",
+     "value": "3 300 a.-l."
+    }
+   ],
+   "photo": "ngc_3603",
+   "credit": "Image Credit: NASA, ESA, and the Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%203603%20Nebula.jpg"
+  },
+  {
+   "key": "ngc:3628",
+   "set": "NGC",
+   "name": "Galaxie du Hamburger",
+   "family": "Galaxie spirale",
+   "rarity": "Stellaire",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Vue par la tranche, avec sa bande de poussière, on dirait un hamburger.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 3628"
+    },
+    {
+     "label": "Constellation",
+     "value": "Lion"
+    },
+    {
+     "label": "Distance",
+     "value": "26,1 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_3628",
+   "credit": "Fryns",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC3628%20Zoom.jpg"
+  },
+  {
+   "key": "ngc:3918",
+   "set": "NGC",
+   "name": "Nébuleuse de la Planète bleue",
+   "family": "Nébuleuse planétaire",
+   "rarity": "Lunaire",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Une petite bulle bleue, qu'on prend facilement pour une planète au télescope.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 3918"
+    },
+    {
+     "label": "Constellation",
+     "value": "Centaure"
+    },
+    {
+     "label": "Distance",
+     "value": "4 900 a.-l."
+    }
+   ],
+   "photo": "ngc_3918",
+   "credit": "ESA/Hubble and NASA",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Planetary%20nebula%20NGC%203918.jpg"
+  },
+  {
+   "key": "ngc:4013",
+   "set": "NGC",
+   "name": "NGC 4013",
+   "family": "Galaxie spirale",
+   "rarity": "Poussière",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Vue parfaitement par la tranche, coupée en deux par une ligne de poussière.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Grande Ourse"
+    },
+    {
+     "label": "Distance",
+     "value": "58,7 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_4013",
+   "credit": "https://esahubble.org/images/opo0107a/",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%204013HSTPart.jpg"
+  },
+  {
+   "key": "ngc:4151",
+   "set": "NGC",
+   "name": "Œil de Sauron",
+   "family": "Galaxie spirale",
+   "rarity": "Lunaire",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Son cœur brille comme un œil, autour d'un trou noir qui dévore du gaz.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 4151"
+    },
+    {
+     "label": "Constellation",
+     "value": "Chiens de chasse"
+    },
+    {
+     "label": "Distance",
+     "value": "12,7 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_4151",
+   "credit": "NASA's Scientific Visualization Studio - null",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:XRISM%20Spots%20Iron%20Fingerprints%20in%20Nearby%20Active%20Galaxy%20%28SVS14584%20-%20n4151%20lg%29.jpg"
+  },
+  {
+   "key": "ngc:4414",
+   "set": "NGC",
+   "name": "NGC 4414",
+   "family": "Galaxie spirale",
+   "rarity": "Lunaire",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Une galaxie toute duveteuse, sans grands bras nets, comme un nuage de coton.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Chevelure de Bérénice"
+    },
+    {
+     "label": "Distance",
+     "value": "62 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_4414",
+   "credit": "The Hubble Heritage Team (AURA/STScI/NASA)NASA Headquarters - Greatest Images of NASA (NASA-HQ-GRIN)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%204414%20%28NASA-med%29.jpg"
+  },
+  {
+   "key": "ngc:4567",
+   "set": "NGC",
+   "name": "Jumelles siamoises",
+   "family": "Galaxie spirale",
+   "rarity": "Lunaire",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Deux galaxies collées l'une à l'autre : on les appelle les jumelles siamoises.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 4567"
+    },
+    {
+     "label": "Constellation",
+     "value": "Vierge"
+    },
+    {
+     "label": "Distance",
+     "value": "115,8 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_4567",
+   "credit": "Judy Schmidt from USA",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%204567%20%26%204568.png"
+  },
+  {
+   "key": "ngc:4622",
+   "set": "NGC",
+   "name": "Galaxie à rebours",
+   "family": "Galaxie spirale",
+   "rarity": "Lunaire",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Une galaxie qui semble tourner à l'envers, ses bras pointant dans le mauvais sens.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 4622"
+    },
+    {
+     "label": "Constellation",
+     "value": "Centaure"
+    },
+    {
+     "label": "Distance",
+     "value": "197 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_4622",
+   "credit": "NASA and The Hubble Heritage Team (STScI/AURA)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%204622HSTFull.jpg"
+  },
+  {
+   "key": "ngc:4656",
+   "set": "NGC",
+   "name": "Galaxie de la Crosse de hockey",
+   "family": "Galaxie spirale",
+   "rarity": "Lunaire",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Tordue par sa voisine, elle a pris la forme d'une crosse de hockey.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 4656"
+    },
+    {
+     "label": "Constellation",
+     "value": "Chiens de chasse"
+    },
+    {
+     "label": "Distance",
+     "value": "17,9 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_4656",
+   "credit": "NASA/JPL-Caltech",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%204656GALEX.jpg"
+  },
+  {
+   "key": "ngc:4676",
+   "set": "NGC",
+   "name": "Galaxies des Souris",
+   "family": "Galaxies en collision",
+   "rarity": "Nébuleuse",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Deux galaxies qui s'étirent de longues queues : on les appelle les Souris.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 4676"
+    },
+    {
+     "label": "Constellation",
+     "value": "Chevelure de Bérénice"
+    },
+    {
+     "label": "Distance",
+     "value": "331 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_4676",
+   "credit": "NASA, H. Ford (JHU), G. Illingworth (UCSC/LO), M.Clampin (STScI), G. Hartig (STScI), the ACS Science Team, and ESA. . The ACS Science Team: H. Ford, G. Illingworth, M. Clampin, G. Hartig, T. Allen, K.",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:The%20Mice-NGC%204676%20%28ACS%20Full%20Field%20Image%29%20%28heic0206h%29.jpg"
+  },
+  {
+   "key": "ngc:4993",
+   "set": "NGC",
+   "name": "NGC 4993",
+   "family": "Galaxie elliptique",
+   "rarity": "Nébuleuse",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Ici, deux étoiles à neutrons sont entrées en collision : on a même capté leurs ondes gravitationnelles.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Hydre"
+    },
+    {
+     "label": "Distance",
+     "value": "129,1 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_4993",
+   "credit": "ESO/A.J. Levan, N.R. Tanvir",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Eso1733b.jpg"
+  },
+  {
+   "key": "ngc:5189",
+   "set": "NGC",
+   "name": "NGC 5189",
+   "family": "Nébuleuse planétaire",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Une étoile double a dessiné cette spirale de gaz en mourant.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Mouche"
+    },
+    {
+     "label": "Distance",
+     "value": "5 500 a.-l."
+    }
+   ],
+   "photo": "ngc_5189",
+   "credit": "ESO",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Potw1012a.jpg"
+  },
+  {
+   "key": "ngc:5195",
+   "set": "NGC",
+   "name": "NGC 5195",
+   "family": "Galaxie lenticulaire",
+   "rarity": "Poussière",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "La petite voisine que la galaxie du Tourbillon tire par le bras.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Chiens de chasse"
+    },
+    {
+     "label": "Distance",
+     "value": "25 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_5195",
+   "credit": "NASA, ESA, S. Beckwith (STScI), and The Hubble Heritage Team STScI/AURA)",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Messier51.jpg"
+  },
+  {
+   "key": "ngc:5253",
+   "set": "NGC",
+   "name": "NGC 5253",
+   "family": "Galaxie naine",
+   "rarity": "Poussière",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Une petite galaxie naine qui fabrique des amas d'étoiles géants.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Centaure"
+    },
+    {
+     "label": "Distance",
+     "value": "13 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_5253",
+   "credit": "ESA/Hubble & NASA Acknowledgement: N. Sulzenauer",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:A%20Peculiar%20Compact%20Blue%20Dwarf%20Galaxy.jpg"
+  },
+  {
+   "key": "ngc:5315",
+   "set": "NGC",
+   "name": "NGC 5315",
+   "family": "Nébuleuse planétaire",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Une étoile mourante entourée de gaz chaud, comme une fleur aux pétales bleus.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Compas"
+    },
+    {
+     "label": "Distance",
+     "value": "7 000 a.-l."
+    }
+   ],
+   "photo": "ngc_5315",
+   "credit": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%205315HSTfull.jpg"
+  },
+  {
+   "key": "ngc:5474",
+   "set": "NGC",
+   "name": "NGC 5474",
+   "family": "Galaxie naine",
+   "rarity": "Poussière",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Une galaxie naine tirée de travers par sa grande voisine, la galaxie du Moulinet.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Grande Ourse"
+    },
+    {
+     "label": "Distance",
+     "value": "18,3 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_5474",
+   "credit": "Credit:T.A. Rector/University of Alaska Anchorage, H. Schweiker/WIYN and NOIRLab/NSF/AURA",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC5474%20-%20Noao-ngc5474.jpg"
+  },
+  {
+   "key": "ngc:5907",
+   "set": "NGC",
+   "name": "Galaxie de l'Écharde",
+   "family": "Galaxie spirale",
+   "rarity": "Lunaire",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Une galaxie si fine, vue par la tranche, qu'on dirait une écharde de lumière.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 5907"
+    },
+    {
+     "label": "Constellation",
+     "value": "Dragon"
+    },
+    {
+     "label": "Distance",
+     "value": "42,2 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_5907",
+   "credit": "Sloan Digital Sky Survey",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC5906%20-%20SDSS%20DR14%20%28panorama%29.jpg"
+  },
+  {
+   "key": "ngc:6153",
+   "set": "NGC",
+   "name": "NGC 6153",
+   "family": "Nébuleuse planétaire",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Une bulle de gaz à peine visible, cachée derrière la poussière du Scorpion.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Scorpion"
+    },
+    {
+     "label": "Distance",
+     "value": "4 000 a.-l."
+    }
+   ],
+   "photo": "ngc_6153",
+   "credit": "Fabian RRRR",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%206153%20hst%2008594%20R656GB502.png"
+  },
+  {
+   "key": "ngc:6164",
+   "set": "NGC",
+   "name": "NGC 6164",
+   "family": "Nébuleuse",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Une étoile énorme a soufflé autour d'elle deux lobes de gaz, comme des ailes.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Règle"
+    },
+    {
+     "label": "Distance",
+     "value": "4 200 a.-l."
+    }
+   ],
+   "photo": "ngc_6164",
+   "credit": "ESO/VPHAS+ team. Acknowledgement: CASU",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC6164%2C%20NGC6165%20-%20VST%20-%20Eso2407a.jpg"
+  },
+  {
+   "key": "ngc:6188",
+   "set": "NGC",
+   "name": "Dragons de l'Autel",
+   "family": "Nébuleuse",
+   "rarity": "Lunaire",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Les vents de jeunes étoiles sculptent ici deux dragons de gaz qui se font face.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 6188"
+    },
+    {
+     "label": "Constellation",
+     "value": "Autel"
+    },
+    {
+     "label": "Distance",
+     "value": "4 000 a.-l."
+    }
+   ],
+   "photo": "ngc_6188",
+   "credit": "Rbarba",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rgb-ngc6193.jpg"
+  },
+  {
+   "key": "ngc:6210",
+   "set": "NGC",
+   "name": "Nébuleuse de la Tortue",
+   "family": "Nébuleuse planétaire",
+   "rarity": "Lunaire",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Une tortue de gaz bleu, née du dernier souffle d'une étoile comme le Soleil.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 6210"
+    },
+    {
+     "label": "Constellation",
+     "value": "Hercule"
+    },
+    {
+     "label": "Distance",
+     "value": "7 400 a.-l."
+    }
+   ],
+   "photo": "ngc_6210",
+   "credit": "ESA/Hubble and NASA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%206210%20HST.tif"
+  },
+  {
+   "key": "ngc:6240",
+   "set": "NGC",
+   "name": "NGC 6240",
+   "family": "Galaxies en collision",
+   "rarity": "Poussière",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Deux galaxies qui fusionnent, avec deux trous noirs géants au centre.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Ophiuchus"
+    },
+    {
+     "label": "Distance",
+     "value": "343,8 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_6240",
+   "credit": "NASA, ESA, the Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration, and A. Evans (University of Virginia, Charlottesville/NRAO/Stony Brook University)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Hubble%20Interacting%20Galaxy%20NGC%206240%20%282008-04-24%29.jpg"
+  },
+  {
+   "key": "ngc:6334",
+   "set": "NGC",
+   "name": "Nébuleuse de la Patte de Chat",
+   "family": "Nébuleuse",
+   "rarity": "Stellaire",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Quatre nuages roses forment l'empreinte d'un chat géant, dans le Scorpion.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 6334"
+    },
+    {
+     "label": "Constellation",
+     "value": "Scorpion"
+    },
+    {
+     "label": "Distance",
+     "value": "5 500 a.-l."
+    }
+   ],
+   "photo": "ngc_6334",
+   "credit": "europeanspaceagency",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cat%E2%80%99s%20Paw%20Nebula%20%28NIRCam%29%20%2854645952928%29.jpg"
+  },
+  {
+   "key": "ngc:6357",
+   "set": "NGC",
+   "name": "Nébuleuse du Homard",
+   "family": "Nébuleuse",
+   "rarity": "Stellaire",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Une pouponnière d'étoiles géantes, qu'on surnomme aussi « Guerre et Paix ».",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 6357"
+    },
+    {
+     "label": "Constellation",
+     "value": "Scorpion"
+    },
+    {
+     "label": "Distance",
+     "value": "5 500 a.-l."
+    }
+   ],
+   "photo": "ngc_6357",
+   "credit": "NASA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Cosmic%20%E2%80%98Winter%E2%80%99%20Wonderland.jpg"
+  },
+  {
+   "key": "ngc:6369",
+   "set": "NGC",
+   "name": "Nébuleuse du Petit Fantôme",
+   "family": "Nébuleuse planétaire",
+   "rarity": "Lunaire",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Un petit fantôme de gaz, presque invisible au télescope d'amateur.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 6369"
+    },
+    {
+     "label": "Constellation",
+     "value": "Ophiuchus"
+    },
+    {
+     "label": "Distance",
+     "value": "3 700 a.-l."
+    }
+   ],
+   "photo": "ngc_6369",
+   "credit": "NASA and The Hubble Heritage Team (STScI/AURA)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%206369HST.jpg"
+  },
+  {
+   "key": "ngc:6537",
+   "set": "NGC",
+   "name": "Nébuleuse de l'Araignée rouge",
+   "family": "Nébuleuse planétaire",
+   "rarity": "Stellaire",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Une étoile mourante a tissé une toile rouge de gaz : voici l'Araignée.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 6537"
+    },
+    {
+     "label": "Constellation",
+     "value": "Sagittaire"
+    },
+    {
+     "label": "Distance",
+     "value": "3 000 a.-l."
+    }
+   ],
+   "photo": "ngc_6537",
+   "credit": "ESA & Garrelt Mellema (Leiden University, the Netherlands)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC6537.jpg"
+  },
+  {
+   "key": "ngc:6559",
+   "set": "NGC",
+   "name": "NGC 6559",
+   "family": "Nébuleuse",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Un coin de la Voie lactée où le gaz rouge, la poussière bleue et le noir se mêlent.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Sagittaire"
+    },
+    {
+     "label": "Distance",
+     "value": "5 000 a.-l."
+    }
+   ],
+   "photo": "ngc_6559",
+   "credit": "ESO",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The%20star%20formation%20region%20NGC%206559.jpg"
+  },
+  {
+   "key": "ngc:6572",
+   "set": "NGC",
+   "name": "NGC 6572",
+   "family": "Nébuleuse planétaire",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Une petite perle verte qui brille fort, posée dans Ophiuchus.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Ophiuchus"
+    },
+    {
+     "label": "Distance",
+     "value": "5 700 a.-l."
+    }
+   ],
+   "photo": "ngc_6572",
+   "credit": "ESA/Hubble & NASA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%206572.jpg"
+  },
+  {
+   "key": "ngc:6751",
+   "set": "NGC",
+   "name": "Nébuleuse de l'Œil qui brille",
+   "family": "Nébuleuse planétaire",
+   "rarity": "Lunaire",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Un grand œil de gaz qui semble nous regarder depuis la constellation de l'Aigle.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 6751"
+    },
+    {
+     "label": "Constellation",
+     "value": "Aigle"
+    },
+    {
+     "label": "Distance",
+     "value": "8 400 a.-l."
+    }
+   ],
+   "photo": "ngc_6751",
+   "credit": "NASA, The Hubble Heritage Team (STScI/AURA)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC6751.jpg"
+  },
+  {
+   "key": "ngc:6781",
+   "set": "NGC",
+   "name": "NGC 6781",
+   "family": "Nébuleuse planétaire",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Un anneau de gaz rouge et doré, comme une bague tombée dans l'Aigle.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Aigle"
+    },
+    {
+     "label": "Distance",
+     "value": "2 300 a.-l."
+    }
+   ],
+   "photo": "ngc_6781",
+   "credit": "ESO",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC-6781.jpg"
+  },
+  {
+   "key": "ngc:6791",
+   "set": "NGC",
+   "name": "NGC 6791",
+   "family": "Amas ouvert",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "BFD8FF",
+   "c2": "3A5A9A",
+   "size": 0.7,
+   "flavor": "L'un des amas ouverts les plus vieux et les plus riches en métaux de la Galaxie.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Lyre"
+    },
+    {
+     "label": "Distance",
+     "value": "22 600 a.-l."
+    }
+   ],
+   "photo": "ngc_6791",
+   "credit": "NASA/Ames/JPL-Caltech",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%206791%20cluster.jpg"
+  },
+  {
+   "key": "ngc:6814",
+   "set": "NGC",
+   "name": "NGC 6814",
+   "family": "Galaxie spirale",
+   "rarity": "Poussière",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Une belle spirale vue de face, avec un trou noir très actif en son centre.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Aigle"
+    },
+    {
+     "label": "Distance",
+     "value": "74,4 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_6814",
+   "credit": "ESA/Hubble & NASA Acknowledgement: Judy Schmidt (Geckzilla)",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:A%20spiral%20snowflake.jpg"
+  },
+  {
+   "key": "ngc:6820",
+   "set": "NGC",
+   "name": "NGC 6820",
+   "family": "Nébuleuse",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Des piliers de gaz sombres pointent vers les étoiles qui les grignotent.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Petit Renard"
+    },
+    {
+     "label": "Distance",
+     "value": "6 000 a.-l."
+    }
+   ],
+   "photo": "ngc_6820",
+   "credit": "Hewholooks",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sh%202-86RGBHaRGBHunter.jpg"
+  },
+  {
+   "key": "ngc:6872",
+   "set": "NGC",
+   "name": "Galaxie du Condor",
+   "family": "Galaxie spirale",
+   "rarity": "Lunaire",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "L'une des plus grandes galaxies spirales connues, étirée comme un condor en vol.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 6872"
+    },
+    {
+     "label": "Constellation",
+     "value": "Paon"
+    },
+    {
+     "label": "Distance",
+     "value": "212 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_6872",
+   "credit": "ESO/VLT, Judy Schmidt",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%206872.png"
+  },
+  {
+   "key": "ngc:6886",
+   "set": "NGC",
+   "name": "NGC 6886",
+   "family": "Nébuleuse planétaire",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Une petite nébuleuse ronde et lointaine, dans la discrète constellation de la Flèche.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Flèche"
+    },
+    {
+     "label": "Distance",
+     "value": "14 200 a.-l."
+    }
+   ],
+   "photo": "ngc_6886",
+   "credit": "ESA/Hubble & NASA",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%206886.jpg"
+  },
+  {
+   "key": "ngc:6914",
+   "set": "NGC",
+   "name": "NGC 6914",
+   "family": "Nébuleuse",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Un petit nuage de poussière bleue perdu dans les grands nuages rouges du Cygne.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Cygne"
+    },
+    {
+     "label": "Distance",
+     "value": "6 000 a.-l."
+    }
+   ],
+   "photo": "ngc_6914",
+   "credit": "Credit Line and Copyright Adam Block/Mount Lemmon SkyCenter/University of Arizona",
+   "license": "CC BY-SA 3.0 us",
+   "source": "https://commons.wikimedia.org/wiki/File:N6914s.jpg"
+  },
+  {
+   "key": "ngc:7008",
+   "set": "NGC",
+   "name": "Nébuleuse du Fœtus",
+   "family": "Nébuleuse planétaire",
+   "rarity": "Lunaire",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Une nébuleuse en forme de bébé recroquevillé, dans le Cygne.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 7008"
+    },
+    {
+     "label": "Constellation",
+     "value": "Cygne"
+    },
+    {
+     "label": "Distance",
+     "value": "2 800 a.-l."
+    }
+   ],
+   "photo": "ngc_7008",
+   "credit": "Hewholooks",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC7008Hunter1.jpg"
+  },
+  {
+   "key": "ngc:7026",
+   "set": "NGC",
+   "name": "Nébuleuse du Cheeseburger",
+   "family": "Nébuleuse planétaire",
+   "rarity": "Lunaire",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Une étoile mourante a craché deux jets de gaz, comme un cheeseburger cosmique.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 7026"
+    },
+    {
+     "label": "Constellation",
+     "value": "Cygne"
+    },
+    {
+     "label": "Distance",
+     "value": "7 700 a.-l."
+    }
+   ],
+   "photo": "ngc_7026",
+   "credit": "ESA/Hubble & NASA Acknowledgement: Linda Morgan-O'Connor",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%207026%20HST.jpg"
+  },
+  {
+   "key": "ngc:7027",
+   "set": "NGC",
+   "name": "NGC 7027",
+   "family": "Nébuleuse planétaire",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "L'une des plus jeunes nébuleuses planétaires connues : elle n'a que 600 ans.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Cygne"
+    },
+    {
+     "label": "Distance",
+     "value": "3 000 a.-l."
+    }
+   ],
+   "photo": "ngc_7027",
+   "credit": "Credit: NASA, ESA, and J. Kastner (RIT)",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC7027%20-%20HST%20-%20Heic2011c.tif"
+  },
+  {
+   "key": "ngc:7129",
+   "set": "NGC",
+   "name": "NGC 7129",
+   "family": "Nébuleuse",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Une rose bleutée de poussière, éclairée par une famille de jeunes étoiles.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Céphée"
+    },
+    {
+     "label": "Distance",
+     "value": "3 000 a.-l."
+    }
+   ],
+   "photo": "ngc_7129",
+   "credit": "Jschulman555",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC7129.jpg"
+  },
+  {
+   "key": "ngc:7320",
+   "set": "NGC",
+   "name": "Quintette de Stephan (NGC 7320)",
+   "family": "Galaxie spirale",
+   "rarity": "Lunaire",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Membre du Quintette de Stephan, elle est en fait bien plus proche que les quatre autres.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 7320"
+    },
+    {
+     "label": "Constellation",
+     "value": "Pégase"
+    },
+    {
+     "label": "Distance",
+     "value": "47 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_7320",
+   "credit": "NASA, ESA, and the Hubble SM4 ERO Team",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%207320.jpg"
+  },
+  {
+   "key": "ngc:7354",
+   "set": "NGC",
+   "name": "NGC 7354",
+   "family": "Nébuleuse planétaire",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Une coquille de gaz avec des jets qui partent dans deux directions.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Céphée"
+    },
+    {
+     "label": "Distance",
+     "value": "5 500 a.-l."
+    }
+   ],
+   "photo": "ngc_7354",
+   "credit": "ESA/Hubble & NASA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Smoky%20Shells.jpg"
+  },
+  {
+   "key": "ngc:7380",
+   "set": "NGC",
+   "name": "Nébuleuse du Sorcier",
+   "family": "Nébuleuse",
+   "rarity": "Lunaire",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Un sorcier de gaz et de poussière, avec son chapeau pointu, garde un jeune amas.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 7380"
+    },
+    {
+     "label": "Constellation",
+     "value": "Céphée"
+    },
+    {
+     "label": "Distance",
+     "value": "8 000 a.-l."
+    }
+   ],
+   "photo": "ngc_7380",
+   "credit": "Hewholooks",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:SH2-142HunterWilson.jpg"
+  },
+  {
+   "key": "ngc:7538",
+   "set": "NGC",
+   "name": "NGC 7538",
+   "family": "Nébuleuse",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Un cocon de gaz où naissent des étoiles parmi les plus lourdes de la Galaxie.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Céphée"
+    },
+    {
+     "label": "Distance",
+     "value": "8 000 a.-l."
+    }
+   ],
+   "photo": "ngc_7538",
+   "credit": "KPNO/NOIRLab/NSF/AURA/Fred Calvert/Adam Block",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%207538%20%28noao-n7538calvert%29.jpg"
+  },
+  {
+   "key": "ngc:7714",
+   "set": "NGC",
+   "name": "NGC 7714",
+   "family": "Galaxie spirale",
+   "rarity": "Poussière",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Une galaxie spirale déformée par le passage d'une voisine, avec un anneau d'étoiles.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Poissons"
+    },
+    {
+     "label": "Distance",
+     "value": "130,1 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_7714",
+   "credit": "Own work",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ngc7714-hst-R814G555B380.jpg"
+  },
+  {
+   "key": "ngc:7742",
+   "set": "NGC",
+   "name": "Galaxie de l'Œuf au plat",
+   "family": "Galaxie spirale",
+   "rarity": "Lunaire",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Un anneau d'étoiles bleues autour d'un cœur jaune : un œuf au plat cosmique.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 7742"
+    },
+    {
+     "label": "Constellation",
+     "value": "Pégase"
+    },
+    {
+     "label": "Distance",
+     "value": "72 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_7742",
+   "credit": "Hubble Heritage Team (AURA/STScI/NASA/ESA)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Seyfert%20Galaxy%20NGC%207742.jpg"
+  },
+  {
+   "key": "ngc:7789",
+   "set": "NGC",
+   "name": "Rose de Caroline",
+   "family": "Amas ouvert",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "BFD8FF",
+   "c2": "3A5A9A",
+   "size": 0.7,
+   "flavor": "Ses étoiles dessinent les pétales d'une rose : la Rose de Caroline.",
+   "stats": [
+    {
+     "label": "Catalogue",
+     "value": "NGC 7789"
+    },
+    {
+     "label": "Constellation",
+     "value": "Cassiopée"
+    },
+    {
+     "label": "Distance",
+     "value": "7 600 a.-l."
+    }
+   ],
+   "photo": "ngc_7789",
+   "credit": "Bortle7",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ngc%207789%20carolines%20rose%202024%2010%2004%2095x180s%20iso640%20bortle4.jpg"
+  },
+  {
+   "key": "ngc:7793",
+   "set": "NGC",
+   "name": "NGC 7793",
+   "family": "Galaxie spirale",
+   "rarity": "Poussière",
+   "visual": "Galaxy",
+   "c1": "9FB8FF",
+   "c2": "3A4A9A",
+   "size": 0.7,
+   "flavor": "Une galaxie spirale floconneuse, toute proche, dans le Sculpteur.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Sculpteur"
+    },
+    {
+     "label": "Distance",
+     "value": "13,4 millions d'a.-l."
+    }
+   ],
+   "photo": "ngc_7793",
+   "credit": "ESO",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Phot-14b-09-fullres%202.JPG"
+  },
+  {
+   "key": "ngc:7822",
+   "set": "NGC",
+   "name": "NGC 7822",
+   "family": "Nébuleuse",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF6FA8",
+   "c2": "5A2A8A",
+   "size": 0.7,
+   "flavor": "Des montagnes de gaz rongées par des étoiles chaudes, dans Céphée.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Céphée"
+    },
+    {
+     "label": "Distance",
+     "value": "3 000 a.-l."
+    }
+   ],
+   "photo": "ngc_7822",
+   "credit": "Credit: Davide De Martin & the ESA/ESO/NASA Photoshop FITS Liberator",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cederblad%20214%20and%20NGC%207822%20Nebulae%20-%20Davidedemartin%206.jpg"
+  },
+  {
    "key": "explo:sputnik-1",
    "set": "EXPLORATION",
    "name": "Spoutnik 1",
@@ -14780,7 +17674,7 @@
    "set": "ASTRONAUTES",
    "name": "Thomas Pesquet",
    "family": "Spationaute",
-   "rarity": "Stellaire",
+   "rarity": "Supernova",
    "visual": "Star",
    "c1": "C8D2E0",
    "c2": "4A5568",

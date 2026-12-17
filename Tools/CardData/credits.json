@@ -155,14 +155,14 @@
  },
  {
   "key": "planet:saturn",
-  "photo": "planet_saturn.png",
-  "file": "Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png",
+  "photo": "planet_saturn.jpg",
+  "file": "Saturn_with_auroras.jpg",
   "license": "Public domain",
-  "artist": "NASA / JPL-Caltech / SSI / color composite by Gordan Ugarkovic",
-  "credit": "https://www.planetary.org/space-images/saturn_globe_rings_open_ugodan",
-  "source": "https://commons.wikimedia.org/wiki/File:Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png",
-  "w": 5500,
-  "h": 2200
+  "artist": "NASA, ESA, J. Clarke (Boston University), and Z. Levay (STScI)",
+  "credit": "http://hubblesite.org/gallery/album/solar_system/pr2005006b/",
+  "source": "https://commons.wikimedia.org/wiki/File:Saturn_with_auroras.jpg",
+  "w": 2261,
+  "h": 1696
  },
  {
   "key": "moon:mimas",

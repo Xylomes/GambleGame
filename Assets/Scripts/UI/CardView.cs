@@ -30,7 +30,7 @@ public class CardView : MonoBehaviour
     [SerializeField] float shinePeriod = 4f;     // secondes entre deux passages
 
     [Header("Photo")]
-    [SerializeField] AspectRatioFitter artFitter;      // la photo entre entière dans le cadre (sans être coupée)
+    [SerializeField] AspectRatioFitter artFitter;      // la photo remplit le cadre (bords coupés), sauf si elle est très large
     [SerializeField] GameObject fullArtGroup;          // pleine carte (Nébuleuse, Supernova) : photo + ombre en bas
     [SerializeField] RawImage fullArt;
     [SerializeField] AspectRatioFitter fullArtFitter;
@@ -108,18 +108,21 @@ public class CardView : MonoBehaviour
         // ---------- Recto ----------
         frame.color = prismatic ? Color.white : rc;
         frame.material = (r >= (int)Rarity.Supernova || prismatic) ? Proc.Hdr(1.45f) : null; // le cadre lui-même brille
-        // Photo : dans le cadre (cartes peu rares) ou sur toute la carte (Nébuleuse, Supernova)
-        bool full = card.FullArt;
+        // Photo : dans le cadre (cartes peu rares) ou sur toute la carte (Nébuleuse, Supernova,
+        // et toute photo haute ou carrée, qui laisserait des bandes noires dans le cadre, plus large que haut)
+        var photo = Proc.Photo(card);
+        float aspect = photo != null ? photo.width / (float)photo.height : 1f;
+        bool full = card.FullArt || (photo != null && aspect < 1.2f);
         artBorder.gameObject.SetActive(!full);
         fullArtGroup.SetActive(full);
         inner.color = full ? new Color(0.01f, 0.01f, 0.03f) : Color.Lerp(new Color(0.03f, 0.03f, 0.08f), rc, 0.12f);
         artBorder.color = Color.Lerp(rc, Color.black, 0.45f);
         var target = full ? fullArt : art;
-        var photo = Proc.Photo(card);
-        float aspect = photo != null ? photo.width / (float)photo.height : 1f;
         (full ? fullArtFitter : artFitter).aspectRatio = aspect;
-        // Pleine carte : la photo remplit le haut de la carte, sauf si elle est très large (Saturne et ses anneaux) : alors elle entre entière
-        fullArtFitter.aspectMode = aspect > 1.3f ? AspectRatioFitter.AspectMode.FitInParent : AspectRatioFitter.AspectMode.EnvelopeParent;
+        // Pleine carte : la photo remplit toujours toute la zone (côtés coupés si elle est large), sinon on voit le bord de l'image
+        fullArtFitter.aspectMode = AspectRatioFitter.AspectMode.EnvelopeParent;
+        // Cadre : la photo le remplit (bords coupés), sauf si elle est beaucoup plus large que lui : alors elle entre entière
+        artFitter.aspectMode = aspect > 1.75f ? AspectRatioFitter.AspectMode.FitInParent : AspectRatioFitter.AspectMode.EnvelopeParent;
         Proc.RequestArt(card, target); // photo tout de suite ; illustration générée dans les frames suivantes
 
         nameText.text = card.name;
@@ -149,10 +152,10 @@ public class CardView : MonoBehaviour
         rarityBadgeOutline.effectColor = new Color(rc.r, rc.g, rc.b, 0.9f);
 
         // Bord métallique pour les plus rares, teinté de la couleur de la rareté ; bord arc-en-ciel épais pour toute carte prismatique
-        goldFoil.gameObject.SetActive(full || prismatic);
+        goldFoil.gameObject.SetActive(card.FullArt || prismatic);   // bord métallique : cartes rares seulement
         goldFoil.texture = prismatic ? prismFoil : metalFoil;
         goldFoil.color = prismatic ? Color.white : Color.Lerp(rc, Color.white, foilWhiten);
-        float border = (full || prismatic) ? rareBorder : normalBorder;
+        float border = (card.FullArt || prismatic) ? rareBorder : normalBorder;
         foreach (var r2 in new[] { innerRect, (RectTransform)fullArtGroup.transform })
         { r2.offsetMin = new Vector2(border, border); r2.offsetMax = new Vector2(-border, -border); }
         if (goldFoil.gameObject.activeSelf) goldFoil.material = Proc.Hdr(prismatic ? 1.2f : r >= (int)Rarity.Supernova ? 1.35f : 1.15f);

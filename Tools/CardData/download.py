@@ -21,7 +21,7 @@ CHOICE = {
     "moon:deimos": "NASA-Deimos-MarsMoon-20090221.jpg", "dwarf:ceres": "Ceres - RC3 - Haulani Crater (22381131691) (cropped).jpg",
     "planet:jupiter": "Jupiter OPAL 2024.png", "moon:io": "Io highest resolution natural color.png",
     "moon:europa": "Europa-moon.jpg", "moon:ganymede": "Ganymede g1 true-edit1.jpg", "moon:callisto": "Callisto.jpg",
-    "planet:saturn": "Saturn global view from Cassini, rings open Better Colour.png", "moon:mimas": "Mimas Masked.jpg",
+    "planet:saturn": "Saturn with auroras.jpg"   # 17/12/2026 : l'ancienne (2,5 fois plus large que haute) était trop coupée en pleine carte, "moon:mimas": "Mimas Masked.jpg",
     "moon:enceladus": "PIA17202 - Approaching Enceladus.jpg", "moon:rhea": "PIA07763 Rhea full globe5.jpg",
     "moon:titan": "Titan in true color.jpg", "moon:iapetus": "Iapetus as seen by Cassini True Color.png",
     "planet:uranus": "Uranus Voyager2 color calibrated.png", "moon:miranda": "Voyager 2's best image of Miranda.jpg",

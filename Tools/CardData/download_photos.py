@@ -31,6 +31,7 @@ for obj in json.load(open(os.path.join(HERE, "catalog_%s.json" % NAME), encoding
     if not obj.get("photoInfo"): failed.append(key); print("PAS DE PHOTO", key, flush=True); continue
     p = obj["photoInfo"][0]
     small = p["width"] <= 1280   # Wikimedia renvoie l'original (limite plus stricte)
+    width = 960 if 960 < p["width"] <= 1280 else 1280   # 960 = autre taille standard : une miniature plutôt que l'original
     if BIG_ONLY and small: continue
     name = p["file"].removeprefix("File:")
     ext = os.path.splitext(name)[1].lower().replace(".jpeg", ".jpg")
@@ -38,14 +39,18 @@ for obj in json.load(open(os.path.join(HERE, "catalog_%s.json" % NAME), encoding
     photo = key.replace(":", "_") + ext
     final, tmp = os.path.join(DEST, photo), os.path.join(STAGE, photo)
     if os.path.exists(final) and not complete(final): os.remove(final)  # reste d'un essai interrompu
-    url = "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(name) + "?width=1280"  # taille standard de Wikimedia (les autres déclenchent des refus 429)
-    for attempt in range(5):
+    url = "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(name) + "?width=%d" % width  # taille standard de Wikimedia (les autres déclenchent des refus 429)
+    for attempt in range(2):   # 2 essais au plus : une photo qui bloque est sautée (liste à la fin), on ne s'acharne pas
         if complete(final) or complete(tmp): break
         time.sleep((60 if small else 8) + attempt * (300 if small else 30))  # poli avec Wikimedia, qui répond 429 (trop de demandes, 10 min de blocage) si on va trop vite (~20 photos en 2 min = bloqué)
-        subprocess.run(["curl", "-s", "--fail", "-L", "-A", UA, "-o", tmp, url])
+        code = subprocess.run(["curl", "-s", "--fail", "-L", "-A", UA, "-o", tmp, "-w", "%{http_code}", url],
+                              capture_output=True, text=True).stdout.strip()
+        if code != "200": print("  essai", attempt + 1, "raté (code", code + ")", key, flush=True)
+        if code == "429":   # bloqué : réessayer pendant le blocage le prolonge, on attend qu'il soit fini (10 min)
+            print("429 (trop de demandes), pause de 11 min", key, flush=True); time.sleep(660)
     else:
         if os.path.exists(tmp): os.remove(tmp)
-        failed.append(key); print("ÉCHEC", key, url, flush=True); continue
+        failed.append(key); print("BLOQUÉE, sautée :", key, url, flush=True); continue
     if complete(tmp): ready.append((tmp, final))
     credits.append({"key": key, "photo": photo, "file": name,
                     "license": p["license"], "artist": p["artist"][:200], "credit": p["credit"][:200],

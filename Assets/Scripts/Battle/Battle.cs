@@ -87,10 +87,13 @@ public static class Battle
         { "messier:m45",         new[] { "Sept Sœurs", "Frappe 7 fois au lieu de 3." } },
         { "caldwell:c63",        new[] { "Œil cosmique", "Soigne toute son équipe au lieu d'une seule carte." } },
         { "caldwell:c92",        new[] { "Renaissance", "Une fois par combat, ramène un allié K.O. avec un tiers de ses PV." } },
+        { "ngc:292",             new[] { "Galaxie voisine", "Au début, + PV et + attaque pour toutes les galaxies de son équipe." } },
+        { "ngc:3324",            new[] { "Pouponnière d'étoiles", "À la fin de chaque manche, + attaque pour toute son équipe." } },
         { "explo:apollo-11",     new[] { "Un petit pas", "Sa première attaque fait 2 fois plus de dégâts." } },
         { "explo:iss",           new[] { "Équipage", "Au début, + PV pour toute son équipe, encore plus avec des astronautes." } },
         { "explo:hubble",        new[] { "Œil de l'espace", "Ses tirs ne ratent jamais et ignorent l'armure." } },
         { "astronaut:gagarin",   new[] { "Poyekhali !", "Au début, + vitesse et + attaque pour toute son équipe." } },
+        { "astronaut:pesquet",   new[] { "Commandant de l'ISS", "Au début, + attaque pour toute son équipe, et + PV en plus si l'ISS est avec lui." } },
         { "astronaut:armstrong", new[] { "Premier pas", "Son bonus de Pilote compte double, et toute son équipe a + attaque." } },
     };
 
@@ -243,6 +246,16 @@ public static class Battle
                 foreach (var f in team) { f.maxHp = Mathf.RoundToInt(f.maxHp * k); f.hp = f.maxHp; }
                 Power(p);
             }
+            if ((p = Find(side, "astronaut:pesquet")) != null)
+            {
+                bool iss = Find(side, "explo:iss") != null;
+                foreach (var f in team)
+                {
+                    f.atk *= p.P(1.1f, 1.2f);
+                    if (iss) { f.maxHp = Mathf.RoundToInt(f.maxHp * p.P(1.1f, 1.2f)); f.hp = f.maxHp; }
+                }
+                Power(p);
+            }
             if ((p = Find(side, "astronaut:armstrong")) != null)
             {
                 foreach (var f in team) f.atk *= p.P(1.1f, 1.2f);
@@ -251,6 +264,12 @@ public static class Battle
             if ((p = Find(side, "moon:moon")) != null)
             {
                 foreach (var f in Team(1 - side)) f.spd *= p.P(0.8f, 0.65f);
+                Power(p);
+            }
+            if ((p = Find(side, "ngc:292")) != null)   // Galaxie voisine : les galaxies de l'équipe (elle comprise)
+            {
+                foreach (var f in team)
+                    if (f.card.family.StartsWith("Galax")) { f.maxHp = Mathf.RoundToInt(f.maxHp * p.P(1.15f, 1.25f)); f.hp = f.maxHp; f.atk *= p.P(1.15f, 1.25f); }
                 Power(p);
             }
         }
@@ -270,6 +289,8 @@ public static class Battle
         // ---------- Fin de manche ----------
         void EndOfRound(int side)
         {
+            var cliffs = Find(side, "ngc:3324");   // Pouponnière d'étoiles : + attaque à chaque manche
+            if (cliffs != null) { foreach (var f in Team(side)) if (f.Alive) f.atk *= cliffs.P(1.06f, 1.1f); Power(cliffs); }
             var earth = Find(side, "planet:earth");
             if (earth == null) return;
             bool any = false;
