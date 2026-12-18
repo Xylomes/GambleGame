@@ -85,7 +85,7 @@ On garde le thème espace, mais les cartes représentent de **vrais objets de l'
 Avec des milliers de cartes, un seul album serait décourageant. On découpe en sets, chacun avec son album, son % de complétion et une récompense quand il est complété :
 - *Système solaire* (planètes, lunes, Soleil)
 - *Constellations* (les 88)
-- *Étoiles célèbres*
+- *Étoiles célèbres* : **à faire (décidé le 18/12/2026)** : photo du ciel autour de l'étoile, raretés selon la célébrité, une zone de combat.
 - *Ciel profond* (Messier, NGC : nébuleuses, galaxies, amas)
 - *Exploration* (sondes, télescopes, stations, fusées, astronautes)
 - *Exoplanètes*
@@ -165,7 +165,7 @@ Utiliser les cartes de sa collection pour se battre contre des bots (IA).
 - ✅ **Bots, carte du ciel, récompenses et boosters spéciaux écrits (15/12/2026)**, sans écran.
 - ✅ **Écrans faits (15/12/2026)** : carte du ciel, préparation de l'équipe, combat animé, récompenses, boosters spéciaux depuis l'accueil. Combat débloqué à 50 cartes différentes.
 - ✅ Titres : fenêtre TITRES sur la carte du ciel (16/12/2026).
-- Reste à définir : limite de combats par jour (énergie ?) ou non. Équilibrage fin en jouant.
+- Limite de combats par jour : **non** (décidé le 18/12/2026). Reste : équilibrage fin en jouant.
 
 ### 5. Version alternative ultra-rare des cartes les plus rares — ✅ (Hyper Supernova, 15/12/2026)
 *Ajoutée le 10/12/2026*

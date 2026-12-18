@@ -32,7 +32,7 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
     [SerializeField] InputField searchField;
     [Tooltip("Bouton qui change de type (On Pressed → NextKind) : tous, planètes et lunes, galaxies...")]
     [SerializeField] JuicyButton kindBtn;
-    [Tooltip("Bouton qui change le tri (On Pressed → NextSort) : numéro, rareté, nom")]
+    [Tooltip("Bouton qui change le tri (On Pressed → NextSort) : numéro, rareté, nom, récentes")]
     [SerializeField] JuicyButton sortBtn;
     [Tooltip("Filtres : TOUT, puis une puce par rareté")]
     [SerializeField] JuicyButton[] chips;          // Tout, les 5 raretés, puis HYPER (caché tant qu'on n'a aucune Hyper Supernova)
@@ -50,8 +50,8 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
     int filter = -1;          // -1 = toutes les raretés, 0..4 = une rareté, HyperFilter = les Hyper Supernova
     const int HyperFilter = 5;
     int kind;                 // 0 = tous les types, sinon index dans CardDatabase.Kinds
-    int sort;                 // 0 = numéro, 1 = rareté (les plus rares d'abord), 2 = nom
-    static readonly string[] SortNames = { "TRI : N°", "TRI : RARETÉ", "TRI : NOM" };
+    int sort;                 // 0 = numéro, 1 = rareté (les plus rares d'abord), 2 = nom, 3 = obtenues récemment
+    static readonly string[] SortNames = { "TRI : N°", "TRI : RARETÉ", "TRI : NOM", "TRI : RÉCENT" };
     bool ownedOnly;           // n'afficher que les cartes possédées
     int pageIndex;
     float dragX;
@@ -119,6 +119,15 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
 
     // Les plus rares d'abord, puis par numéro
     static int ByRarity(CardDef a, CardDef b) => a.rarity != b.rarity ? b.rarity.CompareTo(a.rarity) : a.id.CompareTo(b.id);
+    // Obtenues le plus récemment d'abord ; puis les cartes possédées sans date (anciennes sauvegardes), puis les autres, par numéro
+    static int ByRecent(CardDef a, CardDef b)
+    {
+        var got = Save.Data.gotAt;
+        if (got[a.id] != got[b.id]) return got[b.id].CompareTo(got[a.id]);
+        bool oa = Save.Owned(a.id) > 0, ob = Save.Owned(b.id) > 0;
+        if (oa != ob) return oa ? -1 : 1;
+        return a.id.CompareTo(b.id);
+    }
     // Ordre alphabétique sans tenir compte des accents ni des majuscules
     static int ByName(CardDef a, CardDef b)
     {
@@ -143,6 +152,7 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
         }
         if (sort == 1) list.Sort(ByRarity);
         else if (sort == 2) list.Sort(ByName);
+        else if (sort == 3) list.Sort(ByRecent);
         pageIndex = Mathf.Clamp(pageIndex, 0, PageCount - 1);
 
         int owned = 0, total = album.Count;

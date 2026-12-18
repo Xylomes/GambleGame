@@ -20,6 +20,7 @@ public class SaveData
     public int[] counts = new int[0];       // exemplaires normaux de chaque carte
     public int[] prismCounts = new int[0];  // exemplaires prismatiques
     public int[] hyperCounts = new int[0];  // exemplaires Hyper Supernova (ajouté le 15/12/2026)
+    public long[] gotAt = new long[0];      // date (ticks UTC) du dernier exemplaire obtenu ; 0 = inconnue (ajouté le 18/12/2026)
     public int dust;                        // poussière d'étoile (monnaie)
     public int packs = 3;                   // boosters disponibles
     public long nextPackTime;               // date (ticks UTC) du prochain booster gratuit
@@ -57,6 +58,7 @@ public static class Save
         var counts = new int[n];
         var prism = new int[n];
         var hyper = new int[n];
+        var got = new long[n];
         var keys = data.keys ?? new string[0];
         for (int i = 0; i < keys.Length; i++)
         {
@@ -65,10 +67,12 @@ public static class Save
             if (data.counts != null && i < data.counts.Length) counts[card.id] = data.counts[i];
             if (data.prismCounts != null && i < data.prismCounts.Length) prism[card.id] = data.prismCounts[i];
             if (data.hyperCounts != null && i < data.hyperCounts.Length) hyper[card.id] = data.hyperCounts[i];
+            if (data.gotAt != null && i < data.gotAt.Length) got[card.id] = data.gotAt[i];
         }
         data.counts = counts;
         data.prismCounts = prism;
         data.hyperCounts = hyper;
+        data.gotAt = got;
         data.keys = CurrentKeys();
         UpdatePackTimer();
     }
@@ -121,6 +125,10 @@ public static class Save
         Data.nextPackTime == 0 ? TimeSpan.Zero : TimeSpan.FromTicks(Math.Max(0, Data.nextPackTime - DateTime.UtcNow.Ticks));
 
     public static int Owned(int id) => Data.counts[id] + Data.prismCounts[id] + Data.hyperCounts[id];
+    // Retient le moment où on vient d'obtenir un exemplaire (tri « RÉCENTES » de la collection).
+    // order : rang dans le booster, pour que la dernière carte révélée soit la plus récente.
+    public static void MarkGot(int id, int order = 0) => Data.gotAt[id] = DateTime.UtcNow.Ticks + order;
+
     public static bool OwnsHyper(int id) => Data.hyperCounts[id] > 0;
 
     // Nombre de cartes différentes possédées en version Hyper (0 = l'album HYPER est encore secret)
@@ -147,6 +155,7 @@ public static class Save
         if (Data.dust < cost) return false;
         Data.dust -= cost;
         Data.counts[c.id]++;
+        MarkGot(c.id);
         Write();
         return true;
     }

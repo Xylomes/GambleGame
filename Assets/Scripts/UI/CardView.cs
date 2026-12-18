@@ -121,8 +121,9 @@ public class CardView : MonoBehaviour
         (full ? fullArtFitter : artFitter).aspectRatio = aspect;
         // Pleine carte : la photo remplit toujours toute la zone (côtés coupés si elle est large), sinon on voit le bord de l'image
         fullArtFitter.aspectMode = AspectRatioFitter.AspectMode.EnvelopeParent;
-        // Cadre : la photo le remplit (bords coupés), sauf si elle est beaucoup plus large que lui : alors elle entre entière
-        artFitter.aspectMode = aspect > 1.75f ? AspectRatioFitter.AspectMode.FitInParent : AspectRatioFitter.AspectMode.EnvelopeParent;
+        // Cadre : la photo le remplit toujours (côtés coupés si elle est très large ; avant, les photos
+        // très larges entraient entières et laissaient des bandes en haut et en bas)
+        artFitter.aspectMode = AspectRatioFitter.AspectMode.EnvelopeParent;
         Proc.RequestArt(card, target); // photo tout de suite ; illustration générée dans les frames suivantes
 
         nameText.text = card.name;

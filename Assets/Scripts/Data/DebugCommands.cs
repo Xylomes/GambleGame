@@ -90,6 +90,7 @@ public static class DebugCommands
                 if (hyper) d.hyperCounts[card.id]++;
                 else if (prism) d.prismCounts[card.id]++;
                 else d.counts[card.id]++;
+                Save.MarkGot(card.id);
                 Save.Write();
                 return Ok(card.name + (hyper ? " en HYPER SUPERNOVA" : prism ? " prismatique" : "") + "  (" + card.key + ")");
             }

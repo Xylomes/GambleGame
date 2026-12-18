@@ -84,6 +84,7 @@ public static class Booster
                 p.dust = RarityInfo.DustOnDuplicate[(int)r] * (hyper ? RarityInfo.HyperDustMultiplier : prism ? RarityInfo.PrismaticDustMultiplier : 1);
 
             if (hyper) d.hyperCounts[card.id]++; else if (prism) d.prismCounts[card.id]++; else d.counts[card.id]++;
+            Save.MarkGot(card.id, i);
             d.dust += p.dust;
             pulls.Add(p);
         }
