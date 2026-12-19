@@ -26940,7 +26940,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Pack3DStudio
   bodyCamera: {fileID: 1405946987}
   topCamera: {fileID: 806924364}
-  resolution: {x: 700, y: 975}
+  resolution: {x: 560, y: 780}
   antiAliasing: 4
   pivot: {fileID: 1176192255}
   swayYaw: 14

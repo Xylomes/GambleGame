@@ -289,6 +289,7 @@ public static class Proc
     // Affiche l'illustration sur "target" : tout de suite si elle est prête, sinon dès qu'elle est générée
     public static void RequestArt(CardDef c, UnityEngine.UI.RawImage target)
     {
+        if (pending.Count > 0) pending.RemoveAll(p => p.Item2 == target);   // image réutilisée (case de la collection) : oublier l'ancienne demande
         if (HasArt(c)) { target.texture = Art(c); target.color = Color.white; return; }
         target.texture = null;
         target.color = new Color(0.05f, 0.05f, 0.12f, 1f);

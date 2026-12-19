@@ -58,6 +58,7 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
     {
         if (!layoutSaved)
         {
+            var hc = hint.color; hc.a = 1f; hint.color = hc;   // la transparence qui pulse passe par le CanvasRenderer (Update)
             labelPos = label.rectTransform.anchoredPosition;
             sublabelPos = sublabel.rectTransform.anchoredPosition;
             dimAlpha = dim.color.a;
@@ -112,9 +113,8 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
 
     void Update()
     {
-        var c = hint.color;
-        c.a = hintAlpha * (0.6f + 0.4f * Mathf.Sin(Time.time * 4f));
-        hint.color = c;
+        // Alpha du CanvasRenderer : changer hint.color refaisait le texte à chaque image
+        hint.canvasRenderer.SetAlpha(hintAlpha * (0.6f + 0.4f * Mathf.Sin(Time.time * 4f)));
 
         // Le point de la carte à retourner respire (localScale : pas de reconstruction de l'UI)
         if (counter.gameObject.activeSelf && index < counterDots.Length && state == State.Reveal && index < cards.Count)

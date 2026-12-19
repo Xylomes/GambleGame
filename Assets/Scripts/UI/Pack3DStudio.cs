@@ -21,7 +21,7 @@ public class Pack3DStudio : MonoBehaviour
     [Header("Caméras (même position : l'une filme le sachet, l'autre la bande du haut)")]
     [SerializeField] Camera bodyCamera;
     [SerializeField] Camera topCamera;
-    [SerializeField] Vector2Int resolution = new Vector2Int(700, 975);   // même proportion que l'image de PackView (560 x 780)
+    [SerializeField] Vector2Int resolution = new Vector2Int(560, 780);   // même taille que l'image de PackView (560 x 780) : plus grand ne se voyait pas sur téléphone
     [SerializeField] int antiAliasing = 4;
 
     [Header("Balancement du sachet")]

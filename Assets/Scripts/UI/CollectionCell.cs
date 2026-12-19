@@ -18,6 +18,7 @@ public class CollectionCell : MonoBehaviour
     [SerializeField] JuicyButton button;
 
     public RectTransform rt => (RectTransform)transform;
+    CardView cv;
 
     // hyperAlbum : album secret HYPER (seule la version Hyper compte)
     public void Setup(CardDef card, CardView cardPrefab, System.Action onClick, bool hyperAlbum = false)
@@ -32,10 +33,12 @@ public class CollectionCell : MonoBehaviour
         silhouette.SetActive(!owned);
         countBadge.SetActive(total > 1);
         hyperBadge.SetActive(owned && showHyper && !hyperAlbum);   // inutile dans le filtre HYPER : elles le sont toutes
+        // Case réutilisée (réserve de CollectionScreen) : on garde sa carte et on la reconfigure au lieu d'en recréer une
+        if (cv != null) cv.gameObject.SetActive(owned);
         if (owned)
         {
-            var cv = CardView.Spawn(cardPrefab, cardSlot, card, !showHyper && prism > 0, true, showHyper);
-            cv.rt.localScale = Vector3.one * (W / CardView.W);
+            if (cv == null) { cv = CardView.Spawn(cardPrefab, cardSlot, card, !showHyper && prism > 0, true, showHyper); cv.rt.localScale = Vector3.one * (W / CardView.W); }
+            else { cv.Setup(card, !showHyper && prism > 0, true, showHyper); cv.name = "Card_" + card.name; }
             countText.text = "x" + total;
         }
         else

@@ -106,12 +106,20 @@ public class Card3DStudio : MonoBehaviour
         frontView.extraTilt = holo;
         backView.extraTilt = holo;
         if (prismatic) SetEdgeColor(Color.HSVToRGB(Mathf.Repeat(Time.time * 0.12f, 1f), 0.5f, 1f));
+
+        // Ne filmer que la face qu'on voit (les deux près de la tranche) : 2 caméras 1000×1400 → 1 la plupart du temps
+        if (!camerasOn) return;
+        float facing = Mathf.Cos((flipAngle + tilt.x) * Mathf.Deg2Rad) * Mathf.Cos(tilt.y * Mathf.Deg2Rad);   // 1 = recto face à la caméra, -1 = verso
+        frontCamera.enabled = facing > -0.3f;   // marge : la perspective montre un peu une face au-delà de 90°
+        backCamera.enabled = facing < 0.3f;
     }
 
     // Au repos : caméras éteintes, cartes filmées figées (sinon leur Canvas est reconstruit à chaque image pour rien)
     // et images de rendu libérées (~70 Mo) ; elles sont recréées au prochain affichage.
+    bool camerasOn;
     void SetCameras(bool on)
     {
+        camerasOn = on;
         frontCamera.enabled = on;
         backCamera.enabled = on;
         viewCamera.enabled = on;

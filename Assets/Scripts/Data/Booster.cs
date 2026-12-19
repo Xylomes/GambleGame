@@ -74,6 +74,9 @@ public static class Booster
                 var inSet = pool.FindAll(c => c.set == onlySet);
                 if (inSet.Count > 0) pool = inSet;   // album sans carte de cette rareté : on prend dans toutes
             }
+            // Jamais deux fois la même carte dans un booster (sauf s'il ne reste aucune autre carte de cette rareté)
+            var notYet = pool.FindAll(c => !pulls.Exists(p0 => p0.card == c));
+            if (notYet.Count > 0) pool = notYet;
             var card = pool[Random.Range(0, pool.Count)];
             bool hyper = r == Rarity.Supernova && (Random.value < RarityInfo.HyperChance || (forceHyper && i == rarities.Count - 1));
             bool prism = !hyper && (Random.value < RarityInfo.PrismaticChance || (forcePrism && i == rarities.Count - 1));

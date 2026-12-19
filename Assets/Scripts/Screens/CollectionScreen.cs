@@ -40,6 +40,7 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
     [SerializeField] CardDetailPopup detailPopup;
 
     RectTransform page;
+    readonly Stack<CollectionCell> cellPool = new Stack<CollectionCell>();   // cases réutilisées d'une page à l'autre (créer 9 cartes à chaque page faisait saccader)
     RectTransform gridScale;   // grille de la page affichée, mise à l'échelle de la zone
     Vector2 fitSize;           // taille de la zone utilisée pour cette échelle
     readonly List<CardDef> list = new List<CardDef>(); // cartes affichées (après filtres)
@@ -72,7 +73,7 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
         pageIndex = 0;
         dragging = false;
         detailPopup.gameObject.SetActive(false);
-        if (page != null) { Destroy(page.gameObject); page = null; }
+        if (page != null) { ReleasePage(page); page = null; }
         barFill.sizeDelta = Vector2.zero;
         RefreshAll(true);
     }
@@ -229,10 +230,13 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
         {
             int col = k % Cols, row = k / Cols;
             var card = list[start + k];
-            var cell = Instantiate(cellPrefab, grid, false);
+            var cell = cellPool.Count > 0 ? cellPool.Pop() : Instantiate(cellPrefab, grid, false);
+            cell.transform.SetParent(grid, false);
+            cell.gameObject.SetActive(true);
             cell.name = "Cell_" + card.Number;
             var holder = cell.rt;
             holder.anchoredPosition = new Vector2((col - 1) * (CellW + GapX), (1 - row) * (CellH + GapY));
+            Tween.Scale(holder, 1f, 0f);   // arrête un ancien tween de la case réutilisée et remet l'échelle à 1
             bool hyper = HyperAlbum;
             cell.Setup(card, cardPrefab, () => detailPopup.Open(card, () => RefreshAll(false), hyper), hyper);
             if (pop)
@@ -247,15 +251,28 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
 
         if (old != null)
         {
-            if (dir == 0) Destroy(old.gameObject);
+            if (dir == 0) ReleasePage(old);
             else
             {
                 float w = area.rect.width + 80f;
-                Tween.Move(old, new Vector2(-dir * w, 0f), 0.3f, Ease.OutCubic, 0f, () => Destroy(old.gameObject));
+                Tween.Move(old, new Vector2(-dir * w, 0f), 0.3f, Ease.OutCubic, 0f, () => ReleasePage(old));
                 page.anchoredPosition = new Vector2(dir * w + (old.anchoredPosition.x), 0f);
                 Tween.Move(page, Vector2.zero, 0.3f, Ease.OutCubic);
             }
         }
+    }
+
+    // Range les cases de la page dans la réserve (désactivées), puis détruit la page vide
+    void ReleasePage(RectTransform p)
+    {
+        foreach (var cell in p.GetComponentsInChildren<CollectionCell>(true))
+        {
+            if (cellPool.Count >= PerPage * 3) break;   // assez en réserve (pages tournées très vite) : le reste est détruit avec la page
+            cell.gameObject.SetActive(false);
+            cell.transform.SetParent(transform, false);
+            cellPool.Push(cell);
+        }
+        Destroy(p.gameObject);
     }
 
     // Adapte la taille de la grille à la zone. Refait si la zone change de taille
