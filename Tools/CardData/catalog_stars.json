@@ -26,17 +26,17 @@
   "item": "Q12124",
   "labelFr": "Bételgeuse",
   "images": [
-   "http://commons.wikimedia.org/wiki/Special:FilePath/Wide-field%20view%20of%20the%20region%20of%20the%20sky%20where%20Betelgeuse%20is%20located%20%28eso2109g%29.jpg"
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Digitized%20Sky%20Survey%20Image%20of%20Betelgeuse.jpg"
   ],
   "links": 93,
   "photoInfo": [
    {
-    "file": "File:Wide-field view of the region of the sky where Betelgeuse is located (eso2109g).jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Wide-field_view_of_the_region_of_the_sky_where_Betelgeuse_is_located_%28eso2109g%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
-    "width": 5000,
-    "height": 2500,
+    "file": "File:Digitized Sky Survey Image of Betelgeuse.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Digitized_Sky_Survey_Image_of_Betelgeuse.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 7106,
+    "height": 5332,
     "license": "CC BY 4.0",
-    "artist": "ESO/N. Risinger (skysurvey.org)",
+    "artist": "ESO/Digitized Sky Survey 2. Acknowledgment: Davide De Martin.",
     "credit": ""
    }
   ]
@@ -47,18 +47,18 @@
   "item": "Q12980",
   "labelFr": "Polaris",
   "images": [
-   "http://commons.wikimedia.org/wiki/Special:FilePath/Polaris%20alpha%20ursae%20minoris.jpg"
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Integrated%20Flux%20Nebula%20Surrounding%20Polaris%20-%20Kush%20Chandaria.jpg"
   ],
   "links": 102,
   "photoInfo": [
    {
-    "file": "File:Polaris alpha ursae minoris.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Polaris_alpha_ursae_minoris.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
-    "width": 2897,
-    "height": 1956,
-    "license": "Public domain",
-    "artist": "NASA/HST",
-    "credit": "http://hubblesite.org/newscenter/newsdesk/archive/releases/2006/02/image/a (Image: STScI-2006-02)"
+    "file": "File:Integrated Flux Nebula Surrounding Polaris - Kush Chandaria.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Integrated_Flux_Nebula_Surrounding_Polaris_-_Kush_Chandaria.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 2000,
+    "height": 1270,
+    "license": "CC BY-SA 4.0",
+    "artist": "Kush.Chandaria",
+    "credit": "Own work"
    }
   ]
  },
