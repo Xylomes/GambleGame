@@ -5576,10 +5576,10 @@
      "value": "0,7 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_epsilon-eridani",
+   "credit": "Mark Booth",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Epsilon%20Eridani%20ALMA%20Image.png"
   },
   {
    "key": "star:eta-carinae",
@@ -5666,10 +5666,10 @@
      "value": "1,6 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_tabby",
+   "credit": "Bruce L. Gary",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:KIC8462852BlueSquare%26NearbyStars-20180603.jpg"
   },
   {
    "key": "star:pistol-star",
@@ -6146,10 +6146,10 @@
      "value": "environ 500 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_rho-cas",
+   "credit": "David Ritter",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rho%20Cassiopeiae.jpg"
   },
   {
    "key": "star:rigel",
@@ -6326,10 +6326,10 @@
      "value": "environ 900 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_uy-scuti",
+   "credit": "ESO/Digitized Sky Survey 2",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:UY%20Scuti%20zoomed%20in%2C%20DSS2%20survey%2C%202003.png"
   },
   {
    "key": "star:v838-mon",

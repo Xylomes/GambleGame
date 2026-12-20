@@ -504,5 +504,49 @@
   "source": "https://commons.wikimedia.org/wiki/File:Noirlab2220a%20Sharpest%20Image%20Ever%20of%20R136a1%2C%20Largest%20Known%20Star.jpg",
   "w": 1024,
   "h": 1024
+ },
+ {
+  "key": "star:rho-cas",
+  "photo": "star_rho-cas.jpg",
+  "file": "Rho Cassiopeiae.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "David Ritter",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:Rho%20Cassiopeiae.jpg",
+  "w": 2400,
+  "h": 1800
+ },
+ {
+  "key": "star:epsilon-eridani",
+  "photo": "star_epsilon-eridani.png",
+  "file": "Epsilon Eridani ALMA Image.png",
+  "license": "CC BY-SA 4.0",
+  "artist": "Mark Booth",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:Epsilon%20Eridani%20ALMA%20Image.png",
+  "w": 1180,
+  "h": 1368
+ },
+ {
+  "key": "star:uy-scuti",
+  "photo": "star_uy-scuti.png",
+  "file": "UY Scuti zoomed in, DSS2 survey, 2003.png",
+  "license": "CC BY-SA 3.0",
+  "artist": "ESO/Digitized Sky Survey 2",
+  "credit": "DSS2: http://aladin.u-strasbg.fr/AladinLite/?target=V*%20UY%20Sct&fov=0.033334&survey=P%2fDSS2%2fcolor",
+  "source": "https://commons.wikimedia.org/wiki/File:UY%20Scuti%20zoomed%20in%2C%20DSS2%20survey%2C%202003.png",
+  "w": 1194,
+  "h": 834
+ },
+ {
+  "key": "star:tabby",
+  "photo": "star_tabby.jpg",
+  "file": "KIC8462852BlueSquare&NearbyStars-20180603.jpg",
+  "license": "CC0",
+  "artist": "Bruce L. Gary",
+  "credit": "http://www.brucegary.net/ts6/KIC846%20mc10%20crp%20inv%20circles%20numbers.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:KIC8462852BlueSquare%26NearbyStars-20180603.jpg",
+  "w": 846,
+  "h": 648
  }
 ]
