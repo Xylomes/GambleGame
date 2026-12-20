@@ -5067,9 +5067,9 @@
     }
    ],
    "photo": "star_albireo",
-   "credit": "N. B.",
+   "credit": "Astro Chappo Photography",
    "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Albireo%20double%20star.jpg"
+   "source": "https://commons.wikimedia.org/wiki/File:Albireo%20%28Beta%20Cygni%29.jpg"
   },
   {
    "key": "star:alcor",
@@ -5667,9 +5667,9 @@
     }
    ],
    "photo": "star_tabby",
-   "credit": "Bruce L. Gary",
-   "license": "CC0",
-   "source": "https://commons.wikimedia.org/wiki/File:KIC8462852BlueSquare%26NearbyStars-20180603.jpg"
+   "credit": "NASA/ESA/CSA JWST MIRI; Stiavelli et al.",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:KIC%208462852%20MIRI.jpg"
   },
   {
    "key": "star:pistol-star",
@@ -5967,9 +5967,9 @@
     }
    ],
    "photo": "star_mizar",
-   "credit": "Thomas Bresson from Belfort, France Thomas Bresson",
-   "license": "CC BY 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Thomas%20Bresson%20-%20Mizar%20%2B%20Alcor%20%28by%29.jpg"
+   "credit": "Chuck Ayoub",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mizar%20and%20Alcor.png"
   },
   {
    "key": "star:pollux",

@@ -232,14 +232,14 @@
  },
  {
   "key": "star:mizar",
-  "photo": "star_mizar.jpg",
-  "file": "Thomas Bresson - Mizar + Alcor (by).jpg",
-  "license": "CC BY 2.0",
-  "artist": "Thomas Bresson from Belfort, France Thomas Bresson",
-  "credit": "Mizar + Alcor",
-  "source": "https://commons.wikimedia.org/wiki/File:Thomas%20Bresson%20-%20Mizar%20%2B%20Alcor%20%28by%29.jpg",
-  "w": 491,
-  "h": 607
+  "photo": "star_mizar.png",
+  "file": "Mizar and Alcor.png",
+  "license": "CC0",
+  "artist": "Chuck Ayoub",
+  "credit": "Mizar and Alcor",
+  "source": "https://commons.wikimedia.org/wiki/File:Mizar%20and%20Alcor.png",
+  "w": 2478,
+  "h": 2254
  },
  {
   "key": "star:methuselah",
@@ -365,13 +365,13 @@
  {
   "key": "star:albireo",
   "photo": "star_albireo.jpg",
-  "file": "Albireo double star.jpg",
+  "file": "Albireo (Beta Cygni).jpg",
   "license": "CC BY-SA 4.0",
-  "artist": "N. B.",
-  "credit": "Own work",
-  "source": "https://commons.wikimedia.org/wiki/File:Albireo%20double%20star.jpg",
-  "w": 5194,
-  "h": 3457
+  "artist": "Astro Chappo Photography",
+  "credit": "Albireo (Beta Cygni)",
+  "source": "https://commons.wikimedia.org/wiki/File:Albireo%20%28Beta%20Cygni%29.jpg",
+  "w": 6042,
+  "h": 3619
  },
  {
   "key": "star:gamma-cas",
@@ -541,12 +541,12 @@
  {
   "key": "star:tabby",
   "photo": "star_tabby.jpg",
-  "file": "KIC8462852BlueSquare&NearbyStars-20180603.jpg",
-  "license": "CC0",
-  "artist": "Bruce L. Gary",
-  "credit": "http://www.brucegary.net/ts6/KIC846%20mc10%20crp%20inv%20circles%20numbers.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:KIC8462852BlueSquare%26NearbyStars-20180603.jpg",
-  "w": 846,
-  "h": 648
+  "file": "KIC 8462852 MIRI.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "NASA/ESA/CSA JWST MIRI; Stiavelli et al.",
+  "credit": "KIC 8462852 with JWST MIRI",
+  "source": "https://commons.wikimedia.org/wiki/File:KIC%208462852%20MIRI.jpg",
+  "w": 686,
+  "h": 686
  }
 ]
