@@ -42,5 +42,104 @@
   "source": "https://commons.wikimedia.org/wiki/File:Rigel%20%26%20IC%202118%20%28Orion%20-%20Eridanus%29%20%28Giuseppe%20Donatiello%29.jpg",
   "w": 5409,
   "h": 3666
+ },
+ {
+  "key": "star:proxima-centauri",
+  "photo": "star_proxima-centauri.jpg",
+  "file": "New shot of Proxima Centauri, our nearest neighbour.jpg",
+  "license": "CC BY 4.0",
+  "artist": "ESA/Hubble & NASA",
+  "credit": "http://www.spacetelescope.org/images/potw1343a/",
+  "source": "https://commons.wikimedia.org/wiki/File:New%20shot%20of%20Proxima%20Centauri%2C%20our%20nearest%20neighbour.jpg",
+  "w": 604,
+  "h": 592
+ },
+ {
+  "key": "star:alpha-centauri",
+  "photo": "star_alpha-centauri.jpg",
+  "file": "The bright star Alpha Centauri and its surroundings.jpg",
+  "license": "CC BY 4.0",
+  "artist": "ESO/DSS 2",
+  "credit": "http://www.eso.org/public/images/eso1241e/",
+  "source": "https://commons.wikimedia.org/wiki/File:The%20bright%20star%20Alpha%20Centauri%20and%20its%20surroundings.jpg",
+  "w": 10675,
+  "h": 10695
+ },
+ {
+  "key": "star:antares",
+  "photo": "star_antares.jpg",
+  "file": "Antares and the Rho Ophiuchus Region.jpg",
+  "license": "CC0",
+  "artist": "Dylan O'Donnell (deography.com)",
+  "credit": "https://deography.com/antares-and-the-rho-ophiuchus-region/",
+  "source": "https://commons.wikimedia.org/wiki/File:Antares%20and%20the%20Rho%20Ophiuchus%20Region.jpg",
+  "w": 2048,
+  "h": 1365
+ },
+ {
+  "key": "star:aldebaran",
+  "photo": "star_aldebaran.png",
+  "file": "Aldebaran DSS.png",
+  "license": "CC BY-SA 4.0",
+  "artist": "Roberto Mura",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:Aldebaran%20DSS.png",
+  "w": 1540,
+  "h": 921
+ },
+ {
+  "key": "star:arcturus",
+  "photo": "star_arcturus.png",
+  "file": "Arcturus DSS.png",
+  "license": "CC BY-SA 4.0",
+  "artist": "Roberto Mura",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:Arcturus%20DSS.png",
+  "w": 1427,
+  "h": 864
+ },
+ {
+  "key": "star:canopus",
+  "photo": "star_canopus.jpg",
+  "file": "Canopus.jpg",
+  "license": "Public domain",
+  "artist": "NASA",
+  "credit": "http://spaceflight.nasa.gov/gallery/images/station/crew-6/hires/iss006e28068.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Canopus.jpg",
+  "w": 2000,
+  "h": 1311
+ },
+ {
+  "key": "star:altair",
+  "photo": "star_altair.jpg",
+  "file": "Altair, Tarazed and Alshain.jpg",
+  "license": "Public domain",
+  "artist": "J. Aleu",
+  "credit": "Altair",
+  "source": "https://commons.wikimedia.org/wiki/File:Altair%2C%20Tarazed%20and%20Alshain.jpg",
+  "w": 3456,
+  "h": 2304
+ },
+ {
+  "key": "star:capella",
+  "photo": "star_capella.png",
+  "file": "Capella DSS.png",
+  "license": "CC BY-SA 4.0",
+  "artist": "Roberto Mura",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:Capella%20DSS.png",
+  "w": 1509,
+  "h": 901
+ },
+ {
+  "key": "star:procyon",
+  "photo": "star_procyon.jpg",
+  "file": "Procyon A and Procyon B (29468251154).jpg",
+  "license": "CC0",
+  "artist": "Giuseppe Donatiello",
+  "credit": "Procyon A and Procyon B",
+  "source": "https://commons.wikimedia.org/wiki/File:Procyon%20A%20and%20Procyon%20B%20%2829468251154%29.jpg",
+  "w": 1023,
+  "h": 1023
  }
 ]

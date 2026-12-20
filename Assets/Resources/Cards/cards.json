@@ -5126,10 +5126,10 @@
      "value": "45 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_aldebaran",
+   "credit": "Roberto Mura",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Aldebaran%20DSS.png"
   },
   {
    "key": "star:alioth",
@@ -5276,10 +5276,10 @@
      "value": "1,2 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_alpha-centauri",
+   "credit": "ESO/DSS 2",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The%20bright%20star%20Alpha%20Centauri%20and%20its%20surroundings.jpg"
   },
   {
    "key": "star:altair",
@@ -5306,10 +5306,10 @@
      "value": "1,8 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_altair",
+   "credit": "J. Aleu",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Altair%2C%20Tarazed%20and%20Alshain.jpg"
   },
   {
    "key": "star:antares",
@@ -5336,10 +5336,10 @@
      "value": "environ 700 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_antares",
+   "credit": "Dylan O'Donnell (deography.com)",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Antares%20and%20the%20Rho%20Ophiuchus%20Region.jpg"
   },
   {
    "key": "star:arcturus",
@@ -5366,10 +5366,10 @@
      "value": "25 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_arcturus",
+   "credit": "Roberto Mura",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Arcturus%20DSS.png"
   },
   {
    "key": "star:bellatrix",
@@ -5456,10 +5456,10 @@
      "value": "71 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_canopus",
+   "credit": "NASA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Canopus.jpg"
   },
   {
    "key": "star:capella",
@@ -5486,10 +5486,10 @@
      "value": "12 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_capella",
+   "credit": "Roberto Mura",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Capella%20DSS.png"
   },
   {
    "key": "star:castor",
@@ -6026,10 +6026,10 @@
      "value": "2 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_procyon",
+   "credit": "Giuseppe Donatiello",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Procyon%20A%20and%20Procyon%20B%20%2829468251154%29.jpg"
   },
   {
    "key": "star:proxima-centauri",
@@ -6056,10 +6056,10 @@
      "value": "0,15 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_proxima-centauri",
+   "credit": "ESA/Hubble & NASA",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:New%20shot%20of%20Proxima%20Centauri%2C%20our%20nearest%20neighbour.jpg"
   },
   {
    "key": "star:r136a1",
