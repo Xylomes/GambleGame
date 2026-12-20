@@ -143,17 +143,6 @@
   "h": 2995
  },
  {
-  "key": "star:pollux",
-  "photo": "star_pollux.jpg",
-  "file": "GeminiCC.jpg",
-  "license": "CC BY-SA 3.0",
-  "artist": "Till Credner",
-  "credit": "Own work, http://www.AlltheSky.com",
-  "source": "https://commons.wikimedia.org/wiki/File:GeminiCC.jpg",
-  "w": 640,
-  "h": 431
- },
- {
   "key": "star:castor",
   "photo": "star_castor.png",
   "file": "Castor DSS.png",
