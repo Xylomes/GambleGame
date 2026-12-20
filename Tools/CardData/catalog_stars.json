@@ -446,18 +446,18 @@
   "item": "Q66477109",
   "labelFr": "Mizar",
   "images": [
-   "http://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Bresson%20-%20Mizar%20%2B%20Alcor%20%28by%29.jpg"
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Mizar%20and%20Alcor.png"
   ],
   "links": 51,
   "photoInfo": [
    {
-    "file": "File:Thomas Bresson - Mizar + Alcor (by).jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Thomas_Bresson_-_Mizar_%2B_Alcor_%28by%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
-    "width": 491,
-    "height": 607,
-    "license": "CC BY 2.0",
-    "artist": "Thomas Bresson from Belfort, France Thomas Bresson",
-    "credit": "Mizar + Alcor"
+    "file": "File:Mizar and Alcor.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Mizar_and_Alcor.png",
+    "width": 2478,
+    "height": 2254,
+    "license": "CC0",
+    "artist": "Chuck Ayoub",
+    "credit": "Mizar and Alcor"
    }
   ]
  },
@@ -698,18 +698,18 @@
   "item": "Q67622059",
   "labelFr": "Albiréo",
   "images": [
-   "http://commons.wikimedia.org/wiki/Special:FilePath/Albireo%20double%20star.jpg"
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Albireo%20%28Beta%20Cygni%29.jpg"
   ],
   "links": 44,
   "photoInfo": [
    {
-    "file": "File:Albireo double star.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Albireo_double_star.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
-    "width": 5194,
-    "height": 3457,
+    "file": "File:Albireo (Beta Cygni).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Albireo_%28Beta_Cygni%29.jpg",
+    "width": 6042,
+    "height": 3619,
     "license": "CC BY-SA 4.0",
-    "artist": "N. B.",
-    "credit": "Own work"
+    "artist": "Astro Chappo Photography",
+    "credit": "Albireo (Beta Cygni)"
    }
   ]
  },
@@ -1044,18 +1044,18 @@
   "item": "Q21104086",
   "labelFr": null,
   "images": [
-   "http://commons.wikimedia.org/wiki/Special:FilePath/KIC8462852BlueSquare%26NearbyStars-20180603.jpg"
+   "http://commons.wikimedia.org/wiki/Special:FilePath/KIC%208462852%20MIRI.jpg"
   ],
   "links": 38,
   "photoInfo": [
    {
-    "file": "File:KIC8462852BlueSquare&NearbyStars-20180603.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/KIC8462852BlueSquare%26NearbyStars-20180603.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
-    "width": 846,
-    "height": 648,
-    "license": "CC0",
-    "artist": "Bruce L. Gary",
-    "credit": "http://www.brucegary.net/ts6/KIC846%20mc10%20crp%20inv%20circles%20numbers.jpg"
+    "file": "File:KIC 8462852 MIRI.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/KIC_8462852_MIRI.jpg",
+    "width": 686,
+    "height": 686,
+    "license": "CC BY-SA 4.0",
+    "artist": "NASA/ESA/CSA JWST MIRI; Stiavelli et al.",
+    "credit": "KIC 8462852 with JWST MIRI"
    }
   ]
  }
