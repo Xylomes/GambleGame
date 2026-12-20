@@ -59,7 +59,7 @@ PHOTO_FIX = {
     "mizar": "Thomas Bresson - Mizar + Alcor (by).jpg",
     "polaris": "Integrated Flux Nebula Surrounding Polaris - Kush Chandaria.jpg",
     "pollux": "GeminiCC.jpg",
-    "procyon": "Procyon A and Procyon B (29468251154).jpg",
+    "procyon": "Procyon - through a small telescope.jpg",
     "proxima-centauri": "New shot of Proxima Centauri, our nearest neighbour.jpg",
     "r136a1": "Noirlab2220a Sharpest Image Ever of R136a1, Largest Known Star.jpg",
     "regulus": "Regulus DSS.png",
