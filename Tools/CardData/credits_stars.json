@@ -174,5 +174,16 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wide-field%20view%20of%20the%20sky%20around%20the%20bright%20star%20Fomalhaut%20%28eso1216c%29.jpg",
   "w": 9563,
   "h": 10277
+ },
+ {
+  "key": "star:methuselah",
+  "photo": "star_methuselah.jpg",
+  "file": "Oldest star in solar neighbourhood.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Digitized Sky Survey (DSS), STScI/AURA, Palomar/Caltech, and UKSTU/AAO",
+  "credit": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Oldest%20star%20in%20solar%20neighbourhood.jpg",
+  "w": 1500,
+  "h": 1200
  }
 ]

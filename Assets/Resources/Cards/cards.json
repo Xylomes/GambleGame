@@ -5726,10 +5726,10 @@
      "value": "environ 12 milliards d'années"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_methuselah",
+   "credit": "Digitized Sky Survey (DSS), STScI/AURA, Palomar/Caltech, and UKSTU/AAO",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Oldest%20star%20in%20solar%20neighbourhood.jpg"
   },
   {
    "key": "star:polaris",
