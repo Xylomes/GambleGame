@@ -361,5 +361,82 @@
   "source": "https://commons.wikimedia.org/wiki/File:Hubble%E2%80%99s%20view%20of%20Wolf-Rayet%20124%20%28weic2307f%29.jpeg",
   "w": 4416,
   "h": 3704
+ },
+ {
+  "key": "star:albireo",
+  "photo": "star_albireo.jpg",
+  "file": "Albireo double star.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "N. B.",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:Albireo%20double%20star.jpg",
+  "w": 5194,
+  "h": 3457
+ },
+ {
+  "key": "star:gamma-cas",
+  "photo": "star_gamma-cas.jpg",
+  "file": "Gamma Cassiopeiae and its associated nebulosity.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Neil Michael Wyatt",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:Gamma%20Cassiopeiae%20and%20its%20associated%20nebulosity.jpg",
+  "w": 4241,
+  "h": 2762
+ },
+ {
+  "key": "star:alioth",
+  "photo": "star_alioth.png",
+  "file": "Alioth DSS.png",
+  "license": "CC BY-SA 4.0",
+  "artist": "Roberto Mura",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:Alioth%20DSS.png",
+  "w": 1569,
+  "h": 913
+ },
+ {
+  "key": "star:alkaid",
+  "photo": "star_alkaid.jpg",
+  "file": "Eta Ursae Majoris.jpg",
+  "license": "Public domain",
+  "artist": "Cody escadron delta",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:Eta%20Ursae%20Majoris.jpg",
+  "w": 732,
+  "h": 541
+ },
+ {
+  "key": "star:alcor",
+  "photo": "star_alcor.jpg",
+  "file": "Mizar and Alcor - March 26 2022 (51964886084).jpg",
+  "license": "CC BY 2.0",
+  "artist": "Kevin M. Gill",
+  "credit": "Mizar and Alcor - March 26 2022",
+  "source": "https://commons.wikimedia.org/wiki/File:Mizar%20and%20Alcor%20-%20March%2026%202022%20%2851964886084%29.jpg",
+  "w": 4908,
+  "h": 3020
+ },
+ {
+  "key": "star:rs-pup",
+  "photo": "star_rs-pup.jpg",
+  "file": "RS Puppis.jpg",
+  "license": "Public domain",
+  "artist": "NASA/ESA/Hubble Heritage (STScI/AURA)-Hubble/Europe Collab.",
+  "credit": "http://www.nasa.gov/content/goddard/hubble-watches-super-star-create-holiday-light-show/index.html",
+  "source": "https://commons.wikimedia.org/wiki/File:RS%20Puppis.jpg",
+  "w": 3958,
+  "h": 3695
+ },
+ {
+  "key": "star:hadar",
+  "photo": "star_hadar.jpg",
+  "file": "Alpha Centauri and Beta Centauri (centaurus-ch17-bardon-cc).jpg",
+  "license": "CC BY 4.0",
+  "artist": "Zdeněk Bardon/ESO",
+  "credit": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Alpha%20Centauri%20and%20Beta%20Centauri%20%28centaurus-ch17-bardon-cc%29.jpg",
+  "w": 2942,
+  "h": 1962
  }
 ]

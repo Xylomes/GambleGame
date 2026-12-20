@@ -5066,10 +5066,10 @@
      "value": "environ 70 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_albireo",
+   "credit": "N. B.",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Albireo%20double%20star.jpg"
   },
   {
    "key": "star:alcor",
@@ -5096,10 +5096,10 @@
      "value": "1,8 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_alcor",
+   "credit": "Kevin M. Gill",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mizar%20and%20Alcor%20-%20March%2026%202022%20%2851964886084%29.jpg"
   },
   {
    "key": "star:aldebaran",
@@ -5156,10 +5156,10 @@
      "value": "4 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_alioth",
+   "credit": "Roberto Mura",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Alioth%20DSS.png"
   },
   {
    "key": "star:alkaid",
@@ -5186,10 +5186,10 @@
      "value": "3,4 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_alkaid",
+   "credit": "Cody escadron delta",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Eta%20Ursae%20Majoris.jpg"
   },
   {
    "key": "star:alnilam",
@@ -5816,10 +5816,10 @@
      "value": "10 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_gamma-cas",
+   "credit": "Neil Michael Wyatt",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gamma%20Cassiopeiae%20and%20its%20associated%20nebulosity.jpg"
   },
   {
    "key": "star:hadar",
@@ -5846,10 +5846,10 @@
      "value": "9 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_hadar",
+   "credit": "Zdeněk Bardon/ESO",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Alpha%20Centauri%20and%20Beta%20Centauri%20%28centaurus-ch17-bardon-cc%29.jpg"
   },
   {
    "key": "star:mimosa",
@@ -6206,10 +6206,10 @@
      "value": "environ 200 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_rs-pup",
+   "credit": "NASA/ESA/Hubble Heritage (STScI/AURA)-Hubble/Europe Collab.",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:RS%20Puppis.jpg"
   },
   {
    "key": "star:sirius",
