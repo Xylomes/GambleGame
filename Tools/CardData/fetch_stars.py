@@ -58,7 +58,7 @@ PHOTO_FIX = {
     "mira": "Mira lives up to its name (potw2647a).jpg",
     "mizar": "Thomas Bresson - Mizar + Alcor (by).jpg",
     "polaris": "Integrated Flux Nebula Surrounding Polaris - Kush Chandaria.jpg",
-    "pollux": "GeminiCC.jpg",
+    "pollux": "Pollux 64x10s ISO 500 Antilla Triband SQM 19.1 Bortle 8 Kopie.png",
     "procyon": "Procyon - through a small telescope.jpg",
     "proxima-centauri": "New shot of Proxima Centauri, our nearest neighbour.jpg",
     "r136a1": "Noirlab2220a Sharpest Image Ever of R136a1, Largest Known Star.jpg",
