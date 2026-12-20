@@ -1,0 +1,1062 @@
+[
+ {
+  "key": "star:sirius",
+  "enwiki": "Sirius",
+  "item": "Q3409",
+  "labelFr": "Sirius",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Sirius%20A%20and%20B%20Hubble%20photo.jpg"
+  ],
+  "links": 106,
+  "photoInfo": [
+   {
+    "file": "File:Sirius A and B Hubble photo.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Sirius_A_and_B_Hubble_photo.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 369,
+    "height": 403,
+    "license": "Public domain",
+    "artist": "NASA, ESA, H. Bond (STScI), and M. Barstow (University of Leicester)",
+    "credit": "http://www.spacetelescope.org/images/heic0516a/"
+   }
+  ]
+ },
+ {
+  "key": "star:betelgeuse",
+  "enwiki": "Betelgeuse",
+  "item": "Q12124",
+  "labelFr": "Bételgeuse",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Wide-field%20view%20of%20the%20region%20of%20the%20sky%20where%20Betelgeuse%20is%20located%20%28eso2109g%29.jpg"
+  ],
+  "links": 93,
+  "photoInfo": [
+   {
+    "file": "File:Wide-field view of the region of the sky where Betelgeuse is located (eso2109g).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Wide-field_view_of_the_region_of_the_sky_where_Betelgeuse_is_located_%28eso2109g%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 5000,
+    "height": 2500,
+    "license": "CC BY 4.0",
+    "artist": "ESO/N. Risinger (skysurvey.org)",
+    "credit": ""
+   }
+  ]
+ },
+ {
+  "key": "star:polaris",
+  "enwiki": "Polaris",
+  "item": "Q12980",
+  "labelFr": "Polaris",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Polaris%20alpha%20ursae%20minoris.jpg"
+  ],
+  "links": 102,
+  "photoInfo": [
+   {
+    "file": "File:Polaris alpha ursae minoris.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Polaris_alpha_ursae_minoris.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 2897,
+    "height": 1956,
+    "license": "Public domain",
+    "artist": "NASA/HST",
+    "credit": "http://hubblesite.org/newscenter/newsdesk/archive/releases/2006/02/image/a (Image: STScI-2006-02)"
+   }
+  ]
+ },
+ {
+  "key": "star:vega",
+  "enwiki": "Vega",
+  "item": "Q3427",
+  "labelFr": "Véga",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Vega%20DSS.png"
+  ],
+  "links": 86,
+  "photoInfo": [
+   {
+    "file": "File:Vega DSS.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Vega_DSS.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 1240,
+    "height": 882,
+    "license": "CC BY-SA 4.0",
+    "artist": "Roberto Mura",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "star:rigel",
+  "enwiki": "Rigel",
+  "item": "Q12126",
+  "labelFr": "Rigel",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Rigel%20%26%20IC%202118%20%28Orion%20-%20Eridanus%29%20%28Giuseppe%20Donatiello%29.jpg"
+  ],
+  "links": 80,
+  "photoInfo": [
+   {
+    "file": "File:Rigel & IC 2118 (Orion - Eridanus) (Giuseppe Donatiello).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Rigel_%26_IC_2118_%28Orion_-_Eridanus%29_%28Giuseppe_Donatiello%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 5409,
+    "height": 3666,
+    "license": "CC0",
+    "artist": "Giuseppe Donatiello",
+    "credit": "https://www.flickr.com/photos/133259498@N05/55148505892/"
+   }
+  ]
+ },
+ {
+  "key": "star:proxima-centauri",
+  "enwiki": "Proxima Centauri",
+  "item": "Q14266",
+  "labelFr": "Proxima Centauri",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/New%20shot%20of%20Proxima%20Centauri%2C%20our%20nearest%20neighbour.jpg"
+  ],
+  "links": 91,
+  "photoInfo": [
+   {
+    "file": "File:New shot of Proxima Centauri, our nearest neighbour.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/New_shot_of_Proxima_Centauri%2C_our_nearest_neighbour.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 604,
+    "height": 592,
+    "license": "CC BY 4.0",
+    "artist": "ESA/Hubble & NASA",
+    "credit": "http://www.spacetelescope.org/images/potw1343a/"
+   }
+  ]
+ },
+ {
+  "key": "star:alpha-centauri",
+  "enwiki": "Alpha Centauri",
+  "item": "Q12176",
+  "labelFr": "Alpha Centauri",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/The%20bright%20star%20Alpha%20Centauri%20and%20its%20surroundings.jpg"
+  ],
+  "links": 97,
+  "photoInfo": [
+   {
+    "file": "File:The bright star Alpha Centauri and its surroundings.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/The_bright_star_Alpha_Centauri_and_its_surroundings.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 10675,
+    "height": 10695,
+    "license": "CC BY 4.0",
+    "artist": "ESO/DSS 2",
+    "credit": "http://www.eso.org/public/images/eso1241e/"
+   }
+  ]
+ },
+ {
+  "key": "star:antares",
+  "enwiki": "Antares",
+  "item": "Q12166",
+  "labelFr": "Antarès",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Antares%20and%20the%20Rho%20Ophiuchus%20Region.jpg"
+  ],
+  "links": 76,
+  "photoInfo": [
+   {
+    "file": "File:Antares and the Rho Ophiuchus Region.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Antares_and_the_Rho_Ophiuchus_Region.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 2048,
+    "height": 1365,
+    "license": "CC0",
+    "artist": "Dylan O'Donnell (deography.com)",
+    "credit": "https://deography.com/antares-and-the-rho-ophiuchus-region/"
+   }
+  ]
+ },
+ {
+  "key": "star:aldebaran",
+  "enwiki": "Aldebaran",
+  "item": "Q88540091",
+  "labelFr": "Aldébaran",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Aldebaran%20DSS.png"
+  ],
+  "links": 82,
+  "photoInfo": [
+   {
+    "file": "File:Aldebaran DSS.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Aldebaran_DSS.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 1540,
+    "height": 921,
+    "license": "CC BY-SA 4.0",
+    "artist": "Roberto Mura",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "star:arcturus",
+  "enwiki": "Arcturus",
+  "item": "Q12985",
+  "labelFr": "Arcturus",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Arcturus%20DSS.png"
+  ],
+  "links": 79,
+  "photoInfo": [
+   {
+    "file": "File:Arcturus DSS.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Arcturus_DSS.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 1427,
+    "height": 864,
+    "license": "CC BY-SA 4.0",
+    "artist": "Roberto Mura",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "star:canopus",
+  "enwiki": "Canopus",
+  "item": "Q12189",
+  "labelFr": "Canopus",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Canopus.jpg"
+  ],
+  "links": 81,
+  "photoInfo": [
+   {
+    "file": "File:Canopus.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Canopus.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 2000,
+    "height": 1311,
+    "license": "Public domain",
+    "artist": "NASA",
+    "credit": "http://spaceflight.nasa.gov/gallery/images/station/crew-6/hires/iss006e28068.jpg"
+   }
+  ]
+ },
+ {
+  "key": "star:altair",
+  "enwiki": "Altair",
+  "item": "Q12975",
+  "labelFr": "Altaïr",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Altair%2C%20Tarazed%20and%20Alshain.jpg"
+  ],
+  "links": 67,
+  "photoInfo": [
+   {
+    "file": "File:Altair, Tarazed and Alshain.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Altair%2C_Tarazed_and_Alshain.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 3456,
+    "height": 2304,
+    "license": "Public domain",
+    "artist": "J. Aleu",
+    "credit": "Altair"
+   }
+  ]
+ },
+ {
+  "key": "star:deneb",
+  "enwiki": "Deneb",
+  "item": "Q12179",
+  "labelFr": "Deneb",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Deneb%20DSS.png"
+  ],
+  "links": 62,
+  "photoInfo": [
+   {
+    "file": "File:Deneb DSS.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Deneb_DSS.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 1490,
+    "height": 923,
+    "license": "CC BY-SA 4.0",
+    "artist": "Roberto Mura",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "star:eta-carinae",
+  "enwiki": "Eta Carinae",
+  "item": "Q12185",
+  "labelFr": "Eta Carinae",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/EtaCarinae.jpg"
+  ],
+  "links": 52,
+  "photoInfo": [
+   {
+    "file": "File:EtaCarinae.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/EtaCarinae.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 2000,
+    "height": 2000,
+    "license": "Public domain",
+    "artist": "Nathan Smith (University of California, Berkeley), and NASA",
+    "credit": "File:Eta Carinae.jpg and File:Etacarinae-001.jpg"
+   }
+  ]
+ },
+ {
+  "key": "star:capella",
+  "enwiki": "Capella",
+  "item": "Q12970",
+  "labelFr": "Capella",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Capella%20DSS.png"
+  ],
+  "links": 64,
+  "photoInfo": [
+   {
+    "file": "File:Capella DSS.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Capella_DSS.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 1509,
+    "height": 901,
+    "license": "CC BY-SA 4.0",
+    "artist": "Roberto Mura",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "star:procyon",
+  "enwiki": "Procyon",
+  "item": "Q13034",
+  "labelFr": "Procyon",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Procyon%20A%20and%20Procyon%20B%20%2829468251154%29.jpg"
+  ],
+  "links": 63,
+  "photoInfo": [
+   {
+    "file": "File:Procyon A and Procyon B (29468251154).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Procyon_A_and_Procyon_B_%2829468251154%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 1023,
+    "height": 1023,
+    "license": "CC0",
+    "artist": "Giuseppe Donatiello",
+    "credit": "Procyon A and Procyon B"
+   }
+  ]
+ },
+ {
+  "key": "star:spica",
+  "enwiki": "Spica",
+  "item": "Q13008",
+  "labelFr": "Alpha Virginis",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Spica%20DSS.png"
+  ],
+  "links": 61,
+  "photoInfo": [
+   {
+    "file": "File:Spica DSS.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Spica_DSS.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 1532,
+    "height": 925,
+    "license": "CC BY-SA 4.0",
+    "artist": "Roberto Mura",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "star:regulus",
+  "enwiki": "Regulus",
+  "item": "Q76493786",
+  "labelFr": "Régulus",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Regulus%20DSS.png"
+  ],
+  "links": 59,
+  "photoInfo": [
+   {
+    "file": "File:Regulus DSS.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Regulus_DSS.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 1523,
+    "height": 925,
+    "license": "CC BY-SA 4.0",
+    "artist": "Roberto Mura",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "star:pollux",
+  "enwiki": "Pollux (star)",
+  "item": "Q13028",
+  "labelFr": "Pollux",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/GeminiCC.jpg"
+  ],
+  "links": 59,
+  "photoInfo": [
+   {
+    "file": "File:GeminiCC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/GeminiCC.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 640,
+    "height": 431,
+    "license": "CC BY-SA 3.0",
+    "artist": "Till Credner",
+    "credit": "Own work, http://www.AlltheSky.com"
+   }
+  ]
+ },
+ {
+  "key": "star:castor",
+  "enwiki": "Castor (star)",
+  "item": "Q13029",
+  "labelFr": "Castor",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Castor%20DSS.png"
+  ],
+  "links": 57,
+  "photoInfo": [
+   {
+    "file": "File:Castor DSS.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Castor_DSS.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 1479,
+    "height": 918,
+    "license": "CC BY-SA 4.0",
+    "artist": "Roberto Mura",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "star:fomalhaut",
+  "enwiki": "Fomalhaut",
+  "item": "Q13169",
+  "labelFr": "Fomalhaut",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Wide-field%20view%20of%20the%20sky%20around%20the%20bright%20star%20Fomalhaut%20%28eso1216c%29.jpg"
+  ],
+  "links": 65,
+  "photoInfo": [
+   {
+    "file": "File:Wide-field view of the sky around the bright star Fomalhaut (eso1216c).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Wide-field_view_of_the_sky_around_the_bright_star_Fomalhaut_%28eso1216c%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 9563,
+    "height": 10277,
+    "license": "CC BY 4.0",
+    "artist": "NASA, ESA, and the Digitized Sky Survey 2. Acknowledgment: Davide De Martin (ESA/Hubble)",
+    "credit": ""
+   }
+  ]
+ },
+ {
+  "key": "star:mizar",
+  "enwiki": "Mizar",
+  "item": "Q66477109",
+  "labelFr": "Mizar",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Bresson%20-%20Mizar%20%2B%20Alcor%20%28by%29.jpg"
+  ],
+  "links": 51,
+  "photoInfo": [
+   {
+    "file": "File:Thomas Bresson - Mizar + Alcor (by).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Thomas_Bresson_-_Mizar_%2B_Alcor_%28by%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 491,
+    "height": 607,
+    "license": "CC BY 2.0",
+    "artist": "Thomas Bresson from Belfort, France Thomas Bresson",
+    "credit": "Mizar + Alcor"
+   }
+  ]
+ },
+ {
+  "key": "star:methuselah",
+  "enwiki": "HD 140283",
+  "item": "Q5629290",
+  "labelFr": null,
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Oldest%20star%20in%20solar%20neighbourhood.jpg"
+  ],
+  "links": 23,
+  "photoInfo": [
+   {
+    "file": "File:Oldest star in solar neighbourhood.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Oldest_star_in_solar_neighbourhood.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 1500,
+    "height": 1200,
+    "license": "CC BY 4.0",
+    "artist": "Digitized Sky Survey (DSS), STScI/AURA, Palomar/Caltech, and UKSTU/AAO",
+    "credit": ""
+   }
+  ]
+ },
+ {
+  "key": "star:mira",
+  "enwiki": "Mira",
+  "item": "Q12965",
+  "labelFr": "Mira",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Mira%20lives%20up%20to%20its%20name%20%28potw2647a%29.jpg"
+  ],
+  "links": 57,
+  "photoInfo": [
+   {
+    "file": "File:Mira lives up to its name (potw2647a).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Mira_lives_up_to_its_name_%28potw2647a%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 786,
+    "height": 852,
+    "license": "CC BY 4.0",
+    "artist": "ALMA(ESO/NAOJ/NRAO)/W. Vlemmings et al.",
+    "credit": ""
+   }
+  ]
+ },
+ {
+  "key": "star:barnard",
+  "enwiki": "Barnard's Star",
+  "item": "Q14268",
+  "labelFr": "étoile de Barnard",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Widefield%20image%20of%20the%20sky%20around%20Barnard%E2%80%99s%20Star%20showing%20its%20motion.jpg"
+  ],
+  "links": 57,
+  "photoInfo": [
+   {
+    "file": "File:Widefield image of the sky around Barnard’s Star showing its motion.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Widefield_image_of_the_sky_around_Barnard%E2%80%99s_Star_showing_its_motion.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 9808,
+    "height": 8816,
+    "license": "CC BY 4.0",
+    "artist": "ESO/Digitized Sky Survey 2 Acknowledgement: Davide De Martin E — Red Dots",
+    "credit": "https://www.eso.org/public/poland/images/eso1837d/"
+   }
+  ]
+ },
+ {
+  "key": "star:vy-cma",
+  "enwiki": "VY Canis Majoris",
+  "item": "Q183349",
+  "labelFr": "VY Canis Majoris",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Wide-field%20view%20of%20the%20sky%20around%20VY%20Canis%20Majoris%20%28eso1546c%29.jpg"
+  ],
+  "links": 59,
+  "photoInfo": [
+   {
+    "file": "File:Wide-field view of the sky around VY Canis Majoris (eso1546c).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Wide-field_view_of_the_sky_around_VY_Canis_Majoris_%28eso1546c%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 12876,
+    "height": 12372,
+    "license": "CC BY 4.0",
+    "artist": "ESO/Digitized Sky Survey 2. Acknowledgement: Davide De Martin",
+    "credit": ""
+   }
+  ]
+ },
+ {
+  "key": "star:achernar",
+  "enwiki": "Achernar",
+  "item": "Q12183",
+  "labelFr": "Achernar",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Achernar%20DSS.png"
+  ],
+  "links": 60,
+  "photoInfo": [
+   {
+    "file": "File:Achernar DSS.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Achernar_DSS.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 1455,
+    "height": 910,
+    "license": "CC BY-SA 4.0",
+    "artist": "Roberto Mura",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "star:bellatrix",
+  "enwiki": "Bellatrix",
+  "item": "Q13066",
+  "labelFr": "Bellatrix",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Bellatrix%20DSS.png"
+  ],
+  "links": 59,
+  "photoInfo": [
+   {
+    "file": "File:Bellatrix DSS.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Bellatrix_DSS.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 1456,
+    "height": 920,
+    "license": "CC BY-SA 4.0",
+    "artist": "Roberto Mura",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "star:alnitak",
+  "enwiki": "Alnitak",
+  "item": "Q13076",
+  "labelFr": "Alnitak",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Alnitak%2C%20Sigma%20Orionis%2C%20B33%20and%20the%20Flame%20Nebula%20%2855650591988%29.jpg"
+  ],
+  "links": 53,
+  "photoInfo": [
+   {
+    "file": "File:Alnitak, Sigma Orionis, B33 and the Flame Nebula (55650591988).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Alnitak%2C_Sigma_Orionis%2C_B33_and_the_Flame_Nebula_%2855650591988%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 6168,
+    "height": 6168,
+    "license": "CC0",
+    "artist": "gjdonatiello",
+    "credit": "https://www.flickr.com/photos/133259498@N05/55650591988/"
+   }
+  ]
+ },
+ {
+  "key": "star:alnilam",
+  "enwiki": "Alnilam",
+  "item": "Q13070",
+  "labelFr": "Alnilam",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Alnilam%20DSS.png"
+  ],
+  "links": 53,
+  "photoInfo": [
+   {
+    "file": "File:Alnilam DSS.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Alnilam_DSS.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 1507,
+    "height": 918,
+    "license": "CC BY-SA 4.0",
+    "artist": "Roberto Mura",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "star:mintaka",
+  "enwiki": "Mintaka",
+  "item": "Q680341",
+  "labelFr": "Delta Orionis",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Mintaka%20DSS.png"
+  ],
+  "links": 47,
+  "photoInfo": [
+   {
+    "file": "File:Mintaka DSS.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Mintaka_DSS.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 1506,
+    "height": 920,
+    "license": "CC BY-SA 4.0",
+    "artist": "Roberto Mura",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "star:v838-mon",
+  "enwiki": "V838 Monocerotis",
+  "item": "Q855198",
+  "labelFr": "V838 Monocerotis",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/V838%2C%20Hubble%20images%20cropped.jpg"
+  ],
+  "links": 31,
+  "photoInfo": [
+   {
+    "file": "File:V838, Hubble images cropped.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/V838%2C_Hubble_images_cropped.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 936,
+    "height": 851,
+    "license": "Public domain",
+    "artist": "NASA and The Hubble Heritage Team (AURA/STScI).",
+    "credit": "Astronomy Picture of the Day, HubbleSite: Gallery, NewsCenter."
+   }
+  ]
+ },
+ {
+  "key": "star:wr124",
+  "enwiki": "WR 124",
+  "item": "Q1687986",
+  "labelFr": null,
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Hubble%E2%80%99s%20view%20of%20Wolf-Rayet%20124%20%28weic2307f%29.jpeg"
+  ],
+  "links": 21,
+  "photoInfo": [
+   {
+    "file": "File:Hubble’s view of Wolf-Rayet 124 (weic2307f).jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Hubble%E2%80%99s_view_of_Wolf-Rayet_124_%28weic2307f%29.jpeg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 4416,
+    "height": 3704,
+    "license": "CC BY 4.0",
+    "artist": "ESA/Hubble and NASA",
+    "credit": "Hubble’s view of Wolf-Rayet 124"
+   }
+  ]
+ },
+ {
+  "key": "star:albireo",
+  "enwiki": "Albireo",
+  "item": "Q67622059",
+  "labelFr": "Albiréo",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Albireo%20double%20star.jpg"
+  ],
+  "links": 44,
+  "photoInfo": [
+   {
+    "file": "File:Albireo double star.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Albireo_double_star.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 5194,
+    "height": 3457,
+    "license": "CC BY-SA 4.0",
+    "artist": "N. B.",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "star:gamma-cas",
+  "enwiki": "Gamma Cassiopeiae",
+  "item": "Q13584",
+  "labelFr": "Gamma Cassiopeiae",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Gamma%20Cassiopeiae%20and%20its%20associated%20nebulosity.jpg"
+  ],
+  "links": 31,
+  "photoInfo": [
+   {
+    "file": "File:Gamma Cassiopeiae and its associated nebulosity.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Gamma_Cassiopeiae_and_its_associated_nebulosity.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 4241,
+    "height": 2762,
+    "license": "CC BY 4.0",
+    "artist": "Neil Michael Wyatt",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "star:alioth",
+  "enwiki": "Alioth",
+  "item": "Q13091",
+  "labelFr": "Epsilon Ursae Majoris",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Alioth%20DSS.png"
+  ],
+  "links": 44,
+  "photoInfo": [
+   {
+    "file": "File:Alioth DSS.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Alioth_DSS.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 1569,
+    "height": 913,
+    "license": "CC BY-SA 4.0",
+    "artist": "Roberto Mura",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "star:alkaid",
+  "enwiki": "Alkaid",
+  "item": "Q13093",
+  "labelFr": "Eta Ursae Majoris",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Eta%20Ursae%20Majoris.jpg"
+  ],
+  "links": 38,
+  "photoInfo": [
+   {
+    "file": "File:Eta Ursae Majoris.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Eta_Ursae_Majoris.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 732,
+    "height": 541,
+    "license": "Public domain",
+    "artist": "Cody escadron delta",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "star:alcor",
+  "enwiki": "Alcor (star)",
+  "item": "Q13088",
+  "labelFr": "Alcor",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Mizar%20and%20Alcor%20-%20March%2026%202022%20%2851964886084%29.jpg"
+  ],
+  "links": 35,
+  "photoInfo": [
+   {
+    "file": "File:Mizar and Alcor - March 26 2022 (51964886084).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Mizar_and_Alcor_-_March_26_2022_%2851964886084%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 4908,
+    "height": 3020,
+    "license": "CC BY 2.0",
+    "artist": "Kevin M. Gill",
+    "credit": "Mizar and Alcor - March 26 2022"
+   }
+  ]
+ },
+ {
+  "key": "star:rs-pup",
+  "enwiki": "RS Puppis",
+  "item": "Q2066499",
+  "labelFr": "RS Puppis",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/RS%20Puppis.jpg"
+  ],
+  "links": 17,
+  "photoInfo": [
+   {
+    "file": "File:RS Puppis.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/RS_Puppis.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 3958,
+    "height": 3695,
+    "license": "Public domain",
+    "artist": "NASA/ESA/Hubble Heritage (STScI/AURA)-Hubble/Europe Collab.",
+    "credit": "http://www.nasa.gov/content/goddard/hubble-watches-super-star-create-holiday-light-show/index.html"
+   }
+  ]
+ },
+ {
+  "key": "star:hadar",
+  "enwiki": "Beta Centauri",
+  "item": "Q13175",
+  "labelFr": "Beta Centauri",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Alpha%20Centauri%20and%20Beta%20Centauri%20%28centaurus-ch17-bardon-cc%29.jpg"
+  ],
+  "links": 55,
+  "photoInfo": [
+   {
+    "file": "File:Alpha Centauri and Beta Centauri (centaurus-ch17-bardon-cc).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Alpha_Centauri_and_Beta_Centauri_%28centaurus-ch17-bardon-cc%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 2942,
+    "height": 1962,
+    "license": "CC BY 4.0",
+    "artist": "Zdeněk Bardon/ESO",
+    "credit": ""
+   }
+  ]
+ },
+ {
+  "key": "star:acrux",
+  "enwiki": "Acrux",
+  "item": "Q66476660",
+  "labelFr": "Acrux",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Wide-field%20view%20of%20part%20of%20the%20Coalsack%20Nebula.jpg"
+  ],
+  "links": 35,
+  "photoInfo": [
+   {
+    "file": "File:Wide-field view of part of the Coalsack Nebula.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Wide-field_view_of_part_of_the_Coalsack_Nebula.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 4000,
+    "height": 2995,
+    "license": "CC BY 4.0",
+    "artist": "ESO/Digitized Sky Survey 2. Acknowledgment: Davide De Martin",
+    "credit": "ESO website"
+   }
+  ]
+ },
+ {
+  "key": "star:mimosa",
+  "enwiki": "Mimosa (star)",
+  "item": "Q13105",
+  "labelFr": "Beta Crucis",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Digitized%20Sky%20Survey%202%20Image%20of%20NGC%204755.jpg"
+  ],
+  "links": 40,
+  "photoInfo": [
+   {
+    "file": "File:Digitized Sky Survey 2 Image of NGC 4755.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Digitized_Sky_Survey_2_Image_of_NGC_4755.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 10200,
+    "height": 10286,
+    "license": "CC BY 4.0",
+    "artist": "ESO, ESA/Hubble and Digitized Sky Survey 2. Acknowledgment: Davide De Martin (ESA/Hubble)",
+    "credit": ""
+   }
+  ]
+ },
+ {
+  "key": "star:thuban",
+  "enwiki": "Thuban",
+  "item": "Q15714",
+  "labelFr": "Alpha Draconis",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Alpha%20Draconis.jpg"
+  ],
+  "links": 34,
+  "photoInfo": [
+   {
+    "file": "File:Alpha Draconis.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Alpha_Draconis.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 2400,
+    "height": 1800,
+    "license": "CC BY-SA 4.0",
+    "artist": "David Ritter",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "star:zeta-oph",
+  "enwiki": "Zeta Ophiuchi",
+  "item": "Q1068388",
+  "labelFr": "Zeta Ophiuchi",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Zeta%20Oph%20Runaway%20Star.jpg",
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Zeta%20Ophiuchi%20Star%20from%20the%20Observatorio%20El%20Sauce%20Harris%20Telescope%20courtesy%20Adam%20Block.jpg"
+  ],
+  "links": 27,
+  "photoInfo": [
+   {
+    "file": "File:Zeta Oph Runaway Star.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Zeta_Oph_Runaway_Star.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 4015,
+    "height": 3637,
+    "license": "Public domain",
+    "artist": "NASA/JPL-Caltech",
+    "credit": "http://photojournal.jpl.nasa.gov/jpeg/PIA16604.jpghttp://photojournal.jpl.nasa.gov/tiff/PIA16604.tif"
+   },
+   {
+    "file": "File:Zeta Ophiuchi Star from the Observatorio El Sauce Harris Telescope courtesy Adam Block.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Zeta_Ophiuchi_Star_from_the_Observatorio_El_Sauce_Harris_Telescope_courtesy_Adam_Block.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 3716,
+    "height": 2537,
+    "license": "CC BY-SA 4.0",
+    "artist": "Adam Block",
+    "credit": "Zeta Ophiuchi (AstroBin)"
+   }
+  ]
+ },
+ {
+  "key": "star:pistol-star",
+  "enwiki": "Pistol Star",
+  "item": "Q5115",
+  "labelFr": "étoile du Pistolet",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Pistol%20star%20and%20nebula.jpg"
+  ],
+  "links": 36,
+  "photoInfo": [
+   {
+    "file": "File:Pistol star and nebula.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Pistol_star_and_nebula.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 505,
+    "height": 508,
+    "license": "Public domain",
+    "artist": "Don F. Figer (UCLA) and NASA",
+    "credit": "http://hubblesite.org/newscenter/archive/releases/1997/33/image/a/ (image link)"
+   }
+  ]
+ },
+ {
+  "key": "star:r136a1",
+  "enwiki": "R136a1",
+  "item": "Q815835",
+  "labelFr": "R136a1",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Noirlab2220a%20Sharpest%20Image%20Ever%20of%20R136a1%2C%20Largest%20Known%20Star.jpg"
+  ],
+  "links": 39,
+  "photoInfo": [
+   {
+    "file": "File:Noirlab2220a Sharpest Image Ever of R136a1, Largest Known Star.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Noirlab2220a_Sharpest_Image_Ever_of_R136a1%2C_Largest_Known_Star.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 1024,
+    "height": 1024,
+    "license": "CC BY 4.0",
+    "artist": "International Gemini Observatory/NOIRLab/NSF/AURA Acknowledgment: Image processing: T.A. Rector (University of Alaska Anchorage/NSF’s NOIRLab), M. Zamani (NSF’s NOIRLab) & D. de Martin (NSF’s NOIRLab)",
+    "credit": "https://noirlab.edu/public/images/noirlab2220a/"
+   }
+  ]
+ },
+ {
+  "key": "star:rho-cas",
+  "enwiki": "Rho Cassiopeiae",
+  "item": "Q13604",
+  "labelFr": "Rho Cassiopeiae",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Rho%20Cassiopeiae.jpg"
+  ],
+  "links": 27,
+  "photoInfo": [
+   {
+    "file": "File:Rho Cassiopeiae.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Rho_Cassiopeiae.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 2400,
+    "height": 1800,
+    "license": "CC BY-SA 4.0",
+    "artist": "David Ritter",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "star:epsilon-eridani",
+  "enwiki": "Epsilon Eridani",
+  "item": "Q194394",
+  "labelFr": null,
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/Epsilon%20Eridani%20ALMA%20Image.png"
+  ],
+  "links": 43,
+  "photoInfo": [
+   {
+    "file": "File:Epsilon Eridani ALMA Image.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Epsilon_Eridani_ALMA_Image.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 1180,
+    "height": 1368,
+    "license": "CC BY-SA 4.0",
+    "artist": "Mark Booth",
+    "credit": "Own work"
+   }
+  ]
+ },
+ {
+  "key": "star:uy-scuti",
+  "enwiki": "UY Scuti",
+  "item": "Q14914807",
+  "labelFr": "UY Scuti",
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/UY%20Scuti%20zoomed%20in%2C%20DSS2%20survey%2C%202003.png"
+  ],
+  "links": 49,
+  "photoInfo": [
+   {
+    "file": "File:UY Scuti zoomed in, DSS2 survey, 2003.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/UY_Scuti_zoomed_in%2C_DSS2_survey%2C_2003.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 1194,
+    "height": 834,
+    "license": "CC BY-SA 3.0",
+    "artist": "ESO/Digitized Sky Survey 2",
+    "credit": "DSS2: http://aladin.u-strasbg.fr/AladinLite/?target=V*%20UY%20Sct&fov=0.033334&survey=P%2fDSS2%2fcolor"
+   }
+  ]
+ },
+ {
+  "key": "star:tabby",
+  "enwiki": "Tabby's Star",
+  "item": "Q21104086",
+  "labelFr": null,
+  "images": [
+   "http://commons.wikimedia.org/wiki/Special:FilePath/KIC8462852BlueSquare%26NearbyStars-20180603.jpg"
+  ],
+  "links": 38,
+  "photoInfo": [
+   {
+    "file": "File:KIC8462852BlueSquare&NearbyStars-20180603.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/KIC8462852BlueSquare%26NearbyStars-20180603.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
+    "width": 846,
+    "height": 648,
+    "license": "CC0",
+    "artist": "Bruce L. Gary",
+    "credit": "http://www.brucegary.net/ts6/KIC846%20mc10%20crp%20inv%20circles%20numbers.jpg"
+   }
+  ]
+ }
+]

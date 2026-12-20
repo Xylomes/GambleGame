@@ -8,7 +8,16 @@
 # Relançable : saute les photos déjà là. Une photo posée à la main dans _download (bon nom) est gardée.
 # Les photos sont d'abord téléchargées dans Tools/CardData/_download (hors Assets), puis déplacées
 # toutes ensemble à la fin : Unity ne voit jamais de fichier à moitié écrit (sinon il réimporte sans arrêt et peut se fermer).
-import json, os, subprocess, sys, time, urllib.parse
+import hashlib, json, os, subprocess, sys, time, urllib.parse
+
+def direct_url(name, width, orig_width):
+    # Adresse directe sur upload.wikimedia.org (Special:FilePath redirige maintenant vers thumb.wikimedia.org, parfois bloqué par le réseau).
+    # None si le format n'a pas de miniature simple (tif, svg...) : on garde alors Special:FilePath.
+    u = name.replace(" ", "_"); h = hashlib.md5(u.encode("utf-8")).hexdigest(); q = urllib.parse.quote(u)
+    base = "https://upload.wikimedia.org/wikipedia/commons/"
+    if orig_width <= width: return base + "%s/%s/%s" % (h[0], h[:2], q)          # plus petite que demandé : l'original
+    if os.path.splitext(u)[1].lower() not in (".jpg", ".jpeg", ".png"): return None
+    return base + "thumb/%s/%s/%s/%dpx-%s" % (h[0], h[:2], q, width, q)
 
 UA = "CielProfondCardTool/0.1 (card game asset research)"
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -40,6 +49,7 @@ for obj in json.load(open(os.path.join(HERE, "catalog_%s.json" % NAME), encoding
     final, tmp = os.path.join(DEST, photo), os.path.join(STAGE, photo)
     if os.path.exists(final) and not complete(final): os.remove(final)  # reste d'un essai interrompu
     url = "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(name) + "?width=%d" % width  # taille standard de Wikimedia (les autres déclenchent des refus 429)
+    url = direct_url(name, 960 if p["width"] <= 960 else width, p["width"]) or url
     for attempt in range(2):   # 2 essais au plus : une photo qui bloque est sautée (liste à la fin), on ne s'acharne pas
         if complete(final) or complete(tmp): break
         time.sleep((60 if small else 8) + attempt * (300 if small else 30))  # poli avec Wikimedia, qui répond 429 (trop de demandes, 10 min de blocage) si on va trop vite (~20 photos en 2 min = bloqué)

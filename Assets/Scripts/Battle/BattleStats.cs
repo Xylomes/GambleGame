@@ -1,7 +1,7 @@
 using UnityEngine;
 
 // Rôle d'une carte en combat : vient de son grand type (CardDatabase.Kinds)
-public enum Role { Gardien, Eclair, Colosse, Pouponniere, Essaim, Guide, Tireur, Pilote }
+public enum Role { Gardien, Eclair, Colosse, Pouponniere, Essaim, Guide, Tireur, Pilote, Brasier }
 
 // Stats de combat d'une carte (calculées une fois, toujours les mêmes pour une même carte)
 public struct FighterStats
@@ -34,9 +34,10 @@ public static class BattleStats
         new Vector3(1.15f, 1.00f, 1.00f), // Guide       : + attaque pour toute l'équipe au début
         new Vector3(1.00f, 1.25f, 1.10f), // Tireur      : vise la carte la plus faible
         new Vector3(1.10f, 1.10f, 1.15f), // Pilote      : bonus aux engins spatiaux de l'équipe
+        new Vector3(1.10f, 1.00f, 0.90f), // Brasier     : frappe la carte de devant et brûle un peu toutes les autres
     };
 
-    public static readonly string[] RoleNames = { "Gardien", "Éclair", "Colosse", "Pouponnière", "Essaim", "Guide", "Tireur", "Pilote" };
+    public static readonly string[] RoleNames = { "Gardien", "Éclair", "Colosse", "Pouponnière", "Essaim", "Guide", "Tireur", "Pilote", "Brasier" };
 
     // Grand type (index dans CardDatabase.Kinds) → rôle
     public static Role RoleOf(CardDef c)
@@ -51,6 +52,7 @@ public static class BattleStats
             case 6: return Role.Tireur;       // engins spatiaux
             case 7: return Role.Pilote;       // astronautes
             case 8: return Role.Guide;        // constellations
+            case 9: return Role.Brasier;      // étoiles
             default: return Role.Colosse;
         }
     }

@@ -44,7 +44,7 @@ public class Fighter
     // Force d'un pouvoir : valeur normale, ou valeur renforcée pour une Hyper Supernova
     public float P(float normal, float hyperValue) => hyper ? hyperValue : normal;
     // pour les pouvoirs
-    public bool usedRevive, usedFirstStrike;
+    public bool usedRevive, usedFirstStrike, usedFlare;
 }
 
 public class BattleResult
@@ -66,6 +66,7 @@ public static class Battle
     const int SwarmHits = 3;                 // Essaim : 3 coups...
     const float SwarmHit = 0.40f;            // ... de 40 % de l'attaque chacun
     const float HealPower = 1.5f;            // Pouponnière : soin = 1,5 × attaque
+    const float BlazeSplash = 0.25f;         // Brasier (étoiles) : frappe la carte de devant, et brûle chacune des autres à 25 % de l'attaque
     const float GuideBuff = 0.10f;           // chaque Guide : +10 % d'attaque à toute l'équipe...
     const float GuideMax = 0.25f;            // ... mais +25 % au plus
     const float PilotBuff = 0.20f;           // chaque Pilote : +20 % attaque et vitesse aux Tireurs (engins)
@@ -89,6 +90,9 @@ public static class Battle
         { "caldwell:c92",        new[] { "Renaissance", "Une fois par combat, ramène un allié K.O. avec un tiers de ses PV." } },
         { "ngc:292",             new[] { "Galaxie voisine", "Au début, + PV et + attaque pour toutes les galaxies de son équipe." } },
         { "ngc:3324",            new[] { "Pouponnière d'étoiles", "À la fin de chaque manche, + attaque pour toute son équipe." } },
+        { "star:sirius",         new[] { "Éblouissante", "Au début, éblouit l'équipe adverse : - attaque pour toutes ses cartes." } },
+        { "star:betelgeuse",     new[] { "Supernova imminente", "Plus elle est blessée, plus elle brûle fort (jusqu'à 2 fois plus de dégâts)." } },
+        { "star:polaris",        new[] { "Étoile du Nord", "Au début, + vitesse pour toute son équipe, et + PV pour la carte de devant." } },
         { "explo:apollo-11",     new[] { "Un petit pas", "Sa première attaque fait 2 fois plus de dégâts." } },
         { "explo:iss",           new[] { "Équipage", "Au début, + PV pour toute son équipe, encore plus avec des astronautes." } },
         { "explo:hubble",        new[] { "Œil de l'espace", "Ses tirs ne ratent jamais et ignorent l'armure." } },
@@ -266,6 +270,18 @@ public static class Battle
                 foreach (var f in Team(1 - side)) f.spd *= p.P(0.8f, 0.65f);
                 Power(p);
             }
+            if ((p = Find(side, "star:sirius")) != null)   // Éblouissante : - attaque pour l'équipe adverse
+            {
+                foreach (var f in Team(1 - side)) f.atk *= p.P(0.92f, 0.85f);
+                Power(p);
+            }
+            if ((p = Find(side, "star:polaris")) != null)   // Étoile du Nord : + vitesse pour l'équipe, + PV pour la carte de devant
+            {
+                foreach (var f in team) f.spd *= p.P(1.15f, 1.25f);
+                var front = Front(side);
+                front.maxHp = Mathf.RoundToInt(front.maxHp * p.P(1.25f, 1.5f)); front.hp = front.maxHp;
+                Power(p);
+            }
             if ((p = Find(side, "ngc:292")) != null)   // Galaxie voisine : les galaxies de l'équipe (elle comprise)
             {
                 foreach (var f in team)
@@ -328,6 +344,14 @@ public static class Battle
                     for (int i = 0; i < hits && TeamAlive(foe); i++) Attack(f, Front(foe), pleiades ? f.P(0.25f, 0.4f) : SwarmHit);
                     break;
 
+                case Role.Brasier:   // frappe la carte de devant et brûle un peu toutes les autres
+                    var first = Front(foe);
+                    var others = new List<Fighter>();
+                    foreach (var e in Team(foe)) if (e.Alive && e != first) others.Add(e);
+                    Attack(f, first, 1f);
+                    foreach (var e in others) if (e.Alive) Attack(f, e, BlazeSplash);
+                    break;
+
                 case Role.Tireur:
                     Fighter weak = null;   // l'ennemi qui a le moins de PV
                     foreach (var e in Team(foe)) if (e.Alive && (weak == null || e.hp < weak.hp)) weak = e;
@@ -359,6 +383,12 @@ public static class Battle
         {
             if (dst == null || !dst.Alive) return;
             if (src.card.key == "explo:apollo-11" && !src.usedFirstStrike) { src.usedFirstStrike = true; mult *= src.P(2f, 3f); Power(src); }
+            if (src.card.key == "star:betelgeuse" && src.hp < src.maxHp)   // Supernova imminente : plus elle est blessée, plus elle frappe fort
+            {
+                float hurt = 1f - (float)src.hp / src.maxHp;
+                mult *= 1f + hurt * src.P(1f, 1.6f);
+                if (!src.usedFlare && hurt >= 0.5f) { src.usedFlare = true; Power(src); }   // annoncé une fois, à mi-vie
+            }
             bool sure = src.card.key == "explo:hubble";   // ne rate jamais, ignore l'armure
             Emit(BattleEventType.Attack, src.index, dst.index);
             if (!sure && dst.role == Role.Eclair && rng.NextDouble() < DodgeChance) { Emit(BattleEventType.Dodge, src.index, dst.index); return; }

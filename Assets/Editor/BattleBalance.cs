@@ -186,7 +186,7 @@ public static class BattleBalance
     static TeamCard Fake(Role role, Rarity r, System.Random rng)
     {
         int kind = role == Role.Gardien ? 1 : role == Role.Eclair ? 2 : role == Role.Colosse ? 3 : role == Role.Pouponniere ? 4 :
-                   role == Role.Essaim ? 5 : role == Role.Tireur ? 6 : role == Role.Pilote ? 7 : 8;
+                   role == Role.Essaim ? 5 : role == Role.Tireur ? 6 : role == Role.Pilote ? 7 : role == Role.Brasier ? 9 : 8;
         string key = "test:" + rng.Next();
         return new TeamCard(new CardDef { key = key, name = key, kind = kind, rarity = r, set = key });
     }

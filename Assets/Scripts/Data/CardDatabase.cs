@@ -108,12 +108,13 @@ public static class CardDatabase
     // ---------- Grands types (filtre de la collection) ----------
     // 0 = tous les types ; les autres regroupent les ~50 familles des cartes.
     public static readonly string[] Kinds =
-        { "TOUS LES TYPES", "PLANÈTES ET LUNES", "PETITS CORPS", "GALAXIES", "NÉBULEUSES", "AMAS D'ÉTOILES", "ENGINS SPATIAUX", "ASTRONAUTES", "CONSTELLATIONS" };
+        { "TOUS LES TYPES", "PLANÈTES ET LUNES", "PETITS CORPS", "GALAXIES", "NÉBULEUSES", "AMAS D'ÉTOILES", "ENGINS SPATIAUX", "ASTRONAUTES", "CONSTELLATIONS", "ÉTOILES" };
 
     static int KindOf(string f)
     {
         if (f == "Lune d'astéroïde" || f == "Astéroïde" || f == "Objet de Kuiper" || f.StartsWith("Comète")) return 2;
-        if (f == "Étoile" || f.StartsWith("Planète") || f.StartsWith("Lune")) return 1;
+        if (f == "Étoile" || f.StartsWith("Planète") || f.StartsWith("Lune")) return 1;   // le Soleil reste avec les planètes (son rôle de combat ne change pas)
+        if (IsStarFamily(f)) return 9;
         if (f.StartsWith("Galaxie")) return 3;
         if (f.StartsWith("Nébuleuse") || f == "Reste de supernova") return 4;
         if (f.StartsWith("Amas") || f == "Nuage d'étoiles" || f == "Étoile double" || f == "Astérisme") return 5;
@@ -121,6 +122,11 @@ public static class CardDatabase
         if (f.EndsWith("naute") || f == "Touriste spatial" || f == "Astronaute privé") return 7;
         return 6;   // tout le reste : sondes, fusées, télescopes, stations, rovers...
     }
+
+    // Familles de l'album ÉTOILES CÉLÈBRES (« Étoile double » reste un amas : c'est M40, dans le Ciel profond)
+    static bool IsStarFamily(string f) =>
+        f.StartsWith("Naine ") || f.StartsWith("Géante ") || f.StartsWith("Supergéante") || f.StartsWith("Hypergéante")
+        || (f.StartsWith("Étoile ") && f != "Étoile double");
 
     // "messier:m31" → "M31", "caldwell:c14" → "C14" (pour chercher par numéro de catalogue)
     static string ShortCode(string key)

@@ -27,6 +27,7 @@ public static class SkyMap
     {
         { "SYSTÈME SOLAIRE", "Gardien du Système solaire" },
         { "CONSTELLATIONS", "Maître des constellations" },
+        { "ÉTOILES CÉLÈBRES", "Navigateur des étoiles" },
         { "CIEL PROFOND", "Explorateur du ciel profond" },
         { "CALDWELL", "Chasseur du ciel austral" },
         { "NGC", "Cartographe des galaxies" },

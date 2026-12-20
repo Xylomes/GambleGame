@@ -689,8 +689,147 @@ for o in sorted(kcat, key=lambda o: fold(o["labelFr"])):
         "source": cr["source"] if cr else "",
     })
 
+# ---------- Set « ÉTOILES CÉLÈBRES » : 50 étoiles choisies à la main (catalog_stars.json, fetch_stars.py) ----------
+# Photos : la région du ciel avec l'étoile au centre (décidé le 18/12/2026), choisies après planche-contact (PHOTO_FIX de
+# fetch_stars.py) ; download_photos.py stars (credits_stars.json). Nom, famille, stats et phrase écrits à la main ci-dessous
+# (de mémoire, à relire : distances et tailles arrondies, valeurs courantes). Rangé juste après les Constellations (SET_ORDER).
+STAR_SET = "ÉTOILES CÉLÈBRES"
+# clé courte -> (nom, famille, constellation, distance, 3e stat (libellé, valeur), phrase)
+STARS = {
+ "sirius": ("Sirius", "Étoile blanche", "Grand Chien", "8,6 a.-l.", ("Taille", "1,7 × le Soleil"),
+  "L'étoile la plus brillante de la nuit. Elle cache une petite compagne : une naine blanche."),
+ "betelgeuse": ("Bételgeuse", "Supergéante rouge", "Orion", "environ 550 a.-l.", ("Taille", "environ 750 × le Soleil"),
+  "À la place du Soleil, elle engloutirait Mars. Un jour, elle explosera en supernova."),
+ "polaris": ("Étoile polaire", "Supergéante jaune", "Petite Ourse", "430 a.-l.", ("Taille", "environ 40 × le Soleil"),
+  "Elle ne bouge presque pas dans le ciel : depuis des siècles, elle montre le nord aux voyageurs."),
+ "vega": ("Véga", "Étoile blanche", "Lyre", "25 a.-l.", ("Taille", "2,5 × le Soleil"),
+  "La première étoile photographiée, en 1850. Dans 12 000 ans, ce sera elle l'étoile polaire."),
+ "rigel": ("Rigel", "Supergéante bleue", "Orion", "860 a.-l.", ("Taille", "79 × le Soleil"),
+  "Le pied d'Orion brille autant que 100 000 Soleils réunis."),
+ "proxima-centauri": ("Proxima du Centaure", "Naine rouge", "Centaure", "4,2 a.-l.", ("Taille", "0,15 × le Soleil"),
+  "L'étoile la plus proche du Soleil. Pourtant, elle est trop faible pour être vue à l'œil nu."),
+ "alpha-centauri": ("Alpha du Centaure", "Étoile triple", "Centaure", "4,4 a.-l.", ("Taille", "1,2 × le Soleil"),
+  "Nos plus proches voisines : deux soleils jaunes qui dansent ensemble, et la petite Proxima."),
+ "antares": ("Antarès", "Supergéante rouge", "Scorpion", "550 a.-l.", ("Taille", "environ 700 × le Soleil"),
+  "Son nom veut dire « rivale de Mars » : elles ont la même couleur rouge dans le ciel."),
+ "aldebaran": ("Aldébaran", "Géante orange", "Taureau", "65 a.-l.", ("Taille", "45 × le Soleil"),
+  "L'œil rouge du Taureau. La sonde Pioneer 10 file vers elle : arrivée dans 2 millions d'années."),
+ "arcturus": ("Arcturus", "Géante orange", "Bouvier", "37 a.-l.", ("Taille", "25 × le Soleil"),
+  "En 1933, sa lumière captée par un télescope a allumé l'Exposition universelle de Chicago."),
+ "canopus": ("Canopus", "Géante blanche", "Carène", "310 a.-l.", ("Taille", "71 × le Soleil"),
+  "La deuxième étoile la plus brillante de la nuit. Les sondes spatiales s'en servent pour se repérer."),
+ "altair": ("Altaïr", "Étoile blanche", "Aigle", "17 a.-l.", ("Taille", "1,8 × le Soleil"),
+  "Elle fait un tour sur elle-même en 9 heures : elle en est toute aplatie."),
+ "deneb": ("Deneb", "Supergéante blanche", "Cygne", "environ 2 600 a.-l.", ("Taille", "environ 200 × le Soleil"),
+  "Si loin, et pourtant si brillante : l'une des étoiles les plus lumineuses visibles à l'œil nu."),
+ "eta-carinae": ("Êta Carinae", "Hypergéante bleue", "Carène", "7 500 a.-l.", ("Masse", "environ 100 × le Soleil"),
+  "En 1843, elle a explosé sans mourir et est devenue l'une des plus brillantes du ciel."),
+ "capella": ("Capella", "Géante jaune", "Cocher", "43 a.-l.", ("Taille", "12 × le Soleil"),
+  "« La petite chèvre » cache en fait quatre étoiles : deux géantes jaunes et deux naines rouges."),
+ "procyon": ("Procyon", "Étoile blanche", "Petit Chien", "11,5 a.-l.", ("Taille", "2 × le Soleil"),
+  "Son nom veut dire « avant le chien » : elle se lève juste avant Sirius."),
+ "spica": ("Spica", "Étoile bleue", "Vierge", "250 a.-l.", ("Taille", "7,5 × le Soleil"),
+  "« L'épi de blé » : deux étoiles bleues qui tournent l'une autour de l'autre en 4 jours."),
+ "regulus": ("Régulus", "Étoile bleue", "Lion", "79 a.-l.", ("Taille", "4 × le Soleil"),
+  "Le cœur du Lion tourne si vite sur lui-même qu'un peu plus, il se déchirerait."),
+ "pollux": ("Pollux", "Géante orange", "Gémeaux", "34 a.-l.", ("Taille", "9 × le Soleil"),
+  "Plus brillante que son jumeau Castor, et une planète géante tourne autour d'elle."),
+ "castor": ("Castor", "Étoile sextuple", "Gémeaux", "51 a.-l.", ("Taille", "2,4 × le Soleil"),
+  "À l'œil nu, une seule étoile. De près : six soleils qui tournent ensemble."),
+ "fomalhaut": ("Fomalhaut", "Étoile blanche", "Poisson austral", "25 a.-l.", ("Taille", "1,8 × le Soleil"),
+  "Un immense anneau de poussière l'entoure, comme un œil géant posé dans l'espace."),
+ "mizar": ("Mizar", "Étoile quadruple", "Grande Ourse", "83 a.-l.", ("Taille", "2,4 × le Soleil"),
+  "La première étoile double découverte au télescope, vers 1617. En vrai, elle en compte quatre."),
+ "mira": ("Mira", "Géante rouge", "Baleine", "300 a.-l.", ("Taille", "environ 330 × le Soleil"),
+  "« La merveilleuse » disparaît et réapparaît dans le ciel tous les 11 mois."),
+ "barnard": ("Étoile de Barnard", "Naine rouge", "Ophiuchus", "6 a.-l.", ("Taille", "0,2 × le Soleil"),
+  "L'étoile qui file le plus vite dans notre ciel : la largeur de la Lune en 180 ans."),
+ "vy-cma": ("VY Canis Majoris", "Hypergéante rouge", "Grand Chien", "3 900 a.-l.", ("Taille", "environ 1 400 × le Soleil"),
+  "L'une des plus grosses étoiles connues : un avion mettrait près de 800 ans à en faire le tour."),
+ "achernar": ("Achernar", "Étoile bleue", "Éridan", "140 a.-l.", ("Taille", "environ 10 × le Soleil"),
+  "« La fin du fleuve » tourne si vite qu'elle est bien plus large que haute."),
+ "bellatrix": ("Bellatrix", "Géante bleue", "Orion", "250 a.-l.", ("Taille", "6 × le Soleil"),
+  "« La guerrière » marque l'épaule d'Orion, le chasseur du ciel d'hiver."),
+ "alnitak": ("Alnitak", "Supergéante bleue", "Orion", "1 200 a.-l.", ("Taille", "20 × le Soleil"),
+  "Le bout de la ceinture d'Orion, juste à côté de la nébuleuse de la Tête de Cheval."),
+ "alnilam": ("Alnilam", "Supergéante bleue", "Orion", "2 000 a.-l.", ("Taille", "42 × le Soleil"),
+  "Au milieu de la ceinture d'Orion, elle brille comme des centaines de milliers de Soleils."),
+ "mintaka": ("Mintaka", "Géante bleue", "Orion", "1 200 a.-l.", ("Taille", "16 × le Soleil"),
+  "Presque pile sur l'équateur du ciel : on peut la voir de partout sur Terre."),
+ "albireo": ("Albiréo", "Étoile double colorée", "Cygne", "430 a.-l.", ("Taille", "environ 70 × le Soleil"),
+  "Au télescope, une étoile dorée et une étoile bleue côte à côte : un bijou du ciel."),
+ "alioth": ("Alioth", "Étoile blanche", "Grande Ourse", "83 a.-l.", ("Taille", "4 × le Soleil"),
+  "La plus brillante de la Grande Ourse, dans le manche de la casserole."),
+ "alkaid": ("Alkaïd", "Étoile bleue", "Grande Ourse", "104 a.-l.", ("Taille", "3,4 × le Soleil"),
+  "Elle marque le bout du manche de la Grande Casserole."),
+ "alcor": ("Alcor", "Étoile blanche", "Grande Ourse", "82 a.-l.", ("Taille", "1,8 × le Soleil"),
+  "Autrefois, la voir à côté de Mizar était un test de bonne vue."),
+ "hadar": ("Hadar", "Géante bleue", "Centaure", "390 a.-l.", ("Taille", "9 × le Soleil"),
+  "Avec Alpha du Centaure, elle pointe vers la Croix du Sud."),
+ "acrux": ("Acrux", "Étoile multiple", "Croix du Sud", "320 a.-l.", ("Taille", "7 × le Soleil"),
+  "Le pied de la Croix du Sud brille sur plusieurs drapeaux, dont ceux de l'Australie et du Brésil."),
+ "mimosa": ("Mimosa", "Géante bleue", "Croix du Sud", "280 a.-l.", ("Taille", "8 × le Soleil"),
+  "Elle palpite : sa lumière change un tout petit peu toutes les 6 heures."),
+ "thuban": ("Thuban", "Géante blanche", "Dragon", "300 a.-l.", ("Taille", "3,4 × le Soleil"),
+  "Quand les Égyptiens construisaient les pyramides, c'était elle l'étoile polaire."),
+ "v838-mon": ("V838 Monocerotis", "Étoile variable", "Licorne", "environ 19 000 a.-l.", ("Éruption", "2002"),
+  "En 2002, elle s'est mise à briller d'un coup, et son flash a éclairé la poussière tout autour d'elle."),
+ "wr124": ("WR 124", "Étoile Wolf-Rayet", "Flèche", "15 000 a.-l.", ("Masse", "environ 30 × le Soleil"),
+  "Elle crache son gaz dans l'espace : le télescope James Webb a photographié ce feu d'artifice en 2023."),
+ "rs-pup": ("RS Puppis", "Étoile variable", "Poupe", "6 500 a.-l.", ("Taille", "environ 200 × le Soleil"),
+  "Elle gonfle et dégonfle tous les 41 jours, et ses éclairs illuminent la poussière qui l'entoure."),
+ "zeta-oph": ("Zêta Ophiuchi", "Étoile bleue", "Ophiuchus", "environ 400 a.-l.", ("Taille", "8 × le Soleil"),
+  "Elle fonce dans l'espace en poussant devant elle une vague de gaz, comme l'étrave d'un bateau."),
+ "pistol-star": ("Étoile du Pistolet", "Hypergéante bleue", "Sagittaire", "25 000 a.-l.", ("Taille", "environ 300 × le Soleil"),
+  "Cachée près du centre de la Voie lactée, elle brille comme plus d'un million de Soleils."),
+ "gamma-cas": ("Gamma Cassiopeiae", "Étoile bleue", "Cassiopée", "550 a.-l.", ("Taille", "10 × le Soleil"),
+  "Le milieu du « W » de Cassiopée. Elle tourne si vite qu'elle perd du gaz par son équateur."),
+ "methuselah": ("Étoile Mathusalem", "Étoile sous-géante", "Balance", "190 a.-l.", ("Âge", "environ 12 milliards d'années"),
+  "L'une des plus vieilles étoiles connues : elle brillait déjà peu après la naissance de l'Univers."),
+ "rho-cas": ("Rhô Cassiopeiae", "Hypergéante jaune", "Cassiopée", "environ 3 400 a.-l.", ("Taille", "environ 500 × le Soleil"),
+  "Une étoile rarissime : tous les 50 ans environ, elle crache autant de matière que 10 000 Terres."),
+ "r136a1": ("R136a1", "Étoile Wolf-Rayet", "Dorade", "160 000 a.-l.", ("Masse", "environ 200 × le Soleil"),
+  "L'étoile la plus massive connue, cachée dans la nébuleuse de la Tarentule."),
+ "epsilon-eridani": ("Epsilon Eridani", "Naine orange", "Éridan", "10,5 a.-l.", ("Taille", "0,7 × le Soleil"),
+  "Une jeune étoile toute proche, entourée d'anneaux de poussière et d'au moins une planète."),
+ "uy-scuti": ("UY Scuti", "Supergéante rouge", "Écu de Sobieski", "environ 5 900 a.-l.", ("Taille", "environ 900 × le Soleil"),
+  "Longtemps la plus grosse étoile connue : des centaines de millions de Soleils y tiendraient."),
+ "tabby": ("Étoile de Tabby", "Étoile variable", "Cygne", "1 470 a.-l.", ("Taille", "1,6 × le Soleil"),
+  "Sa lumière baisse parfois de 20 % sans prévenir. On a même parlé d'extraterrestres !"),
+}
+# Rareté : 3 Supernova, 4 Nébuleuse et 7 Stellaire choisies à la main (les plus célèbres), puis 12 Lunaire par célébrité
+# (nombre de langues Wikipédia), le reste Poussière. Les Supernova ont un pouvoir de combat (Battle.Powers).
+STAR_RARITY_FIX = {"sirius": "Supernova", "betelgeuse": "Supernova", "polaris": "Supernova",
+    **{s: "Nébuleuse" for s in ("vega", "rigel", "proxima-centauri", "alpha-centauri")},
+    **{s: "Stellaire" for s in ("antares", "aldebaran", "arcturus", "canopus", "altair", "deneb", "eta-carinae")}}
+# couleur de l'étoile (mot de la famille) -> (couleur1, couleur2) de l'illustration de secours
+STAR_LOOK = {"rouge": ("FF7A50", "7A1F10"), "orange": ("FFB060", "8A4A1A"), "jaune": ("FFE08A", "8A6A20"),
+             "blanche": ("F2F4FF", "6A7AAA"), "bleue": ("9FC4FF", "2A4A9A"), "": ("FFF0D0", "6A5A3A")}
+
+scat = load("catalog_stars.json")
+sscredits = {c["key"]: c for c in load("credits_stars.json", [])}
+assert sorted(STARS) == sorted(o["key"][5:] for o in scat), "STARS et catalog_stars.json n'ont pas les mêmes étoiles"
+sr = rarities(sorted([o for o in scat if o["key"][5:] not in STAR_RARITY_FIX], key=lambda o: -int(o["links"])), [0, 0, 0, 12])
+for o in sorted(scat, key=lambda o: fold(STARS[o["key"][5:]][0])):   # rangées par nom français
+    key, short = o["key"], o["key"][5:]
+    assert key not in keys, "clé en double : " + key
+    keys.add(key)
+    name, family, const, dist, third, flavor = STARS[short]
+    c1, c2 = next(v for k, v in STAR_LOOK.items() if k in family)
+    cr = photo_credit(sscredits, key)
+    cards.append({
+        "key": key, "set": STAR_SET, "name": name, "family": family,
+        "rarity": STAR_RARITY_FIX.get(short) or sr[id(o)], "visual": "Star",
+        "c1": c1, "c2": c2, "size": 0.6, "flavor": flavor,
+        "stats": [{"label": l, "value": v} for l, v in [("Constellation", const), ("Distance", dist), third]],
+        "photo": os.path.splitext(cr["photo"])[0] if cr else "",
+        "credit": clean(cr["artist"])[:200] if cr else "",
+        "license": cr["license"] if cr else "",
+        "source": cr["source"] if cr else "",
+    })
+
 # Ordre des albums (et des cartes dans le grand album) : du plus proche au plus lointain, puis l'exploration.
-SET_ORDER = [SET, CONST_SET, MESSIER_SET, CALDWELL_SET, NGC_SET, EXPLO_SET, ASTRO_SET]
+SET_ORDER = [SET, CONST_SET, STAR_SET, MESSIER_SET, CALDWELL_SET, NGC_SET, EXPLO_SET, ASTRO_SET]
 cards.sort(key=lambda c: SET_ORDER.index(c["set"]))   # tri stable : l'ordre dans chaque set ne change pas
 
 os.makedirs(os.path.dirname(OUT), exist_ok=True)

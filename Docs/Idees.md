@@ -85,7 +85,7 @@ On garde le thème espace, mais les cartes représentent de **vrais objets de l'
 Avec des milliers de cartes, un seul album serait décourageant. On découpe en sets, chacun avec son album, son % de complétion et une récompense quand il est complété :
 - *Système solaire* (planètes, lunes, Soleil)
 - *Constellations* (les 88)
-- *Étoiles célèbres* : **à faire (décidé le 18/12/2026)** : photo du ciel autour de l'étoile, raretés selon la célébrité, une zone de combat.
+- *Étoiles célèbres* : **fait le 20/12/2026** (50 cartes, album « ÉTOILES CÉLÈBRES ») : photo du ciel autour de l'étoile quand elle existe, raretés selon la célébrité, une zone de combat, nouveau rôle Brasier.
 - *Ciel profond* (Messier, NGC : nébuleuses, galaxies, amas)
 - *Exploration* (sondes, télescopes, stations, fusées, astronautes)
 - *Exoplanètes*

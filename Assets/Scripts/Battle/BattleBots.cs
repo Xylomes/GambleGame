@@ -61,7 +61,7 @@ public static class BattleBots
     }
 
     // Range une équipe : ceux qui encaissent devant, ceux qui soignent et soutiennent derrière
-    static readonly Role[] FrontToBack = { Role.Gardien, Role.Colosse, Role.Essaim, Role.Eclair, Role.Guide, Role.Tireur, Role.Pilote, Role.Pouponniere };
+    static readonly Role[] FrontToBack = { Role.Gardien, Role.Colosse, Role.Essaim, Role.Brasier, Role.Eclair, Role.Guide, Role.Tireur, Role.Pilote, Role.Pouponniere };
     public static List<TeamCard> Arrange(List<TeamCard> team)
     {
         var sorted = new List<TeamCard>(team);
