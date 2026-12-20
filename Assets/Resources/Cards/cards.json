@@ -5036,10 +5036,10 @@
      "value": "7 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_acrux",
+   "credit": "ESO/Digitized Sky Survey 2. Acknowledgment: Davide De Martin",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wide-field%20view%20of%20part%20of%20the%20Coalsack%20Nebula.jpg"
   },
   {
    "key": "star:albireo",
@@ -5696,10 +5696,10 @@
      "value": "environ 300 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_pistol-star",
+   "credit": "Don F. Figer (UCLA) and NASA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Pistol%20star%20and%20nebula.jpg"
   },
   {
    "key": "star:methuselah",
@@ -5876,10 +5876,10 @@
      "value": "8 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_mimosa",
+   "credit": "ESO, ESA/Hubble and Digitized Sky Survey 2. Acknowledgment: Davide De Martin (ESA/Hubble)",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Digitized%20Sky%20Survey%202%20Image%20of%20NGC%204755.jpg"
   },
   {
    "key": "star:mintaka",
@@ -6086,10 +6086,10 @@
      "value": "environ 200 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_r136a1",
+   "credit": "International Gemini Observatory/NOIRLab/NSF/AURA Acknowledgment: Image processing: T.A. Rector (University of Alaska Anchorage/NSF’s NOIRLab), M. Zamani (NSF’s NOIRLab) & D. de Martin (NSF’s NOIRLab)",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Noirlab2220a%20Sharpest%20Image%20Ever%20of%20R136a1%2C%20Largest%20Known%20Star.jpg"
   },
   {
    "key": "star:regulus",
@@ -6296,10 +6296,10 @@
      "value": "3,4 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_thuban",
+   "credit": "David Ritter",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Alpha%20Draconis.jpg"
   },
   {
    "key": "star:uy-scuti",
@@ -6476,10 +6476,10 @@
      "value": "8 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_zeta-oph",
+   "credit": "NASA/JPL-Caltech",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Zeta%20Oph%20Runaway%20Star.jpg"
   },
   {
    "key": "messier:m1",

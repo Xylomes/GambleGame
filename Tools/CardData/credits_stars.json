@@ -438,5 +438,71 @@
   "source": "https://commons.wikimedia.org/wiki/File:Alpha%20Centauri%20and%20Beta%20Centauri%20%28centaurus-ch17-bardon-cc%29.jpg",
   "w": 2942,
   "h": 1962
+ },
+ {
+  "key": "star:acrux",
+  "photo": "star_acrux.jpg",
+  "file": "Wide-field view of part of the Coalsack Nebula.jpg",
+  "license": "CC BY 4.0",
+  "artist": "ESO/Digitized Sky Survey 2. Acknowledgment: Davide De Martin",
+  "credit": "ESO website",
+  "source": "https://commons.wikimedia.org/wiki/File:Wide-field%20view%20of%20part%20of%20the%20Coalsack%20Nebula.jpg",
+  "w": 4000,
+  "h": 2995
+ },
+ {
+  "key": "star:mimosa",
+  "photo": "star_mimosa.jpg",
+  "file": "Digitized Sky Survey 2 Image of NGC 4755.jpg",
+  "license": "CC BY 4.0",
+  "artist": "ESO, ESA/Hubble and Digitized Sky Survey 2. Acknowledgment: Davide De Martin (ESA/Hubble)",
+  "credit": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Digitized%20Sky%20Survey%202%20Image%20of%20NGC%204755.jpg",
+  "w": 10200,
+  "h": 10286
+ },
+ {
+  "key": "star:thuban",
+  "photo": "star_thuban.jpg",
+  "file": "Alpha Draconis.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "David Ritter",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:Alpha%20Draconis.jpg",
+  "w": 2400,
+  "h": 1800
+ },
+ {
+  "key": "star:zeta-oph",
+  "photo": "star_zeta-oph.jpg",
+  "file": "Zeta Oph Runaway Star.jpg",
+  "license": "Public domain",
+  "artist": "NASA/JPL-Caltech",
+  "credit": "http://photojournal.jpl.nasa.gov/jpeg/PIA16604.jpghttp://photojournal.jpl.nasa.gov/tiff/PIA16604.tif",
+  "source": "https://commons.wikimedia.org/wiki/File:Zeta%20Oph%20Runaway%20Star.jpg",
+  "w": 4015,
+  "h": 3637
+ },
+ {
+  "key": "star:pistol-star",
+  "photo": "star_pistol-star.jpg",
+  "file": "Pistol star and nebula.jpg",
+  "license": "Public domain",
+  "artist": "Don F. Figer (UCLA) and NASA",
+  "credit": "http://hubblesite.org/newscenter/archive/releases/1997/33/image/a/ (image link)",
+  "source": "https://commons.wikimedia.org/wiki/File:Pistol%20star%20and%20nebula.jpg",
+  "w": 505,
+  "h": 508
+ },
+ {
+  "key": "star:r136a1",
+  "photo": "star_r136a1.jpg",
+  "file": "Noirlab2220a Sharpest Image Ever of R136a1, Largest Known Star.jpg",
+  "license": "CC BY 4.0",
+  "artist": "International Gemini Observatory/NOIRLab/NSF/AURA Acknowledgment: Image processing: T.A. Rector (University of Alaska Anchorage/NSF’s NOIRLab), M. Zamani (NSF’s NOIRLab) & D. de Martin (NSF’s NOIRLab)",
+  "credit": "https://noirlab.edu/public/images/noirlab2220a/",
+  "source": "https://commons.wikimedia.org/wiki/File:Noirlab2220a%20Sharpest%20Image%20Ever%20of%20R136a1%2C%20Largest%20Known%20Star.jpg",
+  "w": 1024,
+  "h": 1024
  }
 ]
