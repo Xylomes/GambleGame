@@ -5006,10 +5006,10 @@
      "value": "environ 10 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_achernar",
+   "credit": "Roberto Mura",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Achernar%20DSS.png"
   },
   {
    "key": "star:acrux",
@@ -5246,10 +5246,10 @@
      "value": "20 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_alnitak",
+   "credit": "gjdonatiello",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Alnitak%2C%20Sigma%20Orionis%2C%20B33%20and%20the%20Flame%20Nebula%20%2855650591988%29.jpg"
   },
   {
    "key": "star:alpha-centauri",
@@ -5396,10 +5396,10 @@
      "value": "6 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_bellatrix",
+   "credit": "Roberto Mura",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bellatrix%20DSS.png"
   },
   {
    "key": "star:betelgeuse",
@@ -6416,10 +6416,10 @@
      "value": "environ 1 400 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_vy-cma",
+   "credit": "ESO/Digitized Sky Survey 2. Acknowledgement: Davide De Martin",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wide-field%20view%20of%20the%20sky%20around%20VY%20Canis%20Majoris%20%28eso1546c%29.jpg"
   },
   {
    "key": "star:wr124",

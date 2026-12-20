@@ -273,5 +273,49 @@
   "source": "https://commons.wikimedia.org/wiki/File:Widefield%20image%20of%20the%20sky%20around%20Barnard%E2%80%99s%20Star%20showing%20its%20motion.jpg",
   "w": 9808,
   "h": 8816
+ },
+ {
+  "key": "star:vy-cma",
+  "photo": "star_vy-cma.jpg",
+  "file": "Wide-field view of the sky around VY Canis Majoris (eso1546c).jpg",
+  "license": "CC BY 4.0",
+  "artist": "ESO/Digitized Sky Survey 2. Acknowledgement: Davide De Martin",
+  "credit": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Wide-field%20view%20of%20the%20sky%20around%20VY%20Canis%20Majoris%20%28eso1546c%29.jpg",
+  "w": 12876,
+  "h": 12372
+ },
+ {
+  "key": "star:achernar",
+  "photo": "star_achernar.png",
+  "file": "Achernar DSS.png",
+  "license": "CC BY-SA 4.0",
+  "artist": "Roberto Mura",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:Achernar%20DSS.png",
+  "w": 1455,
+  "h": 910
+ },
+ {
+  "key": "star:bellatrix",
+  "photo": "star_bellatrix.png",
+  "file": "Bellatrix DSS.png",
+  "license": "CC BY-SA 4.0",
+  "artist": "Roberto Mura",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:Bellatrix%20DSS.png",
+  "w": 1456,
+  "h": 920
+ },
+ {
+  "key": "star:alnitak",
+  "photo": "star_alnitak.jpg",
+  "file": "Alnitak, Sigma Orionis, B33 and the Flame Nebula (55650591988).jpg",
+  "license": "CC0",
+  "artist": "gjdonatiello",
+  "credit": "https://www.flickr.com/photos/133259498@N05/55650591988/",
+  "source": "https://commons.wikimedia.org/wiki/File:Alnitak%2C%20Sigma%20Orionis%2C%20B33%20and%20the%20Flame%20Nebula%20%2855650591988%29.jpg",
+  "w": 6168,
+  "h": 6168
  }
 ]
