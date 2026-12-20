@@ -317,5 +317,49 @@
   "source": "https://commons.wikimedia.org/wiki/File:Alnitak%2C%20Sigma%20Orionis%2C%20B33%20and%20the%20Flame%20Nebula%20%2855650591988%29.jpg",
   "w": 6168,
   "h": 6168
+ },
+ {
+  "key": "star:alnilam",
+  "photo": "star_alnilam.png",
+  "file": "Alnilam DSS.png",
+  "license": "CC BY-SA 4.0",
+  "artist": "Roberto Mura",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:Alnilam%20DSS.png",
+  "w": 1507,
+  "h": 918
+ },
+ {
+  "key": "star:mintaka",
+  "photo": "star_mintaka.png",
+  "file": "Mintaka DSS.png",
+  "license": "CC BY-SA 4.0",
+  "artist": "Roberto Mura",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:Mintaka%20DSS.png",
+  "w": 1506,
+  "h": 920
+ },
+ {
+  "key": "star:v838-mon",
+  "photo": "star_v838-mon.jpg",
+  "file": "V838, Hubble images cropped.jpg",
+  "license": "Public domain",
+  "artist": "NASA and The Hubble Heritage Team (AURA/STScI).",
+  "credit": "Astronomy Picture of the Day, HubbleSite: Gallery, NewsCenter.",
+  "source": "https://commons.wikimedia.org/wiki/File:V838%2C%20Hubble%20images%20cropped.jpg",
+  "w": 936,
+  "h": 851
+ },
+ {
+  "key": "star:wr124",
+  "photo": "star_wr124.jpg",
+  "file": "Hubble’s view of Wolf-Rayet 124 (weic2307f).jpeg",
+  "license": "CC BY 4.0",
+  "artist": "ESA/Hubble and NASA",
+  "credit": "Hubble’s view of Wolf-Rayet 124",
+  "source": "https://commons.wikimedia.org/wiki/File:Hubble%E2%80%99s%20view%20of%20Wolf-Rayet%20124%20%28weic2307f%29.jpeg",
+  "w": 4416,
+  "h": 3704
  }
 ]

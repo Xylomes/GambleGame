@@ -5216,10 +5216,10 @@
      "value": "42 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_alnilam",
+   "credit": "Roberto Mura",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Alnilam%20DSS.png"
   },
   {
    "key": "star:alnitak",
@@ -5906,10 +5906,10 @@
      "value": "16 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_mintaka",
+   "credit": "Roberto Mura",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mintaka%20DSS.png"
   },
   {
    "key": "star:mira",
@@ -6356,10 +6356,10 @@
      "value": "2002"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_v838-mon",
+   "credit": "NASA and The Hubble Heritage Team (AURA/STScI).",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:V838%2C%20Hubble%20images%20cropped.jpg"
   },
   {
    "key": "star:vega",
@@ -6446,10 +6446,10 @@
      "value": "environ 30 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_wr124",
+   "credit": "ESA/Hubble and NASA",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hubble%E2%80%99s%20view%20of%20Wolf-Rayet%20124%20%28weic2307f%29.jpeg"
   },
   {
    "key": "star:zeta-oph",
