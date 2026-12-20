@@ -143,6 +143,17 @@
   "h": 2995
  },
  {
+  "key": "star:pollux",
+  "photo": "star_pollux.png",
+  "file": "Pollux 64x10s ISO 500 Antilla Triband SQM 19.1 Bortle 8 Kopie.png",
+  "license": "CC0",
+  "artist": "Christoph Becker 77",
+  "credit": "Pollux am Nachthimmel",
+  "source": "https://commons.wikimedia.org/wiki/File:Pollux%2064x10s%20ISO%20500%20Antilla%20Triband%20SQM%2019.1%20Bortle%208%20Kopie.png",
+  "w": 3402,
+  "h": 1749
+ },
+ {
   "key": "star:castor",
   "photo": "star_castor.png",
   "file": "Castor DSS.png",
