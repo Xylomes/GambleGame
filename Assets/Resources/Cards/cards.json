@@ -5546,10 +5546,10 @@
      "value": "environ 200 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_deneb",
+   "credit": "Roberto Mura",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Deneb%20DSS.png"
   },
   {
    "key": "star:epsilon-eridani",
@@ -5606,10 +5606,10 @@
      "value": "environ 100 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_eta-carinae",
+   "credit": "Nathan Smith (University of California, Berkeley), and NASA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:EtaCarinae.jpg"
   },
   {
    "key": "star:barnard",
@@ -5936,10 +5936,10 @@
      "value": "environ 330 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_mira",
+   "credit": "ALMA(ESO/NAOJ/NRAO)/W. Vlemmings et al.",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mira%20lives%20up%20to%20its%20name%20%28potw2647a%29.jpg"
   },
   {
    "key": "star:mizar",
@@ -5966,10 +5966,10 @@
      "value": "2,4 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_mizar",
+   "credit": "Thomas Bresson from Belfort, France Thomas Bresson",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Thomas%20Bresson%20-%20Mizar%20%2B%20Alcor%20%28by%29.jpg"
   },
   {
    "key": "star:pollux",
@@ -6116,10 +6116,10 @@
      "value": "4 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_regulus",
+   "credit": "Roberto Mura",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Regulus%20DSS.png"
   },
   {
    "key": "star:rho-cas",
@@ -6266,10 +6266,10 @@
      "value": "7,5 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_spica",
+   "credit": "Roberto Mura",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Spica%20DSS.png"
   },
   {
    "key": "star:thuban",
@@ -6386,10 +6386,10 @@
      "value": "2,5 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_vega",
+   "credit": "Roberto Mura",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Vega%20DSS.png"
   },
   {
    "key": "star:vy-cma",

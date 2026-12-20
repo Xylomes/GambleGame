@@ -33,6 +33,17 @@
   "h": 1270
  },
  {
+  "key": "star:vega",
+  "photo": "star_vega.png",
+  "file": "Vega DSS.png",
+  "license": "CC BY-SA 4.0",
+  "artist": "Roberto Mura",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:Vega%20DSS.png",
+  "w": 1240,
+  "h": 882
+ },
+ {
   "key": "star:rigel",
   "photo": "star_rigel.jpg",
   "file": "Rigel & IC 2118 (Orion - Eridanus) (Giuseppe Donatiello).jpg",
@@ -121,6 +132,28 @@
   "h": 2304
  },
  {
+  "key": "star:deneb",
+  "photo": "star_deneb.png",
+  "file": "Deneb DSS.png",
+  "license": "CC BY-SA 4.0",
+  "artist": "Roberto Mura",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:Deneb%20DSS.png",
+  "w": 1490,
+  "h": 923
+ },
+ {
+  "key": "star:eta-carinae",
+  "photo": "star_eta-carinae.jpg",
+  "file": "EtaCarinae.jpg",
+  "license": "Public domain",
+  "artist": "Nathan Smith (University of California, Berkeley), and NASA",
+  "credit": "File:Eta Carinae.jpg and File:Etacarinae-001.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:EtaCarinae.jpg",
+  "w": 2000,
+  "h": 2000
+ },
+ {
   "key": "star:capella",
   "photo": "star_capella.png",
   "file": "Capella DSS.png",
@@ -141,6 +174,28 @@
   "source": "https://commons.wikimedia.org/wiki/File:Procyon%20-%20through%20a%20small%20telescope.jpg",
   "w": 2989,
   "h": 2995
+ },
+ {
+  "key": "star:spica",
+  "photo": "star_spica.png",
+  "file": "Spica DSS.png",
+  "license": "CC BY-SA 4.0",
+  "artist": "Roberto Mura",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:Spica%20DSS.png",
+  "w": 1532,
+  "h": 925
+ },
+ {
+  "key": "star:regulus",
+  "photo": "star_regulus.png",
+  "file": "Regulus DSS.png",
+  "license": "CC BY-SA 4.0",
+  "artist": "Roberto Mura",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:Regulus%20DSS.png",
+  "w": 1523,
+  "h": 925
  },
  {
   "key": "star:pollux",
@@ -176,6 +231,17 @@
   "h": 10277
  },
  {
+  "key": "star:mizar",
+  "photo": "star_mizar.jpg",
+  "file": "Thomas Bresson - Mizar + Alcor (by).jpg",
+  "license": "CC BY 2.0",
+  "artist": "Thomas Bresson from Belfort, France Thomas Bresson",
+  "credit": "Mizar + Alcor",
+  "source": "https://commons.wikimedia.org/wiki/File:Thomas%20Bresson%20-%20Mizar%20%2B%20Alcor%20%28by%29.jpg",
+  "w": 491,
+  "h": 607
+ },
+ {
   "key": "star:methuselah",
   "photo": "star_methuselah.jpg",
   "file": "Oldest star in solar neighbourhood.jpg",
@@ -185,5 +251,16 @@
   "source": "https://commons.wikimedia.org/wiki/File:Oldest%20star%20in%20solar%20neighbourhood.jpg",
   "w": 1500,
   "h": 1200
+ },
+ {
+  "key": "star:mira",
+  "photo": "star_mira.jpg",
+  "file": "Mira lives up to its name (potw2647a).jpg",
+  "license": "CC BY 4.0",
+  "artist": "ALMA(ESO/NAOJ/NRAO)/W. Vlemmings et al.",
+  "credit": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Mira%20lives%20up%20to%20its%20name%20%28potw2647a%29.jpg",
+  "w": 786,
+  "h": 852
  }
 ]
