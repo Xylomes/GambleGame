@@ -5516,10 +5516,10 @@
      "value": "2,4 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_castor",
+   "credit": "Roberto Mura",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Castor%20DSS.png"
   },
   {
    "key": "star:deneb",
@@ -5786,10 +5786,10 @@
      "value": "1,8 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_fomalhaut",
+   "credit": "NASA, ESA, and the Digitized Sky Survey 2. Acknowledgment: Davide De Martin (ESA/Hubble)",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wide-field%20view%20of%20the%20sky%20around%20the%20bright%20star%20Fomalhaut%20%28eso1216c%29.jpg"
   },
   {
    "key": "star:gamma-cas",
@@ -5996,10 +5996,10 @@
      "value": "9 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_pollux",
+   "credit": "Till Credner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:GeminiCC.jpg"
   },
   {
    "key": "star:procyon",

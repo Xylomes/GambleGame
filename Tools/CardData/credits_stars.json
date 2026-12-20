@@ -141,5 +141,38 @@
   "source": "https://commons.wikimedia.org/wiki/File:Procyon%20-%20through%20a%20small%20telescope.jpg",
   "w": 2989,
   "h": 2995
+ },
+ {
+  "key": "star:pollux",
+  "photo": "star_pollux.jpg",
+  "file": "GeminiCC.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Till Credner",
+  "credit": "Own work, http://www.AlltheSky.com",
+  "source": "https://commons.wikimedia.org/wiki/File:GeminiCC.jpg",
+  "w": 640,
+  "h": 431
+ },
+ {
+  "key": "star:castor",
+  "photo": "star_castor.png",
+  "file": "Castor DSS.png",
+  "license": "CC BY-SA 4.0",
+  "artist": "Roberto Mura",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:Castor%20DSS.png",
+  "w": 1479,
+  "h": 918
+ },
+ {
+  "key": "star:fomalhaut",
+  "photo": "star_fomalhaut.jpg",
+  "file": "Wide-field view of the sky around the bright star Fomalhaut (eso1216c).jpg",
+  "license": "CC BY 4.0",
+  "artist": "NASA, ESA, and the Digitized Sky Survey 2. Acknowledgment: Davide De Martin (ESA/Hubble)",
+  "credit": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Wide-field%20view%20of%20the%20sky%20around%20the%20bright%20star%20Fomalhaut%20%28eso1216c%29.jpg",
+  "w": 9563,
+  "h": 10277
  }
 ]
