@@ -262,5 +262,16 @@
   "source": "https://commons.wikimedia.org/wiki/File:Mira%20lives%20up%20to%20its%20name%20%28potw2647a%29.jpg",
   "w": 786,
   "h": 852
+ },
+ {
+  "key": "star:barnard",
+  "photo": "star_barnard.jpg",
+  "file": "Widefield image of the sky around Barnard’s Star showing its motion.jpg",
+  "license": "CC BY 4.0",
+  "artist": "ESO/Digitized Sky Survey 2 Acknowledgement: Davide De Martin E — Red Dots",
+  "credit": "https://www.eso.org/public/poland/images/eso1837d/",
+  "source": "https://commons.wikimedia.org/wiki/File:Widefield%20image%20of%20the%20sky%20around%20Barnard%E2%80%99s%20Star%20showing%20its%20motion.jpg",
+  "w": 9808,
+  "h": 8816
  }
 ]

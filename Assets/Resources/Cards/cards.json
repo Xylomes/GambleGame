@@ -5636,10 +5636,10 @@
      "value": "0,2 × le Soleil"
     }
    ],
-   "photo": "",
-   "credit": "",
-   "license": "",
-   "source": ""
+   "photo": "star_barnard",
+   "credit": "ESO/Digitized Sky Survey 2 Acknowledgement: Davide De Martin E — Red Dots",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Widefield%20image%20of%20the%20sky%20around%20Barnard%E2%80%99s%20Star%20showing%20its%20motion.jpg"
   },
   {
    "key": "star:tabby",
