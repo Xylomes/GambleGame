@@ -4982,6 +4982,1506 @@
    "source": "https://commons.wikimedia.org/wiki/File:Constellation%20Vela.jpg"
   },
   {
+   "key": "star:achernar",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Achernar",
+   "family": "Étoile bleue",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "9FC4FF",
+   "c2": "2A4A9A",
+   "size": 0.6,
+   "flavor": "« La fin du fleuve » tourne si vite qu'elle est bien plus large que haute.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Éridan"
+    },
+    {
+     "label": "Distance",
+     "value": "140 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "environ 10 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:acrux",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Acrux",
+   "family": "Étoile multiple",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "FFF0D0",
+   "c2": "6A5A3A",
+   "size": 0.6,
+   "flavor": "Le pied de la Croix du Sud brille sur plusieurs drapeaux, dont ceux de l'Australie et du Brésil.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Croix du Sud"
+    },
+    {
+     "label": "Distance",
+     "value": "320 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "7 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:albireo",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Albiréo",
+   "family": "Étoile double colorée",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "FFF0D0",
+   "c2": "6A5A3A",
+   "size": 0.6,
+   "flavor": "Au télescope, une étoile dorée et une étoile bleue côte à côte : un bijou du ciel.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Cygne"
+    },
+    {
+     "label": "Distance",
+     "value": "430 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "environ 70 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:alcor",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Alcor",
+   "family": "Étoile blanche",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "F2F4FF",
+   "c2": "6A7AAA",
+   "size": 0.6,
+   "flavor": "Autrefois, la voir à côté de Mizar était un test de bonne vue.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Grande Ourse"
+    },
+    {
+     "label": "Distance",
+     "value": "82 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "1,8 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:aldebaran",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Aldébaran",
+   "family": "Géante orange",
+   "rarity": "Stellaire",
+   "visual": "Star",
+   "c1": "FFB060",
+   "c2": "8A4A1A",
+   "size": 0.6,
+   "flavor": "L'œil rouge du Taureau. La sonde Pioneer 10 file vers elle : arrivée dans 2 millions d'années.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Taureau"
+    },
+    {
+     "label": "Distance",
+     "value": "65 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "45 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:alioth",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Alioth",
+   "family": "Étoile blanche",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "F2F4FF",
+   "c2": "6A7AAA",
+   "size": 0.6,
+   "flavor": "La plus brillante de la Grande Ourse, dans le manche de la casserole.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Grande Ourse"
+    },
+    {
+     "label": "Distance",
+     "value": "83 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "4 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:alkaid",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Alkaïd",
+   "family": "Étoile bleue",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "9FC4FF",
+   "c2": "2A4A9A",
+   "size": 0.6,
+   "flavor": "Elle marque le bout du manche de la Grande Casserole.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Grande Ourse"
+    },
+    {
+     "label": "Distance",
+     "value": "104 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "3,4 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:alnilam",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Alnilam",
+   "family": "Supergéante bleue",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "9FC4FF",
+   "c2": "2A4A9A",
+   "size": 0.6,
+   "flavor": "Au milieu de la ceinture d'Orion, elle brille comme des centaines de milliers de Soleils.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Orion"
+    },
+    {
+     "label": "Distance",
+     "value": "2 000 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "42 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:alnitak",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Alnitak",
+   "family": "Supergéante bleue",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "9FC4FF",
+   "c2": "2A4A9A",
+   "size": 0.6,
+   "flavor": "Le bout de la ceinture d'Orion, juste à côté de la nébuleuse de la Tête de Cheval.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Orion"
+    },
+    {
+     "label": "Distance",
+     "value": "1 200 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "20 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:alpha-centauri",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Alpha du Centaure",
+   "family": "Étoile triple",
+   "rarity": "Nébuleuse",
+   "visual": "Star",
+   "c1": "FFF0D0",
+   "c2": "6A5A3A",
+   "size": 0.6,
+   "flavor": "Nos plus proches voisines : deux soleils jaunes qui dansent ensemble, et la petite Proxima.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Centaure"
+    },
+    {
+     "label": "Distance",
+     "value": "4,4 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "1,2 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:altair",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Altaïr",
+   "family": "Étoile blanche",
+   "rarity": "Stellaire",
+   "visual": "Star",
+   "c1": "F2F4FF",
+   "c2": "6A7AAA",
+   "size": 0.6,
+   "flavor": "Elle fait un tour sur elle-même en 9 heures : elle en est toute aplatie.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Aigle"
+    },
+    {
+     "label": "Distance",
+     "value": "17 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "1,8 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:antares",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Antarès",
+   "family": "Supergéante rouge",
+   "rarity": "Stellaire",
+   "visual": "Star",
+   "c1": "FF7A50",
+   "c2": "7A1F10",
+   "size": 0.6,
+   "flavor": "Son nom veut dire « rivale de Mars » : elles ont la même couleur rouge dans le ciel.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Scorpion"
+    },
+    {
+     "label": "Distance",
+     "value": "550 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "environ 700 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:arcturus",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Arcturus",
+   "family": "Géante orange",
+   "rarity": "Stellaire",
+   "visual": "Star",
+   "c1": "FFB060",
+   "c2": "8A4A1A",
+   "size": 0.6,
+   "flavor": "En 1933, sa lumière captée par un télescope a allumé l'Exposition universelle de Chicago.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Bouvier"
+    },
+    {
+     "label": "Distance",
+     "value": "37 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "25 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:bellatrix",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Bellatrix",
+   "family": "Géante bleue",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "9FC4FF",
+   "c2": "2A4A9A",
+   "size": 0.6,
+   "flavor": "« La guerrière » marque l'épaule d'Orion, le chasseur du ciel d'hiver.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Orion"
+    },
+    {
+     "label": "Distance",
+     "value": "250 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "6 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:betelgeuse",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Bételgeuse",
+   "family": "Supergéante rouge",
+   "rarity": "Supernova",
+   "visual": "Star",
+   "c1": "FF7A50",
+   "c2": "7A1F10",
+   "size": 0.6,
+   "flavor": "À la place du Soleil, elle engloutirait Mars. Un jour, elle explosera en supernova.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Orion"
+    },
+    {
+     "label": "Distance",
+     "value": "environ 550 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "environ 750 × le Soleil"
+    }
+   ],
+   "photo": "star_betelgeuse",
+   "credit": "ESO/Digitized Sky Survey 2. Acknowledgment: Davide De Martin.",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Digitized%20Sky%20Survey%20Image%20of%20Betelgeuse.jpg"
+  },
+  {
+   "key": "star:canopus",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Canopus",
+   "family": "Géante blanche",
+   "rarity": "Stellaire",
+   "visual": "Star",
+   "c1": "F2F4FF",
+   "c2": "6A7AAA",
+   "size": 0.6,
+   "flavor": "La deuxième étoile la plus brillante de la nuit. Les sondes spatiales s'en servent pour se repérer.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Carène"
+    },
+    {
+     "label": "Distance",
+     "value": "310 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "71 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:capella",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Capella",
+   "family": "Géante jaune",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "FFE08A",
+   "c2": "8A6A20",
+   "size": 0.6,
+   "flavor": "« La petite chèvre » cache en fait quatre étoiles : deux géantes jaunes et deux naines rouges.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Cocher"
+    },
+    {
+     "label": "Distance",
+     "value": "43 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "12 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:castor",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Castor",
+   "family": "Étoile sextuple",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "FFF0D0",
+   "c2": "6A5A3A",
+   "size": 0.6,
+   "flavor": "À l'œil nu, une seule étoile. De près : six soleils qui tournent ensemble.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Gémeaux"
+    },
+    {
+     "label": "Distance",
+     "value": "51 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "2,4 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:deneb",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Deneb",
+   "family": "Supergéante blanche",
+   "rarity": "Stellaire",
+   "visual": "Star",
+   "c1": "F2F4FF",
+   "c2": "6A7AAA",
+   "size": 0.6,
+   "flavor": "Si loin, et pourtant si brillante : l'une des étoiles les plus lumineuses visibles à l'œil nu.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Cygne"
+    },
+    {
+     "label": "Distance",
+     "value": "environ 2 600 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "environ 200 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:epsilon-eridani",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Epsilon Eridani",
+   "family": "Naine orange",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "FFB060",
+   "c2": "8A4A1A",
+   "size": 0.6,
+   "flavor": "Une jeune étoile toute proche, entourée d'anneaux de poussière et d'au moins une planète.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Éridan"
+    },
+    {
+     "label": "Distance",
+     "value": "10,5 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "0,7 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:eta-carinae",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Êta Carinae",
+   "family": "Hypergéante bleue",
+   "rarity": "Stellaire",
+   "visual": "Star",
+   "c1": "9FC4FF",
+   "c2": "2A4A9A",
+   "size": 0.6,
+   "flavor": "En 1843, elle a explosé sans mourir et est devenue l'une des plus brillantes du ciel.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Carène"
+    },
+    {
+     "label": "Distance",
+     "value": "7 500 a.-l."
+    },
+    {
+     "label": "Masse",
+     "value": "environ 100 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:barnard",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Étoile de Barnard",
+   "family": "Naine rouge",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "FF7A50",
+   "c2": "7A1F10",
+   "size": 0.6,
+   "flavor": "L'étoile qui file le plus vite dans notre ciel : la largeur de la Lune en 180 ans.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Ophiuchus"
+    },
+    {
+     "label": "Distance",
+     "value": "6 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "0,2 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:tabby",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Étoile de Tabby",
+   "family": "Étoile variable",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "FFF0D0",
+   "c2": "6A5A3A",
+   "size": 0.6,
+   "flavor": "Sa lumière baisse parfois de 20 % sans prévenir. On a même parlé d'extraterrestres !",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Cygne"
+    },
+    {
+     "label": "Distance",
+     "value": "1 470 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "1,6 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:pistol-star",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Étoile du Pistolet",
+   "family": "Hypergéante bleue",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "9FC4FF",
+   "c2": "2A4A9A",
+   "size": 0.6,
+   "flavor": "Cachée près du centre de la Voie lactée, elle brille comme plus d'un million de Soleils.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Sagittaire"
+    },
+    {
+     "label": "Distance",
+     "value": "25 000 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "environ 300 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:methuselah",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Étoile Mathusalem",
+   "family": "Étoile sous-géante",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "FFF0D0",
+   "c2": "6A5A3A",
+   "size": 0.6,
+   "flavor": "L'une des plus vieilles étoiles connues : elle brillait déjà peu après la naissance de l'Univers.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Balance"
+    },
+    {
+     "label": "Distance",
+     "value": "190 a.-l."
+    },
+    {
+     "label": "Âge",
+     "value": "environ 12 milliards d'années"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:polaris",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Étoile polaire",
+   "family": "Supergéante jaune",
+   "rarity": "Supernova",
+   "visual": "Star",
+   "c1": "FFE08A",
+   "c2": "8A6A20",
+   "size": 0.6,
+   "flavor": "Elle ne bouge presque pas dans le ciel : depuis des siècles, elle montre le nord aux voyageurs.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Petite Ourse"
+    },
+    {
+     "label": "Distance",
+     "value": "430 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "environ 40 × le Soleil"
+    }
+   ],
+   "photo": "star_polaris",
+   "credit": "Kush.Chandaria",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Integrated%20Flux%20Nebula%20Surrounding%20Polaris%20-%20Kush%20Chandaria.jpg"
+  },
+  {
+   "key": "star:fomalhaut",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Fomalhaut",
+   "family": "Étoile blanche",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "F2F4FF",
+   "c2": "6A7AAA",
+   "size": 0.6,
+   "flavor": "Un immense anneau de poussière l'entoure, comme un œil géant posé dans l'espace.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Poisson austral"
+    },
+    {
+     "label": "Distance",
+     "value": "25 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "1,8 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:gamma-cas",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Gamma Cassiopeiae",
+   "family": "Étoile bleue",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "9FC4FF",
+   "c2": "2A4A9A",
+   "size": 0.6,
+   "flavor": "Le milieu du « W » de Cassiopée. Elle tourne si vite qu'elle perd du gaz par son équateur.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Cassiopée"
+    },
+    {
+     "label": "Distance",
+     "value": "550 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "10 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:hadar",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Hadar",
+   "family": "Géante bleue",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "9FC4FF",
+   "c2": "2A4A9A",
+   "size": 0.6,
+   "flavor": "Avec Alpha du Centaure, elle pointe vers la Croix du Sud.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Centaure"
+    },
+    {
+     "label": "Distance",
+     "value": "390 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "9 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:mimosa",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Mimosa",
+   "family": "Géante bleue",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "9FC4FF",
+   "c2": "2A4A9A",
+   "size": 0.6,
+   "flavor": "Elle palpite : sa lumière change un tout petit peu toutes les 6 heures.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Croix du Sud"
+    },
+    {
+     "label": "Distance",
+     "value": "280 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "8 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:mintaka",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Mintaka",
+   "family": "Géante bleue",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "9FC4FF",
+   "c2": "2A4A9A",
+   "size": 0.6,
+   "flavor": "Presque pile sur l'équateur du ciel : on peut la voir de partout sur Terre.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Orion"
+    },
+    {
+     "label": "Distance",
+     "value": "1 200 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "16 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:mira",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Mira",
+   "family": "Géante rouge",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "FF7A50",
+   "c2": "7A1F10",
+   "size": 0.6,
+   "flavor": "« La merveilleuse » disparaît et réapparaît dans le ciel tous les 11 mois.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Baleine"
+    },
+    {
+     "label": "Distance",
+     "value": "300 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "environ 330 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:mizar",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Mizar",
+   "family": "Étoile quadruple",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "FFF0D0",
+   "c2": "6A5A3A",
+   "size": 0.6,
+   "flavor": "La première étoile double découverte au télescope, vers 1617. En vrai, elle en compte quatre.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Grande Ourse"
+    },
+    {
+     "label": "Distance",
+     "value": "83 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "2,4 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:pollux",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Pollux",
+   "family": "Géante orange",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "FFB060",
+   "c2": "8A4A1A",
+   "size": 0.6,
+   "flavor": "Plus brillante que son jumeau Castor, et une planète géante tourne autour d'elle.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Gémeaux"
+    },
+    {
+     "label": "Distance",
+     "value": "34 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "9 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:procyon",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Procyon",
+   "family": "Étoile blanche",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "F2F4FF",
+   "c2": "6A7AAA",
+   "size": 0.6,
+   "flavor": "Son nom veut dire « avant le chien » : elle se lève juste avant Sirius.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Petit Chien"
+    },
+    {
+     "label": "Distance",
+     "value": "11,5 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "2 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:proxima-centauri",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Proxima du Centaure",
+   "family": "Naine rouge",
+   "rarity": "Nébuleuse",
+   "visual": "Star",
+   "c1": "FF7A50",
+   "c2": "7A1F10",
+   "size": 0.6,
+   "flavor": "L'étoile la plus proche du Soleil. Pourtant, elle est trop faible pour être vue à l'œil nu.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Centaure"
+    },
+    {
+     "label": "Distance",
+     "value": "4,2 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "0,15 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:r136a1",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "R136a1",
+   "family": "Étoile Wolf-Rayet",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "FFF0D0",
+   "c2": "6A5A3A",
+   "size": 0.6,
+   "flavor": "L'étoile la plus massive connue, cachée dans la nébuleuse de la Tarentule.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Dorade"
+    },
+    {
+     "label": "Distance",
+     "value": "160 000 a.-l."
+    },
+    {
+     "label": "Masse",
+     "value": "environ 200 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:regulus",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Régulus",
+   "family": "Étoile bleue",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "9FC4FF",
+   "c2": "2A4A9A",
+   "size": 0.6,
+   "flavor": "Le cœur du Lion tourne si vite sur lui-même qu'un peu plus, il se déchirerait.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Lion"
+    },
+    {
+     "label": "Distance",
+     "value": "79 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "4 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:rho-cas",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Rhô Cassiopeiae",
+   "family": "Hypergéante jaune",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "FFE08A",
+   "c2": "8A6A20",
+   "size": 0.6,
+   "flavor": "Une étoile rarissime : tous les 50 ans environ, elle crache autant de matière que 10 000 Terres.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Cassiopée"
+    },
+    {
+     "label": "Distance",
+     "value": "environ 3 400 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "environ 500 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:rigel",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Rigel",
+   "family": "Supergéante bleue",
+   "rarity": "Nébuleuse",
+   "visual": "Star",
+   "c1": "9FC4FF",
+   "c2": "2A4A9A",
+   "size": 0.6,
+   "flavor": "Le pied d'Orion brille autant que 100 000 Soleils réunis.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Orion"
+    },
+    {
+     "label": "Distance",
+     "value": "860 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "79 × le Soleil"
+    }
+   ],
+   "photo": "star_rigel",
+   "credit": "Giuseppe Donatiello",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rigel%20%26%20IC%202118%20%28Orion%20-%20Eridanus%29%20%28Giuseppe%20Donatiello%29.jpg"
+  },
+  {
+   "key": "star:rs-pup",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "RS Puppis",
+   "family": "Étoile variable",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "FFF0D0",
+   "c2": "6A5A3A",
+   "size": 0.6,
+   "flavor": "Elle gonfle et dégonfle tous les 41 jours, et ses éclairs illuminent la poussière qui l'entoure.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Poupe"
+    },
+    {
+     "label": "Distance",
+     "value": "6 500 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "environ 200 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:sirius",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Sirius",
+   "family": "Étoile blanche",
+   "rarity": "Supernova",
+   "visual": "Star",
+   "c1": "F2F4FF",
+   "c2": "6A7AAA",
+   "size": 0.6,
+   "flavor": "L'étoile la plus brillante de la nuit. Elle cache une petite compagne : une naine blanche.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Grand Chien"
+    },
+    {
+     "label": "Distance",
+     "value": "8,6 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "1,7 × le Soleil"
+    }
+   ],
+   "photo": "star_sirius",
+   "credit": "NASA, ESA, H. Bond (STScI), and M. Barstow (University of Leicester)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Sirius%20A%20and%20B%20Hubble%20photo.jpg"
+  },
+  {
+   "key": "star:spica",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Spica",
+   "family": "Étoile bleue",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "9FC4FF",
+   "c2": "2A4A9A",
+   "size": 0.6,
+   "flavor": "« L'épi de blé » : deux étoiles bleues qui tournent l'une autour de l'autre en 4 jours.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Vierge"
+    },
+    {
+     "label": "Distance",
+     "value": "250 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "7,5 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:thuban",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Thuban",
+   "family": "Géante blanche",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "F2F4FF",
+   "c2": "6A7AAA",
+   "size": 0.6,
+   "flavor": "Quand les Égyptiens construisaient les pyramides, c'était elle l'étoile polaire.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Dragon"
+    },
+    {
+     "label": "Distance",
+     "value": "300 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "3,4 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:uy-scuti",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "UY Scuti",
+   "family": "Supergéante rouge",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "FF7A50",
+   "c2": "7A1F10",
+   "size": 0.6,
+   "flavor": "Longtemps la plus grosse étoile connue : des centaines de millions de Soleils y tiendraient.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Écu de Sobieski"
+    },
+    {
+     "label": "Distance",
+     "value": "environ 5 900 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "environ 900 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:v838-mon",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "V838 Monocerotis",
+   "family": "Étoile variable",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "FFF0D0",
+   "c2": "6A5A3A",
+   "size": 0.6,
+   "flavor": "En 2002, elle s'est mise à briller d'un coup, et son flash a éclairé la poussière tout autour d'elle.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Licorne"
+    },
+    {
+     "label": "Distance",
+     "value": "environ 19 000 a.-l."
+    },
+    {
+     "label": "Éruption",
+     "value": "2002"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:vega",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Véga",
+   "family": "Étoile blanche",
+   "rarity": "Nébuleuse",
+   "visual": "Star",
+   "c1": "F2F4FF",
+   "c2": "6A7AAA",
+   "size": 0.6,
+   "flavor": "La première étoile photographiée, en 1850. Dans 12 000 ans, ce sera elle l'étoile polaire.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Lyre"
+    },
+    {
+     "label": "Distance",
+     "value": "25 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "2,5 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:vy-cma",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "VY Canis Majoris",
+   "family": "Hypergéante rouge",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "FF7A50",
+   "c2": "7A1F10",
+   "size": 0.6,
+   "flavor": "L'une des plus grosses étoiles connues : un avion mettrait près de 800 ans à en faire le tour.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Grand Chien"
+    },
+    {
+     "label": "Distance",
+     "value": "3 900 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "environ 1 400 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:wr124",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "WR 124",
+   "family": "Étoile Wolf-Rayet",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "FFF0D0",
+   "c2": "6A5A3A",
+   "size": 0.6,
+   "flavor": "Elle crache son gaz dans l'espace : le télescope James Webb a photographié ce feu d'artifice en 2023.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Flèche"
+    },
+    {
+     "label": "Distance",
+     "value": "15 000 a.-l."
+    },
+    {
+     "label": "Masse",
+     "value": "environ 30 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
+   "key": "star:zeta-oph",
+   "set": "ÉTOILES CÉLÈBRES",
+   "name": "Zêta Ophiuchi",
+   "family": "Étoile bleue",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "9FC4FF",
+   "c2": "2A4A9A",
+   "size": 0.6,
+   "flavor": "Elle fonce dans l'espace en poussant devant elle une vague de gaz, comme l'étrave d'un bateau.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Ophiuchus"
+    },
+    {
+     "label": "Distance",
+     "value": "environ 400 a.-l."
+    },
+    {
+     "label": "Taille",
+     "value": "8 × le Soleil"
+    }
+   ],
+   "photo": "",
+   "credit": "",
+   "license": "",
+   "source": ""
+  },
+  {
    "key": "messier:m1",
    "set": "CIEL PROFOND",
    "name": "Nébuleuse du Crabe",

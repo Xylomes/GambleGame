@@ -1,0 +1,46 @@
+[
+ {
+  "key": "star:sirius",
+  "photo": "star_sirius.jpg",
+  "file": "Sirius A and B Hubble photo.jpg",
+  "license": "Public domain",
+  "artist": "NASA, ESA, H. Bond (STScI), and M. Barstow (University of Leicester)",
+  "credit": "http://www.spacetelescope.org/images/heic0516a/",
+  "source": "https://commons.wikimedia.org/wiki/File:Sirius%20A%20and%20B%20Hubble%20photo.jpg",
+  "w": 369,
+  "h": 403
+ },
+ {
+  "key": "star:betelgeuse",
+  "photo": "star_betelgeuse.jpg",
+  "file": "Digitized Sky Survey Image of Betelgeuse.jpg",
+  "license": "CC BY 4.0",
+  "artist": "ESO/Digitized Sky Survey 2. Acknowledgment: Davide De Martin.",
+  "credit": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Digitized%20Sky%20Survey%20Image%20of%20Betelgeuse.jpg",
+  "w": 7106,
+  "h": 5332
+ },
+ {
+  "key": "star:polaris",
+  "photo": "star_polaris.jpg",
+  "file": "Integrated Flux Nebula Surrounding Polaris - Kush Chandaria.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Kush.Chandaria",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:Integrated%20Flux%20Nebula%20Surrounding%20Polaris%20-%20Kush%20Chandaria.jpg",
+  "w": 2000,
+  "h": 1270
+ },
+ {
+  "key": "star:rigel",
+  "photo": "star_rigel.jpg",
+  "file": "Rigel & IC 2118 (Orion - Eridanus) (Giuseppe Donatiello).jpg",
+  "license": "CC0",
+  "artist": "Giuseppe Donatiello",
+  "credit": "https://www.flickr.com/photos/133259498@N05/55148505892/",
+  "source": "https://commons.wikimedia.org/wiki/File:Rigel%20%26%20IC%202118%20%28Orion%20-%20Eridanus%29%20%28Giuseppe%20Donatiello%29.jpg",
+  "w": 5409,
+  "h": 3666
+ }
+]
