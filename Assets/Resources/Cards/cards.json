@@ -6431,7 +6431,7 @@
    "c1": "FFF0D0",
    "c2": "6A5A3A",
    "size": 0.6,
-   "flavor": "Elle crache son gaz dans l'espace : le télescope James Webb a photographié ce feu d'artifice en 2023.",
+   "flavor": "Elle crache son gaz dans l'espace : James Webb a photographié ce feu d'artifice en 2023.",
    "stats": [
     {
      "label": "Constellation",
@@ -7237,7 +7237,7 @@
    "c1": "FFE9B0",
    "c2": "8A6A30",
    "size": 0.7,
-   "flavor": "Le premier amas globulaire où l'on a trouvé un pulsar, une étoile qui tourne des centaines de fois par seconde.",
+   "flavor": "Le premier amas globulaire où l'on a trouvé un pulsar : une étoile qui tourne 300 fois par seconde.",
    "stats": [
     {
      "label": "Constellation",
@@ -15829,7 +15829,7 @@
    "c1": "C8D2E0",
    "c2": "4A5568",
    "size": 0.6,
-   "flavor": "Le vaisseau qui a posé douze astronautes sur la Lune. Ses parois étaient presque aussi fines que du papier.",
+   "flavor": "Il a posé douze astronautes sur la Lune. Ses parois étaient presque aussi fines que du papier.",
    "stats": [
     {
      "label": "Lancement",

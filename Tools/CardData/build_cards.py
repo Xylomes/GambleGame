@@ -775,7 +775,7 @@ STARS = {
  "v838-mon": ("V838 Monocerotis", "Étoile variable", "Licorne", "environ 19 000 a.-l.", ("Éruption", "2002"),
   "En 2002, elle s'est mise à briller d'un coup, et son flash a éclairé la poussière tout autour d'elle."),
  "wr124": ("WR 124", "Étoile Wolf-Rayet", "Flèche", "15 000 a.-l.", ("Masse", "environ 30 × le Soleil"),
-  "Elle crache son gaz dans l'espace : le télescope James Webb a photographié ce feu d'artifice en 2023."),
+  "Elle crache son gaz dans l'espace : James Webb a photographié ce feu d'artifice en 2023."),
  "rs-pup": ("RS Puppis", "Étoile variable", "Poupe", "6 500 a.-l.", ("Taille", "environ 200 × le Soleil"),
   "Elle gonfle et dégonfle tous les 41 jours, et ses éclairs illuminent la poussière qui l'entoure."),
  "zeta-oph": ("Zêta Ophiuchi", "Étoile bleue", "Ophiuchus", "environ 400 a.-l.", ("Taille", "8 × le Soleil"),
