@@ -24,7 +24,7 @@ Canvas             (Screen Space - Camera, 1080×1920)
  │        ├─ SkyMapScreen      (carte du ciel : zone, < >, chemin de 10 LevelNode, RETOUR)
  │        ├─ TeamScreen        (adversaires, ton équipe (5 cases), synergies, CONSEILLÉE / RANGER, tes cartes par pages, COMBAT !)
  │        └─ BattleScreen      (Arena : 5 + 5 cases, manche, bannière, chiffres de dégâts, ×1/×2/×4, PASSER, ResultPanel)
- └─ FX             (flash blanc + particules, par-dessus tout)
+ └─ FX             (flash blanc + particules, par-dessus tout ; FpsCounter : FPS et indices de performance, cheat mode seulement)
 ```
 
 ## Comment ça marche

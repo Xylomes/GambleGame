@@ -9,5 +9,6 @@
 - **Photos à améliorer** (14 remplacées le 16/12/2026) : restent Borrelly (floue) et Herschel (pas le télescope) : rien de mieux sur Commons. Shoemaker-Levy 9 et NGC 1277 très coupées depuis le 18/12/2026. L'utilisateur préfère les laisser comme ça (18/12/2026).
 - **À relire par l'utilisateur** (écrit par Claude de mémoire, pas revérifié une par une) : phrases et stats de `flavor_messier.json`, `flavor_exploration.json`, `flavor_caldwell.json`, `flavor_constellations.json`, `flavor_ngc.json` (relu une fois par Claude le 17/12/2026), tables `SOLAR2`, `ASTRO`, `C_NAMES`, `C_DIST`, `C_STAR` de `build_cards.py`.
 - Collection : vérifier sur un vrai téléphone (clavier qui s'ouvre pour la recherche, grille en portrait). Tri « obtenues récemment » fait le 18/12/2026.
-- Avant une sortie : enlever la case CHEAT MODE (ou la cacher) ; les boutons +5 / +2 SPÉ n'apparaissent qu'avec elle.
+- **FPS qui baissent parfois après la dernière carte d'un booster** (signalé le 21/12/2026) : cause pas encore trouvée (voir le Journal). Compteur de FPS ajouté en cheat mode (branche `claude/fps-cheat`) : relever ce qu'il affiche au moment du ralentissement, puis corriger.
+- Avant une sortie : enlever la case CHEAT MODE (ou la cacher) ; les boutons +5 / +2 SPÉ et le compteur de FPS n'apparaissent qu'avec elle.
 - Astronautes avec vrais noms/photos : vérifier le droit à l'image avant une sortie publique (pas un problème tant que le jeu n'est pas publié).

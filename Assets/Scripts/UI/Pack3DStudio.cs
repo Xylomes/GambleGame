@@ -40,6 +40,7 @@ public class Pack3DStudio : MonoBehaviour
 
     public Texture BodyTexture => bodyRT;
     public Texture TopTexture => topRT;
+    public bool Filming => users > 0;   // compteur de FPS (cheat mode)
 
     void Awake()
     {
