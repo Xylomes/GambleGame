@@ -117,6 +117,8 @@ public class Card3DStudio : MonoBehaviour
     // Au repos : caméras éteintes, cartes filmées figées (sinon leur Canvas est reconstruit à chaque image pour rien)
     // et images de rendu libérées (~70 Mo) ; elles sont recréées au prochain affichage.
     bool camerasOn;
+    public bool CamerasOn => camerasOn;   // compteur de FPS (cheat mode)
+    public int CamerasRendering => (frontCamera.enabled ? 1 : 0) + (backCamera.enabled ? 1 : 0) + (viewCamera.enabled ? 1 : 0);
     void SetCameras(bool on)
     {
         camerasOn = on;

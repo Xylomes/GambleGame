@@ -27,6 +27,7 @@ public class Juice : MonoBehaviour
         public bool fadeIn;
     }
     readonly List<Particle> live = new List<Particle>();
+    public static int ParticleCount => I != null ? I.live.Count : 0;   // compteur de FPS (cheat mode)
     readonly Stack<Particle> pool = new Stack<Particle>();
 
     // Les références sont réglées dans l'Inspector (objet GameManager de la scène)
