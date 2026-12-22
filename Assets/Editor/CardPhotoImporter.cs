@@ -16,10 +16,14 @@ public class CardPhotoImporter : AssetPostprocessor
         ti.mipmapEnabled = false;
         ti.wrapMode = TextureWrapMode.Clamp;
         ti.textureCompression = TextureImporterCompression.Compressed;
-        foreach (var platform in new[] { "Android", "iPhone", "Standalone" })
+        // ASTC sur mobile : l'ETC2 par défaut laisse brutes (RGB24, 2-3 Mo) les photos dont la taille n'est pas un multiple de 4
+        foreach (var platform in new[] { "Android", "iPhone" })
         {
             var s = ti.GetPlatformTextureSettings(platform);
-            if (s.overridden) { s.maxTextureSize = MaxSize; ti.SetPlatformTextureSettings(s); }
+            s.overridden = true;
+            s.maxTextureSize = MaxSize;
+            s.format = TextureImporterFormat.ASTC_6x6;
+            ti.SetPlatformTextureSettings(s);
         }
     }
 }

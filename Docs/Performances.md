@@ -9,3 +9,4 @@
 - Collection : les cases (avec leur carte) sont **réutilisées** d'une page à l'autre (`CollectionScreen.cellPool`, max 27) ; `CollectionCell.Setup` reconfigure la carte existante au lieu d'en créer une. `Proc.RequestArt` oublie l'ancienne demande d'une image réutilisée.
 - Booster 3D filmé en 560×780 (taille de son image dans l'interface), textures du sachet avec mipmaps ; logo limité à 1024 px.
 - Mesurer : dans l'éditeur, `EditorLoop` (~15 ms) est le temps de Unity lui-même, pas du jeu. Le compteur « GC Allocated In Frame » inclut l'éditeur : utiliser le Profiler (colonne GC Alloc du PlayerLoop) pour le jeu seul.
+- Photos des cartes en **ASTC 6×6** sur mobile (`Assets/Editor/CardPhotoImporter.cs`) : l'ETC2 par défaut laisse brutes les photos dont la largeur ou la hauteur n'est pas un multiple de 4.
