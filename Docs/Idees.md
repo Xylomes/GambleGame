@@ -256,6 +256,13 @@ Après essai sur téléphone, il n'aime ni les animations ni le déroulement. Co
 - **Changé après simulation** par rapport aux pouvoirs acceptés (trop faibles, moins de 30 % de parties gagnées) : Orbite = peut bouger **à chaque tour**, +2 par voyage ; Berceau = -1 énergie **et +2 points** ; Sonde = +1 aux cartes en main, en plus de la carte. Résultat : 39 à 53 % selon le type. Orbite à +3 : 82 % en abusant des comètes, donc refusé.
 - Jouer au hasard gagne 7 % des parties, toujours la plus forte carte 15 %, 10 Supernova 0 %.
 
+**Retours après essai du jeu (24/12/2026)** — 📋 à faire (petit retour ; un plus gros est prévu le 25/12/2026) :
+- **Mettre le logo du type de carte juste en dessous de chaque lieu.** Exemple de l'utilisateur : Mars aime bien les engins, donc afficher le petit logo « engin » juste sous Mars, pour comprendre tout de suite quelles cartes y vont. Aujourd'hui c'est seulement écrit, et les logos ne sont pas clairs.
+- Notes de Claude (pas demandées par l'utilisateur) :
+  - Reprendre les mêmes icônes que sur les cartes (`Assets/Art/UI/Type_1…9.png`) ; le texte actuel est `hint` dans `ConquestLane`, les types aimés sont dans `Conquest.AllPlaces` (`likes`).
+  - Certains lieux aiment 2 types (Mars : engins **et** astronautes) : prévoir 2 logos.
+  - « Disque de poussière » aime une rareté (Poussière et Lunaire), pas un type : il n'a pas de logo, à décider.
+
 ### 17. Changer tous les sons — 💡 (demandée par l'utilisateur le 23/12/2026)
 - Aujourd'hui, les effets sont fabriqués par code (`Assets/Scripts/Core/Sfx.cs`) ; la musique est `Assets/Audio/Music/SpaceAmbient.wav`.
 - À demander avant de commencer : la musique change-t-elle aussi ? Puis faire écouter plusieurs styles avant de les mettre dans le jeu.
