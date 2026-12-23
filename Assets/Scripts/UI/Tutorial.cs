@@ -5,7 +5,7 @@ using UnityEngine.UI;
 // Tuto des nouveaux joueurs : l'écran s'assombrit sauf un « trou » autour de la chose à toucher, avec une bulle d'explication.
 // Mise en page et textes : objet Canvas/World/SafeArea/Tuto de la scène (liste « Steps » dans l'Inspector).
 // Une étape attend que son écran soit affiché et que sa cible soit visible : pendant ce temps, le joueur joue normalement.
-// SaveData.tutorial est un numéro d'étape : n'ajouter des étapes qu'à la fin d'une partie du tuto, et corriger les « resume ».
+// SaveData.tutorial est un numéro d'étape : si on ajoute des étapes au milieu, corriger les « resume » et CombatStep, et changer Version et Renumber.
 public class Tutorial : MonoBehaviour
 {
     [System.Serializable]
@@ -18,14 +18,20 @@ public class Tutorial : MonoBehaviour
         public RectTransform target;
         [Tooltip("Il faut toucher la cible (un JuicyButton) pour continuer ; sinon un bouton « Suivant »")]
         public bool tap;
+        [Tooltip("Seulement pour l'ouverture du booster : la bulle s'affiche pendant ce moment et part dès que le joueur a fait le geste (Busy = ne sert pas)")]
+        public OpeningScreen.State during;
         public string button = "Suivant";
         [Tooltip("Étape où reprendre si le jeu est fermé pendant celle-ci")]
         public int resume;
         public UnityEvent onShow;
     }
 
-    public const int CombatStep = 9;   // début de la 2e partie : attend que le combat soit débloqué
+    public const int CombatStep = 13;   // début de la 2e partie : attend que le combat soit débloqué
     public const int Done = 99;
+    public const int Version = 1;      // 1 (23/12/2026) : 3 étapes dans le premier booster, 1 sur le rangement des cartes
+
+    // Anciens numéros enregistrés (3 : collection, 8 : objectif, 9 : combat) → nouveaux
+    public static int Renumber(int old) => old == 3 ? 6 : old == 8 ? 12 : old == 9 ? CombatStep : old;
 
     [SerializeField] Step[] steps;
     [SerializeField] GameObject view;
@@ -52,16 +58,26 @@ public class Tutorial : MonoBehaviour
     {
         if (Save.Data.tutorial != ResumeOf(step)) { Hide(); step = Save.Data.tutorial; }   // partie effacée ou remplacée
         if (step >= steps.Length) return;
-        if (shown == step) { Layout(); return; }
-        if (!Ready(steps[step])) { readyAt = -1f; return; }
-        if (readyAt < 0f) readyAt = Time.unscaledTime + readyDelay;   // laisse finir le changement d'écran
+        var s = steps[step];
+        if (shown == step)
+        {
+            if (s.during != OpeningScreen.State.Busy && Phase(s) != s.during) Next();   // le geste est fait
+            else Layout();
+            return;
+        }
+        if (s.during != OpeningScreen.State.Busy && GameManager.I.Current == s.screen && Phase(s) == OpeningScreen.State.Summary) { Next(); return; }   // trop tard : tout est déjà retourné
+        if (!Ready(s)) { readyAt = -1f; return; }
+        if (readyAt < 0f) readyAt = Time.unscaledTime + (s.during > OpeningScreen.State.Tear ? 0f : readyDelay);   // laisse finir le changement d'écran ; carte à toucher : tout de suite, avant que le joueur touche
         else if (Time.unscaledTime >= readyAt) Open();
     }
+
+    static OpeningScreen.State Phase(Step s) => ((OpeningScreen)s.screen).Phase;
 
     int ResumeOf(int i) => i < steps.Length ? steps[i].resume : Done;
 
     bool Ready(Step s) => GameManager.I.Current == s.screen && !NewsPanel.IsOpen
         && (!s.tap || s.target.gameObject.activeInHierarchy)
+        && (s.during == OpeningScreen.State.Busy || Phase(s) == s.during)
         && (step < CombatStep || SkyMap.Unlocked);
 
     void Open()
@@ -77,9 +93,10 @@ public class Tutorial : MonoBehaviour
         s.onShow.Invoke();
         title.text = Lang.T(s.title);
         body.text = Lang.T(s.text);
-        nextBtn.gameObject.SetActive(!s.tap);
+        bool gesture = s.during != OpeningScreen.State.Busy;   // le joueur agit dans le trou
+        nextBtn.gameObject.SetActive(!s.tap && !gesture);
         nextBtn.label.text = Lang.T(s.button);
-        holeBlocker.SetActive(!s.tap);
+        holeBlocker.SetActive(!s.tap && !gesture);
         view.SetActive(true);
         bubble.sizeDelta = new Vector2(bubble.sizeDelta.x, body.preferredHeight + 275f);   // 275 : titre + boutons + marges
         Layout();
@@ -148,6 +165,7 @@ public class Tutorial : MonoBehaviour
     {
         step = i < steps.Length ? i : Done;
         readyAt = -1f;
+        if (Save.Data.tutorial == ResumeOf(step)) return;   // rien à enregistrer (écrire fait sauter des images)
         Save.Data.tutorial = ResumeOf(step);
         Save.Write();
     }

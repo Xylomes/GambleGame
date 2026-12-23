@@ -1,5 +1,8 @@
 # À faire / points ouverts
 
+- **Retours sur l'APK 1.12 (23/12/2026)** : les 7 points sont faits et testés dans Unity (voir le Journal). APK 13 fabriquée (`APK/13_2026-12-23_retours.apk`). Reste : essayer sur téléphone, commit.
+- **Refonte des combats : Conquête** (choisie par l'utilisateur le 23/12/2026) : premier essai jouable ; fermé pour tout le monde (« Work in progress »), sauf en **cheat mode après la commande `/combat 1234`** (`SkyMap.ConquestOpen`, demande de l'utilisateur). À essayer avec `APK/14_2026-12-23_combat.apk`. Attendre son avis avant de continuer. Ensuite : choisir ses 10 cartes, brancher la carte du ciel et la tour, difficulté, récompenses, sons. À la réouverture : remettre `InProgress` à false, supprimer `ConquestOpen` et la commande `/combat`, revoir la 2e partie du tuto et les missions de combat, puis supprimer l'ancien combat s'il ne sert plus.
+- **Changer tous les sons** (demandé par l'utilisateur le 23/12/2026) : voir l'idée 17. Faire les sons de combat après la refonte des combats.
 - **Boosters de collection (23/12/2026)** : dans le jeu (noir et or). Reste : essayer sur téléphone.
 - **Dos des cartes par collection (23/12/2026)** : dans le jeu (gravure). Reste : essayer sur téléphone.
 - **Écran Réglages (idée 6)** : fait le 15/12/2026 ; musique de fond ajoutée le 16/12/2026. La console de debug et les boutons +5 / +2 SPÉ ne sont visibles qu'en cheat mode (17/12/2026).

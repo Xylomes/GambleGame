@@ -43,10 +43,11 @@ public class SaveData
     public int[] missions = new int[0], missionProgress = new int[0];
     public bool[] missionTaken = new bool[0];
     public List<string> showcase = new List<string>();   // vitrine de l'accueil (clés des cartes)
-    public int quizDone;                    // questions du quiz déjà payées aujourd'hui (remis à 0 par Daily)
+    public int quizDone, quizGood;          // quiz du jour : questions répondues, bonnes réponses (remis à 0 par Daily)
     public string eventTaken = "";          // dernier événement du ciel récupéré (année:carte, voir SkyEvents)
     public int towerBest;                   // dernier étage battu de la tour sans fin (23/12/2026)
     public int tutorial = -1;               // étape du tuto (voir Tutorial) ; -1 = partie d'avant le tuto
+    public int tutorialVersion;             // numérotation des étapes (Tutorial.Version) ; absent = 0
 }
 
 // Sauvegarde locale (PlayerPrefs) + recharge des boosters gratuits
@@ -98,6 +99,11 @@ public static class Save
         data.hyperCounts = hyper;
         data.gotAt = got;
         data.keys = CurrentKeys();
+        if (data.tutorialVersion < Tutorial.Version)
+        {
+            data.tutorial = Tutorial.Renumber(data.tutorial);
+            data.tutorialVersion = Tutorial.Version;
+        }
         if (data.tutorial < 0) data.tutorial = Tutorial.FirstStep(data);
         UpdatePackTimer();
     }

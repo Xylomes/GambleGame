@@ -13,7 +13,7 @@ using UnityEngine.UI;
 // Le sachet et les cartes sont créés dans "Stage" à partir des prefabs Pack et Card.
 public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBeginDragHandler
 {
-    enum State { Busy, Tear, Reveal, Shown, Summary }
+    public enum State { Busy, Tear, Reveal, Shown, Summary }
 
     static readonly Vector2 Center = new Vector2(0f, 150f);
 
@@ -42,6 +42,7 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
     public static int pendingSpecial = -1;
 
     State state = State.Busy;
+    public State Phase => state;   // pour le tuto
     List<Pull> pulls;
     readonly List<CardView> cards = new List<CardView>();
     PackView pack;

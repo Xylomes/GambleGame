@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trois combats jouables</title>
+<meta name="claude:search" content="Trois petites démos jouables de combat pour un jeu de cartes sur l'espace, en noir et or : Conquête (gagner 2 lieux sur 3), Duel (tour par tour, une carte contre une carte) et Défi (jouer la bonne planète). On choisit un onglet et on joue une partie d'une minute contre l'ordinateur.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@500;700&family=Roboto:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#07080c;--s:#151922;--s2:#232936;--ink:#f0ece4;--mute:#a4a9b6;--gold:#efbb55;--bad:#ff7a5c;--ok:#7cff9a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:radial-gradient(90% 50% at 50% 0,#1b1a2c,var(--bg)) no-repeat var(--bg);color:var(--ink);font:16px/1.5 Roboto,system-ui,sans-serif;overflow-x:clip}
+main{max-width:1080px;margin:auto;padding:20px 16px 48px}
+h1,h2,.n{font-family:"Roboto Condensed",Roboto,sans-serif;line-height:1.1;margin:0}
+h1{font-size:32px}h2{font-size:26px;color:var(--gold)}p{margin:8px 0}
+button{font:700 16px Roboto,sans-serif;color:var(--ink);background:var(--s2);border:0;border-radius:14px;min-height:44px;padding:8px 14px;cursor:pointer}
+button:focus-visible{outline:3px solid #fff;outline-offset:2px}button:disabled{opacity:.4;cursor:default}
+.go{background:var(--gold);color:#1a1205;width:100%;min-height:52px;font-size:18px}
+nav{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0}nav [aria-selected=true]{background:var(--gold);color:#1a1205}
+.wrap{display:grid;gap:24px}@media(min-width:900px){.wrap{grid-template-columns:430px 1fr;gap:48px}}
+.board{background:#0b0d13;border:1px solid #3a3324;border-radius:26px;padding:14px;max-width:430px;width:100%;margin:auto;min-height:640px;display:flex;flex-direction:column;gap:10px}
+.top{display:flex;justify-content:space-between;gap:8px;font-weight:700}.top b{color:var(--gold)}
+.msg{text-align:center;min-height:48px;display:grid;place-items:center;font-weight:500}
+.c{position:relative;border:2px solid var(--r);border-radius:12px;overflow:hidden;padding:0;background:#000 center/cover;display:block;width:100%;min-height:0;text-align:left}
+.c .n{position:absolute;inset:auto 0 0;padding:14px 6px 4px;font-size:14px;font-weight:700;background:linear-gradient(#0000,#000d 55%);color:#fff}
+.c i{position:absolute;top:3px;font:700 15px Roboto,sans-serif;border-radius:9px;min-width:24px;text-align:center;padding:1px 5px}
+.c .p{right:3px;background:var(--gold);color:#1a1205}.c .e{left:3px;background:#2f7bea;color:#fff}
+.sel{outline:3px solid #fff;transform:translateY(-6px)}.new{animation:pop .35s ease-out}
+@keyframes pop{from{transform:scale(.6);opacity:0}}
+.lanes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.lane{display:flex;flex-direction:column;gap:4px}
+.side{display:flex;flex-direction:column;gap:4px;height:176px}.side.b{justify-content:flex-end}.side .c{height:56px;flex:none}
+.side.drop{border-radius:12px;box-shadow:0 0 0 2px var(--gold);background:#efbb5518;cursor:pointer}
+.place{text-align:center;background:var(--s);border-radius:12px;padding:6px 2px;font-size:13px;line-height:1.25}.place .n{font-size:16px;font-weight:700}
+.sc{display:flex;justify-content:center;gap:6px;font:700 22px "Roboto Condensed",Roboto,sans-serif;align-items:baseline}.win{color:var(--ok)}.lose{color:var(--bad)}
+.hand{display:grid;gap:6px;margin-top:auto}.hand .c{height:96px}.hand .n{font-size:13px;letter-spacing:-.02em}
+.duel{display:grid;grid-template-columns:1fr 92px;gap:10px}.duel>.c{height:178px}.duel>.c .n{font-size:22px}
+.bench{display:flex;flex-direction:column;gap:6px}.bench .c{height:86px}.ko{opacity:.25;filter:grayscale(1)}
+.hp{height:12px;border-radius:9px;background:var(--s2);overflow:hidden}.hp div{height:100%;background:var(--ok);transition:width .4s}
+.hit{animation:hit .35s}@keyframes hit{30%{transform:translateX(-9px);filter:brightness(2)}60%{transform:translateX(7px)}}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto}.acts small,.go small{display:block;font-weight:400;font-size:13px}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:14px}.vs .c,.back{height:190px}.back{border:2px solid #7a6231;border-radius:12px;display:grid;place-items:center;font-size:52px;color:var(--gold);background:#0c0e14}
+.val{text-align:center;font:700 20px "Roboto Condensed",Roboto,sans-serif;min-height:28px}
+.ask{background:var(--s);border-radius:16px;text-align:center;padding:12px}.ask .n{font-size:24px;font-weight:700;color:var(--gold)}
+dl{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:16px 0}dt{color:var(--gold);font-weight:700}dd{margin:0}
+.sm{color:var(--mute);font-size:14px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body><main>
+<h1>Trois façons de refaire le combat</h1>
+<p>Joue une partie de chaque, environ une minute, contre l'ordinateur. Règles et chiffres sont des essais.</p>
+<nav role="tablist" id="tabs"></nav>
+<div class="wrap"><section class="board" id="board" aria-live="polite"></section><section id="about"></section></div>
+</main><script>
+{
+const $=i=>document.getElementById(i),RC=['#b8c2db','#59ccff','#ffcc40','#c766ff','#ff6b38'];
+// clé: nom, rareté 0-4, type
+const C=Object.fromEntries(`star_sun|Soleil|4|etoile
+star_sirius|Sirius|4|etoile
+star_vega|Véga|3|etoile
+planet_earth|Terre|4|planete
+planet_mars|Mars|3|planete
+planet_jupiter|Jupiter|3|planete
+planet_saturn|Saturne|3|planete
+planet_mercury|Mercure|2|planete
+planet_venus|Vénus|2|planete
+planet_uranus|Uranus|2|planete
+planet_neptune|Neptune|2|planete
+dwarf_pluto|Pluton|2|planete
+moon_titan|Titan|2|planete
+moon_io|Io|1|planete
+moon_europa|Europe|1|planete
+comet_neowise|NEOWISE|1|ciel
+explo_hubble|Hubble|4|engin
+explo_jwst|James-Webb|3|engin
+explo_voyager-1|Voyager 1|3|engin
+explo_sputnik-1|Spoutnik 1|3|engin
+explo_curiosity|Curiosity|1|engin
+astronaut_mccandless|McCandless|0|engin
+messier_m42|Orion (M42)|4|ciel
+messier_m57|M57|2|ciel
+messier_m13|M13|2|ciel`.split('\n').map(l=>{const[k,n,r,t]=l.split('|');return[k,{k,n,r:+r,t}]}));
+const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const card=(c,o={})=>`<${o.a?'button':'div'} class="c ${o.cls||''}" ${o.a?`data-a="${o.a}"`:''} ${o.off?'disabled':''} style="--r:${RC[c.r]};background-image:url(img/${c.k}.jpg)">${o.e!=null?`<i class="e">${o.e}</i>`:''}${o.p!=null?`<i class="p">${o.p}</i>`:''}<span class="n">${c.n}</span></${o.a?'button':'div'}>`;
+const again=(t,good)=>`<div class="msg ${good>0?'win':good<0?'lose':''}" style="font-size:22px">${t}</div><button class="go" data-a="new">Rejouer</button>`;
+let S,tab,run=0;
+const later=(f,ms)=>{const r=run;setTimeout(()=>{if(r===run){f();draw()}},ms)};
+
+/* ---- 1. Conquête ---- */
+const POW=[2,3,5,7,10],TURNS=5,MAX=3;
+const PL=[{n:'Mars',h:'Engins +3',t:'engin'},{n:'Système solaire',h:'Planètes +3',t:'planete'},{n:'Ciel profond',h:'Étoiles et nébuleuses +3',t:'ciel etoile'}];
+const pw=(c,l)=>POW[c.r]+(PL[l].t.includes(c.t)?3:0),sum=(L,s,l)=>L[s].reduce((a,c)=>a+pw(c,l),0);
+const conq={name:'Conquête',
+start(){const d=()=>mix(['astronaut_mccandless','explo_curiosity','comet_neowise','moon_io','messier_m57','planet_venus','explo_voyager-1','planet_jupiter',mix(['star_sun','planet_earth','messier_m42','explo_hubble'])[0]].map(k=>({...C[k]})));
+ const p=d(),b=d();S={t:1,e:2,p,b,h:p.splice(0,4),bh:b.splice(0,4),L:PL.map(()=>({p:[],b:[]})),sel:-1,m:'Touche une carte, puis un lieu.'}},
+act(a,x){if(a==='h'){S.sel=S.sel===x?-1:x}
+ else if(a==='l'){const L=S.L[x];if(S.sel<0){const i=L.p.findLastIndex(c=>c.now);if(i>=0){const c=L.p.splice(i,1)[0];S.e+=c.r+1;delete c.now;S.h.push(c)}return}
+  const c=S.h[S.sel];if(c.r+1>S.e||L.p.length>=MAX)return;S.e-=c.r+1;c.now=1;L.p.push(c);S.h.splice(S.sel,1);S.sel=-1}
+ else if(a==='end'){let e=S.t+1;for(;;){let best=null;S.bh.forEach((c,i)=>{if(c.r+1<=e)S.L.forEach((L,l)=>{if(L.b.length>=MAX)return;const d=sum(L,'b',l)-sum({p:L.p.filter(q=>!q.now)},'p',l),v=pw(c,l)+(d<=0&&d+pw(c,l)>0?5:0)-(d>9?6:0)+Math.random();if(!best||v>best.v)best={v,i,l,c}})});if(!best)break;e-=best.c.r+1;S.bh.splice(best.i,1);best.c.fresh=S.t;S.L[best.l].b.push(best.c)}
+  S.L.forEach(L=>L.p.forEach(c=>delete c.now));S.sel=-1;
+  if(S.t===TURNS){const w=S.L.map((L,l)=>Math.sign(sum(L,'p',l)-sum(L,'b',l))).reduce((a,b)=>a+b,0);S.over=w;S.m=w>0?'Gagné ! Tu tiens plus de lieux.':w<0?"Perdu : l'adversaire tient plus de lieux.":'Égalité'}
+  else{S.t++;S.e=S.t+1;if(S.p.length)S.h.push(S.p.pop());if(S.b.length)S.bh.push(S.b.pop());S.m="L'adversaire a joué en même temps que toi. À toi !"}}},
+view(){const c=S.h[S.sel];return`<div class="top"><span>Tour ${S.t} / ${TURNS}</span><span>Énergie <b>${S.over==null?S.e:0}</b></span></div>
+ <div class="lanes">${S.L.map((L,l)=>{const a=sum(L,'p',l),b=sum(L,'b',l),ok=c&&L.p.length<MAX&&c.r+1<=S.e;return`<div class="lane"><div class="side b">${L.b.map(q=>card(q,{p:pw(q,l),cls:q.fresh===S.t-(S.over==null?1:0)?'new':''})).join('')}</div>
+ <div class="place"><div class="n">${PL[l].n}</div>${PL[l].h}<div class="sc"><span class="${a>b?'win':a<b?'lose':''}">${a}</span><span class="sm">contre</span><span>${b}</span></div></div>
+ <div class="side ${ok?'drop':''}" ${S.over==null?`data-a="l:${l}" role="button" tabindex="0" aria-label="Jouer sur ${PL[l].n}"`:''}>${L.p.map(q=>card(q,{p:pw(q,l)})).join('')}</div></div>`}).join('')}</div>
+ ${S.over!=null?again(S.m,S.over):`<div class="msg">${S.m}</div><div class="hand" style="grid-template-columns:repeat(${Math.max(4,S.h.length)},1fr)">${S.h.map((q,i)=>card(q,{a:'h:'+i,e:q.r+1,p:POW[q.r],cls:i===S.sel?'sel':'',off:q.r+1>S.e})).join('')}</div><button class="go" data-a="end">Fin du tour</button>`}`},
+about:`<h2>Conquête</h2><p>Trois lieux de l'espace. Tu poses tes cartes dessus en même temps que l'adversaire. À la fin des 5 tours, celui qui a la plus grande force sur 2 lieux gagne.</p><dl><dt>Tu décides</dt><dd>quelle carte poser, où, et quand abandonner un lieu</dd><dt>Tes cartes</dt><dd>une carte rare est forte mais coûte cher : les cartes communes redeviennent utiles au début</dd><dt>Animations</dt><dd>presque aucune : la carte se pose, le score monte</dd><dt>Durée</dt><dd>1 à 2 minutes</dd><dt>Point faible</dt><dd>pas d'attaques : c'est plus tactique que spectaculaire</dd><dt>Travail</dt><dd>moyen</dd></dl><p class="sm">Le nombre bleu est le prix, le nombre doré est la force. Touche un lieu pour reprendre une carte posée ce tour-ci. Dans le même genre : Marvel Snap.</p>`};
+
+/* ---- 2. Duel ---- */
+const BEAT={etoile:'engin',engin:'planete',planete:'etoile'},TN={etoile:'Étoile',engin:'Engin',planete:'Planète'},WHY={etoile:"l'étoile brûle l'engin",engin:"l'engin explore la planète",planete:"la planète éclipse l'étoile"};
+const adv=(a,b)=>BEAT[a.t]===b.t?1.5:1,atk=c=>16+4*c.r;
+const alive=(s)=>S[s].filter(c=>c.hp>0),act=(s)=>S[s][S[s+'i']];
+function strike(s,big){const o=s==='p'?'b':'p',A=act(s),B=act(o),k=adv(A,B),d=Math.round(atk(A)*(big?2.2:1)*k);B.hp=Math.max(0,B.hp-d);S.hit=o;S.m=`${A.n} : −${d}${k>1?' ('+WHY[A.t]+')':''}`;if(big)S[s+'e']-=2;
+ if(B.hp<=0){S.m+=`. ${B.n} est K.O. !`;if(!alive(o).length){S.over=s==='p'?1:-1;return}if(o==='b'){const i=S.b.findIndex(c=>c.hp>0&&adv(c,A)>1);S.bi=i<0?S.b.findIndex(c=>c.hp>0):i}else S.pick=1}}
+const botTurn=()=>{S.hit='';S.be=Math.min(4,S.be+1);const A=act('b'),B=act('p'),i=S.b.findIndex(c=>c.hp>0&&adv(c,B)>1);if(adv(B,A)>1&&i>=0&&S.be>0&&i!==S.bi&&Math.random()<.5){S.be--;S.bi=i;S.m=`L'adversaire fait entrer ${S.b[i].n}.`;later(()=>{strike('b',false);mine()},900);return}strike('b',S.be>=2);mine()};
+const mine=()=>{S.wait=0;if(S.over==null)S.pe=Math.min(4,S.pe+1)};
+const duel={name:'Duel',
+start(){const T=()=>mix([mix(['star_sun','star_sirius','star_vega'])[0],mix(['planet_earth','planet_jupiter','planet_saturn','planet_mars'])[0],mix(['explo_hubble','explo_jwst','explo_voyager-1'])[0]]).map(k=>({...C[k],hp:70+12*C[k].r,max:70+12*C[k].r}));S={p:T(),b:T(),pi:0,bi:0,pe:1,be:0,m:'À toi de jouer.'}},
+act(a,x){if(S.over!=null)return;if(a==='sw'){if(S.p[x].hp<=0||x===S.pi)return;if(S.pick){S.pi=x;S.pick=0;S.m=`${S.p[x].n} entre en jeu.`;return}if(S.wait||S.pe<1)return;S.pe--;S.pi=x;S.hit='';S.m=`${S.p[x].n} entre en jeu. Tu peux encore attaquer.`;return}
+ if(S.wait||S.pick)return;if(a==='at'||a==='po'){if(a==='po'&&S.pe<2)return;strike('p',a==='po');if(S.over==null){S.wait=1;later(botTurn,1200)}}},
+view(){const side=(s)=>{const A=act(s),I=S[s+'i'],me=s==='p',hp=`<div><div class="top"><span>${TN[A.t]}</span><span>${A.hp} PV</span></div><div class="hp"><div style="width:${100*A.hp/A.max}%"></div></div></div>`;return(me?'':hp)+`<div class="duel">${card(A,{cls:(S.hit===s?'hit ':'')+(A.hp<=0?'ko':'')})}<div class="bench">${S[s].map((c,i)=>i===I?'':card(c,{a:me?'sw:'+i:'',p:c.hp,cls:c.hp<=0?'ko':me&&S.pick?'sel':'',off:me&&(c.hp<=0||(!S.pick&&(S.wait||S.pe<1)))})).join('')}</div></div>`+(me?hp:'')};
+ const A=act('p'),k=adv(A,act('b')),o=S.wait||S.pick;return side('b')+`<div class="msg">${S.pick?S.m+' Choisis ta prochaine carte.':S.m}</div>`+side('p')+(S.over!=null?again(S.over>0?'Gagné !':'Perdu !',S.over):`<div class="top"><span>Énergie <b>${S.pe}</b></span><span class="sm">Changer de carte : 1 énergie</span></div><div class="acts"><button data-a="at" ${o?'disabled':''}>Attaque<small>${Math.round(atk(A)*k)} dégâts, gratuit</small></button><button class="go" data-a="po" ${o||S.pe<2?'disabled':''}>Pouvoir<small>${Math.round(atk(A)*2.2*k)} dégâts, 2 énergies</small></button></div>`)},
+about:`<h2>Duel</h2><p>Une carte contre une carte, chacun son tour. Tu choisis entre attaquer, garder ton énergie pour un gros pouvoir, ou changer de carte. Le premier qui met les 3 cartes adverses K.O. gagne.</p><dl><dt>Tu décides</dt><dd>chaque coup, et le bon moment pour changer</dd><dt>Tes cartes</dt><dd>2 grandes photos à l'écran. Étoile bat Engin, Engin bat Planète, Planète bat Étoile</dd><dt>Animations</dt><dd>courtes : un choc et un chiffre, rien d'autre</dd><dt>Durée</dt><dd>1 à 2 minutes</dd><dt>Point faible</dt><dd>c'est le plus classique, et le plus proche de ce que tu n'as pas aimé</dd><dt>Travail</dt><dd>moyen : les PV et les attaques existent déjà</dd></dl><p class="sm">Dans le même genre : Pokémon Pocket.</p>`};
+
+/* ---- 3. Défi ---- */
+// diamètre km, distance au Soleil (millions de km), température moyenne °C
+const F={planet_mercury:[4879,58,167],planet_venus:[12104,108,464],planet_earth:[12742,150,15],planet_mars:[6779,228,-65],planet_jupiter:[139820,778,-110],planet_saturn:[116460,1430,-140],planet_uranus:[50724,2870,-195],planet_neptune:[49244,4500,-200],dwarf_pluto:[2377,5900,-225],moon_titan:[5150,1430,-179],moon_io:[3643,778,-130],moon_europa:[3122,778,-160]};
+const Q=[['La plus grande gagne',0,1,'km de diamètre'],['La plus chaude gagne',2,1,'°C'],['La plus proche du Soleil gagne',1,-1,'millions de km du Soleil'],['La plus petite gagne',0,-1,'km de diamètre'],['La plus froide gagne',2,-1,'°C'],['La plus loin du Soleil gagne',1,1,'millions de km du Soleil']];
+const defi={name:'Défi',
+start(){const d=mix(Object.keys(F)).map(k=>C[k]);S={h:d.slice(0,6),bh:d.slice(6),q:mix(Q).slice(0,5),i:0,a:0,b:0}},
+act(a,x){if(a==='c'&&!S.sh){const[,f,s]=S.q[S.i],c=S.h.splice(x,1)[0];const o=[...S.bh].sort((u,v)=>s*(F[v.k][f]-F[u.k][f]));const b=o[Math.random()<.55?0:Math.min(1+(Math.random()*2|0),o.length-1)];S.bh.splice(S.bh.indexOf(b),1);const w=Math.sign(s*(F[c.k][f]-F[b.k][f]));if(w>0)S.a++;if(w<0)S.b++;S.sh={c,b,w}}
+ else if(a==='nx'){S.sh=null;S.i++;if(S.i>=S.q.length)S.over=Math.sign(S.a-S.b)}},
+view(){if(S.over!=null)return`<div class="top"><span>Partie finie</span><span>Toi <b>${S.a}</b> contre <b>${S.b}</b></span></div><div style="margin:auto 0">${again(S.over>0?'Gagné !':S.over<0?'Perdu !':'Égalité',S.over)}</div>`;
+ const[t,f,,u]=S.q[S.i],s=S.sh,v=c=>F[c.k][f].toLocaleString('fr-FR');return`<div class="top"><span>Manche ${S.i+1} / 5</span><span>Toi <b>${S.a}</b> contre <b>${S.b}</b></span></div><div class="ask"><div class="n">${t}</div></div>
+ <div class="vs"><div>${s?card(s.c,{cls:'new'}):'<div class="back">?</div>'}<div class="val ${s?s.w>0?'win':s.w<0?'lose':'':''}">${s?v(s.c):'Toi'}</div></div><div>${s?card(s.b,{cls:'new'}):'<div class="back">★</div>'}<div class="val">${s?v(s.b):'Adversaire'}</div></div></div>
+ <div class="msg">${s?`${s.w>0?'Manche gagnée !':s.w<0?'Manche perdue.':'Égalité : personne ne marque.'} <span class="sm">${u}</span>`:'Quelle carte joues-tu ?'}</div>${s?`<button class="go" data-a="nx">Continuer</button>`:''}<div class="hand" style="grid-template-columns:repeat(3,1fr)">${S.h.map((c,i)=>card(c,{a:'c:'+i,off:!!s})).join('')}</div>`},
+about:`<h2>Défi</h2><p>Le jeu annonce un défi, par exemple « La plus chaude gagne ». Chacun joue une carte cachée, puis les vrais chiffres s'affichent. Le meilleur score sur 5 manches gagne.</p><dl><dt>Tu décides</dt><dd>quelle carte jouer, et laquelle garder pour plus tard</dd><dt>Tes cartes</dt><dd>ce sont les vraies données de l'espace qui comptent, pas la rareté</dd><dt>Animations</dt><dd>juste deux cartes qui se retournent</dd><dt>Durée</dt><dd>moins d'une minute</dd><dt>Point faible</dt><dd>ressemble au quiz, et une Supernova n'y est pas plus forte</dd><dt>Travail</dt><dd>le plus long : il faut des chiffres comparables pour 664 cartes, et certaines n'en ont pas, comme les astronautes</dd></dl><p class="sm">Les températures sont des moyennes approximatives. Dans le même genre : le Top Trumps.</p>`};
+
+const G={conquete:conq,duel,defi};
+const draw=()=>{$('board').innerHTML=G[tab].view()};
+const open=()=>{tab=G[location.hash.slice(1)]?location.hash.slice(1):tab||'conquete';run++;$('tabs').innerHTML=Object.entries(G).map(([k,g])=>`<button role="tab" id="t-${k}" data-t="${k}" aria-selected="${k===tab}">${g.name}</button>`).join('');$('about').innerHTML=G[tab].about;G[tab].start();draw()};
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;tab=b.dataset.t;if(location.hash.slice(1)===tab)open();else location.hash=tab});
+const tap=e=>{const b=e.target.closest('[data-a]');if(!b||b.disabled||!b.dataset.a)return;const[a,x]=b.dataset.a.split(':');if(a==='new'){run++;G[tab].start()}else G[tab].act(a,+x);draw()};
+$('board').addEventListener('click',tap);
+$('board').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('[role=button]')){e.preventDefault();tap(e)}});
+addEventListener('hashchange',open);open();
+}
+</script></body></html>

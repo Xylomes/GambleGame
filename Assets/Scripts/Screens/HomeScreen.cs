@@ -81,7 +81,7 @@ public class HomeScreen : GameScreen, IBeginDragHandler, IDragHandler, IEndDragH
     void RefreshGoal()
     {
         int owned = Save.UniqueOwned;
-        goal.SetActive(owned < SkyMap.CardsToUnlock);
+        goal.SetActive(!SkyMap.InProgress && owned < SkyMap.CardsToUnlock);
         goalText.text = Lang.F("Combat débloqué à {0} cartes : {1} / {0}", SkyMap.CardsToUnlock, owned);
         goalFill.anchorMax = new Vector2(Mathf.Clamp01(owned / (float)SkyMap.CardsToUnlock), 1f);
     }
@@ -266,7 +266,7 @@ public class HomeScreen : GameScreen, IBeginDragHandler, IDragHandler, IEndDragH
         eventBtn.gameObject.SetActive(skyEvent != null);
         if (skyEvent == null) return;
         bool taken = SkyEvents.Taken(skyEvent);
-        eventBtn.label.text = (taken ? Lang.T(skyEvent.name) : Lang.F("{0} : booster offert", Lang.T(skyEvent.name))) + "\n<size=28>" + Lang.T(skyEvent.text) + "</size>";
+        eventBtn.label.text = (taken ? skyEvent.Title : Lang.F("{0} : booster offert", skyEvent.Title)) + "\n<size=30>" + skyEvent.Text + "</size>";
         eventOpen.SetActive(!taken);
     }
 

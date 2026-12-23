@@ -19,7 +19,12 @@ public static class SkyMap
 {
     public const int LevelsPerZone = 10;
     public const int CardsToUnlock = 50;   // cartes différentes à posséder pour pouvoir jouer au combat (demande de l'utilisateur)
-    public static bool Unlocked => Save.UniqueOwned >= CardsToUnlock;
+    public static bool InProgress => true;   // combats fermés pour une refonte (demande de l'utilisateur, 23/12/2026) : mettre false pour les rouvrir
+    public static bool Unlocked => !InProgress && Save.UniqueOwned >= CardsToUnlock;
+    // Essai de refonte « Conquête » : le bouton COMBAT l'ouvre seulement en cheat mode, après la commande /combat <mot de passe>
+    const string ConquestPref = "conquest_test";
+    public static bool ConquestOpen => SettingsScreen.CheatMode && PlayerPrefs.GetInt(ConquestPref, 0) == 1;
+    public static void OpenConquest() { PlayerPrefs.SetInt(ConquestPref, 1); PlayerPrefs.Save(); }
     static readonly int[] PackLevels = { 3, 6, 9 };   // 1er passage : un booster normal
 
     // En français, comme dans la sauvegarde : à traduire (Lang.T) seulement à l'affichage.

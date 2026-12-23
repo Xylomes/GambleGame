@@ -10,12 +10,14 @@ public class QuizQuestion
 }
 
 // Quiz de l'espace : questions fabriquées avec les photos et les stats des cartes possédées.
-// Les premières réponses de la journée rapportent de la poussière (SaveData.quizDone).
+// Quiz du jour : les 10 premières questions ; 7 bonnes réponses = 1 booster (pas de poussière : demande de l'utilisateur).
+// Ensuite on joue pour le plaisir.
 public static class Quiz
 {
-    public const int PaidPerDay = 10, Dust = 15, AnswerCount = 4;
+    public const int PerDay = 10, GoodToWin = 7, AnswerCount = 4;
 
-    public static int PaidLeft => System.Math.Max(0, PaidPerDay - Save.Data.quizDone);
+    public static bool DayOver => Save.Data.quizDone >= PerDay;
+    public static bool Won => Save.Data.quizGood >= GoodToWin;
 
     public static QuizQuestion Next(System.Random rng)
     {
@@ -23,7 +25,9 @@ public static class Quiz
         if (pool.Count == 0) pool = CardDatabase.All.FindAll(c => c.HasPhoto);
         while (true)
         {
-            var q = Make(pool[rng.Next(pool.Count)], rng.Next(3) == 0, rng);   // 1 question sur 3 porte sur une stat
+            var card = pool[rng.Next(pool.Count)];
+            // 1 question sur 3 porte sur une stat ; toujours pour une constellation : son nom est écrit sur la photo
+            var q = Make(card, card.key.StartsWith("constellation:") || rng.Next(3) == 0, rng);
             if (q != null) return q;
         }
     }
@@ -64,14 +68,16 @@ public static class Quiz
         return null;
     }
 
-    // Enregistre une réponse et renvoie la poussière gagnée
-    public static int Answer(bool good)
+    // Enregistre une réponse ; true si elle fait gagner le booster du jour
+    public static bool Answer(bool good)
     {
-        if (PaidLeft == 0) return 0;
-        Save.Data.quizDone++;
-        int dust = good ? Dust : 0;
-        Save.Data.dust += dust;
+        if (DayOver) return false;
+        var d = Save.Data;
+        d.quizDone++;
+        if (good) d.quizGood++;
+        bool win = good && d.quizGood == GoodToWin;
+        if (win) d.packs++;   // peut dépasser la réserve de 10 : c'est un cadeau
         Save.Write();
-        return dust;
+        return win;
     }
 }

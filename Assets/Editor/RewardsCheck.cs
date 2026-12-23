@@ -33,12 +33,13 @@ public static class RewardsCheck
         Is(Save.FromCode("bonjour", out _) == null && Save.FromCode(null, out _) == null, "code de sauvegarde : faux code accepté");
         Is(Tutorial.FirstStep(new SaveData()) == 0 && Tutorial.FirstStep(new SaveData { packsOpened = 3 }) == Tutorial.CombatStep
             && Tutorial.FirstStep(new SaveData { packsOpened = 3, battlesWon = 1 }) == Tutorial.Done, "tuto : étape de départ");
+        Is(Tutorial.Renumber(3) == 6 && Tutorial.Renumber(9) == Tutorial.CombatStep && Tutorial.Renumber(0) == 0 && Tutorial.Renumber(-1) == -1 && Tutorial.Renumber(Tutorial.Done) == Tutorial.Done, "tuto : anciens numéros");
 
         // Événements du ciel : la carte existe, et jamais deux le même jour
         foreach (var e in SkyEvents.All) Is(CardDatabase.ByKey(e.card) != null, "événement " + e.name + " : carte inconnue " + e.card);
         for (var day = new System.DateTime(2028, 1, 1); day.Year == 2028; day = day.AddDays(1))
             Is(System.Array.FindAll(SkyEvents.All, e => e.IsOn(day)).Length <= 1, "deux événements le " + day.ToShortDateString());
-        Is(SkyEvents.At(new System.DateTime(2027, 8, 12, 23, 59, 0))?.name == "PERSÉIDES" && SkyEvents.At(new System.DateTime(2027, 8, 15)) == null, "dates des Perséides");
+        Is(SkyEvents.At(new System.DateTime(2027, 8, 12, 23, 59, 0))?.name == "Perséides" && SkyEvents.At(new System.DateTime(2027, 8, 15)) == null, "dates des Perséides");
 
         // Quiz : chaque carte donne une question correcte (4 réponses différentes, la bonne au bon endroit)
         var rng = new System.Random(5);
@@ -50,6 +51,12 @@ public static class RewardsCheck
                 Is(new System.Collections.Generic.HashSet<string>(q.answers).Count == Quiz.AnswerCount, "quiz : réponses en double pour " + c.name);
                 Is(onStat ? System.Array.Exists(c.stats, s => Lang.T(s.value) == q.answers[q.right]) : q.answers[q.right] == c.name, "quiz : mauvaise bonne réponse pour " + c.name);
             }
+
+        for (int i = 0; i < 500; i++)
+        {
+            var q = Quiz.Next(rng);
+            Is(!q.card.key.StartsWith("constellation:") || q.answers[q.right] != q.card.name, "quiz : le nom de la constellation est écrit sur sa photo");
+        }
 
         // Pouvoir du joueur : le combat est identique jusqu'à la manche où il agit
         for (int seed = 0; seed < 60; seed++)
@@ -66,6 +73,36 @@ public static class RewardsCheck
                 Is(same, "pouvoir " + (BattleAction)act + " : le début du combat change (graine " + seed + ")");
             }
         }
+
+        // Conquête : règles respectées sur 400 parties ordinateur contre ordinateur, et aucun camp avantagé
+        var all = CardDatabase.All.ConvertAll(c => new TeamCard(c));
+        int won = 0, lost = 0;
+        for (int n = 0; n < 400; n++)
+        {
+            var g = new Conquest(Conquest.RandomDeck(all, rng), Conquest.RandomDeck(all, rng), n);
+            Is(g.hand[0].Exists(c => c.Cost <= g.energy[0]) && g.hand[1].Exists(c => c.Cost <= g.energy[1]), "conquête : rien à jouer au 1er tour");
+            for (int t = 1; t <= Conquest.Turns; t++)
+            {
+                Is(g.turn == t && !g.over, "conquête : tour " + t);
+                for (int s = 0; s < 2; s++)
+                {
+                    var played = g.BotTurn(s);
+                    int spent = 0; foreach (var c in played) spent += c.Cost;
+                    Is(g.energy[s] >= 0 && spent + g.energy[s] == Conquest.EnergyAt(t), "conquête : énergie");
+                    if (played.Count > 0)
+                    {
+                        var last = played[played.Count - 1]; int e = g.energy[s], p = last.place;
+                        Is(g.TakeBack(s, p) && g.energy[s] == e + last.Cost && g.Play(s, last, p) && g.energy[s] == e, "conquête : reprendre une carte");
+                    }
+                }
+                g.EndTurn();
+            }
+            Is(g.over && g.BotTurn(0).Count == 0, "conquête : la partie continue après la fin");
+            for (int s = 0; s < 2; s++) for (int p = 0; p < Conquest.Places; p++) Is(g.Cards(s, p).Count <= Conquest.MaxPerPlace, "conquête : trop de cartes sur un lieu");
+            if (g.Result() > 0) won++; else if (g.Result() < 0) lost++;
+        }
+        Is(Mathf.Abs(won - lost) < 80, "conquête : un camp est avantagé (" + won + " / " + lost + ")");
+        foreach (var p in Conquest.AllPlaces) Is(CardDatabase.ByKey(p.photo) != null, "conquête : photo inconnue " + p.photo);
 
         if (errors == 0) Debug.Log("[RewardsCheck] tout est bon");
     }

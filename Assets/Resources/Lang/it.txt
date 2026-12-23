@@ -363,9 +363,6 @@ Pas assez de poussière d'étoile !	Polvere di stelle insufficiente!
 Quiz de l'espace	Quiz dello spazio
 Qu'est-ce qu'on voit sur cette photo ?	Cosa si vede in questa foto?
 {0} ?	{0}?
-Encore {0} questions à +{1} poussière	Ancora {0} domande da +{1} polvere
-Encore {0} question à +{1} poussière	Ancora {0} domanda da +{1} polvere
-Récompenses du jour finies : tu joues pour le plaisir	Premi del giorno finiti: giochi per divertimento
 Bravo !	Bravo!
 Raté !	Sbagliato!
 Question suivante	Prossima domanda
@@ -395,34 +392,32 @@ auteur inconnu	autore sconosciuto
 domaine public	pubblico dominio
 attribution	attribuzione
 <size=44><b><color=#FFCD6E>SUPERNOVA TCG</color></b></size>\nUn jeu de collection de cartes de l'espace.\n\n<b><color=#FFCD6E>Création</color></b>\nIdée et création : Antonin Paille\nProgrammation, images et modèles 3D : avec l'aide de Claude (Anthropic)\nMoteur de jeu : Unity 6 — modèle 3D du booster : Blender\nSons : tous fabriqués par le jeu lui-même\nPolice du logo : Bahnschrift (Microsoft)\n\n<b><color=#FFCD6E>Données et photos</color></b>\nInformations des cartes : Wikidata et Wikipédia (phrases écrites pour le jeu)\nPhotos : NASA, ESA, ESO, JAXA, observatoires et astronomes amateurs, via Wikimedia Commons\nLicences : domaine public, CC0, CC BY et CC BY-SA (creativecommons.org/licenses)\nLes photos n'ont pas été modifiées, sauf recadrage et réduction de taille.\n\nCe jeu n'est ni soutenu ni approuvé par la NASA, l'ESA, l'ESO ou une autre agence spatiale.\n\n<b><color=#FFCD6E>Photos des cartes, album par album</color></b>	<size=44><b><color=#FFCD6E>SUPERNOVA TCG</color></b></size>\nUn gioco di carte da collezione sullo spazio.\n\n<b><color=#FFCD6E>Creazione</color></b>\nIdea e creazione: Antonin Paille\nProgrammazione, immagini e modelli 3D: con l'aiuto di Claude (Anthropic)\nMotore di gioco: Unity 6 — modello 3D della bustina: Blender\nSuoni: tutti creati dal gioco stesso\nCarattere del logo: Bahnschrift (Microsoft)\n\n<b><color=#FFCD6E>Dati e foto</color></b>\nInformazioni delle carte: Wikidata e Wikipedia (frasi scritte per il gioco)\nFoto: NASA, ESA, ESO, JAXA, osservatori e astrofili, tramite Wikimedia Commons\nLicenze: pubblico dominio, CC0, CC BY e CC BY-SA (creativecommons.org/licenses)\nLe foto non sono state modificate, a parte ritaglio e riduzione.\n\nQuesto gioco non è sostenuto né approvato da NASA, ESA, ESO o altre agenzie spaziali.\n\n<b><color=#FFCD6E>Foto delle carte, album per album</color></b>
-Pluie d'étoiles filantes : lève les yeux cette nuit !	Pioggia di stelle cadenti: stanotte guarda il cielo!
-QUADRANTIDES	QUADRANTIDI
+Quadrantides	Quadrantidi
 PLUTON	PLUTONE
 18 février 1930 : découverte de Pluton	18 febbraio 1930: scoperta di Plutone
 URANUS	URANO
 13 mars 1781 : découverte d'Uranus	13 marzo 1781: scoperta di Urano
 GAGARINE	GAGARIN
 12 avril 1961 : premier humain dans l'espace	12 aprile 1961: primo essere umano nello spazio
-LYRIDES	LIRIDI
+Lyrides	Liridi
 HUBBLE	HUBBLE
 24 avril 1990 : lancement du télescope Hubble	24 aprile 1990: lancio del telescopio Hubble
-ÊTA AQUARIDES	ETA AQUARIDI
-Étoiles filantes laissées par la comète de Halley	Stelle cadenti lasciate dalla cometa di Halley
+Êta aquarides	Eta Aquaridi
 TERECHKOVA	TERESHKOVA
 16 juin 1963 : première femme dans l'espace	16 giugno 1963: prima donna nello spazio
 APOLLO 11	APOLLO 11
 20 juillet 1969 : premiers pas sur la Lune	20 luglio 1969: primi passi sulla Luna
-PERSÉIDES	PERSEIDI
+Perséides	Perseidi
 VOYAGER 1	VOYAGER 1
 5 septembre 1977 : lancement de Voyager 1	5 settembre 1977: lancio di Voyager 1
 SPOUTNIK 1	SPUTNIK 1
 4 octobre 1957 : premier satellite artificiel	4 ottobre 1957: primo satellite artificiale
-ORIONIDES	ORIONIDI
-LÉONIDES	LEONIDI
+Orionides	Orionidi
+Léonides	Leonidi
 ISS	ISS
 20 novembre 1998 : premier module de l'ISS	20 novembre 1998: primo modulo della ISS
-GÉMINIDES	GEMINIDI
-URSIDES	URSIDI
+Géminides	Geminidi
+Ursides	Ursidi
 JAMES-WEBB	JAMES WEBB
 25 décembre 2021 : lancement du télescope James-Webb	25 dicembre 2021: lancio del telescopio James Webb
 Touche ici	Tocca qui
@@ -435,7 +430,7 @@ Ici, tu collectionnes l'espace : plus de 600 cartes avec de vraies photos de pla
 Un booster offert	Una bustina gratis
 Un booster contient 5 cartes. Dans celui-ci, une carte rare est garantie !	Una bustina contiene 5 carte. In questa una carta rara è garantita!
 Tes 5 premières cartes	Le tue prime 5 carte
-Chaque carte a une rareté, de la plus courante à la plus rare :\n<size=32><b><color=#B8C2DB>Poussière</color></b> < <b><color=#59CCFF>Lunaire</color></b> < <b><color=#FFCC40>Stellaire</color></b> < <b><color=#C766FF>Nébuleuse</color></b> < <b><color=#FF6B38>Supernova</color></b></size>\nPlus une carte est rare, plus elle est forte.	Ogni carta ha una rarità, dalla più comune alla più rara:\n<size=32><b><color=#B8C2DB>Polvere</color></b> < <b><color=#59CCFF>Lunare</color></b> < <b><color=#FFCC40>Stellare</color></b> < <b><color=#C766FF>Nebulosa</color></b> < <b><color=#FF6B38>Supernova</color></b></size>\nPiù una carta è rara, più è forte.
+Chaque carte a une rareté, de la plus courante à la plus rare :\n<size=32><b><color=#B8C2DB>Poussière</color></b> < <b><color=#59CCFF>Lunaire</color></b> < <b><color=#FFCC40>Stellaire</color></b> < <b><color=#C766FF>Nébuleuse</color></b> < <b><color=#FF6B38>Supernova</color></b></size>\nPlus une carte est rare, plus elle est difficile à trouver.	Ogni carta ha una rarità, dalla più comune alla più rara:\n<size=32><b><color=#B8C2DB>Polvere</color></b> < <b><color=#59CCFF>Lunare</color></b> < <b><color=#FFCC40>Stellare</color></b> < <b><color=#C766FF>Nebulosa</color></b> < <b><color=#FF6B38>Supernova</color></b></size>\nPiù una carta è rara, più è difficile da trovare.
 Où sont tes cartes ?	Dove sono le tue carte?
 Elles sont toutes rangées dans ta collection.	Sono tutte nella tua collezione.
 Voici tes cartes	Ecco le tue carte
@@ -447,7 +442,6 @@ Un cadeau et 3 missions t'attendent tous les jours.	Ogni giorno ti aspettano un 
 Ton premier cadeau	Il tuo primo regalo
 Il grossit chaque jour où tu reviens. Les missions, elles, te donnent des boosters.	Cresce ogni giorno in cui torni. Le missioni, invece, ti danno bustine.
 Ton objectif	Il tuo obiettivo
-Réunis 50 cartes différentes pour débloquer le combat.\n\nTu reçois un booster gratuit toutes les 10 minutes, avec 10 boosters en réserve au maximum.	Raccogli 50 carte diverse per sbloccare la lotta.\n\nRicevi una bustina gratis ogni 10 minuti, con un massimo di 10 in riserva.
 Combat débloqué !	Lotta sbloccata!
 Bravo, tu as 50 cartes ! Tu peux maintenant te battre avec elles.	Bravo, hai 50 carte! Ora puoi usarle per combattere.
 La carte du ciel	La mappa del cielo
@@ -468,6 +462,60 @@ Les nouveautés ici	Le novità qui
 Cette fenêtre te montre tout ce qui a changé après chaque mise à jour.	Questa finestra ti mostra tutto ciò che è cambiato dopo ogni aggiornamento.
 Nouveau logo	Nuovo logo
 L'icône du jeu passe en noir et or, avec la nébuleuse du Crabe : le reste d'une vraie supernova.	L'icona del gioco ora è nera e oro, con la Nebulosa del Granchio: i resti di una vera supernova.
+<b>Work in progress</b>\nLes combats reviennent bientôt, en mieux !	<b>Work in progress</b>\nLe battaglie torneranno presto, e migliori!
+Question {0} / {1}   ·   Booster : {2} / {3} bonnes réponses	Domanda {0} / {1}   ·   Bustina: {2} / {3} risposte giuste
+Booster du jour gagné ! Tu joues pour le plaisir	Bustina del giorno vinta! Giochi per divertimento
+Quiz du jour fini : retente ta chance demain	Quiz del giorno finito: riprova domani
++1 booster	+1 bustina
+Étoiles filantes	Stelle cadenti
+Cette nuit, les {0} traversent le ciel	Stanotte le {0} attraversano il cielo
+Déchire-le !	Strappala!
+Pose ton doigt sur le booster et glisse de gauche à droite.	Metti il dito sulla bustina e scorri da sinistra a destra.
+Tes 5 cartes	Le tue 5 carte
+Elles sont face cachée. Touche la première pour la retourner.	Sono coperte. Tocca la prima per girarla.
+Ta première carte !	La tua prima carta!
+Sa rareté est écrite dessous. Touche la carte pour passer à la suivante : la plus rare arrive à la fin !	La sua rarità è scritta sotto. Tocca la carta per passare alla prossima: la più rara arriva alla fine!
+Trouver une carte	Trovare una carta
+Ici, choisis une rareté ou un type de carte, ou cherche un nom.\n\n« Tri » change l'ordre : numéro, rareté, nom ou plus récentes.	Qui scegli una rarità o un tipo di carta, oppure cerca un nome.\n\n«Ordine» cambia l'ordine: numero, rarità, nome o più recenti.
+Complète les albums : un cadeau t'attend à 25, 50, 75 et 100 %.\n\nTu reçois un booster gratuit toutes les 10 minutes, avec 10 boosters en réserve au maximum.	Completa gli album: ti aspetta un regalo al 25, 50, 75 e 100%.\n\nRicevi una bustina gratis ogni 10 minuti, con un massimo di 10 in riserva.
+Les boosters au milieu	Le bustine al centro
+Le bouton des boosters est en doré, au centre de la barre du bas.	Il pulsante delle bustine è dorato, al centro della barra in basso.
+Combats en travaux	Battaglie in lavorazione
+On les refait entièrement. Ils sont fermés en attendant.	Le stiamo rifacendo da capo. Nel frattempo sono chiuse.
+Un meilleur quiz	Un quiz migliore
+On voit la photo en entier. Et 7 bonnes réponses sur 10 donnent un booster, à la place de la poussière.	Si vede la foto intera. E 7 risposte giuste su 10 danno una bustina invece della polvere.
+Un tuto plus clair	Un tutorial più chiaro
+Il t'accompagne dans ton premier booster et t'explique comment trouver une carte.	Ti accompagna nella prima bustina e spiega come trovare una carta.
+Le nouveau combat avance	Il nuovo combattimento avanza
+Un premier essai existe. Les combats restent fermés, le temps de le terminer.	Esiste una prima versione. I combattimenti restano chiusi finché non sarà finita.
+Tour {0} / {1}	Turno {0} / {1}
+Fin du tour	Fine turno
+énergie	energia
+Rejouer	Rigioca
+ÉGALITÉ	PAREGGIO
+Lieux gagnés : toi {0}, adversaire {1}	Luoghi vinti: tu {0}, avversario {1}
+Départagés par la force totale	Deciso dalla forza totale
+Partie d'essai : rien à gagner pour l'instant.	Partita di prova: per ora non si vince nulla.
+Touche une carte, puis un lieu.	Tocca una carta, poi un luogo.
+Touche d'abord une carte de ta main.	Prima tocca una carta della tua mano.
+Touche le lieu pour reprendre ta carte.	Tocca il luogo per riprendere la carta.
+Pas assez d'énergie pour cette carte.	Energia insufficiente per questa carta.
+Ce lieu est plein : 3 cartes au maximum.	Questo luogo è pieno: massimo 3 carte.
+L'adversaire montre ses cartes…	L'avversario mostra le sue carte…
+L'adversaire ne pose rien.	L'avversario non gioca nulla.
+Dernier tour !	Ultimo turno!
+À toi !	Tocca a te!
+Mars	Marte
+Amas de la Vierge	Ammasso della Vergine
+Nuage d'Orion	Nube di Orione
+Halo galactique	Alone galattico
+Ciel étoilé	Cielo stellato
+Disque de poussière	Disco di polvere
+Engins et astronautes	Veicoli spaziali e astronauti
+Planètes, lunes, astéroïdes et comètes	Pianeti, lune, asteroidi e comete
+Nébuleuses et étoiles	Nebulose e stelle
+Constellations et étoiles	Costellazioni e stelle
+Cartes Poussière et Lunaire	Carte Polvere e Lunare
 @star:sun	Sole
 @star:sun#	Ogni secondo trasforma 4 milioni di tonnellate di materia in luce.
 @planet:mercury	Mercurio

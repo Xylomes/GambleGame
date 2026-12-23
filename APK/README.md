@@ -5,6 +5,8 @@ De la plus récente à la plus ancienne. Pour installer : télécharger le fichi
 
 | Version | Fichier | Date | Taille | Ce qui est nouveau |
 |---|---|---|---|---|
+| 14 | [14_2026-12-23_combat.apk](14_2026-12-23_combat.apk) | 23/12/2026 21:59 | 139 Mo | Premier essai du nouveau combat « Conquête », fermé sauf en cheat mode avec une commande |
+| 13 | [13_2026-12-23_retours.apk](13_2026-12-23_retours.apk) | 23/12/2026 20:44 | 139 Mo | Boosters au milieu en doré, meilleur quiz (photo entière, booster à gagner), tuto dans le premier booster, combats fermés pour refonte |
 | 12 | [12_2026-12-23_logo.apk](12_2026-12-23_logo.apk) | 23/12/2026 19:11 | 139 Mo | Nouvelle icône noir et or : la nébuleuse du Crabe |
 | 11 | [11_2026-12-23_optimisations.apk](11_2026-12-23_optimisations.apk) | 23/12/2026 18:57 | 139 Mo | Jeu 40 % plus léger, lancement plus rapide, photos chargées sans bloquer le jeu, fenêtre « Quoi de neuf ? » |
 | 10 | [10_2026-12-23_langues.apk](10_2026-12-23_langues.apk) | 23/12/2026 18:19 | 234 Mo | 6 langues, drapeaux, booster « Tous les albums » noir et or |

@@ -5,9 +5,9 @@ using UnityEngine.UI;
 // Mise en page : objet Canvas/World/SafeArea/Screens/QuizScreen de la scène.
 public class QuizScreen : GameScreen
 {
-    [SerializeField] Text statusText, questionText, resultText, dustText;
-    [SerializeField] RawImage photo;
-    [SerializeField] AspectRatioFitter photoFitter;
+    [SerializeField] Text statusText, questionText, resultText;
+    [Tooltip("La photo entière, puis la même en grand et sombre derrière")]
+    [SerializeField] RawImage[] photos;
     [SerializeField] JuicyButton[] answerBtns = new JuicyButton[Quiz.AnswerCount];   // On Pressed → Answer(0 à 3)
     [SerializeField] JuicyButton nextBtn;
 
@@ -26,8 +26,11 @@ public class QuizScreen : GameScreen
     {
         question = Quiz.Next(rng);
         var tex = Proc.Photo(question.card);
-        photo.texture = tex;
-        if (tex != null) photoFitter.aspectRatio = tex.width / (float)tex.height;
+        foreach (var p in photos)
+        {
+            p.texture = tex;
+            if (tex != null) p.GetComponent<AspectRatioFitter>().aspectRatio = tex.width / (float)tex.height;
+        }
         questionText.text = question.text;
         resultText.text = "";
         nextBtn.gameObject.SetActive(false);
@@ -42,20 +45,21 @@ public class QuizScreen : GameScreen
 
     void RefreshStatus()
     {
-        statusText.text = Quiz.PaidLeft > 0
-            ? Lang.F(Quiz.PaidLeft > 1 ? "Encore {0} questions à +{1} poussière" : "Encore {0} question à +{1} poussière", Quiz.PaidLeft, Quiz.Dust)
-            : Lang.T("Récompenses du jour finies : tu joues pour le plaisir");
-        dustText.text = Save.Data.dust.ToString();
+        var d = Save.Data;
+        int number = d.quizDone + (nextBtn.gameObject.activeSelf ? 0 : 1);   // la question reste affichée après la réponse
+        statusText.text = Quiz.Won ? Lang.T("Booster du jour gagné ! Tu joues pour le plaisir")
+            : Quiz.DayOver ? Lang.T("Quiz du jour fini : retente ta chance demain")
+            : Lang.F("Question {0} / {1}   ·   Booster : {2} / {3} bonnes réponses", number, Quiz.PerDay, d.quizGood, Quiz.GoodToWin);
     }
 
     public void Answer(int i)
     {
         bool good = i == question.right;
-        int dust = Quiz.Answer(good);
+        bool win = Quiz.Answer(good);
         foreach (var b in answerBtns) { b.interactable = false; b.SetColor(Gui.Grey); }
         answerBtns[question.right].SetColor(Good);
         if (!good) answerBtns[i].SetColor(Bad);
-        resultText.text = (good ? "<color=#7CFF9A>" + Lang.T("Bravo !") + (dust > 0 ? "  +" + Lang.F("{0} poussière", dust) : "") + "</color>" : "<color=#FF8A70>" + Lang.T("Raté !") + "</color>")
+        resultText.text = (good ? "<color=#7CFF9A>" + Lang.T("Bravo !") + (win ? "  " + Lang.T("+1 booster") : "") + "</color>" : "<color=#FF8A70>" + Lang.T("Raté !") + "</color>")
                           + "  " + question.card.flavor;
         if (good) { Sfx.Ding(); Juice.Burst(answerBtns[i].RT.position, Gui.Gold, 30, 900f, 0.7f, 32f, -500f); }
         else { Sfx.Error(); Juice.Shake(0.1f); }

@@ -25,11 +25,16 @@ public static class Daily
     {
         var d = Save.Data;
         int today = Today;
+        if (SkyMap.InProgress)   // mission de combat tirée avant la fermeture : impossible à finir, on la remplace
+        {
+            int fight = Array.IndexOf(d.missions, WinBattles);
+            if (fight >= 0 && !d.missionTaken[fight] && !CanTake(fight)) { d.missions[fight] = GetStellar; d.missionProgress[fight] = 0; }
+        }
         if (!IsNewDay(d.day, today)) return;
         d.streak = NextStreak(d.day, today, d.streak);
         d.day = today;
         d.giftTaken = false;
-        d.quizDone = 0;
+        d.quizDone = d.quizGood = 0;
         d.missions = new[]
         {
             OpenPacks,

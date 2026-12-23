@@ -241,3 +241,11 @@ Album favori sur l'accueil : environ 1 carte sur 2 en vient.
 ### 15. Refaire le logo de l'APK — ✅ (23/12/2026)
 - Choix de l'utilisateur parmi 3 : la nébuleuse du Crabe dans le hublot doré, avec l'étoile du jeu. Non retenus : étoile avec orbite, carte noire et or.
 - Le titre « SUPERNOVA TCG » de l'accueil est resté violet et blanc.
+
+### 16. Refonte des combats — 🔨 en cours (demandée par l'utilisateur le 23/12/2026)
+Après essai sur téléphone, il n'aime ni les animations ni le déroulement. Combats fermés (« Work in progress ») en attendant ; 3 façons de jouer à essayer dans `Tools/Combat/index.html` (page jouable) : **Conquête** (3 lieux, 5 tours, énergie ; conseillée), **Duel** (1 contre 1 avec énergie et triangle de types), **Défi** (comparer les vrais chiffres des cartes). **Choix de l'utilisateur (23/12/2026) : Conquête.** Premier essai fait, ouvert seulement en cheat mode avec `/combat 1234`.
+
+### 17. Changer tous les sons — 💡 (demandée par l'utilisateur le 23/12/2026)
+- Aujourd'hui, les effets sont fabriqués par code (`Assets/Scripts/Core/Sfx.cs`) ; la musique est `Assets/Audio/Music/SpaceAmbient.wav`.
+- À demander avant de commencer : la musique change-t-elle aussi ? Puis faire écouter plusieurs styles avant de les mettre dans le jeu.
+- Les sons de combat attendent la refonte (idée 16).

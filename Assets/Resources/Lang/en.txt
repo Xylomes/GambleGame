@@ -363,9 +363,6 @@ Pas assez de poussière d'étoile !	Not enough stardust!
 Quiz de l'espace	Space Quiz
 Qu'est-ce qu'on voit sur cette photo ?	What is in this photo?
 {0} ?	{0}?
-Encore {0} questions à +{1} poussière	{0} questions left at +{1} dust
-Encore {0} question à +{1} poussière	{0} question left at +{1} dust
-Récompenses du jour finies : tu joues pour le plaisir	Today's rewards are done: you're playing for fun
 Bravo !	Well done!
 Raté !	Missed!
 Question suivante	Next question
@@ -395,34 +392,32 @@ auteur inconnu	unknown author
 domaine public	public domain
 attribution	attribution
 <size=44><b><color=#FFCD6E>SUPERNOVA TCG</color></b></size>\nUn jeu de collection de cartes de l'espace.\n\n<b><color=#FFCD6E>Création</color></b>\nIdée et création : Antonin Paille\nProgrammation, images et modèles 3D : avec l'aide de Claude (Anthropic)\nMoteur de jeu : Unity 6 — modèle 3D du booster : Blender\nSons : tous fabriqués par le jeu lui-même\nPolice du logo : Bahnschrift (Microsoft)\n\n<b><color=#FFCD6E>Données et photos</color></b>\nInformations des cartes : Wikidata et Wikipédia (phrases écrites pour le jeu)\nPhotos : NASA, ESA, ESO, JAXA, observatoires et astronomes amateurs, via Wikimedia Commons\nLicences : domaine public, CC0, CC BY et CC BY-SA (creativecommons.org/licenses)\nLes photos n'ont pas été modifiées, sauf recadrage et réduction de taille.\n\nCe jeu n'est ni soutenu ni approuvé par la NASA, l'ESA, l'ESO ou une autre agence spatiale.\n\n<b><color=#FFCD6E>Photos des cartes, album par album</color></b>	<size=44><b><color=#FFCD6E>SUPERNOVA TCG</color></b></size>\nA space card collecting game.\n\n<b><color=#FFCD6E>Creation</color></b>\nIdea and creation: Antonin Paille\nProgramming, images and 3D models: with help from Claude (Anthropic)\nGame engine: Unity 6 — 3D pack model: Blender\nSounds: all made by the game itself\nLogo font: Bahnschrift (Microsoft)\n\n<b><color=#FFCD6E>Data and photos</color></b>\nCard information: Wikidata and Wikipedia (sentences written for the game)\nPhotos: NASA, ESA, ESO, JAXA, observatories and amateur astronomers, via Wikimedia Commons\nLicenses: public domain, CC0, CC BY and CC BY-SA (creativecommons.org/licenses)\nThe photos have not been altered, except for cropping and resizing.\n\nThis game is not supported or endorsed by NASA, ESA, ESO or any other space agency.\n\n<b><color=#FFCD6E>Card photos, album by album</color></b>
-Pluie d'étoiles filantes : lève les yeux cette nuit !	Meteor shower: look up tonight!
-QUADRANTIDES	QUADRANTIDS
+Quadrantides	Quadrantids
 PLUTON	PLUTO
 18 février 1930 : découverte de Pluton	February 18, 1930: Pluto is discovered
 URANUS	URANUS
 13 mars 1781 : découverte d'Uranus	March 13, 1781: Uranus is discovered
 GAGARINE	GAGARIN
 12 avril 1961 : premier humain dans l'espace	April 12, 1961: first human in space
-LYRIDES	LYRIDS
+Lyrides	Lyrids
 HUBBLE	HUBBLE
 24 avril 1990 : lancement du télescope Hubble	April 24, 1990: the Hubble telescope is launched
-ÊTA AQUARIDES	ETA AQUARIIDS
-Étoiles filantes laissées par la comète de Halley	Shooting stars left by Halley's Comet
+Êta aquarides	Eta Aquariids
 TERECHKOVA	TERESHKOVA
 16 juin 1963 : première femme dans l'espace	June 16, 1963: first woman in space
 APOLLO 11	APOLLO 11
 20 juillet 1969 : premiers pas sur la Lune	July 20, 1969: first steps on the Moon
-PERSÉIDES	PERSEIDS
+Perséides	Perseids
 VOYAGER 1	VOYAGER 1
 5 septembre 1977 : lancement de Voyager 1	September 5, 1977: Voyager 1 is launched
 SPOUTNIK 1	SPUTNIK 1
 4 octobre 1957 : premier satellite artificiel	October 4, 1957: first artificial satellite
-ORIONIDES	ORIONIDS
-LÉONIDES	LEONIDS
+Orionides	Orionids
+Léonides	Leonids
 ISS	ISS
 20 novembre 1998 : premier module de l'ISS	November 20, 1998: first ISS module
-GÉMINIDES	GEMINIDS
-URSIDES	URSIDS
+Géminides	Geminids
+Ursides	Ursids
 JAMES-WEBB	JAMES WEBB
 25 décembre 2021 : lancement du télescope James-Webb	December 25, 2021: the James Webb telescope is launched
 Touche ici	Tap here
@@ -435,7 +430,7 @@ Ici, tu collectionnes l'espace : plus de 600 cartes avec de vraies photos de pla
 Un booster offert	A free pack
 Un booster contient 5 cartes. Dans celui-ci, une carte rare est garantie !	A pack holds 5 cards. This one has a guaranteed rare card!
 Tes 5 premières cartes	Your first 5 cards
-Chaque carte a une rareté, de la plus courante à la plus rare :\n<size=32><b><color=#B8C2DB>Poussière</color></b> < <b><color=#59CCFF>Lunaire</color></b> < <b><color=#FFCC40>Stellaire</color></b> < <b><color=#C766FF>Nébuleuse</color></b> < <b><color=#FF6B38>Supernova</color></b></size>\nPlus une carte est rare, plus elle est forte.	Every card has a rarity, from most common to rarest:\n<size=32><b><color=#B8C2DB>Dust</color></b> < <b><color=#59CCFF>Lunar</color></b> < <b><color=#FFCC40>Stellar</color></b> < <b><color=#C766FF>Nebula</color></b> < <b><color=#FF6B38>Supernova</color></b></size>\nThe rarer a card, the stronger it is.
+Chaque carte a une rareté, de la plus courante à la plus rare :\n<size=32><b><color=#B8C2DB>Poussière</color></b> < <b><color=#59CCFF>Lunaire</color></b> < <b><color=#FFCC40>Stellaire</color></b> < <b><color=#C766FF>Nébuleuse</color></b> < <b><color=#FF6B38>Supernova</color></b></size>\nPlus une carte est rare, plus elle est difficile à trouver.	Every card has a rarity, from most common to rarest:\n<size=32><b><color=#B8C2DB>Dust</color></b> < <b><color=#59CCFF>Lunar</color></b> < <b><color=#FFCC40>Stellar</color></b> < <b><color=#C766FF>Nebula</color></b> < <b><color=#FF6B38>Supernova</color></b></size>\nThe rarer a card is, the harder it is to find.
 Où sont tes cartes ?	Where are your cards?
 Elles sont toutes rangées dans ta collection.	They are all stored in your collection.
 Voici tes cartes	Here are your cards
@@ -447,7 +442,6 @@ Un cadeau et 3 missions t'attendent tous les jours.	A gift and 3 missions are wa
 Ton premier cadeau	Your first gift
 Il grossit chaque jour où tu reviens. Les missions, elles, te donnent des boosters.	It grows every day you come back. Missions give you packs.
 Ton objectif	Your goal
-Réunis 50 cartes différentes pour débloquer le combat.\n\nTu reçois un booster gratuit toutes les 10 minutes, avec 10 boosters en réserve au maximum.	Collect 50 different cards to unlock battles.\n\nYou get a free pack every 10 minutes, with up to 10 packs in storage.
 Combat débloqué !	Battles unlocked!
 Bravo, tu as 50 cartes ! Tu peux maintenant te battre avec elles.	Well done, you have 50 cards! You can now fight with them.
 La carte du ciel	The sky map
@@ -468,6 +462,60 @@ Les nouveautés ici	News right here
 Cette fenêtre te montre tout ce qui a changé après chaque mise à jour.	This window shows you everything that changed after each update.
 Nouveau logo	New logo
 L'icône du jeu passe en noir et or, avec la nébuleuse du Crabe : le reste d'une vraie supernova.	The game icon is now black and gold, with the Crab Nebula: the remains of a real supernova.
+<b>Work in progress</b>\nLes combats reviennent bientôt, en mieux !	<b>Work in progress</b>\nBattles will be back soon, and better!
+Question {0} / {1}   ·   Booster : {2} / {3} bonnes réponses	Question {0} / {1}   ·   Pack: {2} / {3} right answers
+Booster du jour gagné ! Tu joues pour le plaisir	Today's pack is won! You're playing for fun
+Quiz du jour fini : retente ta chance demain	Today's quiz is over: try again tomorrow
++1 booster	+1 pack
+Étoiles filantes	Shooting stars
+Cette nuit, les {0} traversent le ciel	Tonight, the {0} cross the sky
+Déchire-le !	Tear it open!
+Pose ton doigt sur le booster et glisse de gauche à droite.	Put your finger on the pack and swipe from left to right.
+Tes 5 cartes	Your 5 cards
+Elles sont face cachée. Touche la première pour la retourner.	They are face down. Tap the first one to flip it.
+Ta première carte !	Your first card!
+Sa rareté est écrite dessous. Touche la carte pour passer à la suivante : la plus rare arrive à la fin !	Its rarity is written below. Tap the card to go to the next one: the rarest comes last!
+Trouver une carte	Find a card
+Ici, choisis une rareté ou un type de carte, ou cherche un nom.\n\n« Tri » change l'ordre : numéro, rareté, nom ou plus récentes.	Here, pick a rarity or a card type, or search for a name.\n\n"Sort" changes the order: number, rarity, name or most recent.
+Complète les albums : un cadeau t'attend à 25, 50, 75 et 100 %.\n\nTu reçois un booster gratuit toutes les 10 minutes, avec 10 boosters en réserve au maximum.	Complete the albums: a gift awaits you at 25, 50, 75 and 100%.\n\nYou get a free pack every 10 minutes, with up to 10 packs in storage.
+Les boosters au milieu	Packs in the middle
+Le bouton des boosters est en doré, au centre de la barre du bas.	The packs button is now gold, in the center of the bottom bar.
+Combats en travaux	Battles under construction
+On les refait entièrement. Ils sont fermés en attendant.	We are remaking them from scratch. They are closed until then.
+Un meilleur quiz	A better quiz
+On voit la photo en entier. Et 7 bonnes réponses sur 10 donnent un booster, à la place de la poussière.	You can see the whole photo. And 7 right answers out of 10 give you a pack instead of dust.
+Un tuto plus clair	A clearer tutorial
+Il t'accompagne dans ton premier booster et t'explique comment trouver une carte.	It guides you through your first pack and explains how to find a card.
+Le nouveau combat avance	The new battle mode is on its way
+Un premier essai existe. Les combats restent fermés, le temps de le terminer.	A first version exists. Battles stay closed until it is finished.
+Tour {0} / {1}	Turn {0} / {1}
+Fin du tour	End turn
+énergie	energy
+Rejouer	Play again
+ÉGALITÉ	DRAW
+Lieux gagnés : toi {0}, adversaire {1}	Places won: you {0}, opponent {1}
+Départagés par la force totale	Decided by total strength
+Partie d'essai : rien à gagner pour l'instant.	Test game: nothing to win for now.
+Touche une carte, puis un lieu.	Tap a card, then a place.
+Touche d'abord une carte de ta main.	First tap a card in your hand.
+Touche le lieu pour reprendre ta carte.	Tap the place to take your card back.
+Pas assez d'énergie pour cette carte.	Not enough energy for this card.
+Ce lieu est plein : 3 cartes au maximum.	This place is full: 3 cards at most.
+L'adversaire montre ses cartes…	Your opponent reveals their cards…
+L'adversaire ne pose rien.	Your opponent plays nothing.
+Dernier tour !	Last turn!
+À toi !	Your turn!
+Mars	Mars
+Amas de la Vierge	Virgo Cluster
+Nuage d'Orion	Orion Cloud
+Halo galactique	Galactic halo
+Ciel étoilé	Starry sky
+Disque de poussière	Dust disk
+Engins et astronautes	Spacecraft and astronauts
+Planètes, lunes, astéroïdes et comètes	Planets, moons, asteroids and comets
+Nébuleuses et étoiles	Nebulae and stars
+Constellations et étoiles	Constellations and stars
+Cartes Poussière et Lunaire	Dust and Lunar cards
 @star:sun	Sun
 @star:sun#	Every second, it turns 4 million tons of matter into light.
 @planet:mercury	Mercury
