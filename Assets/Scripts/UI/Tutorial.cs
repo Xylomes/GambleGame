@@ -26,12 +26,12 @@ public class Tutorial : MonoBehaviour
         public UnityEvent onShow;
     }
 
-    public const int CombatStep = 13;   // début de la 2e partie : attend que le combat soit débloqué
+    public const int CombatStep = 13;   // début de la 2e partie (Conquête) : attend que le combat soit débloqué
     public const int Done = 99;
-    public const int Version = 1;      // 1 (23/12/2026) : 3 étapes dans le premier booster, 1 sur le rangement des cartes
+    public const int Version = 2;      // 1 (23/12/2026) : 3 étapes dans le premier booster, 1 sur le rangement des cartes ; 2 : tuto du nouveau combat, à revoir par tous
 
-    // Anciens numéros enregistrés (3 : collection, 8 : objectif, 9 : combat) → nouveaux
-    public static int Renumber(int old) => old == 3 ? 6 : old == 8 ? 12 : old == 9 ? CombatStep : old;
+    // Anciens numéros enregistrés (3 : collection, 8 : objectif, 9 ou Done : combat) → nouveaux
+    public static int Renumber(int old) => old == 3 ? 6 : old == 8 ? 12 : old == 9 || old == Done ? CombatStep : old;
 
     [SerializeField] Step[] steps;
     [SerializeField] GameObject view;
@@ -50,7 +50,7 @@ public class Tutorial : MonoBehaviour
     RectTransform RT => (RectTransform)transform;
 
     // Étape de départ d'une partie d'avant le tuto (tutorial = -1) : seul un nouveau joueur voit le début
-    public static int FirstStep(SaveData d) => d.packsOpened == 0 ? 0 : d.battlesWon + d.battlesLost > 0 ? Done : CombatStep;
+    public static int FirstStep(SaveData d) => d.packsOpened == 0 ? 0 : CombatStep;
 
     void Start() { view.SetActive(false); step = Save.Data.tutorial; }
 
@@ -78,7 +78,7 @@ public class Tutorial : MonoBehaviour
     bool Ready(Step s) => GameManager.I.Current == s.screen && !NewsPanel.IsOpen
         && (!s.tap || s.target.gameObject.activeInHierarchy)
         && (s.during == OpeningScreen.State.Busy || Phase(s) == s.during)
-        && (step < CombatStep || SkyMap.Unlocked);
+        && (step < CombatStep || SkyMap.ConquestOpen);
 
     void Open()
     {

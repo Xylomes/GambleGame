@@ -64,6 +64,7 @@ public class Conquest
             int cheap = deck[s].FindIndex(c => c.Cost <= EnergyAt(1));
             if (cheap >= StartHand) (deck[s][0], deck[s][cheap]) = (deck[s][cheap], deck[s][0]);
             for (int i = 0; i < StartHand; i++) Draw(s);
+            hand[s].Sort((a, b) => a.Cost - b.Cost);   // la 1re carte est toujours jouable au 1er tour : le tuto la fait toucher
         }
         turn = 1;
         energy[0] = energy[1] = EnergyAt(1);

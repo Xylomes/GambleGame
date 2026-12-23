@@ -138,6 +138,9 @@ public class ConquestScreen : GameScreen
         Tween.Fade(resultPanel, 1f, 0.3f);
     }
 
+    // Début du tuto : partie neuve si le joueur a déjà touché quelque chose
+    public void TutorialStart() { if (busy || selected != null || game.turn > 1 || game.hand[0].Count != Conquest.StartHand) OnShow(); }
+
     public void Replay() => OnShow();
     public void Back() => GameManager.I.Show<HomeScreen>();
 }

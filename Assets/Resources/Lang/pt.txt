@@ -516,6 +516,23 @@ Planètes, lunes, astéroïdes et comètes	Planetas, luas, asteroides e cometas
 Nébuleuses et étoiles	Nebulosas e estrelas
 Constellations et étoiles	Constelações e estrelas
 Cartes Poussière et Lunaire	Cartas Poeira e Lunar
+Nouveau combat !	Novo combate!
+Le combat est débloqué. Touche ici, je t'explique comment jouer.	O combate foi desbloqueado. Toque aqui e eu explico como jogar.
+Le but du jeu	O objetivo
+Il y a 3 lieux et 5 tours. À la fin, le plus fort sur un lieu le gagne.\n\nGagne 2 lieux sur 3 !	Há 3 locais e 5 turnos. No fim, quem for mais forte em um local o vence.\n\nVença 2 dos 3 locais!
+Un lieu	Um local
+En haut, la force de l'adversaire. En bas, la tienne.\n\nAu milieu : les cartes qui sont plus fortes ici.	Em cima, a força do adversário. Embaixo, a sua.\n\nNo meio: as cartas que são mais fortes aqui.
+En bleu, le prix en énergie. En doré, la force.\n\nTu as 2 d'énergie au premier tour, puis 1 de plus à chaque tour. Ce que tu ne dépenses pas est perdu.	Em azul, o custo de energia. Em dourado, a força.\n\nVocê tem 2 de energia no primeiro turno e 1 a mais a cada turno. O que não gastar é perdido.
+Choisis une carte	Escolha uma carta
+Tu as assez d'énergie pour celle-ci.	Você tem energia suficiente para esta.
+Pose-la ici	Coloque-a aqui
+Le petit « + » montre la force qu'elle va ajouter. Tu peux mettre 3 cartes par lieu.	O pequeno “+” mostra a força que ela vai somar. Cabem 3 cartas por local.
+Bien joué !	Muito bem!
+Ton score est vert : tu gagnes ce lieu.\n\nTu as changé d'avis ? Touche le lieu pour reprendre ta carte avant la fin du tour.	Sua pontuação está verde: você está vencendo este local.\n\nMudou de ideia? Toque no local para pegar a carta de volta antes do fim do turno.
+Termine ton tour	Encerre seu turno
+L'adversaire montre alors ses cartes. Il les a choisies sans voir les tiennes.\n\nPuis tu pioches une carte. À toi de jouer !	O adversário então mostra as cartas dele, escolhidas sem ver as suas.\n\nDepois você compra uma carta. Agora é com você!
+Un tuto pour le nouveau combat	Um tutorial para o novo combate
+Il t'apprendra à jouer en un tour, dès que les combats ouvriront.	Ele vai ensinar você a jogar em um turno, assim que os combates abrirem.
 @star:sun	Sol
 @star:sun#	A cada segundo, transforma 4 milhões de toneladas de matéria em luz.
 @planet:mercury	Mercúrio

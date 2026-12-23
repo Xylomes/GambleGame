@@ -22534,35 +22534,35 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 74
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 20.5
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 55
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -4.75
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7714191018043573489, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 110
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7714191018043573489, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 30
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8643207050238059531, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_Pivot.x
@@ -32092,35 +32092,35 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 74
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 20.5
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 55
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -4.75
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7714191018043573489, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 110
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7714191018043573489, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 30
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8643207050238059531, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_Pivot.x
@@ -70775,6 +70775,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewsPanel
   releases:
+  - version: 1.15
+    items:
+    - title: Un tuto pour le nouveau combat
+      text: "Il t'apprendra \xE0 jouer en un tour, d\xE8s que les combats ouvriront."
   - version: 1.14
     items:
     - title: Le nouveau combat avance
@@ -73970,46 +73974,105 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
-  - title: "Combat d\xE9bloqu\xE9\_!"
-    text: "Bravo, tu as 50 cartes\_! Tu peux maintenant te battre avec elles."
+  - title: Nouveau combat !
+    text: "Le combat est d\xE9bloqu\xE9. Touche ici, je t'explique comment jouer."
     screen: {fileID: 861205368}
     target: {fileID: 1046068330}
     tap: 1
     during: 0
-    button: 
+    button: Suivant
     resume: 13
     onShow:
       m_PersistentCalls:
         m_Calls: []
-  - title: La carte du ciel
-    text: "Chaque album est une zone de 10 niveaux, avec un boss \xE0 la fin.\n\nCommence par le niveau 1."
-    screen: {fileID: 610232314}
-    target: {fileID: 1742741394}
-    tap: 1
+  - title: Le but du jeu
+    text: "Il y a 3 lieux et 5 tours. \xC0 la fin, le plus fort sur un lieu le gagne.\n\nGagne 2 lieux sur 3 !"
+    screen: {fileID: 358789917}
+    target: {fileID: 2058759086}
+    tap: 0
     during: 0
-    button: 
+    button: Suivant
+    resume: 13
+    onShow:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 358789917}
+          m_TargetAssemblyTypeName: ConquestScreen, Assembly-CSharp
+          m_MethodName: TutorialStart
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+  - title: Un lieu
+    text: 'En haut, la force de l''adversaire. En bas, la tienne.
+
+
+      Au milieu : les cartes qui sont plus fortes ici.'
+    screen: {fileID: 358789917}
+    target: {fileID: 294330278}
+    tap: 0
+    during: 0
+    button: Suivant
     resume: 13
     onShow:
       m_PersistentCalls:
         m_Calls: []
-  - title: "Ton \xE9quipe"
-    text: "Il te faut 5 cartes. La premi\xE8re est devant et prend les coups.\n\nCe bouton choisit une bonne \xE9quipe pour toi."
-    screen: {fileID: 1156652221}
-    target: {fileID: 1469300400}
-    tap: 1
+  - title: Tes cartes
+    text: "En bleu, le prix en \xE9nergie. En dor\xE9, la force.\n\nTu as 2 d'\xE9nergie au premier tour, puis 1 de plus \xE0 chaque tour. Ce que tu ne d\xE9penses pas est perdu."
+    screen: {fileID: 358789917}
+    target: {fileID: 98389197}
+    tap: 0
     during: 0
-    button: 
+    button: Suivant
     resume: 13
     onShow:
       m_PersistentCalls:
         m_Calls: []
-  - title: "\xC0 l'attaque\_!"
-    text: "Tes cartes se battent toutes seules, mais tu as un pouvoir \xE0 utiliser une seule fois\_: m\xE9t\xE9ore, soin ou bouclier.\n\nChoisis le bon moment\_!"
-    screen: {fileID: 1156652221}
-    target: {fileID: 2013775049}
+  - title: Choisis une carte
+    text: "Tu as assez d'\xE9nergie pour celle-ci."
+    screen: {fileID: 358789917}
+    target: {fileID: 1350683480}
     tap: 1
     during: 0
-    button: 
+    button: Suivant
+    resume: 13
+    onShow:
+      m_PersistentCalls:
+        m_Calls: []
+  - title: Pose-la ici
+    text: "Le petit \xAB + \xBB montre la force qu'elle va ajouter. Tu peux mettre 3 cartes par lieu."
+    screen: {fileID: 358789917}
+    target: {fileID: 844386621}
+    tap: 1
+    during: 0
+    button: Suivant
+    resume: 13
+    onShow:
+      m_PersistentCalls:
+        m_Calls: []
+  - title: "Bien jou\xE9 !"
+    text: "Ton score est vert : tu gagnes ce lieu.\n\nTu as chang\xE9 d'avis ? Touche le lieu pour reprendre ta carte avant la fin du tour."
+    screen: {fileID: 358789917}
+    target: {fileID: 844386621}
+    tap: 0
+    during: 0
+    button: Suivant
+    resume: 13
+    onShow:
+      m_PersistentCalls:
+        m_Calls: []
+  - title: Termine ton tour
+    text: "L'adversaire montre alors ses cartes. Il les a choisies sans voir les tiennes.\n\nPuis tu pioches une carte. \xC0 toi de jouer !"
+    screen: {fileID: 358789917}
+    target: {fileID: 687337362}
+    tap: 1
+    during: 0
+    button: Suivant
     resume: 13
     onShow:
       m_PersistentCalls:

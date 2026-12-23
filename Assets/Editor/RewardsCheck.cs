@@ -32,8 +32,8 @@ public static class RewardsCheck
         Is(Save.FromCode(code.Substring(0, code.Length - 40), out _) == null && Save.FromCode(code.Substring(0, code.Length / 2 / 4 * 4 + 3), out _) == null, "code de sauvegarde : code coupé accepté");
         Is(Save.FromCode("bonjour", out _) == null && Save.FromCode(null, out _) == null, "code de sauvegarde : faux code accepté");
         Is(Tutorial.FirstStep(new SaveData()) == 0 && Tutorial.FirstStep(new SaveData { packsOpened = 3 }) == Tutorial.CombatStep
-            && Tutorial.FirstStep(new SaveData { packsOpened = 3, battlesWon = 1 }) == Tutorial.Done, "tuto : étape de départ");
-        Is(Tutorial.Renumber(3) == 6 && Tutorial.Renumber(9) == Tutorial.CombatStep && Tutorial.Renumber(0) == 0 && Tutorial.Renumber(-1) == -1 && Tutorial.Renumber(Tutorial.Done) == Tutorial.Done, "tuto : anciens numéros");
+            && Tutorial.FirstStep(new SaveData { packsOpened = 3, battlesWon = 1 }) == Tutorial.CombatStep, "tuto : étape de départ");
+        Is(Tutorial.Renumber(3) == 6 && Tutorial.Renumber(9) == Tutorial.CombatStep && Tutorial.Renumber(0) == 0 && Tutorial.Renumber(-1) == -1 && Tutorial.Renumber(Tutorial.Done) == Tutorial.CombatStep, "tuto : anciens numéros");
 
         // Événements du ciel : la carte existe, et jamais deux le même jour
         foreach (var e in SkyEvents.All) Is(CardDatabase.ByKey(e.card) != null, "événement " + e.name + " : carte inconnue " + e.card);
@@ -81,6 +81,7 @@ public static class RewardsCheck
         {
             var g = new Conquest(Conquest.RandomDeck(all, rng), Conquest.RandomDeck(all, rng), n);
             Is(g.hand[0].Exists(c => c.Cost <= g.energy[0]) && g.hand[1].Exists(c => c.Cost <= g.energy[1]), "conquête : rien à jouer au 1er tour");
+            Is(g.hand[0][0].Cost <= g.energy[0], "conquête : la 1re carte (tuto) n'est pas jouable");
             for (int t = 1; t <= Conquest.Turns; t++)
             {
                 Is(g.turn == t && !g.over, "conquête : tour " + t);

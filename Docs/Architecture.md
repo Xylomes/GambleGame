@@ -29,7 +29,7 @@ Canvas             (Screen Space - Camera, 1080×1920)
  │        ├─ TeamScreen        (adversaires, ton équipe (5 cases), synergies, CONSEILLÉE / RANGER, tes cartes par pages, COMBAT !)
  │        └─ BattleScreen      (Duel : Sol, Adversaire et TaCarte (vraie carte, éclats du K.O., nom, PV, pouvoir), Attaque ; Arena : 5 + 5 ronds, manche, bannière, chiffres de dégâts, ×1/×2/×4, PASSER, MÉTÉORE / SOIN / BOUCLIER, ResultPanel)
  │   (SafeArea/NavBar : barre de menu du bas, après Screens)
-│   (SafeArea/Tuto : tuto des nouveaux joueurs, par-dessus tout ; textes et cibles dans la liste « Steps » de `Tutorial` ; `during` = bulle liée à un moment de l'ouverture du booster ; ajouter une étape au milieu = corriger `resume`, `CombatStep`, `Version` et `Renumber`)
+│   (SafeArea/Tuto : tuto des nouveaux joueurs, par-dessus tout ; textes et cibles dans la liste « Steps » de `Tutorial` ; `during` = bulle liée à un moment de l'ouverture du booster ; ajouter une étape au milieu = corriger `resume`, `CombatStep`, `Version` et `Renumber` ; à partir de `CombatStep` : tuto de Conquête, qui attend `SkyMap.ConquestOpen` et fait poser `Main/Carte_1`, toujours jouable car la main de départ est triée par prix)
 │   (SafeArea/News : fenêtre « Quoi de neuf ? » après une mise à jour, `NewsPanel` ; textes dans la liste « Releases »)
  └─ FX             (flash blanc + particules, par-dessus tout ; FpsCounter : FPS et indices de performance, cheat mode seulement)
 ```

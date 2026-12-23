@@ -23,7 +23,7 @@ public static class SkyMap
     public static bool Unlocked => !InProgress && Save.UniqueOwned >= CardsToUnlock;
     // Essai de refonte « Conquête » : le bouton COMBAT l'ouvre seulement en cheat mode, après la commande /combat <mot de passe>
     const string ConquestPref = "conquest_test";
-    public static bool ConquestOpen => SettingsScreen.CheatMode && PlayerPrefs.GetInt(ConquestPref, 0) == 1;
+    public static bool ConquestOpen => SettingsScreen.CheatMode && PlayerPrefs.GetInt(ConquestPref, 0) == 1 && Save.UniqueOwned >= Conquest.DeckSize;
     public static void OpenConquest() { PlayerPrefs.SetInt(ConquestPref, 1); PlayerPrefs.Save(); }
     static readonly int[] PackLevels = { 3, 6, 9 };   // 1er passage : un booster normal
 

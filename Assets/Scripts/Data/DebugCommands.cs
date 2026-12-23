@@ -152,6 +152,7 @@ public static class DebugCommands
             case "combat":
                 if (words.Count == 0 || words[0] != CombatPassword) return Error("mot de passe incorrect");
                 SkyMap.OpenConquest();
+                if (d.tutorial == Tutorial.Done) { d.tutorial = Tutorial.CombatStep; Save.Write(); }   // revoir le tuto du combat
                 return Ok("nouveau combat ouvert : touche Combat" + (Save.UniqueOwned < Conquest.DeckSize ? " (il te faut d'abord " + Conquest.DeckSize + " cartes différentes)" : ""));
 
             case "reset":
