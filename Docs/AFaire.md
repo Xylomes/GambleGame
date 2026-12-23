@@ -23,5 +23,4 @@
 - Avant une sortie : enlever la case CHEAT MODE (ou la cacher) ; les boutons +5 / +2 SPÉ et le compteur de FPS n'apparaissent qu'avec elle.
 - Astronautes avec vrais noms/photos : vérifier le droit à l'image avant une sortie publique (pas un problème tant que le jeu n'est pas publié).
 - **Tuto et code de sauvegarde (23/12/2026)** : dans le jeu, testés dans Unity. Reste : essayer sur téléphone avec `APK/09_2026-12-23_tuto.apk` (envoyé à 17h22, contient aussi le carrousel) (`/tuto` en cheat mode, copier puis récupérer un code), voir si 50 cartes pour le combat n'est pas trop long pour un débutant.
-- **Optimisation et « Quoi de neuf ? » (23/12/2026)** : à essayer sur téléphone avec `APK/11_2026-12-23_optimisations.apk` : lancement, défilement de la collection, photos qui apparaissent en fondu, qualité des photos en grand, sons dès l'ouverture.
-- **Refaire le logo de l'APK** (icône de l'application, demandé le 23/12/2026) : proposer 3 icônes noir et or avant de changer (idée 15).
+- **Optimisation et « Quoi de neuf ? » (23/12/2026)** : à essayer sur téléphone avec `APK/12_2026-12-23_logo.apk` : lancement, défilement de la collection, photos qui apparaissent en fondu, qualité des photos en grand, sons dès l'ouverture.

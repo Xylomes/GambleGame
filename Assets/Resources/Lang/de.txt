@@ -466,6 +466,8 @@ Le jeu se lance plus vite, et les photos des cartes ne bloquent plus l'écran pe
 Changer une carte de ton équipe est maintenant presque instantané.	Eine Karte im Team zu wechseln geht jetzt fast sofort.
 Les nouveautés ici	Neuigkeiten hier
 Cette fenêtre te montre tout ce qui a changé après chaque mise à jour.	Dieses Fenster zeigt dir nach jedem Update alles, was sich geändert hat.
+Nouveau logo	Neues Logo
+L'icône du jeu passe en noir et or, avec la nébuleuse du Crabe : le reste d'une vraie supernova.	Das Spielsymbol ist jetzt schwarz-gold, mit dem Krebsnebel: dem Überrest einer echten Supernova.
 @star:sun	Sonne
 @star:sun#	Jede Sekunde verwandelt sie 4 Millionen Tonnen Materie in Licht.
 @planet:mercury	Merkur

@@ -466,6 +466,8 @@ Le jeu se lance plus vite, et les photos des cartes ne bloquent plus l'écran pe
 Changer une carte de ton équipe est maintenant presque instantané.	Trocar uma carta da sua equipe agora é quase instantâneo.
 Les nouveautés ici	As novidades aqui
 Cette fenêtre te montre tout ce qui a changé après chaque mise à jour.	Esta janela mostra tudo o que mudou depois de cada atualização.
+Nouveau logo	Novo logo
+L'icône du jeu passe en noir et or, avec la nébuleuse du Crabe : le reste d'une vraie supernova.	O ícone do jogo agora é preto e dourado, com a Nebulosa do Caranguejo: os restos de uma supernova real.
 @star:sun	Sol
 @star:sun#	A cada segundo, transforma 4 milhões de toneladas de matéria em luz.
 @planet:mercury	Mercúrio

@@ -20216,35 +20216,35 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 74
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 20.5
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 55
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -4.75
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7714191018043573489, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 110
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7714191018043573489, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 30
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8643207050238059531, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_Pivot.x
@@ -28913,35 +28913,35 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 74
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 20.5
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 55
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -4.75
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7714191018043573489, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 110
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7714191018043573489, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 30
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8643207050238059531, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_Pivot.x
@@ -63820,6 +63820,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewsPanel
   releases:
+  - version: 1.12
+    items:
+    - title: Nouveau logo
+      text: "L'ic\xF4ne du jeu passe en noir et or, avec la n\xE9buleuse du Crabe : le reste d'une vraie supernova."
   - version: 1.11
     items:
     - title: "Un jeu plus l\xE9ger"

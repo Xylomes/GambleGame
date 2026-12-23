@@ -5,6 +5,7 @@ De la plus récente à la plus ancienne. Pour installer : télécharger le fichi
 
 | Version | Fichier | Date | Taille | Ce qui est nouveau |
 |---|---|---|---|---|
+| 12 | [12_2026-12-23_logo.apk](12_2026-12-23_logo.apk) | 23/12/2026 19:11 | 139 Mo | Nouvelle icône noir et or : la nébuleuse du Crabe |
 | 11 | [11_2026-12-23_optimisations.apk](11_2026-12-23_optimisations.apk) | 23/12/2026 18:57 | 139 Mo | Jeu 40 % plus léger, lancement plus rapide, photos chargées sans bloquer le jeu, fenêtre « Quoi de neuf ? » |
 | 10 | [10_2026-12-23_langues.apk](10_2026-12-23_langues.apk) | 23/12/2026 18:19 | 234 Mo | 6 langues, drapeaux, booster « Tous les albums » noir et or |
 | 09 | [09_2026-12-23_tuto.apk](09_2026-12-23_tuto.apk) | 23/12/2026 17:20 | 234 Mo | Tuto, code de sauvegarde, carrousel de boosters |

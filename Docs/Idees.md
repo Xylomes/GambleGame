@@ -238,5 +238,6 @@ Album favori sur l'accueil : environ 1 carte sur 2 en vient.
 ### 14. Écran des nouveautés après une mise à jour — ✅ (23/12/2026)
 - Idée de l'utilisateur : une fenêtre qui dit tout ce qu'il y a dans la mise à jour. Pas demandé : un bouton pour la relire.
 
-### 15. Refaire le logo de l'APK — 💡 à faire (demandé le 23/12/2026)
-- L'icône de l'application sur le téléphone (`Assets/Art/Logo/AppIcon`, `AppIconFront`, `AppIconBack`). À faire dans le style noir et or du jeu ; montrer des propositions à l'utilisateur avant de la changer.
+### 15. Refaire le logo de l'APK — ✅ (23/12/2026)
+- Choix de l'utilisateur parmi 3 : la nébuleuse du Crabe dans le hublot doré, avec l'étoile du jeu. Non retenus : étoile avec orbite, carte noire et or.
+- Le titre « SUPERNOVA TCG » de l'accueil est resté violet et blanc.

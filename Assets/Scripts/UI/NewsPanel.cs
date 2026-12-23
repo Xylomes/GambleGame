@@ -48,11 +48,11 @@ public class NewsPanel : MonoBehaviour
         Tween.Scale(window, 1f, 0.3f, Ease.OutBack);
     }
 
-    // Nouveautés de toutes les versions sorties après « seen » (inconnue : seulement la dernière)
+    // Nouveautés de toutes les versions sorties après « seen » (inconnue : version d'avant cette fenêtre, donc toute la liste)
     string Since(string seen)
     {
         int count = System.Array.FindIndex(releases, r => r.version == seen);
-        if (count < 0) count = 1;
+        if (count < 0) count = releases.Length;
         var s = new System.Text.StringBuilder();
         for (int i = 0; i < count; i++)
             foreach (var item in releases[i].items)

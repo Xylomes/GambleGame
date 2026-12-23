@@ -466,6 +466,8 @@ Le jeu se lance plus vite, et les photos des cartes ne bloquent plus l'écran pe
 Changer une carte de ton équipe est maintenant presque instantané.	Changing a card in your team is now almost instant.
 Les nouveautés ici	News right here
 Cette fenêtre te montre tout ce qui a changé après chaque mise à jour.	This window shows you everything that changed after each update.
+Nouveau logo	New logo
+L'icône du jeu passe en noir et or, avec la nébuleuse du Crabe : le reste d'une vraie supernova.	The game icon is now black and gold, with the Crab Nebula: the remains of a real supernova.
 @star:sun	Sun
 @star:sun#	Every second, it turns 4 million tons of matter into light.
 @planet:mercury	Mercury
