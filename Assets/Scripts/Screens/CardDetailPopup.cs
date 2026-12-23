@@ -143,10 +143,9 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
             bool has = hyperAlbum ? Save.OwnsHyper(c.id) : Save.Owned(c.id) > 0;
             Color tc = hyperAlbum ? RarityInfo.HyperColor : RarityInfo.GetColor(c.rarity);
             t.frame.color = has ? tc : Color.Lerp(Color.black, tc, 0.35f);
-            var photo = has ? Proc.Photo(c) : null;
-            t.photo.gameObject.SetActive(photo != null);
-            t.missing.SetActive(photo == null);
-            if (photo != null) { t.photo.texture = photo; t.fitter.aspectRatio = photo.width / (float)photo.height; }
+            t.photo.gameObject.SetActive(has);
+            t.missing.SetActive(!has);
+            if (has) { Proc.RequestArt(c, t.photo); t.fitter.aspectRatio = c.ratio; }
         }
     }
 

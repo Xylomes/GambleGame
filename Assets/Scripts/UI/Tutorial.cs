@@ -60,7 +60,7 @@ public class Tutorial : MonoBehaviour
 
     int ResumeOf(int i) => i < steps.Length ? steps[i].resume : Done;
 
-    bool Ready(Step s) => GameManager.I.Current == s.screen
+    bool Ready(Step s) => GameManager.I.Current == s.screen && !NewsPanel.IsOpen
         && (!s.tap || s.target.gameObject.activeInHierarchy)
         && (step < CombatStep || SkyMap.Unlocked);
 

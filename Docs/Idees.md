@@ -234,3 +234,9 @@ Album favori sur l'accueil : environ 1 carte sur 2 en vient.
 
 ### 13. Jeu en plusieurs langues — ✅ (23/12/2026)
 - Français, anglais, espagnol, allemand, italien, portugais du Brésil ; choix dans les Réglages avec un drapeau. Pas d'API de traduction (décidé avec l'utilisateur).
+
+### 14. Écran des nouveautés après une mise à jour — ✅ (23/12/2026)
+- Idée de l'utilisateur : une fenêtre qui dit tout ce qu'il y a dans la mise à jour. Pas demandé : un bouton pour la relire.
+
+### 15. Refaire le logo de l'APK — 💡 à faire (demandé le 23/12/2026)
+- L'icône de l'application sur le téléphone (`Assets/Art/Logo/AppIcon`, `AppIconFront`, `AppIconBack`). À faire dans le style noir et or du jeu ; montrer des propositions à l'utilisateur avant de la changer.

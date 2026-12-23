@@ -1,7 +1,7 @@
 # Change la photo de quelques cartes sans relancer tout un fetch_*.py (Wikidata) :
 # met le fichier Commons choisi dans catalog_<nom>.json (images + photoInfo : licence, auteur, taille)
 # et supprime l'ancienne photo de Assets/Resources/Cards/Photos (et de _download).
-# Ensuite : python -I Tools/CardData/download_photos.py <nom>  puis  python -I Tools/CardData/build_cards.py
+# Ensuite : python -I Tools/CardData/download_photos.py <nom>  puis  python -P Tools/CardData/build_cards.py
 # Usage : python -I Tools/CardData/set_photo.py solar "comet:halley=Halley's comet (halley gpo 386001-cc).tiff" ...
 # ⚠ Mettre aussi le fichier dans PHOTO_FIX du fetch_*.py correspondant (sinon un futur fetch remet l'ancienne photo).
 import glob, html, json, os, re, subprocess, sys, urllib.parse

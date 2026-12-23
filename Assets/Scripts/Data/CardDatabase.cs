@@ -26,6 +26,7 @@ public class CardDef
     public string frName, frFlavor;   // en français
     public CardStat[] stats = new CardStat[0];
     public string photo;    // nom de la photo dans Resources/Cards/Photos (vide = illustration générée)
+    public float ratio;     // largeur / hauteur de la photo
     public string credit, license, source;   // crédits de la photo
     public string set;      // nom du set (album) de la carte, ex. "SYSTÈME SOLAIRE"
     public int setNumber;   // numéro de la carte dans son set (1, 2, 3...)
@@ -57,7 +58,7 @@ public static class CardDatabase
     [Serializable] class JsonCard
     {
         public string key, set, name, family, rarity, visual, c1, c2, flavor, photo, credit, license, source;
-        public float size;
+        public float size, ratio;
         public CardStat[] stats;
     }
 
@@ -95,7 +96,7 @@ public static class CardDatabase
             rarity = ParseRarity(j.rarity), visual = ParseVisual(j.visual),
             c1 = Hex(j.c1), c2 = Hex(j.c2), size = j.size, frFlavor = j.flavor ?? "",
             stats = j.stats ?? new CardStat[0],
-            photo = j.photo ?? "", credit = j.credit ?? "", license = j.license ?? "", source = j.source ?? "",
+            photo = j.photo ?? "", ratio = j.ratio > 0f ? j.ratio : 1f, credit = j.credit ?? "", license = j.license ?? "", source = j.source ?? "",
         };
         All.Add(c);
         byKey[c.key] = c;

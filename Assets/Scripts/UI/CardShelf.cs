@@ -92,5 +92,5 @@ public class CardShelf : MonoBehaviour
     }
 
     // Proc.Photo ne garde que 40 photos : on redemande celles des cartes visibles
-    public void KeepPhotos() { foreach (int i in shown.Keys) if (Save.Owned(cards[i].id) > 0) Proc.Photo(cards[i]); }
+    public void KeepPhotos() { foreach (int i in shown.Keys) if (Save.Owned(cards[i].id) > 0) Proc.KeepPhoto(cards[i]); }
 }

@@ -26,7 +26,7 @@ Demande de l'utilisateur (23/12/2026) : pour comprendre le code, **interroger Gr
 - **Unity 6.7 (6000.7.0f1)**, URP, Input System, UI uGUI (composant `Text` classique). Scène du jeu : `Assets/Scenes/Main.unity`.
 - 5 raretés : Poussière, Lunaire, Stellaire, Nébuleuse, Supernova (60 / 25 / 10 / 4 / 1 %) + version « prismatique ». Système de pitié sur les boosters.
 - **614 vraies cartes en 7 sets (albums)** : « Système solaire » (78 : Soleil, 8 planètes, 5 planètes naines, 35 lunes, 16 astéroïdes, 13 comètes), « Constellations » (88), « Ciel profond » (les 110 objets de Messier), « Caldwell » (les 109 objets de Caldwell), « NGC » (105 objets NGC célèbres choisis à la main), « Exploration » (78 engins spatiaux), « Astronautes » (46). Toutes avec une vraie photo (NASA, ESA, Wikimedia Commons). Les anciennes cartes inventées ont été supprimées le 10/12/2026.
-- Cartes : fichier `Assets/Resources/Cards/cards.json`, **fabriqué par `Tools/CardData/build_cards.py`** (pour ajouter ou changer une carte : modifier ce script et le relancer avec `python -I Tools/CardData/build_cards.py`). Photos : `Assets/Resources/Cards/Photos/` (téléchargées avec `Tools/CardData/download.py`, crédits dans `Tools/CardData/credits.json`).
+- Cartes : fichier `Assets/Resources/Cards/cards.json`, **fabriqué par `Tools/CardData/build_cards.py`** (pour ajouter ou changer une carte : modifier ce script et le relancer avec `python -P Tools/CardData/build_cards.py`). Photos : `Assets/Resources/Cards/Photos/` (téléchargées avec `Tools/CardData/download.py`, crédits dans `Tools/CardData/credits.json`).
 - Chaque carte a un **identifiant stable** (`key`, ex. `planet:mars`) : ne jamais le changer, c'est lui qui est enregistré dans la sauvegarde.
 - Dépôt git (branche `main`). Sauvegarde : `Backups/` (copie d'avant la refonte du 10/12/2026, incluse dans le commit `88cf9d6`). Claude lit l'historique directement avec git (pas besoin de Fork).
 
@@ -42,8 +42,11 @@ Seules les choses variables ou aléatoires sont créées au lancement : étoiles
 ## Règles apprises (détails dans `Docs/Journal.md`)
 - Ne jamais mettre une action importante dans le `done` d'un tween sur un objet qui est aussi un bouton : utiliser `Tween.Delay`.
 - Une classe MonoBehaviour = un fichier du même nom (sinon Unity n'accroche pas le composant).
-- `Proc.Photo` ne garde que 40 photos : un écran qui garde des cartes visibles pendant qu'il en charge beaucoup d'autres doit rappeler `Proc.Photo` pour elles (ex. `TeamScreen.BuildPage`).
+- `Proc.Photo` ne garde que 40 photos : un écran qui garde des cartes visibles pendant qu'il en charge beaucoup d'autres doit rappeler `Proc.KeepPhoto` pour elles (ex. `TeamScreen.BuildPage`).
 - Modifier un bouton venu du prefab `Button` dans la scène : passer par `SerializedObject` (sinon Unity remet l'ancienne valeur).
 - Ne plus changer `productName` sans recopier la sauvegarde (dans l'éditeur, les PlayerPrefs sont rangées sous ce nom). Ne jamais changer la clé de sauvegarde `cielprofond_save_v2` ni l'identifiant Android.
 - Photos Wikimedia : télécharger dans `Tools/CardData/_download/` puis déplacer (Unity se ferme s'il importe une photo à moitié écrite) ; demander 1280 px (taille standard, sinon blocage 429) ; méthode complète dans `Docs/AFaire.md`.
 - Tester en mode Play : copier la sauvegarde de l'utilisateur avant (`Temp/SaveBackup/`) et la remettre après.
+- **Nouvel APK** : avant le build, passer Player Settings > Version à `1.<numéro>` (laisser `bundleVersionCode` à 1) et écrire les nouveautés en haut de la liste « Releases » de `SafeArea/News` (+ traductions dans `Tools/Lang/interface.txt`) ; sinon la fenêtre « Quoi de neuf ? » est fausse.
+- **APK** : chaque version donnée à l'utilisateur va dans `APK/` (numéro suivant + une ligne en haut du tableau de `APK/README.md`), envoyée sur GitHub avec Git LFS. `Builds/` reste ignoré par git.
+- `build_cards.py` se lance avec `python -P` (et non `-I`) : il a besoin de Pillow pour les proportions des photos.

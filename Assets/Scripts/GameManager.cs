@@ -1,4 +1,3 @@
-using System.Collections;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem.UI;
@@ -36,7 +35,6 @@ public class GameManager : MonoBehaviour
     void Start()
     {
         Show(firstScreen);
-        StartCoroutine(PrewarmArt());
         PackNotifications.Init();
     }
 
@@ -58,17 +56,6 @@ public class GameManager : MonoBehaviour
         current = next;
         next.Enter(back);
         nav.OnScreen(next);
-    }
-
-    // Génère en avance les illustrations des 30 cartes de base (les autres sont générées à la demande)
-    IEnumerator PrewarmArt()
-    {
-        yield return null;
-        for (int i = 0; i < 30 && i < CardDatabase.Count; i++)
-        {
-            Proc.Art(CardDatabase.All[i]);
-            yield return null;
-        }
     }
 }
 

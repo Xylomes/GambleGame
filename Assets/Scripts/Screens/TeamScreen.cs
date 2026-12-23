@@ -25,8 +25,9 @@ public class TeamScreen : GameScreen
 
     List<TeamCard> enemy, owned;
     readonly List<TeamCard> team = new List<TeamCard>();
-    readonly List<GameObject> spawned = new List<GameObject>();   // cartes des cases (équipes), refaites à chaque changement
-    RectTransform pickPage;
+    // Cartes déjà créées, réutilisées à chaque changement : les recréer bloquait le jeu à chaque toucher
+    readonly CardView[] enemyCards = new CardView[Battle.TeamSize], teamCards = new CardView[Battle.TeamSize];
+    readonly List<TeamPickCell> cells = new List<TeamPickCell>();
     int page;
 
     protected override void OnShow()
@@ -65,12 +66,10 @@ public class TeamScreen : GameScreen
 
     void Refresh(bool pop)
     {
-        foreach (var g in spawned) if (g != null) Destroy(g);
-        spawned.Clear();
         for (int i = 0; i < Battle.TeamSize; i++)
         {
-            if (i < enemy.Count) SpawnCard(enemySlots[i], enemy[i], pop ? i * 0.05f : -1f);
-            if (i < team.Count) SpawnCard(teamSlots[i], team[i], pop ? 0.2f + i * 0.05f : -1f);
+            ShowCard(enemyCards, enemySlots, enemy, i, pop ? i * 0.05f : -1f);
+            ShowCard(teamCards, teamSlots, team, i, pop ? 0.2f + i * 0.05f : -1f);
         }
         synergyText.text = Synergies(team);
         fightBtn.interactable = team.Count > 0;
@@ -78,15 +77,16 @@ public class TeamScreen : GameScreen
         BuildPage();
     }
 
-    void SpawnCard(RectTransform slot, TeamCard t, float popDelay)
+    void ShowCard(CardView[] views, RectTransform[] slots, List<TeamCard> cards, int i, float popDelay)
     {
-        var cv = CardView.Spawn(cardPrefab, slot, t.card, t.prismatic, true, t.hyper);
-        float s = slot.rect.width / CardView.W;
+        if (views[i] != null) views[i].gameObject.SetActive(i < cards.Count);
+        if (i >= cards.Count) return;
+        var cv = CardView.Reuse(ref views[i], cardPrefab, slots[i], cards[i]);
+        float s = slots[i].rect.width / CardView.W;
+        Tween.Scale(cv.rt, s, 0f);   // arrête l'ancienne apparition
         cv.rt.localScale = Vector3.one * s;
-        cv.GetComponentInChildren<Graphic>().raycastTarget = false;
         foreach (var g in cv.GetComponentsInChildren<Graphic>()) g.raycastTarget = false;   // le toucher va à la case
         if (popDelay >= 0f) { cv.rt.localScale = Vector3.zero; Tween.Scale(cv.rt, s, 0.3f, Ease.OutBack, popDelay); }
-        spawned.Add(cv.gameObject);
     }
 
     // Bonus de synergie de l'équipe (même calcul que Battle) : « 2 × GARDIEN +5 % · 3 × SYSTÈME SOLAIRE +8 % »
@@ -113,23 +113,25 @@ public class TeamScreen : GameScreen
 
     void BuildPage()
     {
-        if (pickPage != null) Destroy(pickPage.gameObject);
-        pickPage = Gui.Rect("Page", pickArea).Stretch();
         page = Mathf.Clamp(page, 0, PageCount - 1);
         emptyText.gameObject.SetActive(owned.Count == 0);
         // Les cartes des équipes restent à l'écran : on les remet en tête du cache de photos (40 max),
         // sinon les pages suivantes les font libérer et elles deviennent noires (bug du 15/12/2026)
-        foreach (var t in enemy) Proc.Photo(t.card);
-        foreach (var t in team) Proc.Photo(t.card);
+        foreach (var t in enemy) Proc.KeepPhoto(t.card);
+        foreach (var t in team) Proc.KeepPhoto(t.card);
         int start = page * PerPage;
         // La zone s'adapte à la hauteur de l'écran : les cartes rapetissent si les rangées ne tiennent pas
         float rowH = Mathf.Min(pickCell.y, pickArea.rect.height / Rows);
         float cellScale = rowH / pickCell.y;
-        for (int k = 0; k < PerPage && start + k < owned.Count; k++)
+        for (int k = 0; k < Mathf.Max(PerPage, cells.Count); k++)
         {
+            bool used = k < PerPage && start + k < owned.Count;
+            if (k < cells.Count) cells[k].gameObject.SetActive(used);
+            if (!used) continue;
+            if (k == cells.Count) cells.Add(Instantiate(pickPrefab, pickArea, false));
             var t = owned[start + k];
             int col = k % 4, row = k / 4;
-            var cell = Instantiate(pickPrefab, pickPage, false);
+            var cell = cells[k];
             cell.rt.anchoredPosition = new Vector2((col - 1.5f) * pickCell.x, ((Rows - 1) / 2f - row) * rowH);
             cell.rt.localScale = Vector3.one * cellScale;
             bool inTeam = team.Exists(x => x.card == t.card);

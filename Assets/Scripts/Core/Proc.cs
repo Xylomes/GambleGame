@@ -281,19 +281,31 @@ public static class Proc
     const int MaxCachedArt = 120;
     static readonly LinkedList<int> artOrder = new LinkedList<int>();
     static readonly Dictionary<int, LinkedListNode<int>> artNodes = new Dictionary<int, LinkedListNode<int>>();
-    static readonly List<(CardDef card, UnityEngine.UI.RawImage target)> pending = new List<(CardDef, UnityEngine.UI.RawImage)>();
+    class ArtRequest { public CardDef card; public UnityEngine.UI.RawImage target; public ResourceRequest photo; public bool preload; }
+    static readonly List<ArtRequest> pending = new List<ArtRequest>();
     static ArtLoader loader;
 
-    public static bool HasArt(CardDef c) => Photo(c) != null || (artCache.TryGetValue(c.id, out var t) && t != null);
+    static bool HasArt(CardDef c) => (photoCache.TryGetValue(c.id, out var p) && p != null) || (artCache.TryGetValue(c.id, out var t) && t != null);
 
-    // Affiche l'illustration sur "target" : tout de suite si elle est prête, sinon dès qu'elle est générée
+    // Affiche l'illustration sur "target" : tout de suite si elle est prête, sinon dès qu'elle est chargée (en arrière-plan) ou générée
     public static void RequestArt(CardDef c, UnityEngine.UI.RawImage target)
     {
-        if (pending.Count > 0) pending.RemoveAll(p => p.Item2 == target);   // image réutilisée (case de la collection) : oublier l'ancienne demande
+        foreach (var p in pending) if (p.target == target) p.target = null;   // image réutilisée (case de la collection) : oublier l'ancienne demande
         if (HasArt(c)) { target.texture = Art(c); target.color = Color.white; return; }
         target.texture = null;
         target.color = new Color(0.05f, 0.05f, 0.12f, 1f);
-        pending.Add((c, target));
+        Enqueue(c, target);
+    }
+
+    // Charge la photo d'avance, sans bloquer le jeu
+    public static void Preload(CardDef c) { if (c.HasPhoto && !HasArt(c)) Enqueue(c, null); }
+
+    // Garde en mémoire la photo d'une carte affichée (sans la charger : si elle est en route, elle arrivera d'elle-même)
+    public static void KeepPhoto(CardDef c) { if (photoCache.ContainsKey(c.id)) Photo(c); }
+
+    static void Enqueue(CardDef c, UnityEngine.UI.RawImage target)
+    {
+        pending.Add(new ArtRequest { card = c, target = target, preload = target == null, photo = c.HasPhoto ? Resources.LoadAsync<Texture2D>(CardDatabase.PhotoFolder + c.photo) : null });
         if (loader == null)
         {
             var go = new GameObject("[ArtLoader]");
@@ -302,22 +314,29 @@ public static class Proc
         }
     }
 
-    // Appelé chaque frame : génère des illustrations pendant ~8 ms maximum
+    // Appelé chaque frame : pose les photos arrivées, et génère des illustrations pendant ~8 ms maximum
     public static void ProcessPending()
     {
         if (pending.Count == 0) return;   // rien à faire : pas de chronomètre créé à chaque image
         var sw = System.Diagnostics.Stopwatch.StartNew();
         int done = 0;
-        while (pending.Count > 0 && (done == 0 || sw.ElapsedMilliseconds < 8))
+        for (int i = 0; i < pending.Count && (done == 0 || sw.ElapsedMilliseconds < 8); )
         {
-            var (card, target) = pending[0];
-            pending.RemoveAt(0);
-            if (target == null) continue; // la carte a été détruite entre-temps
-            bool fresh = !HasArt(card);
+            var (card, target, photo, preload) = (pending[i].card, pending[i].target, pending[i].photo, pending[i].preload);
+            if (photo != null && !photo.isDone) { i++; continue; }
+            pending.RemoveAt(i);
+            if (preload) Photo(card);
+            if (target == null)   // la case montre déjà une autre carte (pages tournées vite) : ne pas chasser du cache les photos affichées
+            {
+                if (!preload && photo != null && photo.asset != null && !photoCache.ContainsKey(card.id) && !pending.Exists(p => p.card == card))
+                    Resources.UnloadAsset(photo.asset);
+                continue;
+            }
+            bool fresh = photo != null || !HasArt(card);
             target.texture = Art(card);
             if (fresh)
             {
-                done++;
+                if (photo == null) done++;
                 target.color = new Color(1f, 1f, 1f, 0f);
                 Tween.Fade(target, 1f, 0.25f);
             }

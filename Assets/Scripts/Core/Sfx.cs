@@ -1,3 +1,4 @@
+using System.Collections.Concurrent;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -15,9 +16,9 @@ public class Sfx : MonoBehaviour
     int next;
 
     // Banque de sons
-    AudioClip[] tearGrains;
+    readonly AudioClip[] tearGrains = new AudioClip[4];
     AudioClip tearBig, flip, whoosh, thud, click, error, ding, dust, boom, shimmer, riserClip;
-    AudioClip[] revealChimes; // un par rareté
+    readonly AudioClip[] revealChimes = new AudioClip[RarityInfo.Count]; // un par rareté
     AudioClip hyperBlast, zap;                                         // Hyper Supernova
     AudioClip hit, swing, dodge, heal, ko, revive, power, victory, defeat, round;   // combat
 
@@ -57,7 +58,11 @@ public class Sfx : MonoBehaviour
         riser.playOnAwake = false;
         AudioListener.volume = 1f;   // (l'ancien bouton MUET coupait tout ici)
         volume = Volume;
-        Build();
+        System.Threading.Tasks.Task.Run(() =>
+        {
+            try { Build(); }
+            catch (System.Exception e) { Debug.LogException(e); }
+        });
         if (musicSource != null)
         {
             musicSource.loop = true;
@@ -76,6 +81,7 @@ public class Sfx : MonoBehaviour
 
     void Update()
     {
+        if (ready.TryDequeue(out var make)) make();
         if (Mathf.Approximately(duck, duckTarget)) return;
         duck = Mathf.MoveTowards(duck, duckTarget, Time.unscaledDeltaTime * (duckTarget < duck ? 1.5f : 0.4f));
         ApplyMusicVolume();
@@ -124,7 +130,7 @@ public class Sfx : MonoBehaviour
     // Montée de tension pendant l'anticipation, calée sur sa durée
     public static void StartRiser(float duration, float volume)
     {
-        if (I == null || duration < 0.3f) return;
+        if (I == null || I.riserClip == null || duration < 0.3f) return;
         I.riser.clip = I.riserClip;
         I.riser.volume = volume * I.volume;
         I.riser.pitch = Mathf.Clamp(I.riserClip.length / duration, 0.5f, 3f);
@@ -162,15 +168,21 @@ public class Sfx : MonoBehaviour
     static readonly System.Random rng = new System.Random(1234);
     static float Noise() => (float)rng.NextDouble() * 2f - 1f;
 
-    static AudioClip Clip(string name, float[] d)
+    // Les calculs (0,8 s sur PC) se font sur un autre fil ; Unity ne crée les sons que sur le fil principal : un par image, dans Update
+    readonly ConcurrentQueue<System.Action> ready = new ConcurrentQueue<System.Action>();
+
+    void Clip(string name, float[] d, System.Action<AudioClip> keep)
     {
         float peak = 0.0001f;
         foreach (float v in d) peak = Mathf.Max(peak, Mathf.Abs(v));
         float g = 0.9f / peak;
         for (int i = 0; i < d.Length; i++) d[i] *= g;
-        var c = AudioClip.Create(name, d.Length, 1, SR, false);
-        c.SetData(d, 0);
-        return c;
+        ready.Enqueue(() =>
+        {
+            var c = AudioClip.Create(name, d.Length, 1, SR, false);
+            c.SetData(d, 0);
+            keep(c);
+        });
     }
 
     static float[] Buf(float seconds) => new float[Mathf.CeilToInt(seconds * SR)];
@@ -206,9 +218,9 @@ public class Sfx : MonoBehaviour
     void Build()
     {
         // Petits craquements pendant qu'on déchire
-        tearGrains = new AudioClip[4];
-        for (int g = 0; g < tearGrains.Length; g++)
+        for (int k = 0; k < tearGrains.Length; k++)
         {
+            int g = k;   // une variable par son
             var d = Buf(0.07f); float lp = 0f;
             for (int i = 0; i < d.Length; i++)
             {
@@ -217,7 +229,7 @@ public class Sfx : MonoBehaviour
                 float crackle = rng.NextDouble() > 0.6 ? 1f : 0.25f;
                 d[i] = (n - lp) * crackle * Mathf.Min(1f, t * 2000f) * Mathf.Exp(-t * (40f + g * 10f));
             }
-            tearGrains[g] = Clip("TearGrain" + g, d);
+            Clip("TearGrain" + g, d, c => tearGrains[g] = c);
         }
 
         // Grosse déchirure : suite de craquements + coup sourd
@@ -232,7 +244,7 @@ public class Sfx : MonoBehaviour
                 float whomp = Mathf.Sin(2f * Mathf.PI * 90f * t) * Mathf.Exp(-t * 18f) * 0.6f;
                 d[i] = rip + whomp;
             }
-            tearBig = Clip("TearBig", d);
+            Clip("TearBig", d, c => tearBig = c);
         }
 
         // Retournement de carte : souffle court
@@ -247,7 +259,7 @@ public class Sfx : MonoBehaviour
                 float snap = k > 0.85f ? Mathf.Sin(2f * Mathf.PI * 1800f * t) * Mathf.Exp(-(t - 0.153f) * 200f) * 0.3f : 0f;
                 d[i] = lp * env + snap;
             }
-            flip = Clip("Flip", d);
+            Clip("Flip", d, c => flip = c);
         }
 
         // Whoosh : souffle qui monte puis redescend
@@ -260,7 +272,7 @@ public class Sfx : MonoBehaviour
                 float n = Noise(); lp += a * (n - lp);
                 d[i] = lp * Mathf.Pow(Mathf.Sin(Mathf.PI * k), 1.5f);
             }
-            whoosh = Clip("Whoosh", d);
+            Clip("Whoosh", d, c => whoosh = c);
         }
 
         // Petit choc quand une carte atterrit
@@ -272,7 +284,7 @@ public class Sfx : MonoBehaviour
                 float f = Mathf.Lerp(170f, 60f, t / 0.15f);
                 d[i] = Mathf.Sin(2f * Mathf.PI * f * t) * Mathf.Exp(-t * 30f) + Noise() * Mathf.Exp(-t * 120f) * 0.2f;
             }
-            thud = Clip("Thud", d);
+            Clip("Thud", d, c => thud = c);
         }
 
         // Clic de bouton : "pop"
@@ -284,7 +296,7 @@ public class Sfx : MonoBehaviour
                 ph += 2f * Mathf.PI * Mathf.Lerp(500f, 1100f, t / 0.09f) / SR;
                 d[i] = Mathf.Sin(ph) * Mathf.Min(1f, t * 1500f) * Mathf.Exp(-t * 45f);
             }
-            click = Clip("Click", d);
+            Clip("Click", d, c => click = c);
         }
 
         // Erreur : petit bourdon grave
@@ -296,12 +308,12 @@ public class Sfx : MonoBehaviour
                 float sq = Mathf.Sign(Mathf.Sin(2f * Mathf.PI * 140f * t)) * 0.5f + Mathf.Sin(2f * Mathf.PI * 147f * t) * 0.5f;
                 d[i] = sq * Mathf.Min(1f, t * 300f) * Mathf.Exp(-t * 10f) * 0.6f;
             }
-            error = Clip("Error", d);
+            Clip("Error", d, c => error = c);
         }
 
         // Ding (nouvelle carte) et pluie de poussière
-        { var d = Buf(0.6f); AddBell(d, 0f, 1318f, 1f, 7f); AddBell(d, 0.08f, 1760f, 0.8f, 6f); ding = Clip("Ding", d); }
-        { var d = Buf(0.5f); for (int k = 0; k < 6; k++) AddBell(d, k * 0.035f, 2093f + k * 220f, 0.5f, 18f); dust = Clip("Dust", d); }
+        { var d = Buf(0.6f); AddBell(d, 0f, 1318f, 1f, 7f); AddBell(d, 0.08f, 1760f, 0.8f, 6f); Clip("Ding", d, c => ding = c); }
+        { var d = Buf(0.5f); for (int k = 0; k < 6; k++) AddBell(d, k * 0.035f, 2093f + k * 220f, 0.5f, 18f); Clip("Dust", d, c => dust = c); }
 
         // Boom grave (gros impact)
         {
@@ -313,7 +325,7 @@ public class Sfx : MonoBehaviour
                 float n = Noise(); lp += 0.03f * (n - lp);
                 d[i] = Mathf.Sin(ph) * Mathf.Exp(-t * 4f) + lp * 3f * Mathf.Exp(-t * 9f);
             }
-            boom = Clip("Boom", d);
+            Clip("Boom", d, c => boom = c);
         }
 
         // Scintillement : plein de petites clochettes aiguës
@@ -321,7 +333,7 @@ public class Sfx : MonoBehaviour
             var d = Buf(1.4f);
             for (int k = 0; k < 40; k++)
                 AddBell(d, (float)rng.NextDouble() * 1.0f, 2500f + (float)rng.NextDouble() * 3000f, 0.15f + (float)rng.NextDouble() * 0.2f, 14f);
-            shimmer = Clip("Shimmer", d);
+            Clip("Shimmer", d, c => shimmer = c);
         }
 
         // Montée de tension (2 s) : souffle + ton qui montent
@@ -335,7 +347,7 @@ public class Sfx : MonoBehaviour
                 float trem = 0.7f + 0.3f * Mathf.Sin(2f * Mathf.PI * Mathf.Lerp(4f, 18f, k) * t);
                 d[i] = (lp * 0.8f + Mathf.Sin(ph) * 0.35f) * k * k * trem;
             }
-            riserClip = Clip("Riser", d);
+            Clip("Riser", d, c => riserClip = c);
         }
 
         BuildHyper();
@@ -343,25 +355,24 @@ public class Sfx : MonoBehaviour
 
         // Révélations : arpèges en gamme pentatonique, de plus en plus longs selon la rareté
         float[] scale = { 523f, 587f, 659f, 784f, 880f, 1046f, 1175f, 1318f, 1568f, 1760f, 2093f };
-        revealChimes = new AudioClip[RarityInfo.Count];
         // Poussière : une seule note douce
-        { var d = Buf(0.5f); AddBell(d, 0f, 784f, 0.7f, 9f); revealChimes[0] = Clip("Reveal0", d); }
+        { var d = Buf(0.5f); AddBell(d, 0f, 784f, 0.7f, 9f); Clip("Reveal0", d, c => revealChimes[0] = c); }
         // Lunaire : deux notes
-        { var d = Buf(0.7f); AddBell(d, 0f, 784f, 0.8f, 7f); AddBell(d, 0.09f, 1046f, 0.9f, 6f); revealChimes[1] = Clip("Reveal1", d); }
+        { var d = Buf(0.7f); AddBell(d, 0f, 784f, 0.8f, 7f); AddBell(d, 0.09f, 1046f, 0.9f, 6f); Clip("Reveal1", d, c => revealChimes[1] = c); }
         // Stellaire : arpège + accord
         {
             var d = Buf(1.3f);
             int[] n = { 0, 2, 3, 5 };
             for (int k = 0; k < n.Length; k++) AddBell(d, k * 0.07f, scale[n[k]], 0.8f, 4.5f);
             AddBell(d, 0.3f, scale[5], 0.6f, 3f); AddBell(d, 0.3f, scale[7], 0.5f, 3f);
-            revealChimes[2] = Clip("Reveal2", d);
+            Clip("Reveal2", d, c => revealChimes[2] = c);
         }
         // Nébuleuse : JACKPOT
         {
             var d = Buf(2.2f);
             for (int k = 0; k < 7; k++) AddBell(d, k * 0.06f, scale[k + 1], 0.75f, 4f);
             foreach (int k in new[] { 5, 7, 8 }) AddBell(d, 0.45f, scale[k], 0.55f, 1.8f);
-            revealChimes[3] = Clip("Reveal3", d);
+            Clip("Reveal3", d, c => revealChimes[3] = c);
         }
         // Supernova : GROS JACKPOT (arpège montant, puis accord long et brillant)
         {
@@ -369,7 +380,7 @@ public class Sfx : MonoBehaviour
             for (int k = 0; k < scale.Length; k++) AddBell(d, k * 0.05f, scale[k], 0.7f, 3.5f);
             for (int k = 0; k < scale.Length; k++) AddBell(d, 0.6f + k * 0.04f, scale[scale.Length - 1 - k], 0.35f, 5f);
             foreach (int k in new[] { 0, 2, 3, 5, 7, 10 }) AddBell(d, 1.1f, scale[k], 0.5f, 1.2f);
-            revealChimes[4] = Clip("Reveal4", d);
+            Clip("Reveal4", d, c => revealChimes[4] = c);
         }
     }
 
@@ -397,7 +408,7 @@ public class Sfx : MonoBehaviour
                 AddBell(d, 0.12f, f, 0.22f, 1.1f);
                 AddBell(d, 0.12f, f * 1.004f, 0.18f, 1.3f);
             }
-            hyperBlast = Clip("HyperBlast", d);
+            Clip("HyperBlast", d, c => hyperBlast = c);
         }
 
         // Petit arc électrique
@@ -411,7 +422,7 @@ public class Sfx : MonoBehaviour
                 float buzz = Mathf.Sign(Mathf.Sin(2f * Mathf.PI * 95f * t)) * 0.3f;
                 d[i] = ((n - lp) + buzz) * gate * Mathf.Min(1f, t * 3000f) * Mathf.Exp(-t * 22f);
             }
-            zap = Clip("Zap", d);
+            Clip("Zap", d, c => zap = c);
         }
     }
 
@@ -428,7 +439,7 @@ public class Sfx : MonoBehaviour
                 float n = Noise(); lp += 0.3f * (n - lp);
                 d[i] = Mathf.Sin(ph) * Mathf.Exp(-t * 22f) + lp * Mathf.Exp(-t * 60f) * 1.2f + (n - lp) * Mathf.Exp(-t * 140f) * 0.5f;
             }
-            hit = Clip("Hit", d);
+            Clip("Hit", d, c => hit = c);
         }
 
         // Élan : souffle court qui monte
@@ -440,7 +451,7 @@ public class Sfx : MonoBehaviour
                 float n = Noise(); lp += Mathf.Lerp(0.05f, 0.3f, k) * (n - lp);
                 d[i] = lp * Mathf.Sin(Mathf.PI * k) * Mathf.Sin(Mathf.PI * k);
             }
-            swing = Clip("Swing", d);
+            Clip("Swing", d, c => swing = c);
         }
 
         // Esquive : « fwip » rapide et aigu
@@ -453,11 +464,11 @@ public class Sfx : MonoBehaviour
                 ph += 2f * Mathf.PI * Mathf.Lerp(600f, 2400f, k) / SR;
                 d[i] = (lp * 0.7f + Mathf.Sin(ph) * 0.25f) * Mathf.Sin(Mathf.PI * k);
             }
-            dodge = Clip("Dodge", d);
+            Clip("Dodge", d, c => dodge = c);
         }
 
         // Soin : 3 notes douces qui montent + souffle léger
-        { var d = Buf(0.9f); AddBell(d, 0f, 784f, 0.6f, 5f); AddBell(d, 0.07f, 988f, 0.6f, 5f); AddBell(d, 0.14f, 1175f, 0.7f, 4f); heal = Clip("Heal", d); }
+        { var d = Buf(0.9f); AddBell(d, 0f, 784f, 0.6f, 5f); AddBell(d, 0.07f, 988f, 0.6f, 5f); AddBell(d, 0.14f, 1175f, 0.7f, 4f); Clip("Heal", d, c => heal = c); }
 
         // K.O. : craquement + ton qui tombe
         {
@@ -471,7 +482,7 @@ public class Sfx : MonoBehaviour
                 float crunch = lp * Mathf.Exp(-t * 12f) * 2f;
                 d[i] = tone + crunch;
             }
-            ko = Clip("KO", d);
+            Clip("KO", d, c => ko = c);
         }
 
         // Retour (comète de Halley) : glissando qui monte + clochette
@@ -484,7 +495,7 @@ public class Sfx : MonoBehaviour
                 d[i] = Mathf.Sin(ph) * Mathf.Min(1f, t * 50f) * (t < 0.45f ? 0.4f : 0.4f * Mathf.Exp(-(t - 0.45f) * 12f));
             }
             AddBell(d, 0.38f, 1318f, 0.8f, 4f); AddBell(d, 0.38f, 1975f, 0.5f, 4f);
-            revive = Clip("Revive", d);
+            Clip("Revive", d, c => revive = c);
         }
 
         // Pouvoir de Supernova : montée qui explose en accord brillant
@@ -502,11 +513,11 @@ public class Sfx : MonoBehaviour
             }
             foreach (float f in new[] { 523f, 659f, 784f, 1046f, 1318f }) AddBrass(d, 0.45f, f, 0.18f, 1.3f);
             for (int k = 0; k < 12; k++) AddBell(d, 0.45f + (float)rng.NextDouble() * 0.6f, 2000f + (float)rng.NextDouble() * 2500f, 0.12f, 9f);
-            power = Clip("Power", d);
+            Clip("Power", d, c => power = c);
         }
 
         // Manche : petit gong
-        { var d = Buf(0.8f); AddBell(d, 0f, 392f, 0.8f, 5f); AddBell(d, 0f, 588f, 0.3f, 7f); round = Clip("Round", d); }
+        { var d = Buf(0.8f); AddBell(d, 0f, 392f, 0.8f, 5f); AddBell(d, 0f, 588f, 0.3f, 7f); Clip("Round", d, c => round = c); }
 
         // Victoire : fanfare (do - mi - sol - do, puis accord tenu)
         {
@@ -515,7 +526,7 @@ public class Sfx : MonoBehaviour
             for (int k = 0; k < notes.Length; k++) AddBrass(d, k * 0.13f, notes[k], 0.55f, k < 3 ? 0.14f : 0.3f);
             foreach (float f in new[] { 523f, 659f, 784f, 1046f }) AddBrass(d, 0.62f, f, 0.32f, 1.5f);
             for (int k = 0; k < 10; k++) AddBell(d, 0.62f + k * 0.05f, 1568f + k * 150f, 0.15f, 6f);
-            victory = Clip("Victory", d);
+            Clip("Victory", d, c => victory = c);
         }
 
         // Défaite : trois notes qui descendent, en mineur
@@ -523,7 +534,7 @@ public class Sfx : MonoBehaviour
             var d = Buf(1.8f);
             float[] notes = { 440f, 392f, 330f };
             for (int k = 0; k < notes.Length; k++) AddBrass(d, k * 0.3f, notes[k] * 0.5f, 0.5f, k < 2 ? 0.28f : 1.1f);
-            defeat = Clip("Defeat", d);
+            Clip("Defeat", d, c => defeat = c);
         }
     }
 }

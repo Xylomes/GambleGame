@@ -111,7 +111,6 @@ public class HomeScreen : GameScreen, IBeginDragHandler, IDragHandler, IEndDragH
         carousel.Finish();
         album = (album + dir + AlbumCount) % AlbumCount;
         Save.Data.boosterSet = album == 0 ? "" : CardDatabase.Sets[album - 1];
-        Save.Write();
         Sfx.Whoosh(0.8f);
         StartWipe(dir);
         RefreshAlbum(dir);
@@ -143,7 +142,7 @@ public class HomeScreen : GameScreen, IBeginDragHandler, IDragHandler, IEndDragH
             goldLine.anchoredPosition = new Vector2(x, 0f);
             curtain.anchoredPosition = new Vector2(x - edge * dir, 0f);
             if (oldDecor != null) old.SetPositionAndRotation(place, Quaternion.identity);   // l'image, elle, ne bouge pas
-        }, EndWipe);
+        }, () => { EndWipe(); Save.Write(); });   // après le trait : écrire sur le téléphone fait sauter des images
     }
 
     void EndWipe()
@@ -169,6 +168,11 @@ public class HomeScreen : GameScreen, IBeginDragHandler, IDragHandler, IEndDragH
         showcaseText.text = "";
         if (isGlobe) globe.texture = Look(album).globe;
         else ShowPhoto();
+        foreach (int next in new[] { album + 1, album + AlbumCount - 1 })
+        {
+            var look = Look(next % AlbumCount);
+            if (look.globe == null) Proc.Preload(CardDatabase.ByKey(look.photoKey));
+        }
         if (dir == 0) { carousel.Show(album); return; }
         carousel.Slide(dir, album);
         // Le nouveau décor recule lentement, le titre apparaît après le passage du trait

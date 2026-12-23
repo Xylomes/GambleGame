@@ -55,7 +55,6 @@ public static class PackImages
             var imp = (TextureImporter)AssetImporter.GetAtPath(file);
             imp.npotScale = TextureImporterNPOTScale.None;
             imp.alphaIsTransparency = true;
-            imp.mipmapEnabled = true;
             imp.wrapMode = TextureWrapMode.Clamp;
             imp.SaveAndReimport();
         }

@@ -95,6 +95,14 @@ public class CardView : MonoBehaviour
         return cv;
     }
 
+    // Reconfigure la carte de cette case, ou la crée la première fois (créer une carte coûte bien plus cher)
+    public static CardView Reuse(ref CardView cv, CardView prefab, Transform parent, TeamCard t)
+    {
+        if (cv == null) return cv = Spawn(prefab, parent, t.card, t.prismatic, true, t.hyper);
+        cv.Setup(t.card, t.prismatic, true, t.hyper);
+        return cv;
+    }
+
     public void Setup(CardDef c, bool prism, bool up, bool hyperVersion = false)
     {
         SaveDefaults();
@@ -112,9 +120,8 @@ public class CardView : MonoBehaviour
         frame.material = (r >= (int)Rarity.Supernova || prismatic) ? Proc.Hdr(1.45f) : null; // le cadre lui-même brille
         // Photo : dans le cadre (cartes peu rares) ou sur toute la carte (Nébuleuse, Supernova,
         // et toute photo haute ou carrée, qui laisserait des bandes noires dans le cadre, plus large que haut)
-        var photo = Proc.Photo(card);
-        float aspect = photo != null ? photo.width / (float)photo.height : 1f;
-        bool full = card.FullArt || (photo != null && aspect < 1.2f);
+        float aspect = card.ratio;
+        bool full = card.FullArt || (card.HasPhoto && aspect < 1.2f);
         artBorder.gameObject.SetActive(!full);
         fullArtGroup.SetActive(full);
         inner.color = full ? new Color(0.01f, 0.01f, 0.03f) : Color.Lerp(new Color(0.03f, 0.03f, 0.08f), rc, 0.12f);
@@ -126,7 +133,7 @@ public class CardView : MonoBehaviour
         // Cadre : la photo le remplit toujours (côtés coupés si elle est très large ; avant, les photos
         // très larges entraient entières et laissaient des bandes en haut et en bas)
         artFitter.aspectMode = AspectRatioFitter.AspectMode.EnvelopeParent;
-        Proc.RequestArt(card, target); // photo tout de suite ; illustration générée dans les frames suivantes
+        Proc.RequestArt(card, target); // tout de suite si la photo est en mémoire, sinon dans les frames suivantes
 
         nameText.text = card.name;
         for (int k = 0; k < statLabels.Length; k++)
@@ -166,6 +173,7 @@ public class CardView : MonoBehaviour
         solarPlasma.gameObject.SetActive(solar);
         outerLine.gameObject.SetActive(solar);
         innerLine.gameObject.SetActive(solar);
+        outerLine.color = innerLine.color = Color.white;   // teintés par AnimateSolarBorder
         foreach (var st in cornerStars) st.gameObject.SetActive(solar);
         flavorText.text = card.flavor;
         setText.text = CardDatabase.SetUpper(card.set);
@@ -312,8 +320,9 @@ public class CardView : MonoBehaviour
         hyperPlasma.canvasRenderer.SetAlpha(hyperBlend);
         float lp = 0.8f + 0.2f * Mathf.Sin(t * (hyperBlend > 0.5f ? 3.2f : 2.4f));
         Color lc = Color.Lerp(lineColor, hyperLineColor, hyperBlend);
-        outerLine.color = lc * lp;
-        innerLine.color = lc * (1.8f - lp);
+        // par le CanvasRenderer : changer Image.color recalculerait toute la forme à chaque image
+        outerLine.canvasRenderer.SetColor(Clamp01(lc * lp));
+        innerLine.canvasRenderer.SetColor(Clamp01(lc * (1.8f - lp)));
         for (int i = 0; i < cornerStars.Length; i++)
         {
             float s = 0.75f + 0.35f * Mathf.Sin(t * 3.1f + i * 1.9f);
@@ -321,4 +330,6 @@ public class CardView : MonoBehaviour
             cornerStars[i].localRotation = Quaternion.Euler(0f, 0f, t * 25f * (i % 2 == 0 ? 1f : -1f));
         }
     }
+
+    static Color Clamp01(Color c) => new Color(Mathf.Clamp01(c.r), Mathf.Clamp01(c.g), Mathf.Clamp01(c.b), Mathf.Clamp01(c.a));
 }

@@ -456,6 +456,16 @@ Ton équipe	La tua squadra
 Il te faut 5 cartes. La première est devant et prend les coups.\n\nCe bouton choisit une bonne équipe pour toi.	Ti servono 5 carte. La prima sta davanti e prende i colpi.\n\nQuesto pulsante sceglie una buona squadra per te.
 À l'attaque !	All'attacco!
 Tes cartes se battent toutes seules, mais tu as un pouvoir à utiliser une seule fois : météore, soin ou bouclier.\n\nChoisis le bon moment !	Le tue carte lottano da sole, ma hai un potere da usare una sola volta: meteora, cura o scudo.\n\nScegli il momento giusto!
+Quoi de neuf ?	Che c'è di nuovo?
+Version {0}	Versione {0}
+Un jeu plus léger	Un gioco più leggero
+L'application pèse environ 40 % de moins à télécharger.	L'app pesa circa il 40% in meno da scaricare.
+Plus rapide	Più veloce
+Le jeu se lance plus vite, et les photos des cartes ne bloquent plus l'écran pendant leur chargement.	Il gioco si avvia più in fretta e le foto delle carte non bloccano più lo schermo durante il caricamento.
+Équipe plus fluide	Squadra più fluida
+Changer une carte de ton équipe est maintenant presque instantané.	Cambiare una carta della squadra ora è quasi istantaneo.
+Les nouveautés ici	Le novità qui
+Cette fenêtre te montre tout ce qui a changé après chaque mise à jour.	Questa finestra ti mostra tutto ciò che è cambiato dopo ogni aggiornamento.
 @star:sun	Sole
 @star:sun#	Ogni secondo trasforma 4 milioni di tonnellate di materia in luce.
 @planet:mercury	Mercurio

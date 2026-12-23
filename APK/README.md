@@ -1,0 +1,21 @@
+# Toutes les versions du jeu (APK Android)
+
+De la plus récente à la plus ancienne. Pour installer : télécharger le fichier `.apk` sur le téléphone, puis le toucher.
+**Installer par-dessus l'ancienne version, sans désinstaller** : la partie est gardée. Avant de revenir à une version plus ancienne, garder son code (Réglages, « Sauvegarder ma partie »).
+
+| Version | Fichier | Date | Taille | Ce qui est nouveau |
+|---|---|---|---|---|
+| 11 | [11_2026-12-23_optimisations.apk](11_2026-12-23_optimisations.apk) | 23/12/2026 18:57 | 139 Mo | Jeu 40 % plus léger, lancement plus rapide, photos chargées sans bloquer le jeu, fenêtre « Quoi de neuf ? » |
+| 10 | [10_2026-12-23_langues.apk](10_2026-12-23_langues.apk) | 23/12/2026 18:19 | 234 Mo | 6 langues, drapeaux, booster « Tous les albums » noir et or |
+| 09 | [09_2026-12-23_tuto.apk](09_2026-12-23_tuto.apk) | 23/12/2026 17:20 | 234 Mo | Tuto, code de sauvegarde, carrousel de boosters |
+| 08 | [08_2026-12-23_trait-dor.apk](08_2026-12-23_trait-dor.apk) | 23/12/2026 16:42 | 228 Mo | Le trait d'or balaie aussi le booster |
+| 07 | [07_2026-12-23_boosters.apk](07_2026-12-23_boosters.apk) | 23/12/2026 16:29 | 228 Mo | Un booster et un dos de carte par album |
+| 06 | [06_2026-12-23_fps.apk](06_2026-12-23_fps.apk) | 23/12/2026 15:39 | 214 Mo | Correction des 30 FPS et du carré noir des révélations |
+| 05 | [05_2026-12-23_collection.apk](05_2026-12-23_collection.apk) | 23/12/2026 14:58 | 214 Mo | Collection en étagères, 5 écrans refaits, difficulté réglée |
+| 04 | [04_2026-12-23_animations.apk](04_2026-12-23_animations.apk) | 23/12/2026 14:24 | 214 Mo | Animations Cinéma et Voyage, Suspense, pouvoirs de combat |
+| 03 | [03_2026-12-23_nouvelle-interface.apk](03_2026-12-23_nouvelle-interface.apk) | 23/12/2026 13:37 | 214 Mo | Interface noir et or, tour sans fin, quiz, missions, événements |
+| 02 | [02_2026-12-22_supernova-tcg.apk](02_2026-12-22_supernova-tcg.apk) | 22/12/2026 14:03 | 212 Mo | 664 cartes, nom Supernova TCG, photos compressées, compteur de FPS |
+| 01 | [01_2026-12-17_ciel-profond.apk](01_2026-12-17_ciel-profond.apk) | 17/12/2026 20:27 | 512 Mo | 614 cartes, ancien nom Ciel Profond |
+
+Les fichiers sont rangés avec Git LFS (GitHub refuse les fichiers normaux de plus de 100 Mo).
+Nouvelle version : ajouter l'APK ici avec le numéro suivant, et une ligne en haut du tableau.

@@ -1,5 +1,5 @@
 # Fabrique Assets/Resources/Cards/cards.json à partir de la liste ci-dessous + credits.json (photos).
-# Utilisation (depuis la racine du projet) :  python -I Tools/CardData/build_cards.py
+# Utilisation (depuis la racine du projet) :  python -P Tools/CardData/build_cards.py
 #
 # Règles :
 # - "key" est l'identifiant STABLE de la carte (stocké dans la sauvegarde) : ne jamais le changer.
@@ -831,6 +831,14 @@ for o in sorted(scat, key=lambda o: fold(STARS[o["key"][5:]][0])):   # rangées 
 # Ordre des albums (et des cartes dans le grand album) : du plus proche au plus lointain, puis l'exploration.
 SET_ORDER = [SET, CONST_SET, STAR_SET, MESSIER_SET, CALDWELL_SET, NGC_SET, EXPLO_SET, ASTRO_SET]
 cards.sort(key=lambda c: SET_ORDER.index(c["set"]))   # tri stable : l'ordre dans chaque set ne change pas
+
+# Largeur / hauteur de chaque photo : le jeu met la carte en page avant que la photo soit chargée
+from PIL import Image
+photo_files = {os.path.splitext(f)[0]: f for f in os.listdir(photos_dir) if not f.endswith(".meta")}
+for c in cards:
+    if c["photo"]:
+        w, h = Image.open(os.path.join(photos_dir, photo_files[c["photo"]])).size
+        c["ratio"] = round(w / h, 4)
 
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 json.dump({"set": SET, "cards": cards}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

@@ -12,10 +12,11 @@ public class TeamPickCell : MonoBehaviour
     [SerializeField] JuicyButton button;
 
     public RectTransform rt => (RectTransform)transform;
+    CardView cv;
 
     public void Setup(CardView cardPrefab, TeamCard t, bool inTeam, System.Action onClick)
     {
-        var cv = CardView.Spawn(cardPrefab, cardSlot, t.card, t.prismatic, true, t.hyper);
+        CardView.Reuse(ref cv, cardPrefab, cardSlot, t);
         cv.rt.localScale = Vector3.one * (cardSlot.rect.width / CardView.W);
         var s = BattleStats.For(t.card, t.prismatic, t.hyper);
         caption.text = BattleStats.RoleName(s.role).ToUpper() + "\n" + Lang.F("{0} PV · {1} ATQ", s.hp, s.atk);
