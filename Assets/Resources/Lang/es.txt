@@ -477,34 +477,26 @@ Ta première carte !	¡Tu primera carta!
 Sa rareté est écrite dessous. Touche la carte pour passer à la suivante : la plus rare arrive à la fin !	Su rareza está escrita debajo. Toca la carta para pasar a la siguiente: ¡la más rara llega al final!
 Trouver une carte	Encontrar una carta
 Ici, choisis une rareté ou un type de carte, ou cherche un nom.\n\n« Tri » change l'ordre : numéro, rareté, nom ou plus récentes.	Aquí, elige una rareza o un tipo de carta, o busca un nombre.\n\n«Orden» cambia el orden: número, rareza, nombre o más recientes.
-Complète les albums : un cadeau t'attend à 25, 50, 75 et 100 %.\n\nTu reçois un booster gratuit toutes les 10 minutes, avec 10 boosters en réserve au maximum.	Completa los álbumes: te espera un regalo al 25, 50, 75 y 100 %.\n\nRecibes un sobre gratis cada 10 minutos, con un máximo de 10 en reserva.
 Les boosters au milieu	Los sobres, en el centro
 Le bouton des boosters est en doré, au centre de la barre du bas.	El botón de los sobres es dorado y está en el centro de la barra inferior.
-Combats en travaux	Combates en obras
-On les refait entièrement. Ils sont fermés en attendant.	Los estamos rehaciendo por completo. Mientras tanto, están cerrados.
 Un meilleur quiz	Un quiz mejor
 On voit la photo en entier. Et 7 bonnes réponses sur 10 donnent un booster, à la place de la poussière.	Se ve la foto entera. Y 7 aciertos de 10 dan un sobre en lugar de polvo.
 Un tuto plus clair	Un tutorial más claro
 Il t'accompagne dans ton premier booster et t'explique comment trouver une carte.	Te acompaña en tu primer sobre y explica cómo encontrar una carta.
-Le nouveau combat avance	El nuevo combate avanza
-Un premier essai existe. Les combats restent fermés, le temps de le terminer.	Ya existe una primera versión. Los combates siguen cerrados hasta que esté terminada.
 Tour {0} / {1}	Turno {0} / {1}
 Fin du tour	Fin del turno
 énergie	energía
 Rejouer	Volver a jugar
 ÉGALITÉ	EMPATE
 Lieux gagnés : toi {0}, adversaire {1}	Lugares ganados: tú {0}, rival {1}
-Départagés par la force totale	Desempate por la fuerza total
 Partie d'essai : rien à gagner pour l'instant.	Partida de prueba: nada que ganar por ahora.
 Touche une carte, puis un lieu.	Toca una carta y luego un lugar.
 Touche d'abord une carte de ta main.	Primero toca una carta de tu mano.
-Touche le lieu pour reprendre ta carte.	Toca el lugar para recuperar tu carta.
 Pas assez d'énergie pour cette carte.	No hay energía suficiente para esta carta.
 Ce lieu est plein : 3 cartes au maximum.	Este lugar está lleno: 3 cartas como máximo.
 L'adversaire montre ses cartes…	El rival muestra sus cartas…
 L'adversaire ne pose rien.	El rival no juega nada.
 Dernier tour !	¡Último turno!
-À toi !	¡Te toca!
 Mars	Marte
 Amas de la Vierge	Cúmulo de Virgo
 Nuage d'Orion	Nube de Orión
@@ -518,21 +510,83 @@ Constellations et étoiles	Constelaciones y estrellas
 Cartes Poussière et Lunaire	Cartas Polvo y Lunar
 Nouveau combat !	¡Nuevo combate!
 Le combat est débloqué. Touche ici, je t'explique comment jouer.	El combate está desbloqueado. Toca aquí y te explico cómo jugar.
-Le but du jeu	El objetivo
-Il y a 3 lieux et 5 tours. À la fin, le plus fort sur un lieu le gagne.\n\nGagne 2 lieux sur 3 !	Hay 3 lugares y 5 turnos. Al final, el más fuerte en un lugar lo gana.\n\n¡Gana 2 de los 3 lugares!
-Un lieu	Un lugar
-En haut, la force de l'adversaire. En bas, la tienne.\n\nAu milieu : les cartes qui sont plus fortes ici.	Arriba, la fuerza del rival. Abajo, la tuya.\n\nEn el centro: las cartas que son más fuertes aquí.
-En bleu, le prix en énergie. En doré, la force.\n\nTu as 2 d'énergie au premier tour, puis 1 de plus à chaque tour. Ce que tu ne dépenses pas est perdu.	En azul, el coste de energía. En dorado, la fuerza.\n\nTienes 2 de energía en el primer turno y 1 más en cada turno. La que no gastas se pierde.
 Choisis une carte	Elige una carta
-Tu as assez d'énergie pour celle-ci.	Tienes energía suficiente para esta.
-Pose-la ici	Ponla aquí
-Le petit « + » montre la force qu'elle va ajouter. Tu peux mettre 3 cartes par lieu.	El pequeño «+» muestra la fuerza que añadirá. Puedes poner 3 cartas por lugar.
-Bien joué !	¡Bien jugado!
-Ton score est vert : tu gagnes ce lieu.\n\nTu as changé d'avis ? Touche le lieu pour reprendre ta carte avant la fin du tour.	Tu puntuación está en verde: vas ganando este lugar.\n\n¿Has cambiado de idea? Toca el lugar para recuperar tu carta antes de que acabe el turno.
 Termine ton tour	Termina tu turno
-L'adversaire montre alors ses cartes. Il les a choisies sans voir les tiennes.\n\nPuis tu pioches une carte. À toi de jouer !	Entonces el rival muestra sus cartas, elegidas sin ver las tuyas.\n\nDespués robas una carta. ¡Te toca jugar!
-Un tuto pour le nouveau combat	Un tutorial para el nuevo combate
-Il t'apprendra à jouer en un tour, dès que les combats ouvriront.	Te enseñará a jugar en un turno, en cuanto se abran los combates.
+Adversaire	Rival
+Toi	Tú
+Plus rien à poser : termine ton tour.	Nada más que jugar: termina tu turno.
+Égalité : c'est le total des points qui décide.	Empate: decide el total de puntos.
+Comment jouer	Cómo jugar
+Compris	Entendido
+Le but	El objetivo
+Qui gagne un lieu ?	¿Quién gana un lugar?
+Le bonus	La bonificación
+Chaque lieu aime certaines cartes.\n\nSur Mars, les engins et les astronautes valent 3 points de plus.	Cada lugar favorece a algunas cartas.\n\nEn Marte, las naves y los astronautas valen 3 puntos más.
+Rond doré : les points de la carte.\n\nRond bleu : son prix en énergie.	Círculo dorado: los puntos que da la carta.\n\nCírculo azul: lo que cuesta en energía.
+Ton énergie	Tu energía
+Elle sert à poser des cartes. Tu en as 2 à ce tour, puis 1 de plus à chaque tour.\n\nUne carte grisée coûte trop cher pour ce tour.	Sirve para jugar cartas. Tienes 2 en este turno y 1 más en cada turno.\n\nUna carta en gris cuesta demasiado para este turno.
+Touche celle-ci : tu as assez d'énergie.	Toca esta: tienes energía suficiente.
+Pose-la sur Mars	Ponla en Marte
+Tu es devant !	¡Vas por delante!
+L'adversaire joue en même temps que toi, sans voir tes cartes. Touche ici pour découvrir les siennes.	El rival juega a la vez que tú, sin ver tus cartas. Toca aquí para descubrir las suyas.
+Et on recommence	Y vuelta a empezar
+À chaque tour, tu reçois une carte et plus d'énergie.\n\nAu bout de 5 tours, on compte les points.	En cada turno recibes una carta y más energía.\n\nTras 5 turnos se cuentan los puntos.
+Un conseil	Un consejo
+Ton paquet	Tu mazo
+Encore 1 carte	Falta 1 carta
+Encore {0} cartes	Faltan {0} cartas
+Touche une carte pour l'ajouter ou l'enlever.	Toca una carta para añadirla o quitarla.
+Ton paquet coûte cher : mets au moins 3 cartes à 1 ou 2 d'énergie.	Tu mazo es caro: pon al menos 3 cartas de 1 o 2 de energía.
+Ton paquet manque de force : mets au moins 2 cartes à 4 ou 5 d'énergie.	A tu mazo le falta fuerza: pon al menos 2 cartas de 4 o 5 de energía.
+Ton paquet est équilibré.	Tu mazo está equilibrado.
+Ton paquet est plein : enlève d'abord une carte.	Tu mazo está lleno: quita antes una carta.
+Bonus : {0}	Bonificación: {0}
+Paquet conseillé	Mazo sugerido
+Aucune carte avec ce filtre.	Ninguna carta con este filtro.
+Changer mes cartes	Cambiar mis cartas
+Tu joues avec 10 cartes. Pour ta première partie, je les ai choisies pour toi.	Juegas con 10 cartas. Para tu primera partida, las he elegido por ti.
+Changer une carte	Cambiar una carta
+Touche une carte de ton paquet pour l'enlever, puis une de tes cartes, plus bas, pour la remplacer.	Toca una carta de tu mazo para quitarla y luego una de tus cartas, más abajo, para reemplazarla.
+C'est parti !	¡Vamos!
+Quand tu as 10 cartes, touche ici.	Cuando tengas 10 cartas, toca aquí.
+Réunis {0} cartes différentes pour débloquer le combat.\n\nTu reçois un booster gratuit toutes les 10 minutes, avec 10 boosters en réserve au maximum.	Reúne {0} cartas distintas para desbloquear el combate.\n\nRecibes un sobre gratis cada 10 minutos, con un máximo de 10 en reserva.
+Les combats sont de retour	Vuelven los combates
+La carte du ciel et la tour sans fin sont rouvertes, avec les missions de combat.	El mapa del cielo y la torre infinita vuelven a abrir, con las misiones de combate.
+Gravité	Gravedad
+Orbite	Órbita
+Expansion	Expansión
+Berceau	Cuna
+Groupe	Grupo
+Sonde	Sonda
+Lumière	Luz
+-1 à chaque carte adverse ici	-1 a cada carta rival aquí
+Peut changer de lieu à chaque tour : +2 par voyage	Puede cambiar de lugar cada turno: +2 por viaje
++1 à chaque tour	+1 cada turno
+Ta prochaine carte coûte 1 de moins et gagne +2	Tu próxima carta cuesta 1 menos y gana +2
++1 par autre carte à toi ici	+1 por cada otra carta tuya aquí
++1 aux cartes de ta main, et 1 carte de plus	+1 a las cartas de tu mano, y 1 carta más
++3 si tu perds ici quand tu la poses	+3 si vas perdiendo aquí al ponerla
++1 sur les 2 autres lieux	+1 en los otros 2 lugares
++1 à tes autres cartes ici	+1 a tus otras cartas aquí
+Explosion	Explosión
+Touche un autre lieu pour la déplacer.	Toca otro lugar para moverla.
+Une de tes cartes a explosé ici : tu ne peux plus rien y poser.	Una de tus cartas explotó aquí: ya no puedes poner nada.
+Une fois par partie : touche une de tes cartes posées, puis Explosion pour doubler ses points.	Una vez por partida: toca una de tus cartas puestas y luego Explosión para duplicar sus puntos.
+L'adversaire fait exploser {0} !	¡El rival hace explotar {0}!
+Gagne 2 lieux sur 3 en 5 tours. Un lieu va à celui qui y a le plus de points.\n\nRond doré : les points de la carte. Rond bleu : son prix en énergie. Chaque lieu donne un bonus à certains types.\n\nExplosion : une fois par partie, double les points d'une de tes cartes posées. Ensuite, tu ne peux plus rien poser sur ce lieu.	Gana 2 lugares de 3 en 5 turnos. Un lugar es de quien tenga más puntos en él.\n\nCírculo dorado: los puntos de la carta. Círculo azul: su precio en energía. Cada lugar da un bono a ciertos tipos.\n\nExplosión: una vez por partida, duplica los puntos de una de tus cartas puestas. Después ya no puedes poner nada en ese lugar.
+Tes cartes vont à gauche, celles de l'adversaire à droite.\n\nGagne 2 lieux sur 3 en 5 tours !	Tus cartas van a la izquierda, las del rival a la derecha.\n\n¡Gana 2 lugares de 3 en 5 turnos!
+Celui qui y a le plus de points à la fin.\n\nL'anneau montre qui est devant : doré pour toi, rouge pour l'adversaire.	Quien tenga más puntos en él al final.\n\nEl anillo muestra quién va ganando: dorado para ti, rojo para el rival.
+Son type	Su tipo
+La petite icône à gauche montre le type de la carte : étoile, galaxie, astronaute…\n\nChaque type a son pouvoir.	El pequeño icono de la izquierda muestra el tipo de la carta: estrella, galaxia, astronauta…\n\nCada tipo tiene su poder.
+Son pouvoir	Su poder
+Quand tu touches une carte, son pouvoir s'affiche ici. Ça marche aussi avec celles de l'adversaire.	Cuando tocas una carta, su poder aparece aquí. También funciona con las del rival.
+Le « + » montre combien de points tu vas gagner ici.	El «+» muestra cuántos puntos vas a ganar aquí.
+L'anneau est devenu doré : tu as plus de points que l'adversaire ici.	El anillo se ha vuelto dorado: tienes más puntos que el rival aquí.
+Ton Explosion	Tu Explosión
+Une fois par partie : touche une de tes cartes posées, puis ce bouton. Ses points doublent.\n\nMais tu ne pourras plus rien poser sur ce lieu.	Una vez por partida: toca una de tus cartas puestas y luego este botón. ¡Sus puntos se duplican!\n\nPero ya no podrás poner nada en ese lugar.
+Pas besoin de gagner partout : 2 lieux suffisent. Abandonne celui où tu es trop loin derrière.\n\nPour revoir les règles et les pouvoirs, touche ce « ? ».	No hace falta ganar en todas partes: bastan 2 lugares. Abandona aquel donde vas muy por detrás.\n\nPara volver a ver las reglas y los poderes, toca este «?».
+Le combat a été refait	Los combates se han rehecho
+Un nouvel écran, un pouvoir pour chaque type de carte, et une Explosion par partie. Le tuto t'explique tout.	Una pantalla nueva, un poder para cada tipo de carta y una Explosión por partida. El tutorial te lo explica todo.
 @star:sun	Sol
 @star:sun#	Cada segundo convierte 4 millones de toneladas de materia en luz.
 @planet:mercury	Mercurio

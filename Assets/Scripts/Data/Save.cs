@@ -35,6 +35,7 @@ public class SaveData
     public List<string> specialPacks = new List<string>();    // boosters spéciaux en réserve (Booster.SpecialAlbum / SpecialRare)
     public int battlesWon, battlesLost;
     public List<string> team = new List<string>();            // dernière équipe de combat (clés des cartes, la 1re devant)
+    public List<string> deck = new List<string>();            // paquet de Conquête (clés de 10 cartes, voir DeckScreen ; 23/12/2026)
     // Cadeaux d'album, album favori et missions du jour (ajoutés le 23/12/2026)
     public List<ZoneProgress> albumTiers = new List<ZoneProgress>();   // cleared = paliers récupérés (AlbumRewards)
     public string boosterSet = "";          // album favori des boosters normaux ("" = tous)
@@ -101,7 +102,7 @@ public static class Save
         data.keys = CurrentKeys();
         if (data.tutorialVersion < Tutorial.Version)
         {
-            data.tutorial = Tutorial.Renumber(data.tutorial);
+            data.tutorial = Tutorial.Renumber(data.tutorial, data);
             data.tutorialVersion = Tutorial.Version;
         }
         if (data.tutorial < 0) data.tutorial = Tutorial.FirstStep(data);

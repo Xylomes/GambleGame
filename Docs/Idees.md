@@ -243,7 +243,18 @@ Album favori sur l'accueil : environ 1 carte sur 2 en vient.
 - Le titre « SUPERNOVA TCG » de l'accueil est resté violet et blanc.
 
 ### 16. Refonte des combats — 🔨 en cours (demandée par l'utilisateur le 23/12/2026)
-Après essai sur téléphone, il n'aime ni les animations ni le déroulement. Combats fermés (« Work in progress ») en attendant ; 3 façons de jouer à essayer dans `Tools/Combat/index.html` (page jouable) : **Conquête** (3 lieux, 5 tours, énergie ; conseillée), **Duel** (1 contre 1 avec énergie et triangle de types), **Défi** (comparer les vrais chiffres des cartes). **Choix de l'utilisateur (23/12/2026) : Conquête.** Premier essai fait, ouvert seulement en cheat mode avec `/combat 1234`.
+Après essai sur téléphone, il n'aime ni les animations ni le déroulement. Combats fermés (« Work in progress ») en attendant ; 3 façons de jouer à essayer dans `Tools/Combat/index.html` (page jouable) : **Conquête** (3 lieux, 5 tours, énergie ; conseillée), **Duel** (1 contre 1 avec énergie et triangle de types), **Défi** (comparer les vrais chiffres des cartes). **Choix de l'utilisateur (23/12/2026) : Conquête.** Essai jouable, caché derrière `/combat 1234` (cheat mode) ; l'ancien combat est rouvert pour tout le monde en attendant (23/12/2026).
+
+**Suite de Conquête : choix de l'utilisateur (24/12/2026)**, maquettes dans `Tools/Combat/da/index.html?s=1|2|3` :
+- **Style : « Face à face »** (n° 2) : joueur à gauche, adversaire à droite, une planète par lieu au milieu, anneau qui se remplit de la couleur de celui qui mène.
+- **Règles à ajouter** : un pouvoir par type de carte, et une explosion une fois par partie (« coup Supernova »). Pas retenus : lieux surprenants, combos.
+- **Animations** : spectaculaires mais **rapides** (« sinon on se fait vite chier »).
+- **Où** : la carte du ciel (8 zones, 10 niveaux) avec une règle spéciale par boss ; poussière, boosters et titres à gagner. Pas de ligues.
+- **On doit voir tout de suite le type de chaque carte en combat** (étoile, galaxie, planète…) : « là c'est pas super clair » (demande de l'utilisateur, 24/12/2026). Prévu : une icône par type, toujours au même endroit sur la carte, la même dans le paquet, les lieux et l'aide.
+- **Pouvoirs, acceptés le 24/12/2026** : Planètes et lunes = Gravité (-1 à chaque carte adverse du lieu) ; Petits corps = Orbite (change de lieu une fois) ; Galaxies = Expansion (+1 par tour) ; Nébuleuses = Berceau (la prochaine carte coûte 1 de moins) ; Amas = Groupe (+1 par autre carte à soi sur le lieu) ; Engins = Sonde (pioche 1 carte) ; Astronautes = Mission (+3 si on perd sur ce lieu en la posant) ; Constellations = Guide (+1 sur les 2 autres lieux) ; Étoiles = Lumière (+1 à chacune de ses autres cartes du lieu). Explosion : double les points d'une carte posée, mais le joueur ne peut plus rien poser sur ce lieu. Équilibre à simuler.
+- **Étapes 1 et 2 faites le 24/12/2026** (pouvoirs, Explosion, icônes, écran, animations, tuto, 6 langues). **Reste l'étape 3** : carte du ciel avec une règle spéciale par boss, récompenses.
+- **Changé après simulation** par rapport aux pouvoirs acceptés (trop faibles, moins de 30 % de parties gagnées) : Orbite = peut bouger **à chaque tour**, +2 par voyage ; Berceau = -1 énergie **et +2 points** ; Sonde = +1 aux cartes en main, en plus de la carte. Résultat : 39 à 53 % selon le type. Orbite à +3 : 82 % en abusant des comètes, donc refusé.
+- Jouer au hasard gagne 7 % des parties, toujours la plus forte carte 15 %, 10 Supernova 0 %.
 
 ### 17. Changer tous les sons — 💡 (demandée par l'utilisateur le 23/12/2026)
 - Aujourd'hui, les effets sont fabriqués par code (`Assets/Scripts/Core/Sfx.cs`) ; la musique est `Assets/Audio/Music/SpaceAmbient.wav`.

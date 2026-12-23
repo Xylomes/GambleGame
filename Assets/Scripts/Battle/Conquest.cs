@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 
 // Un lieu de Conquête : certaines cartes y gagnent des points de force
@@ -9,18 +10,41 @@ public class ConquestPlace
     public System.Func<CardDef, bool> likes;
 }
 
+// Pouvoir d'une carte, selon son type : même numéro que CardDatabase.Kinds
+public enum ConquestPower { None, Gravity, Orbit, Expansion, Cradle, Cluster, Probe, Mission, Guide, Light }
+
 // Une carte pendant une partie de Conquête
 public class ConquestCard
 {
     public TeamCard card;
+    public int side;
     public int place = -1;   // -1 = dans la main ou dans la pioche
     public int turn;         // tour où elle a été posée
+    public int extra;        // points gagnés en route (Mission, Berceau, Sonde, Orbite)
+    public int movedTurn;    // dernier tour où elle a changé de lieu (Orbite)
+    public bool exploded;
     public int Cost => (int)card.card.rarity + 1;
-    public int Power => Conquest.RarityPower[(int)card.card.rarity] + (card.hyper ? 2 : card.prismatic ? 1 : 0);
+    public int Power => Base + extra;
+    public int Base => Conquest.RarityPower[(int)card.card.rarity] + (card.hyper ? 2 : card.prismatic ? 1 : 0);
+    public ConquestPower Kind => (ConquestPower)card.card.kind;
+}
+
+public enum ConquestMove { Play, Orbit, Explode }
+
+// Ce que fait un camp pendant son tour ; garde de quoi l'annuler
+public class ConquestAction
+{
+    public ConquestMove type;
+    public ConquestCard card;
+    public int place;
+    public int from, index, paid, gained;
+    public bool discounted;
 }
 
 // Règles de Conquête (essai de refonte du combat, 23/12/2026) : 3 lieux, 5 tours, les deux camps posent leurs cartes en même temps.
 // À la fin, celui qui a la plus grande force sur le plus de lieux gagne (égalité : la plus grande force totale).
+// Chaque type de carte a un pouvoir (24/12/2026), et chaque camp peut faire exploser une de ses cartes, une fois par partie.
+// L'ordinateur choisit tout son tour d'avance (Plan), sans voir celui du joueur ; ses actions sont faites ensuite, une par une (Do).
 // Camp 0 = le joueur, camp 1 = l'adversaire. Aucun affichage ici : voir ConquestScreen.
 public class Conquest
 {
@@ -28,6 +52,16 @@ public class Conquest
     public static readonly int[] RarityPower = { 2, 3, 5, 7, 10 };
     static readonly int[] DeckByRarity = { 2, 3, 2, 2, 1 };   // 10 cartes : assez de cartes pas chères pour les premiers tours
     public const int DeckSize = 10;
+
+    // Noms et textes des pouvoirs, dans l'ordre de ConquestPower (en français : à traduire à l'affichage)
+    // Réglés par simulation (menu Supernova TCG > Équilibre du nouveau combat) : à 3, déplacer ses comètes à chaque tour gagnerait 82 % des parties
+    public const int MissionBonus = 3, OrbitBonus = 2, CradleDiscount = 1, CradleBonus = 2, ProbeBonus = 1;
+    public static readonly string[] PowerNames = { "", "Gravité", "Orbite", "Expansion", "Berceau", "Groupe", "Sonde", "Mission", "Guide", "Lumière" };
+    public static readonly string[] PowerTexts =
+    {
+        "", "-1 à chaque carte adverse ici", "Peut changer de lieu à chaque tour : +2 par voyage", "+1 à chaque tour", "Ta prochaine carte coûte 1 de moins et gagne +2", "+1 par autre carte à toi ici",
+        "+1 aux cartes de ta main, et 1 carte de plus", "+3 si tu perds ici quand tu la poses", "+1 sur les 2 autres lieux", "+1 à tes autres cartes ici",
+    };
 
     static bool Kind(CardDef c, params int[] kinds) => System.Array.IndexOf(kinds, c.kind) >= 0;   // voir CardDatabase.Kinds
     public static readonly ConquestPlace[] AllPlaces =
@@ -46,19 +80,24 @@ public class Conquest
     readonly List<ConquestCard>[] deck = new List<ConquestCard>[2];
     readonly List<ConquestCard>[,] board = new List<ConquestCard>[2, Places];
     public readonly int[] energy = new int[2];
+    public readonly bool[] cheaper = new bool[2], usedExplosion = new bool[2];   // Berceau : la prochaine carte coûte moins cher
+    readonly List<ConquestAction>[] log = { new List<ConquestAction>(), new List<ConquestAction>() };   // actions du tour en cours
     public int turn;
     public bool over;
     readonly System.Random rng;
 
-    public Conquest(List<TeamCard> player, List<TeamCard> enemy, int seed)
+    // first : lieu imposé dans la 1re colonne (le tuto parle de Mars)
+    public Conquest(List<TeamCard> player, List<TeamCard> enemy, int seed, ConquestPlace first = null)
     {
         rng = new System.Random(seed);
         var pool = new List<ConquestPlace>(AllPlaces);
         for (int p = 0; p < Places; p++) { int i = rng.Next(pool.Count); places[p] = pool[i]; pool.RemoveAt(i); }
+        if (first != null) { int i = System.Array.IndexOf(places, first); if (i > 0) places[i] = places[0]; places[0] = first; }
         for (int s = 0; s < 2; s++)
         {
             for (int p = 0; p < Places; p++) board[s, p] = new List<ConquestCard>();
-            deck[s] = (s == 0 ? player : enemy).ConvertAll(t => new ConquestCard { card = t });
+            int side = s;
+            deck[s] = (s == 0 ? player : enemy).ConvertAll(t => new ConquestCard { card = t, side = side });
             Shuffle(deck[s], rng);
             // Toujours une carte jouable au 1er tour
             int cheap = deck[s].FindIndex(c => c.Cost <= EnergyAt(1));
@@ -82,68 +121,195 @@ public class Conquest
     }
 
     public List<ConquestCard> Cards(int side, int place) => board[side, place];
-    public int PowerAt(ConquestCard c, int place) => c.Power + (places[place].likes(c.card.card) ? places[place].bonus : 0);
+    public int Bonus(ConquestCard c, int place) => places[place].likes(c.card.card) ? places[place].bonus : 0;
 
-    // Force d'un camp sur un lieu ; beforeTurn : sans les cartes posées ce tour-ci (ce que l'autre camp peut voir)
-    public int Total(int side, int place, bool beforeTurn = false)
+    // Points d'une carte posée. hide = cartes qu'on ne compte pas (celles que ce camp ne peut pas encore voir)
+    public int Points(ConquestCard c, System.Predicate<ConquestCard> hide = null)
+    {
+        int n = c.Power + Bonus(c, c.place);
+        if (c.Kind == ConquestPower.Expansion) n += turn - c.turn;
+        foreach (var o in board[c.side, c.place])
+        {
+            if (o == c || hide != null && hide(o)) continue;
+            if (c.Kind == ConquestPower.Cluster) n++;
+            if (o.Kind == ConquestPower.Light) n++;
+        }
+        foreach (var o in board[1 - c.side, c.place]) if (o.Kind == ConquestPower.Gravity && (hide == null || !hide(o))) n--;
+        return Mathf.Max(0, n) * (c.exploded ? 2 : 1);
+    }
+
+    public int Total(int side, int place, System.Predicate<ConquestCard> hide = null)
     {
         int n = 0;
-        foreach (var c in board[side, place]) if (!beforeTurn || c.turn < turn) n += PowerAt(c, place);
+        for (int p = 0; p < Places; p++)
+            foreach (var c in board[side, p])
+            {
+                if (hide != null && hide(c)) continue;
+                if (p == place) n += Points(c, hide);
+                else if (c.Kind == ConquestPower.Guide) n++;
+            }
         return n;
     }
 
-    public bool CanPlay(int side, ConquestCard c, int place) => !over && hand[side].Contains(c) && c.Cost <= energy[side] && board[side, place].Count < MaxPerPlace;
+    // Cartes posées ce tour-ci par l'autre camp : on joue sans les voir
+    System.Predicate<ConquestCard> HiddenFrom(int side) => c => c.side != side && c.turn == turn;
 
-    public bool Play(int side, ConquestCard c, int place)
+    // ---------- Actions d'un camp ----------
+
+    public int CostOf(ConquestCard c) => Mathf.Max(0, c.Cost - (cheaper[c.side] ? CradleDiscount : 0));
+    bool Open(int side, int place) => board[side, place].Count < MaxPerPlace && !board[side, place].Exists(c => c.exploded);
+    public bool CanPlay(ConquestCard c, int place) => !over && c.place < 0 && hand[c.side].Contains(c) && CostOf(c) <= energy[c.side] && Open(c.side, place);
+    public bool CanOrbit(ConquestCard c) => !over && c.Kind == ConquestPower.Orbit && c.place >= 0 && c.turn < turn && c.movedTurn < turn && !c.exploded;
+    public bool CanGo(ConquestCard c, int place) => c.place < 0 ? CanPlay(c, place) : CanOrbit(c) && c.place != place && Open(c.side, place);
+    public bool CanExplode(ConquestCard c) => !over && c.place >= 0 && !usedExplosion[c.side];
+
+    // Pose la carte, ou la change de lieu si elle est déjà posée (Orbite)
+    public bool Go(ConquestCard c, int place) => Do(new ConquestAction { type = c.place < 0 ? ConquestMove.Play : ConquestMove.Orbit, card = c, place = place });
+    public bool Explode(ConquestCard c) => Do(new ConquestAction { type = ConquestMove.Explode, card = c, place = c.place });
+
+    public bool Do(ConquestAction a)
     {
-        if (!CanPlay(side, c, place)) return false;
-        energy[side] -= c.Cost;
-        hand[side].Remove(c);
-        c.place = place; c.turn = turn;
-        board[side, place].Add(c);
+        var c = a.card;
+        int s = c.side;
+        if (a.type == ConquestMove.Explode ? !CanExplode(c) : (a.type == ConquestMove.Play) != (c.place < 0) || !CanGo(c, a.place)) return false;
+        switch (a.type)
+        {
+            case ConquestMove.Play:
+                a.index = hand[s].IndexOf(c); a.paid = CostOf(c); a.discounted = cheaper[s];
+                var hide = HiddenFrom(s);
+                a.gained = (c.Kind == ConquestPower.Mission && Total(s, a.place, hide) < Total(1 - s, a.place, hide) ? MissionBonus : 0) + (cheaper[s] ? CradleBonus : 0);
+                c.extra += a.gained;
+                energy[s] -= a.paid;
+                cheaper[s] = c.Kind == ConquestPower.Cradle;
+                hand[s].RemoveAt(a.index);
+                if (c.Kind == ConquestPower.Probe) foreach (var h in hand[s]) h.extra += ProbeBonus;
+                c.place = a.place; c.turn = turn;
+                board[s, a.place].Add(c);
+                break;
+            case ConquestMove.Orbit:
+                a.from = c.place; a.index = board[s, c.place].IndexOf(c);
+                board[s, c.place].RemoveAt(a.index);
+                a.gained = c.movedTurn;
+                c.place = a.place; c.movedTurn = turn; c.extra += OrbitBonus;
+                board[s, a.place].Add(c);
+                break;
+            default:
+                a.place = c.place; c.exploded = usedExplosion[s] = true;
+                break;
+        }
+        log[s].Add(a);
         return true;
     }
 
-    // Reprend la dernière carte posée ce tour-ci sur ce lieu
-    public bool TakeBack(int side, int place)
+    void Undo(int s)
     {
-        var l = board[side, place];
-        if (over || l.Count == 0 || l[l.Count - 1].turn != turn) return false;
-        var c = l[l.Count - 1];
-        l.RemoveAt(l.Count - 1);
-        c.place = -1;
-        energy[side] += c.Cost;
-        hand[side].Add(c);
+        var a = log[s][log[s].Count - 1];
+        var c = a.card;
+        log[s].RemoveAt(log[s].Count - 1);
+        switch (a.type)
+        {
+            case ConquestMove.Play:
+                board[s, c.place].Remove(c);
+                c.place = -1; c.extra -= a.gained;
+                if (c.Kind == ConquestPower.Probe) foreach (var h in hand[s]) h.extra -= ProbeBonus;
+                hand[s].Insert(a.index, c);
+                energy[s] += a.paid; cheaper[s] = a.discounted;
+                break;
+            case ConquestMove.Orbit:
+                board[s, c.place].Remove(c);
+                c.place = a.from; c.movedTurn = a.gained; c.extra -= OrbitBonus;
+                board[s, a.from].Insert(a.index, c);
+                break;
+            default:
+                c.exploded = usedExplosion[s] = false;
+                break;
+        }
+    }
+
+    public bool CanTakeBack(ConquestCard c) => !over && log[c.side].Exists(a => a.card == c);
+
+    // Annule la dernière action de cette carte pendant ce tour. Les suivantes sont refaites sans elle : une carte payée moins cher grâce à elle peut revenir en main.
+    public bool TakeBack(ConquestCard c)
+    {
+        var l = log[c.side];
+        int i = l.FindLastIndex(a => a.card == c);
+        if (over || i < 0) return false;
+        var later = l.GetRange(i + 1, l.Count - i - 1);
+        while (l.Count > i) Undo(c.side);
+        foreach (var a in later) Do(a);
         return true;
     }
 
-    // L'ordinateur joue pour un camp, sans regarder ce que l'autre pose ce tour-ci. Renvoie les cartes posées.
-    public List<ConquestCard> BotTurn(int side)
+    // Ce que la carte changerait aux deux scores de ce lieu si on la posait là
+    public void Preview(ConquestCard c, int place, out int mine, out int foe)
     {
-        var played = new List<ConquestCard>();
+        mine = -Total(c.side, place); foe = -Total(1 - c.side, place);
+        bool done = Go(c, place);
+        mine += Total(c.side, place); foe += Total(1 - c.side, place);
+        if (done) Undo(c.side);
+    }
+
+    // ---------- L'ordinateur ----------
+
+    // Choisit tout le tour d'un camp sans rien changer à la partie : à faire ensuite avec Do, dans l'ordre
+    public List<ConquestAction> Plan(int side)
+    {
         while (true)
         {
-            ConquestCard best = null; int bestPlace = 0; double bestScore = double.MinValue;
-            foreach (var c in hand[side])
-                for (int p = 0; p < Places; p++)
+            ConquestAction best = null;
+            double now = Judge(side), bestGain = 0.05;
+            void Try(ConquestAction a, double price)
+            {
+                if (!Do(a)) return;
+                double gain = Judge(side) - now - price + rng.NextDouble() * 0.6;
+                Undo(side);
+                if (gain > bestGain) { bestGain = gain; best = a; }
+            }
+            foreach (var c in hand[side].ToArray()) for (int p = 0; p < Places; p++) Try(new ConquestAction { card = c, place = p }, 0);
+            for (int from = 0; from < Places; from++)
+                foreach (var c in board[side, from].ToArray())
                 {
-                    if (!CanPlay(side, c, p)) continue;
-                    int v = PowerAt(c, p), lead = Total(side, p) - Total(1 - side, p, true);
-                    double score = v + (lead <= 0 && lead + v > 0 ? 5 : 0) - (lead > 9 ? 6 : 0) + rng.NextDouble();   // prendre la tête vaut plus ; inutile d'en rajouter où il gagne déjà
-                    if (score > bestScore) { bestScore = score; best = c; bestPlace = p; }
+                    for (int p = 0; p < Places; p++) Try(new ConquestAction { type = ConquestMove.Orbit, card = c, place = p }, -3);   // l'ordinateur aime voyager : ses points restent
+                    if (turn >= 3) Try(new ConquestAction { type = ConquestMove.Explode, card = c, place = from }, 1 + (Turns - turn) * 3);   // plutôt vers la fin
                 }
-            if (best == null) return played;
-            Play(side, best, bestPlace);
-            played.Add(best);
+            if (best == null) break;
+            Do(best);
         }
+        var plan = new List<ConquestAction>(log[side]);
+        while (log[side].Count > 0) Undo(side);
+        return plan;
+    }
+
+    // Note de la partie pour un camp : être devant compte beaucoup, l'être de loin presque pas
+    double Judge(int side)
+    {
+        var hide = HiddenFrom(side);
+        double n = 0;
+        for (int p = 0; p < Places; p++)
+        {
+            double lead = Total(side, p, hide) - Total(1 - side, p, hide);
+            n += 10 * System.Math.Tanh(lead / 6) + 0.15 * lead;
+            foreach (var c in board[side, p]) if (c.Kind == ConquestPower.Expansion) n += 0.6 * (Turns - turn);
+        }
+        if (turn < Turns)
+            foreach (var a in log[side])
+                if (a.type == ConquestMove.Play) n += a.card.Kind == ConquestPower.Probe ? 1 + 0.5 * hand[side].Count : a.card.Kind == ConquestPower.Cradle ? 1 : 0;
+        return n;
     }
 
     public void EndTurn()
     {
         if (over) return;
-        if (turn >= Turns) { over = true; return; }
+        bool last = turn >= Turns;
+        for (int s = 0; s < 2 && !last; s++)
+        {
+            Draw(s);
+            foreach (var a in log[s]) if (a.type == ConquestMove.Play && a.card.Kind == ConquestPower.Probe) Draw(s);
+        }
+        log[0].Clear(); log[1].Clear();
+        if (last) { over = true; return; }
         turn++;
-        for (int s = 0; s < 2; s++) { energy[s] = EnergyAt(turn); Draw(s); }
+        energy[0] = energy[1] = EnergyAt(turn);
     }
 
     public int PlacesWon(int side)
@@ -161,11 +327,21 @@ public class Conquest
         return System.Math.Sign(d);
     }
 
+    // Adversaire de même niveau : d'autres cartes, des mêmes raretés que ce paquet
+    public static List<TeamCard> SameLevel(List<TeamCard> deck, System.Random rng)
+    {
+        var pool = new List<CardDef>(CardDatabase.All);
+        Shuffle(pool, rng);
+        return deck.ConvertAll(t => { var c = pool.Find(x => x.rarity == t.card.rarity); pool.Remove(c); return new TeamCard(c); });
+    }
+
     // 10 cartes au hasard parmi celles-ci, avec un peu de chaque rareté (complété avec ce qu'il y a s'il en manque)
-    public static List<TeamCard> RandomDeck(List<TeamCard> from, System.Random rng)
+    // best : prend d'abord les versions Hyper et prismatiques (paquet conseillé au joueur)
+    public static List<TeamCard> RandomDeck(List<TeamCard> from, System.Random rng, bool best = false)
     {
         var pool = new List<TeamCard>(from);
         Shuffle(pool, rng);
+        if (best) pool = pool.OrderByDescending(t => t.hyper ? 2 : t.prismatic ? 1 : 0).ToList();
         var d = new List<TeamCard>();
         for (int r = 0; r < DeckByRarity.Length; r++)
             for (int n = 0; n < DeckByRarity[r]; n++)

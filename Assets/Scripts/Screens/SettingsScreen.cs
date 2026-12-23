@@ -22,7 +22,7 @@ public class SettingsScreen : GameScreen
     // Enregistré à part, comme les volumes (pas dans la partie)
     public static bool CheatMode
     {
-        get => PlayerPrefs.GetInt("cheat_mode", 0) == 1;
+        get => !SkyMap.FriendBuild && PlayerPrefs.GetInt("cheat_mode", 0) == 1;
         set { PlayerPrefs.SetInt("cheat_mode", value ? 1 : 0); PlayerPrefs.Save(); }
     }
 
@@ -72,6 +72,11 @@ public class SettingsScreen : GameScreen
         sfxSlider.SetValueWithoutNotify(Sfx.Volume);
         UpdateValues();
         cheatToggle.SetIsOnWithoutNotify(CheatMode);
+        if (SkyMap.FriendBuild)   // pas de case « Cheat mode » : les notifications se mettent au milieu du cadre
+        {
+            cheatToggle.gameObject.SetActive(false);
+            ((RectTransform)notifToggle.transform).anchoredPosition = new Vector2(0f, -735f);
+        }
         ShowConsole(CheatMode);
         notifToggle.SetIsOnWithoutNotify(PackNotifications.Enabled);
         commandField.SetTextWithoutNotify("");

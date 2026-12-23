@@ -81,7 +81,7 @@ Tools/CardData/_download/
 # APK fabriqués pour le téléphone
 /Builds/
 # sauf les versions gardées pour l'utilisateur (Git LFS)
-!/APK/*.apk
+!/APK/**/*.apk
 Tools/Pack3D/out/
 Tools/Tower/out/
 

@@ -477,34 +477,26 @@ Ta première carte !	Your first card!
 Sa rareté est écrite dessous. Touche la carte pour passer à la suivante : la plus rare arrive à la fin !	Its rarity is written below. Tap the card to go to the next one: the rarest comes last!
 Trouver une carte	Find a card
 Ici, choisis une rareté ou un type de carte, ou cherche un nom.\n\n« Tri » change l'ordre : numéro, rareté, nom ou plus récentes.	Here, pick a rarity or a card type, or search for a name.\n\n"Sort" changes the order: number, rarity, name or most recent.
-Complète les albums : un cadeau t'attend à 25, 50, 75 et 100 %.\n\nTu reçois un booster gratuit toutes les 10 minutes, avec 10 boosters en réserve au maximum.	Complete the albums: a gift awaits you at 25, 50, 75 and 100%.\n\nYou get a free pack every 10 minutes, with up to 10 packs in storage.
 Les boosters au milieu	Packs in the middle
 Le bouton des boosters est en doré, au centre de la barre du bas.	The packs button is now gold, in the center of the bottom bar.
-Combats en travaux	Battles under construction
-On les refait entièrement. Ils sont fermés en attendant.	We are remaking them from scratch. They are closed until then.
 Un meilleur quiz	A better quiz
 On voit la photo en entier. Et 7 bonnes réponses sur 10 donnent un booster, à la place de la poussière.	You can see the whole photo. And 7 right answers out of 10 give you a pack instead of dust.
 Un tuto plus clair	A clearer tutorial
 Il t'accompagne dans ton premier booster et t'explique comment trouver une carte.	It guides you through your first pack and explains how to find a card.
-Le nouveau combat avance	The new battle mode is on its way
-Un premier essai existe. Les combats restent fermés, le temps de le terminer.	A first version exists. Battles stay closed until it is finished.
 Tour {0} / {1}	Turn {0} / {1}
 Fin du tour	End turn
 énergie	energy
 Rejouer	Play again
 ÉGALITÉ	DRAW
 Lieux gagnés : toi {0}, adversaire {1}	Places won: you {0}, opponent {1}
-Départagés par la force totale	Decided by total strength
 Partie d'essai : rien à gagner pour l'instant.	Test game: nothing to win for now.
 Touche une carte, puis un lieu.	Tap a card, then a place.
 Touche d'abord une carte de ta main.	First tap a card in your hand.
-Touche le lieu pour reprendre ta carte.	Tap the place to take your card back.
 Pas assez d'énergie pour cette carte.	Not enough energy for this card.
 Ce lieu est plein : 3 cartes au maximum.	This place is full: 3 cards at most.
 L'adversaire montre ses cartes…	Your opponent reveals their cards…
 L'adversaire ne pose rien.	Your opponent plays nothing.
 Dernier tour !	Last turn!
-À toi !	Your turn!
 Mars	Mars
 Amas de la Vierge	Virgo Cluster
 Nuage d'Orion	Orion Cloud
@@ -518,21 +510,83 @@ Constellations et étoiles	Constellations and stars
 Cartes Poussière et Lunaire	Dust and Lunar cards
 Nouveau combat !	New battle mode!
 Le combat est débloqué. Touche ici, je t'explique comment jouer.	Battles are unlocked. Tap here and I'll show you how to play.
-Le but du jeu	The goal
-Il y a 3 lieux et 5 tours. À la fin, le plus fort sur un lieu le gagne.\n\nGagne 2 lieux sur 3 !	There are 3 places and 5 turns. At the end, whoever is strongest in a place wins it.\n\nWin 2 places out of 3!
-Un lieu	A place
-En haut, la force de l'adversaire. En bas, la tienne.\n\nAu milieu : les cartes qui sont plus fortes ici.	At the top, your opponent's strength. At the bottom, yours.\n\nIn the middle: the cards that are stronger here.
-En bleu, le prix en énergie. En doré, la force.\n\nTu as 2 d'énergie au premier tour, puis 1 de plus à chaque tour. Ce que tu ne dépenses pas est perdu.	Blue is the energy cost. Gold is the strength.\n\nYou have 2 energy on the first turn, then 1 more each turn. Unspent energy is lost.
 Choisis une carte	Choose a card
-Tu as assez d'énergie pour celle-ci.	You have enough energy for this one.
-Pose-la ici	Play it here
-Le petit « + » montre la force qu'elle va ajouter. Tu peux mettre 3 cartes par lieu.	The small “+” shows the strength it will add. You can play 3 cards per place.
-Bien joué !	Well played!
-Ton score est vert : tu gagnes ce lieu.\n\nTu as changé d'avis ? Touche le lieu pour reprendre ta carte avant la fin du tour.	Your score is green: you are winning this place.\n\nChanged your mind? Tap the place to take your card back before the turn ends.
 Termine ton tour	End your turn
-L'adversaire montre alors ses cartes. Il les a choisies sans voir les tiennes.\n\nPuis tu pioches une carte. À toi de jouer !	Your opponent then reveals their cards, chosen without seeing yours.\n\nThen you draw a card. Your turn to play!
-Un tuto pour le nouveau combat	A tutorial for the new battle mode
-Il t'apprendra à jouer en un tour, dès que les combats ouvriront.	It will teach you to play in one turn, as soon as battles open.
+Adversaire	Opponent
+Toi	You
+Plus rien à poser : termine ton tour.	Nothing left to play: end your turn.
+Égalité : c'est le total des points qui décide.	Tie: the total number of points decides.
+Comment jouer	How to play
+Compris	Got it
+Le but	The goal
+Qui gagne un lieu ?	Who wins a place?
+Le bonus	The bonus
+Chaque lieu aime certaines cartes.\n\nSur Mars, les engins et les astronautes valent 3 points de plus.	Each place favours some cards.\n\nOn Mars, spacecraft and astronauts are worth 3 more points.
+Rond doré : les points de la carte.\n\nRond bleu : son prix en énergie.	Gold circle: the points the card gives you.\n\nBlue circle: what it costs in energy.
+Ton énergie	Your energy
+Elle sert à poser des cartes. Tu en as 2 à ce tour, puis 1 de plus à chaque tour.\n\nUne carte grisée coûte trop cher pour ce tour.	You spend it to play cards. You have 2 this turn, then 1 more each turn.\n\nA greyed-out card costs too much for this turn.
+Touche celle-ci : tu as assez d'énergie.	Tap this one: you have enough energy.
+Pose-la sur Mars	Play it on Mars
+Tu es devant !	You're ahead!
+L'adversaire joue en même temps que toi, sans voir tes cartes. Touche ici pour découvrir les siennes.	Your opponent plays at the same time, without seeing your cards. Tap here to reveal theirs.
+Et on recommence	And repeat
+À chaque tour, tu reçois une carte et plus d'énergie.\n\nAu bout de 5 tours, on compte les points.	Each turn, you get a card and more energy.\n\nAfter 5 turns, the points are counted.
+Un conseil	A tip
+Ton paquet	Your deck
+Encore 1 carte	1 more card
+Encore {0} cartes	{0} more cards
+Touche une carte pour l'ajouter ou l'enlever.	Tap a card to add or remove it.
+Ton paquet coûte cher : mets au moins 3 cartes à 1 ou 2 d'énergie.	Your deck is expensive: use at least 3 cards costing 1 or 2 energy.
+Ton paquet manque de force : mets au moins 2 cartes à 4 ou 5 d'énergie.	Your deck lacks strength: use at least 2 cards costing 4 or 5 energy.
+Ton paquet est équilibré.	Your deck is well balanced.
+Ton paquet est plein : enlève d'abord une carte.	Your deck is full: remove a card first.
+Bonus : {0}	Bonus: {0}
+Paquet conseillé	Suggested deck
+Aucune carte avec ce filtre.	No cards match this filter.
+Changer mes cartes	Change my cards
+Tu joues avec 10 cartes. Pour ta première partie, je les ai choisies pour toi.	You play with 10 cards. For your first game, I picked them for you.
+Changer une carte	Swap a card
+Touche une carte de ton paquet pour l'enlever, puis une de tes cartes, plus bas, pour la remplacer.	Tap a card in your deck to remove it, then one of your cards further down to replace it.
+C'est parti !	Let's go!
+Quand tu as 10 cartes, touche ici.	When you have 10 cards, tap here.
+Réunis {0} cartes différentes pour débloquer le combat.\n\nTu reçois un booster gratuit toutes les 10 minutes, avec 10 boosters en réserve au maximum.	Collect {0} different cards to unlock battles.\n\nYou get a free pack every 10 minutes, with up to 10 packs in storage.
+Les combats sont de retour	Battles are back
+La carte du ciel et la tour sans fin sont rouvertes, avec les missions de combat.	The sky map and the endless tower are open again, along with the battle missions.
+Gravité	Gravity
+Orbite	Orbit
+Expansion	Expansion
+Berceau	Cradle
+Groupe	Group
+Sonde	Probe
+Lumière	Light
+-1 à chaque carte adverse ici	-1 to each enemy card here
+Peut changer de lieu à chaque tour : +2 par voyage	Can change place every turn: +2 per trip
++1 à chaque tour	+1 every turn
+Ta prochaine carte coûte 1 de moins et gagne +2	Your next card costs 1 less and gets +2
++1 par autre carte à toi ici	+1 per other card of yours here
++1 aux cartes de ta main, et 1 carte de plus	+1 to the cards in your hand, and 1 extra card
++3 si tu perds ici quand tu la poses	+3 if you're losing here when you play it
++1 sur les 2 autres lieux	+1 on the 2 other places
++1 à tes autres cartes ici	+1 to your other cards here
+Explosion	Explosion
+Touche un autre lieu pour la déplacer.	Tap another place to move it.
+Une de tes cartes a explosé ici : tu ne peux plus rien y poser.	One of your cards exploded here: you can't play anything more.
+Une fois par partie : touche une de tes cartes posées, puis Explosion pour doubler ses points.	Once per game: tap one of your played cards, then Explosion to double its points.
+L'adversaire fait exploser {0} !	Your opponent blows up {0}!
+Gagne 2 lieux sur 3 en 5 tours. Un lieu va à celui qui y a le plus de points.\n\nRond doré : les points de la carte. Rond bleu : son prix en énergie. Chaque lieu donne un bonus à certains types.\n\nExplosion : une fois par partie, double les points d'une de tes cartes posées. Ensuite, tu ne peux plus rien poser sur ce lieu.	Win 2 places out of 3 in 5 turns. A place goes to whoever has the most points there.\n\nGold circle: the card's points. Blue circle: its energy cost. Each place gives a bonus to certain types.\n\nExplosion: once per game, doubles the points of one of your played cards. After that, you can't play anything more on that place.
+Tes cartes vont à gauche, celles de l'adversaire à droite.\n\nGagne 2 lieux sur 3 en 5 tours !	Your cards go on the left, your opponent's on the right.\n\nWin 2 places out of 3 in 5 turns!
+Celui qui y a le plus de points à la fin.\n\nL'anneau montre qui est devant : doré pour toi, rouge pour l'adversaire.	Whoever has the most points there at the end.\n\nThe ring shows who's ahead: gold for you, red for your opponent.
+Son type	Its type
+La petite icône à gauche montre le type de la carte : étoile, galaxie, astronaute…\n\nChaque type a son pouvoir.	The small icon on the left shows the card's type: star, galaxy, astronaut…\n\nEach type has its own power.
+Son pouvoir	Its power
+Quand tu touches une carte, son pouvoir s'affiche ici. Ça marche aussi avec celles de l'adversaire.	When you tap a card, its power appears here. It works with your opponent's cards too.
+Le « + » montre combien de points tu vas gagner ici.	The “+” shows how many points you'll gain here.
+L'anneau est devenu doré : tu as plus de points que l'adversaire ici.	The ring turned gold: you have more points than your opponent here.
+Ton Explosion	Your Explosion
+Une fois par partie : touche une de tes cartes posées, puis ce bouton. Ses points doublent.\n\nMais tu ne pourras plus rien poser sur ce lieu.	Once per game: tap one of your played cards, then this button. Its points double!\n\nBut you won't be able to play anything more on that place.
+Pas besoin de gagner partout : 2 lieux suffisent. Abandonne celui où tu es trop loin derrière.\n\nPour revoir les règles et les pouvoirs, touche ce « ? ».	You don't need to win everywhere: 2 places are enough. Give up the one where you're too far behind.\n\nTo see the rules and powers again, tap this “?”.
+Le combat a été refait	Battles have been remade
+Un nouvel écran, un pouvoir pour chaque type de carte, et une Explosion par partie. Le tuto t'explique tout.	A new screen, a power for each card type, and one Explosion per game. The tutorial explains everything.
 @star:sun	Sun
 @star:sun#	Every second, it turns 4 million tons of matter into light.
 @planet:mercury	Mercury

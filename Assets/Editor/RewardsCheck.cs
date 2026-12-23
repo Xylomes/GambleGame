@@ -31,9 +31,10 @@ public static class RewardsCheck
         Is(json == PlayerPrefs.GetString("cielprofond_save_v2") && Save.CountCards(copy) == Save.UniqueOwned, "code de sauvegarde : partie différente");
         Is(Save.FromCode(code.Substring(0, code.Length - 40), out _) == null && Save.FromCode(code.Substring(0, code.Length / 2 / 4 * 4 + 3), out _) == null, "code de sauvegarde : code coupé accepté");
         Is(Save.FromCode("bonjour", out _) == null && Save.FromCode(null, out _) == null, "code de sauvegarde : faux code accepté");
-        Is(Tutorial.FirstStep(new SaveData()) == 0 && Tutorial.FirstStep(new SaveData { packsOpened = 3 }) == Tutorial.CombatStep
-            && Tutorial.FirstStep(new SaveData { packsOpened = 3, battlesWon = 1 }) == Tutorial.CombatStep, "tuto : étape de départ");
-        Is(Tutorial.Renumber(3) == 6 && Tutorial.Renumber(9) == Tutorial.CombatStep && Tutorial.Renumber(0) == 0 && Tutorial.Renumber(-1) == -1 && Tutorial.Renumber(Tutorial.Done) == Tutorial.CombatStep, "tuto : anciens numéros");
+        var fought = new SaveData { packsOpened = 3, battlesWon = 1 }; var calm = new SaveData { packsOpened = 3 };
+        Is(Tutorial.FirstStep(new SaveData()) == 0 && Tutorial.FirstStep(calm) == Tutorial.CombatStep && Tutorial.FirstStep(fought) == Tutorial.Done, "tuto : étape de départ");
+        Is(Tutorial.Renumber(3, calm) == 6 && Tutorial.Renumber(9, calm) == Tutorial.CombatStep && Tutorial.Renumber(0, calm) == 0 && Tutorial.Renumber(-1, calm) == -1 && Tutorial.Renumber(Tutorial.Done, calm) == Tutorial.Done
+            && Tutorial.Renumber(13, calm) == Tutorial.CombatStep && Tutorial.Renumber(13, fought) == Tutorial.Done && Tutorial.Renumber(12, fought) == 12, "tuto : anciens numéros");
 
         // Événements du ciel : la carte existe, et jamais deux le même jour
         foreach (var e in SkyEvents.All) Is(CardDatabase.ByKey(e.card) != null, "événement " + e.name + " : carte inconnue " + e.card);
@@ -74,6 +75,19 @@ public static class RewardsCheck
             }
         }
 
+        // Tout l'état visible d'une partie, pour vérifier qu'annuler remet tout comme avant (l'ordre des cartes en main ne compte pas)
+        string State(Conquest g)
+        {
+            var t = "";
+            for (int s = 0; s < 2; s++)
+            {
+                var h = g.hand[s].ConvertAll(c => c.card.card.id); h.Sort();
+                t += g.energy[s] + " " + g.cheaper[s] + g.usedExplosion[s] + " " + string.Join(",", h);
+                for (int p = 0; p < Conquest.Places; p++) { t += "|" + g.Total(s, p) + ":"; foreach (var c in g.Cards(s, p)) t += c.card.card.id + "m" + c.movedTurn + (c.exploded ? "x" : "") + "+" + c.extra + ","; }
+            }
+            return t;
+        }
+
         // Conquête : règles respectées sur 400 parties ordinateur contre ordinateur, et aucun camp avantagé
         var all = CardDatabase.All.ConvertAll(c => new TeamCard(c));
         int won = 0, lost = 0;
@@ -85,24 +99,36 @@ public static class RewardsCheck
             for (int t = 1; t <= Conquest.Turns; t++)
             {
                 Is(g.turn == t && !g.over, "conquête : tour " + t);
+                var start = State(g);
+                var energy = new[] { g.energy[0], g.energy[1] };
+                var plans = new[] { g.Plan(0), g.Plan(1) };   // chacun choisit sans voir l'autre
+                Is(State(g) == start, "conquête : préparer le tour change la partie");
                 for (int s = 0; s < 2; s++)
                 {
-                    var played = g.BotTurn(s);
-                    int spent = 0; foreach (var c in played) spent += c.Cost;
-                    Is(g.energy[s] >= 0 && spent + g.energy[s] == Conquest.EnergyAt(t), "conquête : énergie");
-                    if (played.Count > 0)
-                    {
-                        var last = played[played.Count - 1]; int e = g.energy[s], p = last.place;
-                        Is(g.TakeBack(s, p) && g.energy[s] == e + last.Cost && g.Play(s, last, p) && g.energy[s] == e, "conquête : reprendre une carte");
-                    }
+                    var before = State(g);
+                    int spent = 0;
+                    foreach (var a in plans[s]) { Is(g.Do(a), "conquête : action prévue impossible"); if (a.type == ConquestMove.Play) spent += a.paid; }
+                    Is(g.energy[s] >= 0 && spent + g.energy[s] == energy[s] && energy[s] == Conquest.EnergyAt(t), "conquête : énergie");
+                    if (plans[s].Count == 0) continue;
+                    // Tout annuler, en commençant par la 1re action (les autres se refont sans elle), rend la partie comme avant ; puis on refait tout
+                    foreach (var a in plans[s]) while (g.CanTakeBack(a.card)) Is(g.TakeBack(a.card), "conquête : annuler");
+                    Is(State(g) == before, "conquête : annuler ne remet pas tout comme avant");
+                    foreach (var a in plans[s]) Is(g.Do(a), "conquête : refaire une action");
                 }
                 g.EndTurn();
             }
-            Is(g.over && g.BotTurn(0).Count == 0, "conquête : la partie continue après la fin");
+            Is(g.over && g.Plan(0).Count == 0, "conquête : la partie continue après la fin");
             for (int s = 0; s < 2; s++) for (int p = 0; p < Conquest.Places; p++) Is(g.Cards(s, p).Count <= Conquest.MaxPerPlace, "conquête : trop de cartes sur un lieu");
             if (g.Result() > 0) won++; else if (g.Result() < 0) lost++;
         }
         Is(Mathf.Abs(won - lost) < 80, "conquête : un camp est avantagé (" + won + " / " + lost + ")");
+        // Paquet conseillé : 10 cartes différentes, les meilleures versions d'abord ; une ancienne sauvegarde a un paquet vide
+        var mine = all.ConvertAll(t => new TeamCard(t.card, t.card.id % 7 == 0));
+        var tip = Conquest.RandomDeck(mine, rng, true);
+        Is(tip.Count == Conquest.DeckSize && new System.Collections.Generic.HashSet<CardDef>(tip.ConvertAll(t => t.card)).Count == Conquest.DeckSize && tip.TrueForAll(t => t.prismatic), "conquête : paquet conseillé");
+        var foe = Conquest.SameLevel(tip, rng);
+        Is(new System.Collections.Generic.HashSet<CardDef>(foe.ConvertAll(t => t.card)).Count == tip.Count && foe.FindIndex(t => t.card.rarity != tip[foe.IndexOf(t)].card.rarity) < 0, "conquête : adversaire de même niveau");
+        Is(JsonUtility.FromJson<SaveData>("{\"dust\":5}").deck.Count == 0, "conquête : paquet d'une ancienne sauvegarde");
         foreach (var p in Conquest.AllPlaces) Is(CardDatabase.ByKey(p.photo) != null, "conquête : photo inconnue " + p.photo);
 
         if (errors == 0) Debug.Log("[RewardsCheck] tout est bon");

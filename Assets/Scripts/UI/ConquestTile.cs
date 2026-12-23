@@ -1,34 +1,46 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-// Petite carte de Conquête (prefab Assets/Prefabs/ConquestTile.prefab) : photo, nom, force (doré) et prix (bleu, dans la main).
+// Petite carte de Conquête (prefab Assets/Prefabs/ConquestTile.prefab) : photo, nom, points (doré), prix (bleu, dans la main) et icône de son type.
+// L'icône est toujours à gauche, sous le premier rond : elle reste visible quand les cartes se chevauchent.
 public class ConquestTile : MonoBehaviour
 {
     [SerializeField] Image border;
     [SerializeField] RawImage photo;
     [SerializeField] Text nameText, powerText, costText;
     [SerializeField] GameObject costBadge;
-    [SerializeField] Image powerBadge;
-    [SerializeField] GameObject shade;   // carte trop chère : assombrie
-    [SerializeField] Color bonusColor = new Color(0.48f, 0.85f, 0.64f);   // force augmentée par le lieu
+    [SerializeField] Image powerBadge, costImage, typeIcon;
+    [SerializeField] Sprite[] typeIcons;   // dans l'ordre de CardDatabase.Kinds (0 = vide)
+    [SerializeField] GameObject shade;     // carte trop chère : assombrie
+    [SerializeField] GameObject explodedMark;
+    [SerializeField] Color bonusColor = new Color(0.48f, 0.85f, 0.64f), malusColor = new Color(1f, 0.48f, 0.38f);   // points augmentés ou baissés
+    [SerializeField] Color costColor = new Color(0.18f, 0.48f, 0.88f);
     public JuicyButton button;
 
     public RectTransform rt => (RectTransform)transform;
     public ConquestCard Card { get; private set; }
+    public Sprite IconOf(int kind) => typeIcons[kind];
 
-    // power = force à afficher (avec le bonus du lieu) ; inHand = montre le prix
-    public void Show(ConquestCard c, int power, bool inHand, bool playable)
+    // power = points à afficher ; cost = prix (-1 = carte posée, pas de prix)
+    public void Show(ConquestCard c, int power, int cost = -1, bool playable = true, bool selected = false)
     {
         gameObject.SetActive(c != null);
         if (c == null) { Card = null; return; }
         var def = c.card.card;
-        if (Card != c) { Proc.RequestArt(def, photo); nameText.text = def.name; border.color = c.card.Color; }
+        if (Card != c) { Proc.RequestArt(def, photo); nameText.text = def.name; typeIcon.sprite = typeIcons[def.kind]; }
         Card = c;
+        border.color = selected ? Color.white : c.card.Color;
         Crop(def.ratio, def.kind == 7 ? 0.72f : 0.5f);   // astronautes : garder le visage
+        bool inHand = cost >= 0;
+        var p = powerBadge.rectTransform;   // à droite dans la main (le prix est à gauche), à gauche sur un lieu
+        p.anchorMin = p.anchorMax = new Vector2(inHand ? 1f : 0f, 1f);
+        p.anchoredPosition = new Vector2(inHand ? -Mathf.Abs(p.anchoredPosition.x) : Mathf.Abs(p.anchoredPosition.x), p.anchoredPosition.y);
         powerText.text = power.ToString();
-        powerBadge.color = power > c.Power ? bonusColor : Gui.Gold;
+        powerBadge.color = power > c.Base ? bonusColor : power < c.Base ? malusColor : Gui.Gold;
         costBadge.SetActive(inHand);
-        costText.text = c.Cost.ToString();
+        costText.text = cost.ToString();
+        costImage.color = cost < c.Cost ? bonusColor : costColor;   // moins chère grâce au Berceau
+        explodedMark.SetActive(c.exploded);
         shade.SetActive(!playable);
     }
 

@@ -15,4 +15,4 @@
 *.spriteatlas    text eol=lf
 
 # Versions du jeu (plus de 100 Mo) : Git LFS
-APK/*.apk filter=lfs diff=lfs merge=lfs -text
+APK/**/*.apk filter=lfs diff=lfs merge=lfs -text

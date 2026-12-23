@@ -5,7 +5,7 @@ using UnityEngine.UI;
 // Tuto des nouveaux joueurs : l'écran s'assombrit sauf un « trou » autour de la chose à toucher, avec une bulle d'explication.
 // Mise en page et textes : objet Canvas/World/SafeArea/Tuto de la scène (liste « Steps » dans l'Inspector).
 // Une étape attend que son écran soit affiché et que sa cible soit visible : pendant ce temps, le joueur joue normalement.
-// SaveData.tutorial est un numéro d'étape : si on ajoute des étapes au milieu, corriger les « resume » et CombatStep, et changer Version et Renumber.
+// SaveData.tutorial est un numéro d'étape : si on ajoute des étapes au milieu, corriger les « resume », CombatStep et ConquestStep, et changer Version et Renumber.
 public class Tutorial : MonoBehaviour
 {
     [System.Serializable]
@@ -26,12 +26,19 @@ public class Tutorial : MonoBehaviour
         public UnityEvent onShow;
     }
 
-    public const int CombatStep = 13;   // début de la 2e partie (Conquête) : attend que le combat soit débloqué
+    public const int CombatStep = 13;     // début de la 2e partie : attend que le combat soit débloqué
+    public const int ConquestStep = 17;   // tuto de l'essai Conquête, à part : lancé seulement par la commande /combat
     public const int Done = 99;
-    public const int Version = 2;      // 1 (23/12/2026) : 3 étapes dans le premier booster, 1 sur le rangement des cartes ; 2 : tuto du nouveau combat, à revoir par tous
+    public const int Version = 4;      // 1 (23/12/2026) : 3 étapes dans le premier booster, 1 sur le rangement des cartes ; 2 : tuto du nouveau combat ; 3 : retour du tuto de l'ancien ; 4 (24/12/2026) : combat « Face à face », tuto rejoué dans l'APK ami
 
-    // Anciens numéros enregistrés (3 : collection, 8 : objectif, 9 ou Done : combat) → nouveaux
-    public static int Renumber(int old) => old == 3 ? 6 : old == 8 ? 12 : old == 9 || old == Done ? CombatStep : old;
+    // Anciens numéros enregistrés (3 : collection, 8 : objectif, 9 : combat) → nouveaux ; le tuto du combat est inutile à qui s'est déjà battu
+    public static int Renumber(int old, SaveData d)
+    {
+        int n = old == 3 ? 6 : old == 8 ? 12 : old == 9 ? CombatStep : old;
+        if (SkyMap.FriendBuild && n == Done) return ConquestStep;   // le combat a beaucoup changé
+        return n == CombatStep && Fought(d) ? Done : n;
+    }
+    static bool Fought(SaveData d) => d.battlesWon + d.battlesLost > 0;
 
     [SerializeField] Step[] steps;
     [SerializeField] GameObject view;
@@ -50,13 +57,14 @@ public class Tutorial : MonoBehaviour
     RectTransform RT => (RectTransform)transform;
 
     // Étape de départ d'une partie d'avant le tuto (tutorial = -1) : seul un nouveau joueur voit le début
-    public static int FirstStep(SaveData d) => d.packsOpened == 0 ? 0 : CombatStep;
+    public static int FirstStep(SaveData d) => d.packsOpened == 0 ? 0 : Fought(d) ? Done : CombatStep;
 
     void Start() { view.SetActive(false); step = Save.Data.tutorial; }
 
     void Update()
     {
         if (Save.Data.tutorial != ResumeOf(step)) { Hide(); step = Save.Data.tutorial; }   // partie effacée ou remplacée
+        if (SkyMap.FriendBuild && step >= CombatStep && step < ConquestStep) GoTo(ConquestStep);   // pas d'ancien combat dans l'APK ami
         if (step >= steps.Length) return;
         var s = steps[step];
         if (shown == step)
@@ -78,7 +86,8 @@ public class Tutorial : MonoBehaviour
     bool Ready(Step s) => GameManager.I.Current == s.screen && !NewsPanel.IsOpen
         && (!s.tap || s.target.gameObject.activeInHierarchy)
         && (s.during == OpeningScreen.State.Busy || Phase(s) == s.during)
-        && (step < CombatStep || SkyMap.ConquestOpen);
+        && (step < CombatStep || (step < ConquestStep ? SkyMap.Unlocked && !SkyMap.ConquestOpen : SkyMap.ConquestOpen))
+        && !(s.screen is ConquestScreen c && c.Busy);   // l'adversaire montre ses cartes
 
     void Open()
     {
@@ -92,7 +101,7 @@ public class Tutorial : MonoBehaviour
         shown = step;
         s.onShow.Invoke();
         title.text = Lang.T(s.title);
-        body.text = Lang.T(s.text);
+        body.text = Lang.F(s.text, SkyMap.CardsToUnlock);
         bool gesture = s.during != OpeningScreen.State.Busy;   // le joueur agit dans le trou
         nextBtn.gameObject.SetActive(!s.tap && !gesture);
         nextBtn.label.text = Lang.T(s.button);
@@ -148,7 +157,7 @@ public class Tutorial : MonoBehaviour
     }
 
     // Bouton « Suivant », ou cible touchée
-    public void Next() { Hide(); GoTo(step + 1); }
+    public void Next() { Hide(); GoTo(step + 1 == ConquestStep ? Done : step + 1); }
 
     // Bouton « Passer » : saute la partie en cours (débuts, ou combat)
     public void Skip() { Hide(); GoTo(step < CombatStep ? CombatStep : Done); }

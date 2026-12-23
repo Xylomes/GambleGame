@@ -3,8 +3,11 @@
 De la plus récente à la plus ancienne. Pour installer : télécharger le fichier `.apk` sur le téléphone, puis le toucher.
 **Installer par-dessus l'ancienne version, sans désinstaller** : la partie est gardée. Avant de revenir à une version plus ancienne, garder son code (Réglages, « Sauvegarder ma partie »).
 
+Les versions données aux amis (nouveau combat, sans cheat mode) sont dans [Amis](Amis/README.md).
+
 | Version | Fichier | Date | Taille | Ce qui est nouveau |
 |---|---|---|---|---|
+| 1.16 | [SupernovaTCG_v1.16_2026-12-23_combats.apk](SupernovaTCG_v1.16_2026-12-23_combats.apk) | 23/12/2026 23:35 | 140 Mo | Les combats sont rouverts (carte du ciel, tour sans fin, missions) ; le nouveau combat reste caché derrière une commande |
 | 15 | [15_2026-12-23_tuto-combat.apk](15_2026-12-23_tuto-combat.apk) | 23/12/2026 22:31 | 139 Mo | Tuto du nouveau combat (toujours fermé sauf en cheat mode avec la commande) |
 | 14 | [14_2026-12-23_combat.apk](14_2026-12-23_combat.apk) | 23/12/2026 21:59 | 139 Mo | Premier essai du nouveau combat « Conquête », fermé sauf en cheat mode avec une commande |
 | 13 | [13_2026-12-23_retours.apk](13_2026-12-23_retours.apk) | 23/12/2026 20:44 | 139 Mo | Boosters au milieu en doré, meilleur quiz (photo entière, booster à gagner), tuto dans le premier booster, combats fermés pour refonte |

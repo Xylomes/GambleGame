@@ -25,7 +25,7 @@ public static class DebugCommands
         new Entry("/packs 5", "/packs <nombre>", "Ajoute des boosters à la réserve."),
         new Entry("/dust 1000", "/dust <nombre>", "Ajoute de la poussière d'étoile (un nombre négatif en enlève)."),
         new Entry("/win 1 10", "/win <zone> <niveau>", "Gagne un niveau de la carte du ciel (zone 1 à 6, niveau 1 à 10) avec ses récompenses."),
-        new Entry("/combat ", "/combat <mot de passe>", "Ouvre l'essai du nouveau combat (bouton Combat), tant que le cheat mode est activé."),
+        new Entry("/combat ", "/combat <mot de passe>", "Passe du combat normal à l'essai du nouveau combat (et inversement), tant que le cheat mode est activé."),
         new Entry("/reset", "/reset oui", "Efface toute la partie : cartes, poussière, boosters (/annuler pour la récupérer)."),
         new Entry("/annuler", "/annuler", "Remet la partie d'avant le dernier /reset ou la dernière récupération par code."),
         new Entry("/tuto", "/tuto", "Relance le tuto du début, sans toucher à ta partie."),
@@ -151,8 +151,9 @@ public static class DebugCommands
 
             case "combat":
                 if (words.Count == 0 || words[0] != CombatPassword) return Error("mot de passe incorrect");
-                SkyMap.OpenConquest();
-                if (d.tutorial == Tutorial.Done) { d.tutorial = Tutorial.CombatStep; Save.Write(); }   // revoir le tuto du combat
+                bool on = SkyMap.ToggleConquest();
+                if (d.tutorial >= Tutorial.ConquestStep) { d.tutorial = on ? Tutorial.ConquestStep : Tutorial.Done; Save.Write(); }   // revoir son tuto à chaque ouverture
+                if (!on) return Ok("combat normal remis");
                 return Ok("nouveau combat ouvert : touche Combat" + (Save.UniqueOwned < Conquest.DeckSize ? " (il te faut d'abord " + Conquest.DeckSize + " cartes différentes)" : ""));
 
             case "reset":

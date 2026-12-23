@@ -124,6 +124,9 @@ public static class CardDatabase
     public static readonly string[] Kinds =
         { "TOUS LES TYPES", "PLANÈTES ET LUNES", "PETITS CORPS", "GALAXIES", "NÉBULEUSES", "AMAS D'ÉTOILES", "ENGINS SPATIAUX", "ASTRONAUTES", "CONSTELLATIONS", "ÉTOILES" };
 
+    // Nom d'un type en minuscules, traduit : « Planètes et lunes »
+    public static string KindName(int kind) => Lang.T(Kinds[kind].Substring(0, 1) + Kinds[kind].Substring(1).ToLowerInvariant());
+
     static int KindOf(string f)
     {
         if (f == "Lune d'astéroïde" || f == "Astéroïde" || f == "Objet de Kuiper" || f.StartsWith("Comète")) return 2;

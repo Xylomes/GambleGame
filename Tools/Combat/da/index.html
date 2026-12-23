@@ -1,0 +1,70 @@
+<!doctype html><meta charset="utf-8"><title>Combat : 3 styles</title>
+<style>
+@font-face{font-family:R;src:url(../../../Assets/Art/UI/Roboto-Regular.ttf);font-weight:400}
+@font-face{font-family:R;src:url(../../../Assets/Art/UI/Roboto-Medium.ttf);font-weight:500}
+@font-face{font-family:R;src:url(../../../Assets/Art/UI/Roboto-Bold.ttf);font-weight:700}
+*{box-sizing:border-box;margin:0}body{background:#05060c;font-family:R;color:#f1ecdf;overflow:hidden}
+#s{position:relative;width:1080px;height:1920px;overflow:hidden;background:#05060c}
+.a{position:absolute}.gold{color:#f0b54a}
+.card{position:absolute;border-radius:16px;overflow:hidden;background:#0b0e16;border:5px solid var(--r);box-shadow:0 10px 26px #000b,0 0 22px color-mix(in srgb,var(--r) 35%,transparent)}
+.card .ph{position:absolute;inset:0;background-size:cover;background-position:center}
+.card .g{position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#000e)}
+.card .n{position:absolute;left:4px;right:4px;bottom:10px;text-align:center;font-weight:700;line-height:1.05;text-shadow:0 2px 6px #000}
+.card .p{position:absolute;right:-1px;top:-1px;border-radius:0 8px 0 18px;padding:2px 12px 4px;font-weight:700;background:#f0b54a;color:#1a1204}
+.card .p.b{background:#7bd9a2;color:#06210f;right:auto;left:-1px;border-radius:8px 0 18px 0}
+.card .c{position:absolute;left:-1px;top:-1px;border-radius:8px 0 18px 0;padding:2px 13px 4px;font-weight:700;background:#2f6fd0;color:#fff}
+.top{left:0;right:0;top:0;height:150px}.btn{border-radius:60px;background:#0e131ccc;width:104px;height:104px;display:grid;place-items:center;font-size:52px;font-weight:700}
+.end{left:330px;right:40px;bottom:28px;height:108px;border-radius:60px;background:linear-gradient(#f7c766,#d99a34);color:#1a1204;display:grid;place-items:center;font-size:48px;font-weight:700}
+.en{left:40px;bottom:28px;width:260px;height:108px;border-radius:60px;background:#0e1524;border:3px solid #2f6fd0;display:flex;align-items:center;justify-content:center;gap:12px;font-size:30px}
+.en b{font-size:62px;color:#7db4ff}
+.turns{display:flex;gap:14px;left:0;right:0;justify-content:center}.turns i{width:64px;height:12px;border-radius:6px;background:#2a3040}.turns i.on{background:#f0b54a}
+</style><div id="s"></div>
+<script>
+const P='../../../Assets/Resources/Cards/Photos/',R={P:'#B8C2DB',L:'#59CCFF',T:'#FFCC40',N:'#C766FF',S:'#FF6B38'};
+const C={cur:['explo_curiosity','Curiosity','L',3],arm:['astronaut_armstrong','Neil Armstrong','S',10],iss:['explo_iss','ISS','S',10],eur:['moon_europa','Europe','L',3],cer:['dwarf_ceres','Cérès','L',3],jup:['planet_jupiter','Jupiter','N',7],cra:['messier_m1','Nébuleuse du Crabe','N',7],bet:['star_betelgeuse','Bételgeuse','S',10],hal:['comet_halley','Comète de Halley','S',10,5],eta:['star_eta-carinae','Êta Carinae','T',5,3],and:['messier_m31','Andromède','S',10,5],voy:['explo_voyager-1','Voyager 1','N',7,4]};
+const L=[{n:'Mars',h:'Engins et astronautes',ph:'planet_mars',f:['iss'],m:['cur','arm'],a:13,b:19},{n:'Système solaire',h:'Planètes, lunes, comètes',ph:'planet_saturn',f:['cer','jup'],m:['eur'],a:16,b:6},{n:"Nuage d'Orion",h:'Nébuleuses et étoiles',ph:'messier_m42',f:['bet'],m:['cra'],a:13,b:10}];
+const url=p=>`url(${P}${p}.${EXT[p]||'jpg'})`,EXT={planet_mars:'jpeg',planet_jupiter:'png'};
+const card=(k,x,y,w,o={})=>{const c=C[k],h=w*1.4,b=o.hand?0:3;return `<div class="card" style="--r:${R[c[2]]};left:${x}px;top:${y}px;width:${w}px;height:${h}px;${o.st||''}"><div class="ph" style="background-image:${url(c[0])}"></div><div class="g"></div><div class="n" style="font-size:${Math.round(w*.12)}px">${c[1]}</div><div class="p ${b?'b':''}" style="font-size:${Math.round(w*.19)}px">${c[3]+b}</div>${o.hand?`<div class="c" style="font-size:${Math.round(w*.19)}px">${c[4]}</div>`:''}</div>`};
+const hand=(y,w)=>['eta','voy','hal','and'].map((k,i)=>card(k,540+(i-1.5)*(w*.98)-w/2,y+Math.abs(i-1.5)*14-(i==2?46:0),w,{hand:1,st:`transform:rotate(${(i-1.5)*4}deg);${i==2?'outline:6px solid #ffe2a0;outline-offset:4px;':''}`})).join('');
+const head=t=>`<div class="a top"><div class="a btn" style="left:34px;top:26px">‹</div><div class="a btn" style="right:34px;top:26px">?</div><div class="a" style="left:0;right:0;top:34px;text-align:center;font-size:46px;font-weight:700">Tour 4 sur 5</div><div class="a turns" style="top:104px"><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i></i></div></div>`;
+const foot=`<div class="a en"><b>5</b>énergie</div><div class="a end">Fin du tour</div>`;
+const stars=n=>{let s='',r=7;const q=()=>(r=(r*16807)%2147483647)/2147483647;for(let i=0;i<n;i++)s+=`<i class=a style="left:${q()*1080}px;top:${q()*1920}px;width:${1+q()*4}px;height:${1+q()*4}px;border-radius:9px;background:#fff;opacity:${.2+q()*.6}"></i>`;return s};
+const col=(a,b)=>a>b?'#7bd9a2':'#ff7b62';
+const V={
+1(){ // Paysages : chaque lieu est un décor sur toute la hauteur
+ const z=['1500px','1300px','cover'],pos=['45% 40%','52% 50%','55% 45%'];
+ return L.map((l,i)=>{const x=i*360,w=196;let s=`<div class="a" style="left:${x}px;top:0;width:360px;height:1390px;overflow:hidden;${i<2?'border-right:4px solid #05060c':''}"><div class="a" style="inset:0;background:${url(l.ph)} ${pos[i]}/${z[i]} #000;filter:brightness(.62) saturate(1.15)"></div><div class="a" style="inset:0;background:linear-gradient(#05060ce8,transparent 16%,transparent 84%,#05060c)"></div>
+ <div class="a" style="left:0;right:0;top:640px;height:212px;background:linear-gradient(90deg,#05060c00,#05060cd9 18%,#05060cd9 82%,#05060c00);text-align:center"><div style="font-size:78px;font-weight:700;line-height:74px;color:${col(l.a,l.b)=='#7bd9a2'?'#ff7b62':'#ffffff99'}">${l.a}</div><div style="font-size:33px;font-weight:700" class=gold>${l.n}</div><div style="font-size:21px;height:26px">${l.h} <b style="color:#7bd9a2">+3</b></div><div style="font-size:78px;font-weight:700;line-height:70px;color:${col(l.b,l.a)}">${l.b}</div></div></div>`;
+ l.f.forEach((k,j)=>s+=card(k,x+(l.f.length>1?26+j*112:82),338+(l.f.length>1?(j?22:-30):0),w,{st:`transform:rotate(${l.f.length>1?(j?4:-4):0}deg)`}));
+ l.m.forEach((k,j)=>s+=card(k,x+(l.m.length>1?26+j*112:82),884+(l.m.length>1?(j?-8:36):0),w,{st:`transform:rotate(${l.m.length>1?(j?4:-4):0}deg)`}));return s}).join('')+`<div class="a" style="left:0;right:0;top:0;height:170px;background:linear-gradient(#05060c,transparent)"></div><div class="a" style="left:0;right:0;top:1380px;height:540px;background:#05060c"></div>`+head()+hand(1412,222)+foot},
+2(){ // Face à face : 3 planètes l'une sous l'autre, toi à gauche, l'adversaire à droite
+ let s=stars(170)+`<div class="a" style="left:0;top:0;width:540px;height:1390px;background:radial-gradient(circle at 0 50%,#c98a2738,transparent 70%)"></div><div class="a" style="right:0;top:0;width:540px;height:1390px;background:radial-gradient(circle at 100% 50%,#c0392b3d,transparent 70%)"></div>`;
+ s+=`<div class="a gold" style="left:40px;top:158px;font-size:32px;font-weight:700">Toi</div><div class="a" style="right:40px;top:158px;font-size:32px;font-weight:700;color:#ff7b62">Adversaire</div>`;
+ L.forEach((l,i)=>{const y=184+i*382,cy=y+176,t=l.b/(l.a+l.b);
+ s+=`<div class="a" style="left:0;right:0;top:${cy-3}px;height:6px;background:linear-gradient(90deg,#f0b54a00,#f0b54a 30%,#ff7b62 70%,#ff7b6200);opacity:.55"></div>
+ <div class="a" style="left:384px;top:${cy-156}px;width:312px;height:312px;border-radius:50%;background:conic-gradient(from ${180-0}deg,#f0b54a ${t*100}%,#ff5a45 0);transform:rotate(${90-t*180+0}deg);box-shadow:0 0 50px ${l.b>l.a?'#f0b54a88':'#ff5a4577'}"></div>
+ <div class="a" style="left:398px;top:${cy-142}px;width:284px;height:284px;border-radius:50%;background:${url(l.ph)} center/${i==0?'112%':i==1?'150%':'cover'} #000;border:6px solid #05060c"></div>
+ 
+ <div class="a" style="left:290px;right:290px;top:${cy+158}px;text-align:center;font-size:23px;line-height:27px"><b class=gold style="font-size:32px;line-height:34px">${l.n}</b><br>${l.h} <b style="color:#7bd9a2">+3</b></div>
+ <div class="a" style="left:352px;top:${cy-54}px;width:108px;height:108px;border-radius:50%;background:#1a1204;border:5px solid #f0b54a;display:grid;place-items:center;font-size:58px;font-weight:700;color:#ffd98a">${l.b}</div>
+ <div class="a" style="left:620px;top:${cy-54}px;width:108px;height:108px;border-radius:50%;background:#210806;border:5px solid #ff5a45;display:grid;place-items:center;font-size:58px;font-weight:700;color:#ffb0a3">${l.a}</div>`;
+ l.m.forEach((k,j)=>s+=card(k,(l.m.length>1?24+j*122:90),cy-137+(l.m.length>1?(j?10:-10):0),190));
+ l.f.forEach((k,j)=>s+=card(k,1080-190-(l.f.length>1?24+(1-j)*122:90),cy-137+(l.f.length>1?(j?10:-10):0),190));});
+ return s+`<div class="a" style="left:0;right:0;top:1392px;height:528px;background:linear-gradient(#0a0e18,#05060c);border-top:3px solid #f0b54a55"></div>`+head()+hand(1424,216)+foot},
+3(){ // Astrolabe : noir et or gravé, comme les boosters
+ let g=`<svg class="a" width="1080" height="1920" fill="none" stroke="#c9973f">`;
+ for(const r of [330,470,610,760])g+=`<circle cx="540" cy="742" r="${r}" opacity=".22" stroke-width="2"/>`;
+ for(let i=0;i<144;i++){const a=i*Math.PI/72,r=i%6?14:30;g+=`<line x1="${540+610*Math.cos(a)}" y1="${742+610*Math.sin(a)}" x2="${540+(610-r)*Math.cos(a)}" y2="${742+(610-r)*Math.sin(a)}" opacity=".3" stroke-width="2"/>`}
+ const X=[182,540,898];
+ X.forEach((x,i)=>{for(let k=0;k<60;k++){const a=k*Math.PI/30,r=k%5?10:20;g+=`<line x1="${x+158*Math.cos(a)}" y1="${742+158*Math.sin(a)}" x2="${x+(158-r)*Math.cos(a)}" y2="${742+(158-r)*Math.sin(a)}" stroke-width="3"/>`}
+  g+=`<circle cx="${x}" cy="742" r="164" stroke-width="4"/><line x1="${x}" y1="578" x2="${x}" y2="190" opacity=".5" stroke-dasharray="3 12" stroke-width="4"/><line x1="${x}" y1="906" x2="${x}" y2="1330" opacity=".8" stroke-dasharray="3 12" stroke-width="4"/>`});
+ g+='</svg>';let s=stars(60)+g;
+ L.forEach((l,i)=>{const x=X[i],w=186;
+ s+=`<div class="a" style="left:${x-134}px;top:608px;width:268px;height:268px;border-radius:50%;background:${url(l.ph)} center/${i==0?'112%':i==1?'150%':'cover'} #000;box-shadow:inset 0 0 40px #000"></div><div class="a" style="left:${x-134}px;top:608px;width:268px;height:268px;border-radius:50%;background:#05060c8c;text-align:center;padding-top:88px"><div style="font-size:29px;font-weight:700" class=gold>${l.n}</div><div style="font-size:20px;line-height:23px;padding:4px 34px 0">${l.h} <b style="color:#7bd9a2">+3</b></div></div>`;
+ const pl=(v,y,c)=>`<div class="a" style="left:${x-62}px;top:${y}px;width:124px;height:84px;border-radius:16px;background:#0a0a0c;border:4px solid ${c};display:grid;place-items:center;font-size:60px;font-weight:700;color:${c}">${v}</div>`;
+ l.f.forEach((k,j)=>s+=card(k,x-w/2+(l.f.length>1?(j?56:-56):0),268+(l.f.length>1?(j?14:-14):0),w,{st:'border-color:#c9973f;'}));
+ l.m.forEach((k,j)=>s+=card(k,x-w/2+(l.m.length>1?(j?56:-56):0),958+(l.m.length>1?(j?14:-14):0),w,{st:'border-color:#c9973f;'}));
+ s+=pl(l.a,546,l.a>l.b?'#ff7b62':'#8a8f9c')+pl(l.b,854,l.b>l.a?'#f0b54a':'#8a8f9c');});
+ return s+`<div class="a" style="left:0;right:0;top:1392px;height:528px;background:#05060c;border-top:3px solid #c9973f"></div>`+head()+hand(1424,216)+foot}};
+document.getElementById('s').innerHTML=V[new URLSearchParams(location.search).get('s')||1]();
+</script>

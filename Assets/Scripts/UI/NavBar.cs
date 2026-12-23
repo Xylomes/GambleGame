@@ -62,7 +62,7 @@ public class NavBar : MonoBehaviour
             home.ToggleMissions();
             return;
         }
-        if (i == Combat && SkyMap.ConquestOpen) { GameManager.I.Show<ConquestScreen>(); return; }
+        if (i == Combat && SkyMap.ConquestOpen) { GameManager.I.Show<DeckScreen>(); return; }
         if (i == Combat && SkyMap.InProgress)
         {
             tabs[i].button.Wiggle();

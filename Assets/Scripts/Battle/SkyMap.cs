@@ -18,13 +18,20 @@ public struct BattleReward
 public static class SkyMap
 {
     public const int LevelsPerZone = 10;
-    public const int CardsToUnlock = 50;   // cartes différentes à posséder pour pouvoir jouer au combat (demande de l'utilisateur)
-    public static bool InProgress => true;   // combats fermés pour une refonte (demande de l'utilisateur, 23/12/2026) : mettre false pour les rouvrir
-    public static bool Unlocked => !InProgress && Save.UniqueOwned >= CardsToUnlock;
-    // Essai de refonte « Conquête » : le bouton COMBAT l'ouvre seulement en cheat mode, après la commande /combat <mot de passe>
-    const string ConquestPref = "conquest_test";
-    public static bool ConquestOpen => SettingsScreen.CheatMode && PlayerPrefs.GetInt(ConquestPref, 0) == 1 && Save.UniqueOwned >= Conquest.DeckSize;
-    public static void OpenConquest() { PlayerPrefs.SetInt(ConquestPref, 1); PlayerPrefs.Save(); }
+    // APK pour un ami (demande de l'utilisateur, 23/12/2026) : pas de cheat mode, et Conquête à la place de l'ancien combat.
+    // VERSION_AMI est ajouté seulement pendant la fabrication de cette APK (voir Docs/Architecture.md) : le jeu normal ne change pas.
+#if VERSION_AMI
+    public static readonly bool FriendBuild = true;
+#else
+    public static readonly bool FriendBuild = false;
+#endif
+    public static int CardsToUnlock => FriendBuild ? Conquest.DeckSize : 50;   // cartes différentes à posséder pour pouvoir jouer au combat (demande de l'utilisateur)
+    public static bool InProgress => false;   // true = combats fermés (« Work in progress ») ; rouverts le 23/12/2026 en attendant la refonte
+    public static bool Unlocked => !InProgress && !FriendBuild && Save.UniqueOwned >= CardsToUnlock;
+    // Essai de refonte « Conquête », caché : en cheat mode, la commande /combat <mot de passe> met ce combat à la place de l'ancien (et inversement)
+    const string ConquestPref = "conquest_on";
+    public static bool ConquestOpen => (FriendBuild || SettingsScreen.CheatMode && PlayerPrefs.GetInt(ConquestPref, 0) == 1) && Save.UniqueOwned >= Conquest.DeckSize;
+    public static bool ToggleConquest() { bool on = PlayerPrefs.GetInt(ConquestPref, 0) == 0; PlayerPrefs.SetInt(ConquestPref, on ? 1 : 0); PlayerPrefs.Save(); return on; }
     static readonly int[] PackLevels = { 3, 6, 9 };   // 1er passage : un booster normal
 
     // En français, comme dans la sauvegarde : à traduire (Lang.T) seulement à l'affichage.
