@@ -18,6 +18,7 @@ public class PackView : MonoBehaviour
     bool registered;
 
     public RectTransform rt => (RectTransform)transform;
+    public Color Tint { set { view3D.color = value; top3D.color = value; } }   // assombri sur les côtés du carrousel
 
     void OnEnable()
     {

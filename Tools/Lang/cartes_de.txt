@@ -1,0 +1,664 @@
+star:sun|Sonne|Jede Sekunde verwandelt sie 4 Millionen Tonnen Materie in Licht.
+planet:mercury|Merkur|Tagsüber wird man gebraten, nachts friert man ein. Dafür gibt es keine Jacke.
+planet:venus|Venus|Unter ihren Säurewolken ist es heißer als in einem Pizzaofen.
+planet:earth|Erde|Der einzige bekannte Planet, auf dem jemand Planetenkarten sammelt.
+moon:moon|Mond|Zwölf Menschen sind auf ihm gelaufen. Ihre Fußspuren sind noch da.
+planet:mars||Unter seinem roten Staub steht der höchste Vulkan des Sonnensystems.
+moon:phobos||Er kommt dem Mars jedes Jahr etwas näher. Eines Tages wird er zerbrechen.
+moon:deimos|Deimos|So klein, dass du ihn an einem Tag mit dem Fahrrad umrunden könntest.
+dwarf:ceres|Ceres|Die Königin des Asteroidengürtels trägt Flecken aus leuchtendem Salz.
+planet:jupiter||Sein Großer Roter Fleck ist ein Sturm, breiter als die Erde.
+moon:io||Die vulkanischste Welt, die wir kennen: Ihre Vulkane ruhen nie.
+moon:europa|Europa|Unter ihrem Eis schläft ein Ozean, größer als alle Meere der Erde.
+moon:ganymede|Ganymed|Der größte Mond des Sonnensystems. Größer als Merkur!
+moon:callisto|Kallisto|Von oben bis unten voller Krater: Nichts hat ihre Vergangenheit ausgelöscht.
+planet:saturn|Saturn|Seine Ringe sind Milliarden von Eiswürfeln, die im Kreis tanzen.
+moon:mimas||Ein riesiger Krater lässt ihn wie eine Raumstation aus dem Kino aussehen.
+moon:enceladus|Enceladus|Seine Geysire spritzen Salzwasser bis in den Weltraum.
+moon:rhea|Rhea|Eine Kugel aus Eis und Fels, kalt wie eine riesige Gefriertruhe.
+moon:titan||Hier regnet es Methan auf Seen aus Methan. Ganz schön stimmungsvoll.
+moon:iapetus|Iapetus|Eine Seite weiß wie Schnee, die andere schwarz wie Kohle.
+planet:uranus||Er rollt auf der Seite liegend um die Sonne, wie eine Murmel.
+moon:miranda||Auf ihr gibt es eine 20 km hohe Klippe. Vorsicht, Stufe!
+moon:titania||Der größte Uranusmond trägt den Namen einer Feenkönigin.
+planet:neptune|Neptun|Hier wehen die schnellsten Winde des Sonnensystems.
+moon:triton||Er kreist verkehrt herum um Neptun. Ein Rebell von anderswo.
+dwarf:pluto|Pluto|Er ist kein Planet mehr, aber sein Herz aus Eis ist gut zu sehen.
+moon:charon||So groß neben Pluto, dass sich beide umeinander drehen.
+dwarf:haumea|Haumea|Er dreht sich so schnell, dass er wie ein Rugbyball gestreckt ist.
+dwarf:makemake|Makemake|Kurz nach Ostern entdeckt, trägt er den Namen eines Gottes der Osterinsel.
+dwarf:eris|Eris|Wegen ihr hat Pluto seinen Planetentitel verloren.
+moon:amalthea|Amalthea|Röter als alles andere im Sonnensystem, umrundet sie Jupiter in unter 12 Stunden.
+moon:hyperion|Hyperion|Ein Riesenschwamm, der ziellos taumelt und nie den gleichen Takt hält.
+moon:tethys|Tethys|Fast ganz aus Eis und von einer 2.000 km langen Schlucht gespalten.
+moon:dione|Dione|Ihre Eisklippen leuchten wie Kreidestriche auf einer Tafel.
+moon:phoebe|Phoebe|Sie kreist verkehrt herum um Saturn: wohl eine eingefangene Reisende.
+moon:janus||Alle vier Jahre tauscht er mit seinem Nachbarn Epimetheus die Bahn.
+moon:epimetheus|Epimetheus|Er teilt sich fast denselben Weg mit Janus, ohne je mit ihm zusammenzustoßen.
+moon:pan||Er sieht aus wie ein Ravioli und hält eine Lücke in Saturns Ringen frei.
+moon:atlas||Eine fliegende Untertasse aus Eis, die den Staub der Ringe aufsammelt.
+moon:prometheus|Prometheus|Im Vorbeiziehen zeichnet er feine Wellen in Saturns F-Ring.
+moon:pandora|Pandora|Mit Prometheus hütet sie den F-Ring wie zwei Schäfer ihre Herde.
+moon:daphnis||Kaum größer als eine Stadt, türmt er in den Ringen über einen Kilometer hohe Wellen auf.
+moon:helene|Helene|Sie läuft Dione auf derselben Bahn stets voraus und wird nie eingeholt.
+moon:ariel||Der hellste der Uranusmonde, durchzogen von langen eisigen Schluchten.
+moon:umbriel||Der dunkelste der großen Uranusmonde trägt einen rätselhaften hellen Ring.
+moon:oberon|Oberon|Er trägt den Namen des Feenkönigs und einen 11 km hohen Berg.
+moon:proteus|Proteus|So dunkel, dass er erst beim Vorbeiflug der Sonde Voyager 2 entdeckt wurde.
+moon:nix||Eine kleine Eiskartoffel, die um Pluto und Charon kreist.
+moon:dimorphos||2022 rammte ihn die Sonde DART mit Absicht, um ihn abzulenken. Auftrag erfüllt.
+asteroid:vesta||Am Boden ihres größten Kraters steht ein 22 km hoher Berg.
+asteroid:pallas||Ihre Bahn ist so geneigt, dass noch keine Sonde sie besucht hat.
+asteroid:hygiea|Hygiea|Fast rund: Sie könnte eines Tages der kleinste Zwergplanet werden.
+asteroid:gaspra||Der erste Asteroid, den eine Sonde aus der Nähe fotografiert hat.
+asteroid:ida||Der erste Asteroid, bei dem ein Mond gefunden wurde: der winzige Dactyl.
+asteroid:mathilde|Mathilde|Schwarz wie Kohle, mit riesigen Kratern für ihre Größe.
+asteroid:eros|Eros|Der erste Asteroid, auf dem eine Sonde gelandet ist, im Jahr 2001.
+asteroid:itokawa||Ein Schutthaufen in Erdnussform. Eine Sonde brachte ein paar Körner mit.
+asteroid:ryugu||Ein Kreisel aus schwarzem Gestein. Eine Prise davon kam 2020 zur Erde.
+asteroid:bennu|Bennu|Als die Sonde ihn berührte, gab sein Boden nach wie ein Bällebad.
+asteroid:lutetia|Lutetia|Sie trägt den lateinischen Namen von Paris, wo sie entdeckt wurde.
+asteroid:steins||Ein 5 km großer geschliffener Diamant, den Rosetta auf dem Weg zu ihrem Kometen traf.
+asteroid:didymos||Sein Name bedeutet „Zwilling“: Er reist nie ohne seinen kleinen Mond Dimorphos.
+asteroid:dinkinesh||Wir hielten ihn für allein. Die Sonde Lucy fand bei ihm einen Doppelmond.
+asteroid:toutatis||Er taumelt durchs All wie ein schlecht geworfener Ball, ohne feste Achse.
+asteroid:arrokoth||Das fernste je besuchte Objekt: zwei Kugeln, zusammengeklebt wie ein Schneemann.
+comet:halley|Halleyscher Komet|Er kommt alle 76 Jahre wieder. Bis 2061: Sei pünktlich!
+comet:hale-bopp||1997 sah man ihn 18 Monate lang mit bloßem Auge: Rekord.
+comet:67p|Tschurjumow-Gerassimenko|Eine Ente aus Eis und Staub: der erste Kometenkern, auf dem ein Roboter landete.
+comet:shoemaker-levy-9||In 21 Stücke zerbrochen, stürzte er vor den Augen der ganzen Welt auf Jupiter.
+comet:tempel-1||2005 schoss eine Sonde ein Projektil auf ihn, um in sein Inneres zu blicken.
+comet:hartley-2||Ein kleiner Eisknochen, der Strahlen aus Kohlendioxid spuckt.
+comet:wild-2||Die Sonde Stardust flog durch seine Koma und brachte Staub zur Erde.
+comet:borrelly||Ein Kern wie ein Kegel, eines der dunkelsten Objekte im Sonnensystem.
+comet:hyakutake||Sein Schweif war fast viermal so lang wie der Abstand von der Erde zur Sonne.
+comet:mcnaught||Der hellste Komet seit 40 Jahren, mit Fächerschweif am Südhimmel.
+comet:neowise||Im Juli 2020 konnte man ihn mit bloßem Auge vom Garten aus bewundern.
+comet:tsuchinshan-atlas||Aus der fernen Oortschen Wolke erhellte er im Oktober 2024 den Abendhimmel.
+comet:borisov||Der erste bekannte Komet aus einem anderen Sonnensystem. Er ist nur auf der Durchreise.
+constellation:aql|Adler|Der Adler des Zeus, mit Altair, der wie ein Auge leuchtet.
+constellation:and|Andromeda|Eine an den Fels gekettete Prinzessin, bei der unsere nächste große Nachbargalaxie steht.
+constellation:ara|Altar|Der Altar, an dem sich die Götter des Olymp Treue geschworen haben sollen.
+constellation:lib|Waage|Die Waage der Gerechtigkeit, der einzige Gegenstand im Tierkreis.
+constellation:cet|Walfisch|Das Seeungeheuer, das Andromeda verschlingen sollte.
+constellation:ari|Widder|Der Widder mit dem Goldenen Vlies, das Jason mit den Argonauten suchte.
+constellation:pyx|Kompass|Der Kompass der Seeleute, um sich am Südhimmel nie zu verirren.
+constellation:boo|Bärenhüter|Der Hüter der Bären, der ihnen seit der Antike um den Pol folgt.
+constellation:cae|Grabstichel|Das Werkzeug des Graveurs: ein kleines, stilles Sternbild im Süden.
+constellation:cha|Chamäleon|Ein kleines Chamäleon, das sich ganz nah am südlichen Himmelspol versteckt.
+constellation:cnc|Krebs|Ein unauffälliger Krebs, der in seinem Herzen die Krippe hütet.
+constellation:cap|Steinbock|Halb Ziege, halb Fisch: eine der ältesten Figuren am Himmel.
+constellation:car|Kiel des Schiffs|Der Kiel eines sagenhaften Schiffs, mit Canopus, dem zweithellsten Stern.
+constellation:cas|Kassiopeia|Ein riesiges W nahe dem Pol, im Norden das ganze Jahr zu sehen.
+constellation:cen|Zentaur|Der Zentaur beherbergt Alpha Centauri, das uns nächste Sternsystem.
+constellation:cep|Kepheus|König Kepheus, Gemahl der Kassiopeia und Vater der Andromeda.
+constellation:com|Haar der Berenike|Das Haar einer Königin, den Göttern geschenkt und in Sterne verwandelt.
+constellation:cvn|Jagdhunde|Die zwei Hunde des Bärenhüters, bei denen sich die Whirlpool-Galaxie versteckt.
+constellation:aur|Fuhrmann|Ein Fuhrmann, der eine Ziege trägt: Capella leuchtet auf seiner Schulter.
+constellation:col|Taube|Die Taube, die mit einem Olivenzweig zu Noahs Arche zurückkam.
+constellation:cir|Zirkel|Der Zirkel des Geometers, eines der kleinsten Sternbilder.
+constellation:crv|Rabe|Der Rabe des Apollon, für eine Lüge bestraft.
+constellation:crt|Becher|Der Becher des Apollon, auf dem Rücken der Wasserschlange.
+constellation:cra|Südliche Krone|Eine Sternenkrone zu Füßen des Schützen.
+constellation:crb|Nördliche Krone|Ein Halbkreis aus Sternen: die Krone der Prinzessin Ariadne.
+constellation:cru|Kreuz des Südens|Das kleinste der 88 Sternbilder und das berühmteste am Südhimmel.
+constellation:cyg|Schwan|Ein Schwan, der die Milchstraße entlangfliegt, mit Deneb am Schwanz.
+constellation:del|Delfin|Ein kleiner Delfin, der aus der Milchstraße springt.
+constellation:dor|Schwertfisch|Ein Goldfisch am Himmel, der die Große Magellansche Wolke hütet.
+constellation:dra|Drache|Ein Drache, der sich um den Himmelsnordpol windet.
+constellation:sct|Schild|Ein Schild voller Sterne zu Ehren eines Königs von Polen.
+constellation:eri|Eridanus|Ein Fluss aus Sternen, der vom Orion bis zum Südhimmel fließt.
+constellation:sge|Pfeil|Ein kleiner Pfeil, zum Adler hin abgeschossen.
+constellation:for|Chemischer Ofen|Ein Ofen für Chemiker: Hier machte Hubble sein tiefstes Foto.
+constellation:gem|Zwillinge|Castor und Pollux, Zwillingsbrüder, die nebeneinander leuchten.
+constellation:cam|Giraffe|Eine riesige Giraffe, so blass, dass man sie kaum erahnt.
+constellation:cma|Großer Hund|Orions großer Hund mit Sirius, dem hellsten Stern der Nacht.
+constellation:uma|Großer Bär|Hier steht der Große Wagen, der den Weg zum Polarstern zeigt.
+constellation:gru|Kranich|Ein Kranich mit langem Hals, der über den Südhimmel fliegt.
+constellation:her|Herkules|Der Held der zwölf Aufgaben, mit dem schönsten Sternhaufen des Nordens.
+constellation:hor|Pendeluhr|Eine Pendeluhr, die am Südhimmel hängt.
+constellation:hya|Wasserschlange|Eine lange Wasserschlange: das größte der 88 Sternbilder.
+constellation:hyi|Kleine Wasserschlange|Eine kleine Wasserschlange zwischen den beiden Magellanschen Wolken.
+constellation:ind|Indianer|Ein indigener Jäger, erdacht von niederländischen Seefahrern.
+constellation:lac|Eidechse|Eine kleine Eidechse, die zwischen Schwan und Andromeda huscht.
+constellation:mon|Einhorn|Ein stilles Einhorn auf der Wintermilchstraße.
+constellation:lep|Hase|Ein Hase, der sich zu Füßen des Jägers Orion versteckt.
+constellation:leo|Löwe|Ein liegender Löwe, dessen Kopf ein umgedrehtes Fragezeichen bildet.
+constellation:lup|Wolf|Ein Wolf, den der Zentaur auf der Spitze seiner Lanze hält.
+constellation:lyn|Luchs|Man braucht Luchsaugen, um dieses sehr blasse Sternbild zu sehen.
+constellation:lyr|Leier|Die Leier des Orpheus mit Wega, einem der hellsten Sterne.
+constellation:ant|Luftpumpe|Eine Luftpumpe aus dem 18. Jahrhundert, verloren zwischen südlichen Sternen.
+constellation:mic|Mikroskop|Ein Mikroskop, das Werkzeug, das uns die Welt des Winzigen öffnete.
+constellation:mus|Fliege|Eine Fliege direkt unter dem Kreuz des Südens.
+constellation:oct|Oktant|Ein Instrument der Seeleute, in dem der südliche Himmelspol liegt.
+constellation:aps|Paradiesvogel|Der Paradiesvogel aus den Berichten der Seefahrer, die den Süden erkundeten.
+constellation:oph|Schlangenträger|Der Schlangenträger, das 13. Sternbild, das die Sonne durchquert.
+constellation:ori||Der riesige Jäger mit seinem Gürtel aus drei Sternen in einer Reihe.
+constellation:pav|Pfau|Ein Pfau, der am Südhimmel sein Rad schlägt.
+constellation:peg|Pegasus|Das geflügelte Pferd, leicht zu finden an seinem großen Sternenviereck.
+constellation:pic|Maler|Die Staffelei des Malers, wo ein junger Stern in einer Staubscheibe leuchtet.
+constellation:per|Perseus|Der Held, der Medusa den Kopf abschlug und Andromeda rettete.
+constellation:equ|Füllen|Das kleine Pferd, das zweitkleinste Sternbild am Himmel.
+constellation:cmi|Kleiner Hund|Orions kleiner Hund: nur zwei Sterne, darunter der helle Prokyon.
+constellation:lmi|Kleiner Löwe|Der kleine Löwe, ein Junges, das beim Großen Bären schläft.
+constellation:vul|Fuchs|Ein kleiner Fuchs, der den Hantelnebel hütet.
+constellation:umi|Kleiner Bär|Der kleine Bär mit dem Polarstern an der Schwanzspitze.
+constellation:phe|Phönix|Der Vogel, der aus seiner Asche aufersteht, am Südhimmel.
+constellation:psa|Südlicher Fisch|Der Fisch des Südens, der das Wasser des Wassermanns trinkt.
+constellation:vol|Fliegender Fisch|Ein fliegender Fisch, der aus den südlichen Meeren springt.
+constellation:psc|Fische|Zwei mit einem Band verbundene Fische, die durch den Tierkreis schwimmen.
+constellation:pup|Achterdeck|Das Heck des Argonautenschiffs auf der Milchstraße.
+constellation:nor|Winkelmaß|Lineal und Winkelmaß des Architekten in der südlichen Milchstraße.
+constellation:ret|Netz|Ein Fadenkreuz, das Visier im Instrument eines Astronomen.
+constellation:sgr|Schütze|Ein Bogenschütze, der auf das Herz unserer Galaxie zielt.
+constellation:sco|Skorpion|Ein riesiger Skorpion mit rotem Herzen: dem Überriesen Antares.
+constellation:scl|Bildhauer|Die Werkstatt des Bildhauers, abseits der Milchstraße.
+constellation:ser|Schlange|Das einzige zweigeteilte Sternbild: Kopf und Schwanz der Schlange.
+constellation:sex|Sextant|Der Sextant eines Astronomen, zwischen Löwe und Wasserschlange.
+constellation:men|Tafelberg|Der Tafelberg in Südafrika: der einzige Berg am Himmel.
+constellation:tau|Stier|Ein Stier mit rotem Auge, der die Plejaden auf der Schulter trägt.
+constellation:tel|Teleskop|Ein Teleskop am Südhimmel: gut aufgeräumt, aber sehr blass.
+constellation:tuc|Tukan|Ein Tukan mit riesigem Schnabel, der die Kleine Magellansche Wolke hütet.
+constellation:tri|Dreieck|Drei Sterne im Dreieck und eine benachbarte Spiralgalaxie.
+constellation:tra|Südliches Dreieck|Ein klares Dreieck aus Sternen nahe dem Südpol.
+constellation:aqr|Wassermann|Ein Wasserträger, der seinen Krug über eine ganze Himmelsecke gießt.
+constellation:vir|Jungfrau|Das zweitgrößte Sternbild, voller ferner Galaxien.
+constellation:vel|Segel des Schiffs|Die Segel des Schiffs Argo, vom Südwind gebläht.
+star:achernar||„Das Ende des Flusses“ dreht sich so schnell, dass er viel breiter als hoch ist.
+star:acrux||Der Fuß des Kreuzes des Südens leuchtet auf mehreren Flaggen, etwa von Australien und Brasilien.
+star:albireo|Albireo|Im Teleskop stehen ein goldener und ein blauer Stern nebeneinander: ein Juwel am Himmel.
+star:alcor|Alkor|Früher war es ein Test für gute Augen, ihn neben Mizar zu sehen.
+star:aldebaran|Aldebaran|Das rote Auge des Stiers. Die Sonde Pioneer 10 fliegt auf ihn zu: Ankunft in 2 Millionen Jahren.
+star:alioth||Der hellste Stern des Großen Wagens, in der Deichsel.
+star:alkaid|Alkaid|Er markiert die Spitze der Deichsel des Großen Wagens.
+star:alnilam||In der Mitte des Oriongürtels leuchtet er wie Hunderttausende Sonnen.
+star:alnitak||Das Ende des Oriongürtels, gleich neben dem Pferdekopfnebel.
+star:alpha-centauri|Alpha Centauri|Unsere nächsten Nachbarn: zwei gelbe Sonnen, die zusammen tanzen, und die kleine Proxima.
+star:altair|Altair|Er dreht sich in 9 Stunden einmal um sich selbst und ist dadurch ganz abgeplattet.
+star:antares|Antares|Sein Name bedeutet „Rivale des Mars“: Beide haben am Himmel dieselbe rote Farbe.
+star:arcturus|Arktur|1933 schaltete sein Licht, von einem Teleskop eingefangen, die Weltausstellung in Chicago ein.
+star:bellatrix||„Die Kriegerin“ markiert die Schulter des Orion, des Jägers am Winterhimmel.
+star:betelgeuse|Beteigeuze|Anstelle der Sonne würde er den Mars verschlucken. Eines Tages explodiert er als Supernova.
+star:canopus||Der zweithellste Stern der Nacht. Raumsonden orientieren sich an ihm.
+star:capella||„Die kleine Ziege“ ist in Wahrheit vier Sterne: zwei gelbe Riesen und zwei rote Zwerge.
+star:castor||Mit bloßem Auge ein einziger Stern. Aus der Nähe: sechs Sonnen, die sich gemeinsam drehen.
+star:deneb||So fern und doch so hell: einer der leuchtstärksten Sterne, die man mit bloßem Auge sieht.
+star:epsilon-eridani||Ein junger naher Stern, umgeben von Staubringen und mindestens einem Planeten.
+star:eta-carinae|Eta Carinae|1843 brach er aus, ohne zu sterben, und wurde einer der hellsten Sterne am Himmel.
+star:barnard|Barnards Pfeilstern|Der Stern, der am schnellsten über unseren Himmel zieht: eine Mondbreite in 180 Jahren.
+star:tabby|Tabbys Stern|Sein Licht fällt manchmal ohne Warnung um 20 %. Man sprach sogar von Außerirdischen!
+star:pistol-star|Pistolenstern|Nahe der Mitte der Milchstraße versteckt, leuchtet er wie über eine Million Sonnen.
+star:methuselah|Methusalem-Stern|Einer der ältesten bekannten Sterne: Er leuchtete schon kurz nach der Geburt des Universums.
+star:polaris|Polarstern|Er bewegt sich kaum am Himmel: Seit Jahrhunderten zeigt er Reisenden den Norden.
+star:fomalhaut||Ein großer Staubring umgibt ihn, wie ein riesiges Auge im Weltraum.
+star:gamma-cas||Die Mitte des „W“ der Kassiopeia. Er dreht sich so schnell, dass er am Äquator Gas verliert.
+star:hadar||Zusammen mit Alpha Centauri zeigt er auf das Kreuz des Südens.
+star:mimosa||Er pulsiert: Sein Licht ändert sich alle 6 Stunden ein klein wenig.
+star:mintaka||Fast genau auf dem Himmelsäquator: Man sieht ihn überall auf der Erde.
+star:mira||„Die Wunderbare“ verschwindet und erscheint alle 11 Monate wieder am Himmel.
+star:mizar||Der erste Doppelstern, der mit einem Teleskop gefunden wurde, um 1617. In Wahrheit sind es vier Sterne.
+star:pollux||Heller als sein Zwilling Castor, und ein Riesenplanet kreist um ihn.
+star:procyon|Prokyon|Sein Name bedeutet „vor dem Hund“: Er geht kurz vor Sirius auf.
+star:proxima-centauri|Proxima Centauri|Der sonnennächste Stern. Trotzdem ist er zu schwach, um ihn mit bloßem Auge zu sehen.
+star:r136a1||Der massereichste bekannte Stern, versteckt im Tarantelnebel.
+star:regulus|Regulus|Das Herz des Löwen dreht sich so schnell, dass es fast zerreißt.
+star:rho-cas|Rho Cassiopeiae|Ein sehr seltener Stern: Etwa alle 50 Jahre schleudert er die Materie von 10.000 Erden aus.
+star:rigel||Der Fuß des Orion leuchtet so hell wie 100.000 Sonnen zusammen.
+star:rs-pup||Er bläht sich alle 41 Tage auf und schrumpft wieder, und seine Blitze erhellen den Staub ringsum.
+star:sirius||Der hellste Stern der Nacht. Er verbirgt einen kleinen Begleiter: einen Weißen Zwerg.
+star:spica|Spika|„Die Kornähre“: zwei blaue Sterne, die sich in 4 Tagen umkreisen.
+star:thuban||Als die Ägypter die Pyramiden bauten, war er der Polarstern.
+star:uy-scuti||Lange der größte bekannte Stern: Hunderte Millionen Sonnen würden hineinpassen.
+star:v838-mon||2002 flammte er plötzlich auf, und sein Blitz erhellte den Staub um ihn herum.
+star:vega|Wega|Der erste fotografierte Stern, 1850. In 12.000 Jahren wird er der Polarstern sein.
+star:vy-cma||Einer der größten bekannten Sterne: Ein Flugzeug bräuchte fast 800 Jahre für eine Umrundung.
+star:wr124||Er spuckt sein Gas ins All: James Webb fotografierte dieses Feuerwerk 2023.
+star:zeta-oph|Zeta Ophiuchi|Er rast dahin und schiebt eine Gaswelle vor sich her wie der Bug eines Schiffs.
+messier:m1|Krebsnebel|Der Rest eines Sterns, der 1054 explodierte. Chinesische Astronomen sahen ihn am helllichten Tag.
+messier:m2||Eine Kugel aus 150.000 Sternen, die zu den ältesten der Galaxie gehören.
+messier:m3||Ein Schwarm aus einer halben Million Sternen, alle fast gleichzeitig entstanden.
+messier:m4||Einer der uns nächsten Kugelsternhaufen, gleich neben dem Stern Antares.
+messier:m5||Mit 13 Milliarden Jahren ist er fast so alt wie das Universum.
+messier:m6|Schmetterlingshaufen|Schau genau hin: Seine Sterne bilden einen Schmetterling mit offenen Flügeln.
+messier:m7|Ptolemäus-Haufen|Mit bloßem Auge sichtbar: Schon Ptolemäus notierte ihn vor fast 2.000 Jahren.
+messier:m8|Lagunennebel|Eine so große Sternenwiege, dass man sie bei dunklem Himmel mit bloßem Auge sieht.
+messier:m9||Hinter Staubwolken versteckt, wirkt er schwächer, als er wirklich ist.
+messier:m10||Eine Stadt aus 100.000 Sternen, die um die Mitte der Galaxie kreist.
+messier:m11|Wildentenhaufen|Seine hellsten Sterne bilden ein V, wie Enten im Flug.
+messier:m12||Er hat viele seiner kleinen Sterne verloren, die Milchstraße hat sie ihm entrissen.
+messier:m13|Herkuleshaufen|1974 schickten wir ihm eine Funkbotschaft. Sie kommt in 25.000 Jahren an.
+messier:m14||1938 flammte dort ein Stern auf, doch niemand bemerkte es bis 1964.
+messier:m15||Sein Kern ist so dicht, dass er vielleicht ein Schwarzes Loch verbirgt.
+messier:m16|Adlernebel|In seinen Säulen der Schöpfung werden gerade Sterne geboren.
+messier:m17|Omeganebel|Auch Schwanennebel genannt: Er sieht aus wie ein schwimmender Schwan.
+messier:m18||Eine kleine Gruppe junger Sterne, zwischen berühmten Nachbarn oft vergessen.
+messier:m19||Einer der flachsten Kugelsternhaufen, wie ein leicht gedrückter Ball.
+messier:m20|Trifidnebel|Drei dunkle Bänder teilen ihn wie eine Torte in drei Stücke.
+messier:m21||Ein Haufen sehr junger Sterne, erst vor wenigen Millionen Jahren entstanden.
+messier:m22||Einer der hellsten Kugelsternhaufen am Himmel. Er verbirgt zwei Schwarze Löcher.
+messier:m23||Eine Gruppe von etwa hundert Sternen, mit dem Fernglas leicht zu finden.
+messier:m24|Sagittarius-Wolke|Ein Fenster im Staub: Tausende Sterne aus einem Arm unserer Galaxie.
+messier:m25||Ein Haufen, hell genug fürs bloße Auge, weitab der Städte.
+messier:m26||Ein kleiner, stiller Haufen im Schild, einem Sternbild zu Ehren eines Königs.
+messier:m27|Hantelnebel|Der erste entdeckte Planetarische Nebel: der letzte Atemzug eines Sterns.
+messier:m28||Der erste Kugelsternhaufen mit einem Pulsar: ein Stern, der sich 300-mal pro Sekunde dreht.
+messier:m29||Wegen seiner Form wird er „Kühlturm“ genannt.
+messier:m30||Im Lauf der Jahrmilliarden haben sich seine Sterne in der Mitte zusammengedrängt.
+messier:m31|Andromedagalaxie|Das fernste mit bloßem Auge sichtbare Objekt. In 4,5 Milliarden Jahren stößt sie mit unserer Galaxie zusammen.
+messier:m32||Eine kleine Galaxie direkt bei Andromeda, die ihr wohl Sterne gestohlen hat.
+messier:m33|Dreiecksgalaxie|Die drittgrößte Galaxie unserer Gruppe, nach Andromeda und unserer eigenen.
+messier:m34||Ein Haufen junger Sterne im Perseus, hübsch im Fernglas.
+messier:m35||Ganz in der Nähe versteckt sich ein viel fernerer Haufen: NGC 2158.
+messier:m36||Seine Sterne sind etwa 25 Millionen Jahre alt: kosmische Babys.
+messier:m37||Der reichste der drei Haufen im Fuhrmann, mit über 500 Sternen.
+messier:m38||Seine Sterne bilden ein schräges Kreuz oder den griechischen Buchstaben Pi.
+messier:m39||Ein naher, lockerer Haufen im Schwan, herrlich im Fernglas.
+messier:m40||Messier suchte einen Nebel. Er fand ... zwei Sterne. Er behielt sie trotzdem.
+messier:m41||Direkt unter Sirius: Vielleicht kannte ihn schon Aristoteles.
+messier:m42|Orionnebel|Eine Sternenwiege, mit bloßem Auge sichtbar, im Schwert des Orion.
+messier:m43||Ein kleiner Nebel, durch ein dunkles Band vom großen Orionnebel getrennt.
+messier:m44|Krippe|Ein Bienenstock aus Sternen, mit bloßem Auge sichtbar und seit der Antike bekannt.
+messier:m45|Plejaden|Die Sieben Schwestern: Mit bloßem Auge sieht man sechs oder sieben, doch es sind über tausend.
+messier:m46||Davor liegt ein Planetarischer Nebel, doch die beiden haben nichts miteinander zu tun.
+messier:m47||Messier irrte sich bei der Position: Fast 200 Jahre lang galt er als verschollen.
+messier:m48||Noch ein Haufen, der durch einen Fehler Messiers „verloren“ ging und viel später gefunden wurde.
+messier:m49||Die hellste Galaxie im Virgo-Haufen.
+messier:m50||Ein herzförmiger Haufen, versteckt im Einhorn.
+messier:m51|Whirlpool-Galaxie|Eine perfekte Spirale, die einer kleinen Nachbargalaxie die Hand reicht.
+messier:m52||Ein reicher Haufen in der Kassiopeia, gleich neben dem Blasennebel.
+messier:m53||Einer der Kugelsternhaufen, die am weitesten vom Zentrum unserer Galaxie entfernt sind.
+messier:m54||Er gehört nicht zu uns: Er stammt aus einer kleinen Galaxie, die die Milchstraße verschluckt hat.
+messier:m55||Ein weit ausgebreiteter Kugelsternhaufen, auf der Südhalbkugel leicht im Fernglas zu sehen.
+messier:m56||Ein bescheidener Haufen zwischen zwei hellen Sternen von Leier und Schwan.
+messier:m57|Ringnebel|Ein Gasring, von einem sterbenden Stern ausgeblasen. Er sieht aus wie ein kosmischer Donut.
+messier:m58||Eine der wenigen Balkenspiralgalaxien im Virgo-Haufen.
+messier:m59||Eine Kugel aus Milliarden alter Sterne im Virgo-Haufen.
+messier:m60||Eine Riesengalaxie mit einer kleinen Spirale als Nachbarin, NGC 4647.
+messier:m61||Eine der Galaxien, in denen man die meisten Supernovae gesehen hat.
+messier:m62||Ein Kugelsternhaufen, vom nahen Zentrum der Galaxie verformt.
+messier:m63|Sonnenblumengalaxie|Ihre fleckigen Arme sehen aus wie die Kerne einer Sonnenblume.
+messier:m64|Blaues-Auge-Galaxie|Ein Band aus dunklem Staub verpasst ihr ein blaues Auge.
+messier:m65||Mit M66 und NGC 3628 bildet sie das berühmte Leo-Triplett.
+messier:m66||Die größte im Leo-Triplett, von ihren Nachbarinnen leicht verformt.
+messier:m67||Einer der ältesten offenen Haufen: etwa 4 Milliarden Jahre, wie die Sonne.
+messier:m68||Ein alter Haufen in der Wasserschlange, fast ohne Metalle: Materie aus der Frühzeit des Universums.
+messier:m69||Ein metallreicher Kugelsternhaufen, ganz nah am Zentrum der Galaxie.
+messier:m70||Beim Blick auf ihn wurde 1995 der Komet Hale-Bopp entdeckt.
+messier:m71||Offener Haufen oder Kugelsternhaufen? Lange wurde gestritten. Es ist ein Kugelsternhaufen.
+messier:m72||Ein schwacher, ferner Haufen am Rand des Wassermanns.
+messier:m73||Vier Sterne, die wie Freunde wirken ... aber in Wahrheit weit voneinander entfernt sind.
+messier:m74||Eine perfekte Spirale von vorn, wegen ihrer Blässe „Phantomgalaxie“ genannt.
+messier:m75||Einer der dichtesten Kugelsternhaufen überhaupt.
+messier:m76|Kleiner Hantelnebel|Einer der schwächsten Messier-Nebel, Kleiner Hantelnebel genannt.
+messier:m77||Ihr Herz strahlt wie ein Leuchtturm: Ein riesiges Schwarzes Loch verschlingt dort Materie.
+messier:m78||Ein Nebel, der nicht selbst leuchtet: Er spiegelt das Licht naher Sterne.
+messier:m79||Ein Kugelsternhaufen, der vielleicht aus einer von uns verschluckten Zwerggalaxie stammt.
+messier:m80||1860 leuchtete dort ein Stern plötzlich so hell wie der ganze Haufen.
+messier:m81|Bodes Galaxie|Eine große, leicht sichtbare Spirale, 1774 von Johann Bode entdeckt.
+messier:m82|Zigarrengalaxie|Sie bildet etwa zehnmal schneller Sterne als unsere Galaxie.
+messier:m83|Südl. Feuerradgalaxie|Das Südliche Feuerrad: Sechs Supernovae hat man dort schon gesehen.
+messier:m84||Eine Galaxie, die aus ihrer Mitte zwei Materiestrahlen spuckt.
+messier:m85||Die nördlichste Galaxie des Virgo-Haufens.
+messier:m86||Sie rast auf uns zu, anders als fast alle anderen Galaxien.
+messier:m87||Ihr riesiges Schwarzes Loch wurde 2019 als erstes überhaupt fotografiert.
+messier:m88||Eine der schönsten Spiralen im Virgo-Haufen.
+messier:m89||Eine fast vollkommen runde Galaxie.
+messier:m90||Eine Spirale, die ihr Gas verloren hat: Sie bildet kaum noch Sterne.
+messier:m91||Messiers letztes Rätsel: Erst 1969 wurde sie identifiziert.
+messier:m92||Heller, als man denkt, doch immer im Schatten seines Nachbarn M13.
+messier:m93||Ein Haufen in Form einer Pfeilspitze, im Achterdeck.
+messier:m94||Eine Galaxie mit zwei Ringen, in den Jagdhunden.
+messier:m95||Eine Balkenspirale, deren Herz von einem Ring junger Sterne umgeben ist.
+messier:m96||Die hellste einer kleinen Galaxiengruppe im Löwen.
+messier:m97|Eulennebel|Zwei dunkle Flecken geben ihm große Eulenaugen.
+messier:m98||Eine fast von der Kante gesehene Spirale, die auf uns zurast.
+messier:m99||Eine schiefe Spirale, bei der ein Arm länger ist als der andere.
+messier:m100||Eine der größten Galaxien im Virgo-Haufen, von vorn gesehen.
+messier:m101|Feuerradgalaxie|Eine riesige Spirale, fast doppelt so breit wie die Milchstraße.
+messier:m102||Messier selbst zweifelte an seiner Sichtung: Bis heute wird gestritten, was es ist.
+messier:m103||Ein kleiner Haufen in der Kassiopeia, der letzte, den Messier selbst eintrug.
+messier:m104|Sombrerogalaxie|Mit ihrem Staubring sieht sie aus wie ein mexikanischer Hut.
+messier:m105||Eine elliptische Galaxie, lange nach Messiers Tod in die Liste aufgenommen.
+messier:m106||Sie hat zwei zusätzliche Arme, die man nur im Röntgen- und Radiolicht sieht.
+messier:m107||Der letzte Kugelsternhaufen im Katalog, 1947 hinzugefügt.
+messier:m108||Eine Galaxie von der Kante, am Himmel ganz nah beim Eulennebel.
+messier:m109||Die letzte Galaxie der Liste, mit einem schön geraden Balken in der Mitte.
+messier:m110||Andromedas zweite kleine Nachbarin, der allerletzte Eintrag im Katalog.
+caldwell:c1||Einer der ältesten Sternhaufen der Galaxie: fast 7 Milliarden Jahre alt.
+caldwell:c2|Fliegennebel|Ein sterbender Stern blies zwei Gasflügel aus: die kosmische Fliege zum Anzug.
+caldwell:c3||Eine schwache, stark geneigte Spiralgalaxie, fast im Profil zu sehen.
+caldwell:c4|Irisnebel|Eine blaue Staubblume, von einem Stern in ihrem Herzen beleuchtet.
+caldwell:c5|Verborgene Galaxie|Sie wäre eine der hellsten Galaxien am Himmel, würde unser eigener Staub sie nicht verdecken.
+caldwell:c6|Katzenaugennebel|Ringe und Blasen aus Gas, wie ein Katzenauge, das uns anstarrt.
+caldwell:c7||Eine benachbarte Spiralgalaxie voller rosa Zonen, in denen Sterne entstehen.
+caldwell:c8||Ein kleiner Sternhaufen, versteckt in den Staubwolken der Kassiopeia.
+caldwell:c9|Höhlennebel|Ein Schatten dringt in diese leuchtende Wolke ein, wie der Eingang einer Höhle.
+caldwell:c10||Ein Schwarm junger blauer Sterne, perfekt für ein kleines Teleskop.
+caldwell:c11|Blasennebel|Ein Riesenstern bläst so stark, dass er eine mehrere Lichtjahre große Gasblase aufgepustet hat.
+caldwell:c12|Feuerwerksgalaxie|Zehn Supernovae in einem Jahrhundert: ein echtes Feuerwerk.
+caldwell:c13|Eulenhaufen|Zwei helle Sterne sind die Augen: Manche sehen eine Eule, andere E.T.
+caldwell:c14|Doppelhaufen im Perseus|Zwei Sternhaufen nebeneinander, weitab der Städte mit bloßem Auge sichtbar.
+caldwell:c15|Blinkender Nebel|Schau ihn an, dann daneben: Er verschwindet und kommt wieder, als würde er blinzeln.
+caldwell:c16||Ein in der Eidechse verstreuter Sternhaufen, klein, aber reizend.
+caldwell:c17||Eine kleine Begleitgalaxie von Andromeda, die keine Sterne mehr bildet.
+caldwell:c18||Eine kleine Nachbarin von Andromeda, die noch ein paar Sterne bildet.
+caldwell:c19|Kokonnebel|Ein Nest aus rosa Gas am Ende einer langen dunklen Spur, in dem Sterne schlüpfen.
+caldwell:c20|Nordamerikanebel|Seine Form erinnert an Nordamerika, samt Golf von Mexiko.
+caldwell:c21||Eine irreguläre Galaxie, die mit Volldampf Sterne bildet, wie ein Freudenfeuer.
+caldwell:c22|Blauer Schneeballnebel|In einem kleinen Teleskop sieht er aus wie ein bläulicher Schneeball.
+caldwell:c23||Genau von der Kante gesehen, ähnelt sie unserer Milchstraße von außen.
+caldwell:c24|Perseus A|Eine Riesengalaxie, deren Schwarzes Loch das Gas schwingen lässt: der tiefste bekannte Ton im Universum.
+caldwell:c25|Intergalaktischer Wanderer|Ein so ferner Sternhaufen, dass man glaubte, er fliehe aus unserer Galaxie.
+caldwell:c26||Eine Galaxie, dünn wie eine Klinge, genau von der Kante gesehen.
+caldwell:c27|Sichelnebel|Ein Riesenstern blies diese Gashülle in Form einer Mondsichel aus.
+caldwell:c28||Ein alter Sternhaufen, so locker, dass man ihn am besten im Fernglas sieht.
+caldwell:c29||Eine große Spiralgalaxie mit sehr hellem Herzen, in den Jagdhunden.
+caldwell:c30||Manchmal nennt man sie den Zwilling unserer Milchstraße.
+caldwell:c31|Flammensternnebel|Ein aus dem Orion geschleuderter Stern durchquert diese Wolke und lässt sie lodern.
+caldwell:c32|Walgalaxie|Eine Galaxie von der Seite, geformt wie ein Wal, gefolgt von ihrem Kalb, NGC 4627.
+caldwell:c33|Östlicher Schleiernebel|Die spitzenfeinen Überreste eines Sterns, der vor rund 10.000 Jahren explodierte.
+caldwell:c34|Westlicher Schleiernebel|Hexenbesen genannt: Diese Gasspitze streift einen hellen Stern.
+caldwell:c35||Die größte Galaxie im Coma-Haufen, mit einem riesigen Schwarzen Loch im Herzen.
+caldwell:c36||Eine Spirale mit zerfransten Armen, übersät mit rosa Wolken.
+caldwell:c37||Ein unauffälliger Sternhaufen im Fuchs.
+caldwell:c38|Nadelgalaxie|Eine der dünnsten Galaxien am Himmel: eine Lichtnadel, von der Kante gesehen.
+caldwell:c39|Eskimonebel|Von der Erde aus wirkt er wie ein Gesicht in einer Pelzkapuze.
+caldwell:c40||Eine ruhige Spiralgalaxie im Sternbild Löwe.
+caldwell:c41|Hyaden|Der erdnächste Sternhaufen: Er bildet den Kopf des Stiers.
+caldwell:c42||Ein Kugelsternhaufen, weit draußen im Halo unserer Galaxie verloren.
+caldwell:c43|Kleiner Sombrero|Von der Kante gesehen, sieht sie aus wie eine kleine Sombrerogalaxie.
+caldwell:c44||Eine Spiralgalaxie mit einem langen Sternenbalken, wie ein gestrecktes S.
+caldwell:c45||Eine Galaxie mit einem Ring junger Sterne rund um ihr Herz.
+caldwell:c46|Hubbles Variabler Nebel|Er ändert in Wochen seine Form: Schatten ziehen vor seinem Stern vorbei.
+caldwell:c47||Ein dichter Kugelsternhaufen im kleinen Delfin.
+caldwell:c48||Eine Galaxie mit glattem Herzen, umgeben von feinen, zerstückelten Armen.
+caldwell:c49|Rosettennebel|Eine riesige Rose aus rotem Gas mit ganz jungen Sternen im Herzen.
+caldwell:c50|Rosettenhaufen|Die hellen Sterne, die den Rosettennebel zum Leuchten bringen.
+caldwell:c51||Eine so saubere und ruhige Zwerggalaxie, dass sie als Lineal für Entfernungen dient.
+caldwell:c52||Eine große elliptische Galaxie, rund und hell, in der Jungfrau.
+caldwell:c53|Spindelgalaxie|Eine Galaxie von der Seite, spitz wie eine Spindel.
+caldwell:c54||Ein alter, gut gefüllter Sternhaufen im Einhorn.
+caldwell:c55|Saturnnebel|Mit seinen zwei Gashenkeln sieht er im kleinen Teleskop aus wie der Planet Saturn.
+caldwell:c56|Totenkopfnebel|Seine dunklen Flecken bilden einen Totenkopf. Perfekt für Halloween.
+caldwell:c57|Barnards Galaxie|Eine benachbarte Zwerggalaxie mit rosa Nebeln wie Seifenblasen.
+caldwell:c58|Carolines Haufen|Ein Sternhaufen, entdeckt von Caroline Herschel, der Schwester von William.
+caldwell:c59|Jupiters Geist|Im kleinen Teleskop so groß wie Jupiter, aber als bläulicher Geist.
+caldwell:c60|Antennen (NGC 4038)|Zwei Galaxien mitten im Zusammenstoß, die zwei lange Sternantennen hinter sich lassen.
+caldwell:c61|Antennen (NGC 4039)|Die andere Hälfte des Antennen-Crashs: Aus dem Unfall entstehen Milliarden Sterne.
+caldwell:c62||Eine Spiralgalaxie mit einem großen sternenleeren Loch auf einer Seite.
+caldwell:c63|Helixnebel|Auge Gottes genannt, ist er einer der uns nächsten Planetarischen Nebel.
+caldwell:c64|Tau-Canis-Majoris-Haufen|Ein ganz junger Haufen rund um einen hellen Stern, Tau Canis Majoris.
+caldwell:c65|Sculptor-Galaxie|Eine staubige Galaxie, die in Windeseile Sterne bildet, im Fernglas sichtbar.
+caldwell:c66||Ein so ferner Kugelsternhaufen, dass er vielleicht aus einer anderen Galaxie stammt.
+caldwell:c67||Eine Balkengalaxie mit einem Feuerring um ihr Schwarzes Loch.
+caldwell:c68||Ein fächerförmiger Nebel, dessen Helligkeit mit seinem Stern R Coronae Australis wechselt.
+caldwell:c69|Schmetterlingsnebel|Zwei Flügel aus glühendem Gas um einen der heißesten bekannten Sterne.
+caldwell:c70||Eine benachbarte Spiralgalaxie fast von vorn, wie eine blassere Milchstraße.
+caldwell:c71||Ein sehr reicher Haufen mit über 300 Sternen im Achterdeck.
+caldwell:c72||Eine Galaxie, fast von der Kante gesehen, eine der uns nächsten.
+caldwell:c73||Ein sehr dichter Kugelsternhaufen, bekannt für seine Röntgenblitze.
+caldwell:c74|Südlicher Ringnebel|Eine Gashülle, von einem Doppelstern ausgeblasen. Das Webb-Teleskop sah darin unglaubliche Details.
+caldwell:c75||Ein großer Sternhaufen im Schwanz des Skorpions.
+caldwell:c76||Ein Haufen junger, sehr heller blauer Sterne im Herzen des Skorpions.
+caldwell:c77||Eine Galaxie mit Staubband, die riesige Strahlen aus ihrem Schwarzen Loch spuckt.
+caldwell:c78||Ein heller Kugelsternhaufen in der Südlichen Krone.
+caldwell:c79||Ein Kugelsternhaufen, der verkehrt herum um unsere Galaxie kreist.
+caldwell:c80|Omega Centauri|Der größte Sternhaufen der Milchstraße: etwa 10 Millionen Sterne.
+caldwell:c81||Ein alter Kugelsternhaufen im Altar.
+caldwell:c82||Ein junger Sternhaufen, der den Nebel nebenan erhellt.
+caldwell:c83||Eine Spiralgalaxie von der Seite, die unter ihrem Staub ein aktives Schwarzes Loch verbirgt.
+caldwell:c84||Ein Kugelsternhaufen gleich neben einem hellen Stern des Zentauren.
+caldwell:c85||Ein Sternhaufen am Südhimmel, mit bloßem Auge sichtbar.
+caldwell:c86||Einer der beiden uns nächsten Kugelsternhaufen.
+caldwell:c87||Ein ferner Kugelsternhaufen in der Pendeluhr.
+caldwell:c88||Ein Sternhaufen an der Grenze zwischen Zirkel und Wolf.
+caldwell:c89||Ein Sternhaufen rund um einen pulsierenden Stern, S Normae.
+caldwell:c90||Ein kleiner, runder, blauer Planetarischer Nebel im Kiel des Schiffs.
+caldwell:c91|Wunschbrunnen-Haufen|Seine Sterne funkeln wie Münzen auf dem Grund eines Brunnens.
+caldwell:c92|Carinanebel|Eine riesige Sternenwiege, viermal größer als der Orionnebel.
+caldwell:c93||Einer der hellsten Kugelsternhaufen am Himmel, im Pfau.
+caldwell:c94|Schmuckkästchen|Blaue Sterne und ein roter, wie Edelsteine in einer Schatulle.
+caldwell:c95||Ein mit dem Fernglas sichtbarer Sternhaufen im Südlichen Dreieck.
+caldwell:c96|Südliche Krippe|Ein heller Haufen, mit bloßem Auge sichtbar, die Krippe des Südens.
+caldwell:c97|Perlenhaufen|Ein Sternhaufen, der wie eine Perlenkette glänzt.
+caldwell:c98||Ein kleiner Haufen am Rand des Kohlensacks.
+caldwell:c99|Kohlensack|Ein schwarzer Fleck in der Milchstraße: Staub, der das Licht der Sterne verdeckt.
+caldwell:c100|Laufendes-Huhn-Nebel|Manche sehen darin ein rennendes Huhn. Seine Sterne sind ganz jung.
+caldwell:c101||Eine große Spiralgalaxie, die unserer Milchstraße sehr ähnelt.
+caldwell:c102|Südliche Plejaden|Ein heller Haufen, mit bloßem Auge sichtbar, der südliche Vetter der Plejaden.
+caldwell:c103|Tarantelnebel|Die größte Sternenwiege unserer Nachbarschaft, in der Großen Magellanschen Wolke.
+caldwell:c104||Ein Kugelsternhaufen direkt vor der Kleinen Magellanschen Wolke.
+caldwell:c105||Ein von Staub verschleierter Kugelsternhaufen in der Fliege.
+caldwell:c106|47 Tucanae|Der zweithellste Kugelsternhaufen am Himmel, mit bloßem Auge sichtbar.
+caldwell:c107||Ein ferner Kugelsternhaufen im Paradiesvogel.
+caldwell:c108||Ein blasser Kugelsternhaufen, versteckt hinter einem Staubband.
+caldwell:c109||Der südlichste Planetarische Nebel im Katalog, im Chamäleon.
+ngc:281|Pac-Man-Nebel|Ein weit offener Mund aus rosa Gas: wie Pac-Man, bereit, die Sterne zu fressen.
+ngc:290||Ein Schmuckkästchen blauer Sterne in der Kleinen Magellanschen Wolke.
+ngc:292|Kleine Magellansche Wolke|Eine kleine Nachbargalaxie, auf der Südhalbkugel mit bloßem Auge sichtbar.
+ngc:346||Die hellste Sternenwiege der Kleinen Magellanschen Wolke.
+ngc:404|Mirachs Geist|Dicht beim Stern Mirach verschwindet sie in dessen Licht: Mirachs Geist.
+ngc:520||Zwei Galaxien mitten im Zusammenstoß, vermischt zu einer verdrehten Wolke.
+ngc:602||Junge Sterne in einem Gasnest am Rand der Kleinen Magellanschen Wolke.
+ngc:604||Eine so große Sternentstehungsregion, dass wir sie in einer anderen Galaxie sehen.
+ngc:1232||Eine riesige Spiralgalaxie von vorn, der sich eine kleine Begleiterin nähert.
+ngc:1277||Eine fossile Galaxie: Ihre Sterne haben sich seit Milliarden Jahren kaum verändert.
+ngc:1300||Die perfekte Balkenspirale: ein Sternenbalken und zwei große Arme.
+ngc:1313||Eine verdrehte Galaxie mitten in einem Schub neuer Sterne.
+ngc:1316||Eine Riesengalaxie, die andere verschluckt hat und Radiowellen aussendet.
+ngc:1333||Ein Staubnest, in dem Hunderte Babysterne entstehen.
+ngc:1365|Große Balkenspirale|Die große Balkenspiralgalaxie im Chemischen Ofen, doppelt so breit wie unsere.
+ngc:1433||Eine Balkengalaxie mit innerem Ring, wie ein Auge, das uns anstarrt.
+ngc:1491||Eine Gaswelle, von einem einzigen Riesenstern beleuchtet, am Rand einer dunklen Wolke.
+ngc:1499|Kaliforniennebel|Er hat die Form Kaliforniens, ist aber 100 Lichtjahre lang.
+ngc:1512||Ein blauer Ring ganz junger Sterne umgibt ihr goldenes Herz.
+ngc:1514|Kristallkugelnebel|Eine Kristallkugel aus Gas mit einem Doppelstern in der Mitte.
+ngc:1535|Auge der Kleopatra|Ein blaues Auge mit einem Lichthof: Man nennt es das Auge der Kleopatra.
+ngc:1566|Spanische Tänzerin|Ihre Arme wirbeln wie das Kleid einer spanischen Tänzerin.
+ngc:1569||Eine Zwerggalaxie mit Fieber: Sie bildet mit Volldampf Sterne.
+ngc:1579|Nördlicher Trifid|Ein kleiner Vetter des Trifidnebels, rot und blau, versteckt im Perseus.
+ngc:1672||Eine Balkenspiralgalaxie, übersät mit rosa Zonen, in denen Sterne entstehen.
+ngc:1808||Eine Spiralgalaxie, in deren Herzen es vor neuen Sternen brodelt.
+ngc:1850||Ein junger, heller Doppelhaufen in der Großen Magellanschen Wolke.
+ngc:1866||Ein junger, dichter Haufen, wie eine Kugel aus Diamanten in der Großen Magellanschen Wolke.
+ngc:1999||Ein Schwarzes Loch im Gas? Nein: eine staubfreie Lücke in Form eines Schlüssellochs.
+ngc:2022||Ein kleiner Gasring, verloren im Orion, fern der großen Nebel.
+ngc:2023||Eine blaue Staubblase, von einem jungen Stern im Orion beleuchtet.
+ngc:2024|Flammennebel|Gleich neben dem Pferdekopf: ein Gasfeuer, durchzogen von dunklen Adern.
+ngc:2080|Geisterkopfnebel|Ein Nebel der Großen Magellanschen Wolke, der wie ein Geisterkopf aussieht.
+ngc:2158||Ein ferner, dichter Haufen direkt neben dem Haufen M35.
+ngc:2174|Affenkopfnebel|Von Weitem sieht dieser Nebel im Orion aus wie ein Affe im Profil.
+ngc:2207||Zwei Galaxien, die sich zu streifen beginnen, wie zwei Augen in der Nacht.
+ngc:2264|Weihnachtsbaumhaufen|Ein Haufen in Form eines Weihnachtsbaums mit einem dunklen Kegel an der Spitze.
+ngc:2346||Ein Doppelstern blies zwei Gasflügel aus: ein Schmetterling im Einhorn.
+ngc:2359|Thors Helm|Ein wütender Stern blies diesen Flügelhelm aus, eines Wikingergottes würdig.
+ngc:2371||Zwei Gasblasen beiderseits eines sterbenden Sterns, wie eine Erdnuss.
+ngc:2440||In seiner Mitte brennt einer der heißesten je gemessenen Sterne.
+ngc:2442|Angelhakengalaxie|Ein Arm, krumm wie ein Haken, von einer alten Begegnung verformt.
+ngc:2467||Eine Mischung aus jungen Haufen und leuchtendem Gas, tief im Achterdeck.
+ngc:2683|UFO-Galaxie|Fast im Profil gesehen, sieht sie aus wie eine fliegende Untertasse.
+ngc:2808||Ein Kugelsternhaufen, in dem drei Generationen von Sternen zusammenleben.
+ngc:2818||Ein Planetarischer Nebel in einem Sternhaufen, oder steht er nur davor?
+ngc:2841||Arme voller kleiner Gasbüschel um ein ruhiges gelbes Herz.
+ngc:2899||Zwei hauchzarte Flügel aus rotem Gas, geformt von einem verlöschenden Stern.
+ngc:2997||Eine große Spirale von vorn, das Herz von einer Kette aus Sternhaufen umgeben.
+ngc:3077||Eine kleine Galaxie, durchgeschüttelt von ihren großen Nachbarn M81 und M82.
+ngc:3184||Eine Spirale von vorn, in der schon mehrere Supernovae gesehen wurden.
+ngc:3310||Sie hat wohl eine kleine Galaxie verschluckt: Ihr Herz bildet in Windeseile Sterne.
+ngc:3314||Zwei perfekt ausgerichtete Galaxien: Man sieht die eine durch die andere.
+ngc:3324|Kosmische Klippen|Das James-Webb-Teleskop sah hier Gasklippen, die mehrere Lichtjahre hoch sind.
+ngc:3521||Eine flauschige Spirale mit vielen kurzen Armen.
+ngc:3576|Freiheitsstatuen-Nebel|Eine leuchtende Gaswolke, die an die Freiheitsstatue mit erhobener Fackel erinnert.
+ngc:3603||Einer der massereichsten Haufen unserer Galaxie, umgeben vom Gas, das er erhellt.
+ngc:3628|Hamburger-Galaxie|Von der Kante gesehen, sieht sie mit ihrem Staubband aus wie ein Hamburger.
+ngc:3918|Blauer Planetennebel|Eine kleine blaue Blase, die man im Teleskop leicht für einen Planeten hält.
+ngc:4013||Genau von der Kante gesehen, von einer Staublinie zweigeteilt.
+ngc:4151|Saurons Auge|Ihr Herz leuchtet wie ein Auge um ein Schwarzes Loch, das Gas verschlingt.
+ngc:4414||Eine flauschige Galaxie ohne klare Arme, wie eine Wattewolke.
+ngc:4567|Siamesische Zwillinge|Zwei aneinanderklebende Galaxien: Man nennt sie die Siamesischen Zwillinge.
+ngc:4622|Rückwärtsgalaxie|Eine Galaxie, die sich verkehrt zu drehen scheint, mit Armen in die falsche Richtung.
+ngc:4656|Hockeyschläger-Galaxie|Von ihrer Nachbarin verbogen, hat sie die Form eines Hockeyschlägers.
+ngc:4676|Mäusegalaxien|Zwei Galaxien mit langen Schwänzen: Man nennt sie die Mäuse.
+ngc:4993||Zwei Neutronensterne stießen hier zusammen: Man hat sogar ihre Gravitationswellen gemessen.
+ngc:5189||Ein sterbender Doppelstern zeichnete diese Gasspirale.
+ngc:5195||Die kleine Nachbarin, an deren Arm die Whirlpool-Galaxie zieht.
+ngc:5253||Eine kleine Zwerggalaxie, die riesige Sternhaufen hervorbringt.
+ngc:5315||Ein sterbender Stern in heißem Gas, wie eine Blume mit blauen Blütenblättern.
+ngc:5474||Eine Zwerggalaxie, verformt von ihrer großen Nachbarin, der Feuerradgalaxie.
+ngc:5907|Splittergalaxie|Eine Galaxie von der Kante, so dünn, dass sie wie ein Lichtsplitter wirkt.
+ngc:6153||Eine kaum sichtbare Gasblase, versteckt hinter dem Staub des Skorpions.
+ngc:6164||Ein gewaltiger Stern blies zwei Gasblasen um sich, wie Flügel.
+ngc:6188|Drachen im Altar|Der Wind junger Sterne formt zwei Gasdrachen, die sich gegenüberstehen.
+ngc:6210|Schildkrötennebel|Eine Schildkröte aus blauem Gas, entstanden aus dem letzten Atemzug eines Sterns wie der Sonne.
+ngc:6240||Zwei verschmelzende Galaxien mit zwei riesigen Schwarzen Löchern in der Mitte.
+ngc:6334|Katzenpfotennebel|Vier rosa Wolken bilden den Abdruck einer Riesenkatze im Skorpion.
+ngc:6357|Hummernebel|Eine Wiege riesiger Sterne, auch „Krieg und Frieden“ genannt.
+ngc:6369|Kleiner Geist|Ein kleiner Gasgeist, im Amateurteleskop fast unsichtbar.
+ngc:6537|Roter Spinnennebel|Ein sterbender Stern spann ein rotes Netz aus Gas: Das ist die Spinne.
+ngc:6559||Ein Winkel der Milchstraße, in dem sich rotes Gas, blauer Staub und Dunkelheit mischen.
+ngc:6572||Eine kleine, sehr helle grüne Perle im Schlangenträger.
+ngc:6751|Leuchtendes-Auge-Nebel|Ein großes Gasauge, das uns vom Sternbild Adler aus zu beobachten scheint.
+ngc:6781||Ein Ring aus rotem und goldenem Gas, wie ein in den Adler gefallener Fingerring.
+ngc:6791||Einer der ältesten und metallreichsten offenen Haufen der Galaxie.
+ngc:6814||Eine schöne Spirale von vorn, mit einem sehr aktiven Schwarzen Loch in der Mitte.
+ngc:6820||Dunkle Gassäulen zeigen auf die Sterne, die sie auffressen.
+ngc:6872|Kondorgalaxie|Eine der größten bekannten Spiralgalaxien, gestreckt wie ein fliegender Kondor.
+ngc:6886||Ein kleiner, runder, ferner Nebel im stillen Sternbild Pfeil.
+ngc:6914||Eine kleine blaue Staubwolke, verloren zwischen den großen roten Wolken des Schwans.
+ngc:7008|Fötusnebel|Ein Nebel in Form eines zusammengerollten Babys im Schwan.
+ngc:7026|Cheeseburger-Nebel|Ein sterbender Stern spuckte zwei Gasstrahlen aus, wie ein kosmischer Cheeseburger.
+ngc:7027||Einer der jüngsten bekannten Planetarischen Nebel: erst 600 Jahre alt.
+ngc:7129||Eine bläuliche Staubrose, beleuchtet von einer Familie junger Sterne.
+ngc:7320|Stephans Quintett (NGC 7320)|Ein Mitglied von Stephans Quintett, in Wahrheit viel näher als die vier anderen.
+ngc:7354||Eine Gashülle mit Strahlen in zwei Richtungen.
+ngc:7380|Zauberernebel|Ein Zauberer aus Gas und Staub mit spitzem Hut wacht über einen jungen Haufen.
+ngc:7538||Ein Gaskokon, in dem einige der schwersten Sterne der Galaxie entstehen.
+ngc:7714||Eine Spiralgalaxie, verformt durch den Vorbeiflug einer Nachbarin, mit einem Sternenring.
+ngc:7742|Spiegelei-Galaxie|Ein Ring blauer Sterne um ein gelbes Herz: ein kosmisches Spiegelei.
+ngc:7789|Carolines Rose|Seine Sterne zeichnen die Blütenblätter einer Rose: Carolines Rose.
+ngc:7793||Eine flauschige Spiralgalaxie ganz in der Nähe, im Bildhauer.
+ngc:7822||Gasberge im Kepheus, von heißen Sternen abgetragen.
+explo:sputnik-1|Sputnik 1|Der allererste künstliche Satellit. Sein „Piep-piep“ ging 1957 um die Welt.
+explo:sputnik-2|Sputnik 2|An Bord war die Hündin Laika, das erste Lebewesen in der Umlaufbahn.
+explo:explorer-1||Der erste amerikanische Satellit. Er entdeckte die Strahlungsgürtel der Erde.
+explo:vostok-1|Wostok 1|Juri Gagarin umrundete darin als Erster die Erde, in 108 Minuten.
+explo:apollo-8||Die ersten Menschen, die den Mond umrundeten. Sie fotografierten einen Erdaufgang.
+explo:apollo-11||„Ein kleiner Schritt für einen Menschen ...“ Die ersten Schritte auf dem Mond, im Juli 1969.
+explo:apollo-13||„Houston, wir hatten ein Problem.“ Eine Explosion, aber alle kamen lebend zurück.
+explo:apollo-lm|Apollo-Mondlandefähre|Sie brachte zwölf Astronauten auf den Mond. Ihre Wände waren fast so dünn wie Papier.
+explo:lunar-rover|Apollo-Mondauto|Ein Elektroauto auf dem Mond! Drei davon stehen noch dort.
+explo:space-shuttle|Space Shuttle|Es startete wie eine Rakete und landete wie ein Flugzeug.
+explo:soyuz-spacecraft|Sojus-Raumschiff|Seit 1967 im Dienst: Kein bemanntes Raumschiff ist öfter geflogen.
+explo:crew-dragon||Das erste Raumschiff einer Privatfirma, das Astronauten zur ISS brachte.
+explo:orion|Orion-Raumschiff|Das Raumschiff, das wieder Menschen um den Mond bringen soll.
+explo:artemis-1||2022 umrundete das Raumschiff Orion den Mond mit Puppen an Bord.
+explo:shenzhou-5||2003 war Yang Liwei der erste chinesische Astronaut im All.
+explo:salyut-1|Saljut 1|Die allererste Raumstation, gestartet 1971.
+explo:skylab||Die erste amerikanische Station. 1979 stürzte sie auf Australien.
+explo:mir||Sie umkreiste 15 Jahre lang die Erde. Ein Kosmonaut blieb 437 Tage am Stück dort.
+explo:iss|Raumstation ISS|Groß wie ein Fußballfeld, umrundet sie die Erde in 90 Minuten.
+explo:tiangong|Raumstation Tiangong|Die chinesische Raumstation in T-Form, seit 2021 bewohnt.
+explo:r7|R-7 Semjorka|Die erste Interkontinentalrakete wurde zur Rakete, die Sputnik startete.
+explo:saturn-v||Die Rakete der Apollo-Missionen, hoch wie ein Haus mit 36 Stockwerken.
+explo:soyuz-rocket|Sojus-Rakete|Die am häufigsten gestartete Raketenfamilie der Geschichte: über 1.900 Flüge.
+explo:ariane-5||Die europäische Rakete, die das James-Webb-Teleskop startete.
+explo:ariane-6||Die neue europäische Rakete, die 2024 die Ariane 5 ablöste.
+explo:falcon-9||Ihre erste Stufe landet ganz allein wieder, um erneut zu fliegen.
+explo:falcon-heavy||Bei ihrem Erstflug schickte sie ein rotes Auto ins All.
+explo:starship||Die größte je gebaute Rakete. SpaceX will sie zum Mars schicken.
+explo:sls||Die Riesenrakete der NASA, die die Mission Artemis I zum Mond startete.
+explo:long-march-5|Langer Marsch 5|Chinas stärkste Rakete. Sie schickte den Rover Zhurong zum Mars.
+explo:hubble|Hubble-Teleskop|Seit 1990 schickt es uns die schönsten Himmelsbilder, die man bis dahin gesehen hatte.
+explo:jwst|James-Webb-Teleskop|Sein goldener 6,5-m-Spiegel sieht das Licht der allerersten Galaxien.
+explo:spitzer|Spitzer-Teleskop|Es sah dank Infrarotlicht die Wärme von Sternen und Planeten.
+explo:chandra|Chandra-Teleskop|Es beobachtet den Himmel im Röntgenlicht: Schwarze Löcher und explodierende Sterne.
+explo:kepler|Kepler-Teleskop|Es entdeckte über 2.600 Planeten bei anderen Sternen.
+explo:tess||Es überwacht fast den ganzen Himmel, um Planeten in unserer Nähe zu finden.
+explo:gaia||Es hat die Position von fast zwei Milliarden Sternen vermessen.
+explo:planck||Es fotografierte das älteste Licht des Universums.
+explo:herschel|Herschel-Teleskop|Sein 3,5-m-Spiegel war bis James Webb der größte im All.
+explo:euclid||Es kartiert das dunkle Universum: Dunkle Materie und Dunkle Energie.
+explo:soho||Es überwacht seit 1995 die Sonne und hat Tausende Kometen entdeckt.
+explo:luna-2||Das erste von Menschen gebaute Objekt, das den Mond berührte, 1959.
+explo:luna-9||Das erste Gerät, das weich auf dem Mond landete, 1966.
+explo:mariner-4||Sie machte 1965 die ersten Nahaufnahmen des Mars.
+explo:mariner-10||Die erste Sonde, die Merkur besuchte.
+explo:venera-7||Das erste Gerät, das vom Boden eines anderen Planeten sendete: der Venus.
+explo:pioneer-10||Die erste Sonde, die den Asteroidengürtel durchquerte und Jupiter besuchte.
+explo:pioneer-11||Die erste Sonde, die an Saturn vorbeiflog, 1979.
+explo:voyager-1||Das fernste von Menschen gebaute Objekt. Es trägt eine goldene Platte mit Klängen der Erde.
+explo:voyager-2||Die einzige Sonde, die Uranus und Neptun besucht hat.
+explo:giotto||Sie flog 1986 dicht am Herzen des Halleyschen Kometen vorbei.
+explo:galileo||Die erste Sonde in einer Umlaufbahn um Jupiter.
+explo:ulysses||Die erste Sonde, die über die Pole der Sonne flog.
+explo:cassini||13 Jahre erforschte sie Saturn, dann tauchte sie 2017 in ihn ein.
+explo:messenger||Die erste Sonde in einer Umlaufbahn um Merkur.
+explo:new-horizons||Sie reiste 9 Jahre, um uns endlich Plutos wahres Gesicht zu zeigen.
+explo:rosetta||Sie begleitete zwei Jahre lang einen Kometen: eine Premiere.
+explo:philae||Der erste Roboter auf einem Kometen. Er prallte zweimal ab, bevor er liegen blieb.
+explo:dawn||Die einzige Sonde, die zwei Welten umkreiste: erst Vesta, dann Ceres.
+explo:juno||Sie kreist um Jupiter und blickt unter seine Wolken.
+explo:hayabusa2||Sie brachte Körner des Asteroiden Ryugu zur Erde.
+explo:osiris-rex||Sie brachte 2023 Staub des Asteroiden Bennu zur Erde.
+explo:parker||Das schnellste von Menschen gebaute Objekt: Es streift die Sonne mit über 600.000 km/h.
+explo:bepicolombo||Eine europäisch-japanische Mission auf dem Weg zum Merkur.
+explo:dart||2022 rammte sie mit Absicht einen Asteroiden, um ihn abzulenken. Es hat geklappt!
+explo:juice||Sie fliegt zu Jupiters Eismonden, unter denen vielleicht Ozeane liegen.
+explo:europa-clipper||Sie wird am Mond Europa vorbeifliegen, um zu klären, ob dort Leben möglich wäre.
+explo:lunokhod-1|Lunochod 1|Der erste ferngesteuerte Roboter, der auf einer anderen Welt fuhr, 1970.
+explo:viking-1||Das erste Landegerät, das lange auf dem Mars arbeitete: über sechs Jahre.
+explo:sojourner||Der erste Rover auf dem Mars, 1997. Er war so groß wie eine Mikrowelle.
+explo:spirit||Für 90 Tage geplant, fuhr er sechs Jahre lang über den Mars.
+explo:opportunity||Für 90 Tage geplant, erkundete er den Mars fast 15 Jahre lang.
+explo:curiosity||Ein Labor so groß wie ein Auto, das seit 2012 über den Mars fährt.
+explo:insight||Er lauschte den Erdbeben ... auf dem Mars.
+explo:perseverance||Er sammelt Marsgestein, das wir eines Tages zur Erde holen wollen.
+explo:ingenuity||Der erste Hubschrauber, der auf einem anderen Planeten flog.
+explo:zhurong||Der erste chinesische Rover auf dem Mars, 2021.
+explo:chandrayaan-3||2023 landete Indien nahe dem Südpol des Mondes: eine Premiere.
+astronaut:gagarin|Juri Gagarin|Am 12. April 1961 war er der erste Mensch im All: 108 Minuten um die Erde.
+astronaut:titov|German Titow|Als zweiter Mensch in der Umlaufbahn schlief er als Erster im All ... und wurde als Erster raumkrank.
+astronaut:shepard||Der erste Amerikaner im All, später spielte er auf dem Mond Golf.
+astronaut:glenn||1962 der erste Amerikaner in der Umlaufbahn, mit 77 Jahren flog er noch einmal ins All.
+astronaut:tereshkova|Walentina Tereschkowa|1963 war sie die erste Frau im All, drei Tage lang allein an Bord.
+astronaut:leonov|Alexei Leonow|1965 schwebte er als Erster im freien All. Sein aufgeblähter Anzug hinderte ihn fast an der Rückkehr.
+astronaut:ed-white||Der erste Amerikaner, der ins freie All ausstieg. Er wollte nicht wieder hinein.
+astronaut:armstrong||„Ein kleiner Schritt für einen Menschen ...“ Der Erste auf dem Mond, im Juli 1969.
+astronaut:aldrin||Der zweite Mensch auf dem Mond, wenige Minuten nach Neil Armstrong.
+astronaut:collins||Während die anderen über den Mond liefen, umkreiste er ihn allein, einsamer als jeder Mensch zuvor.
+astronaut:lovell||Kommandant von Apollo 13: Nach der Explosion eines Tanks brachte er seine Crew lebend zurück.
+astronaut:borman||Kommandant von Apollo 8, dem ersten bemannten Flug um den Mond.
+astronaut:anders||Er machte an Weihnachten 1968 aus der Mondumlaufbahn das Foto „Erdaufgang“.
+astronaut:conrad||Der dritte Mensch auf dem Mond scherzte beim Sprung von der Leiter über seine Größe.
+astronaut:bean||Der vierte Mensch auf dem Mond wurde Maler und mischte Mondstaub in seine Bilder.
+astronaut:young||Er lief auf dem Mond und kommandierte dann den allerersten Flug des Space Shuttles.
+astronaut:duke||Mit 36 der Jüngste auf dem Mond. Er ließ dort ein Foto seiner Familie zurück.
+astronaut:cernan||Der letzte Mensch, der auf dem Mond lief, im Dezember 1972.
+astronaut:schmitt||Der einzige Geologe, der auf dem Mond lief. Er wusste, welche Steine er sammeln musste.
+astronaut:savitskaya|Swetlana Sawizkaja|Die erste Frau, die ins freie All ausstieg, 1984.
+astronaut:chretien||Der erste Franzose im All, 1982 an Bord einer sowjetischen Station.
+astronaut:sally-ride||Die erste Amerikanerin im All, 1983 an Bord der Raumfähre Challenger.
+astronaut:bluford||Der erste Afroamerikaner im All, 1983.
+astronaut:merbold||Der erste Astronaut der Europäischen Weltraumorganisation, 1983.
+astronaut:musgrave||Er flog mit allen fünf Raumfähren und half, Hubble zu reparieren.
+astronaut:mccandless||1984 entfernte er sich ohne jedes Seil vom Shuttle, in einem Sessel mit Düsenantrieb.
+astronaut:sharma||Der erste Inder im All. Von oben, sagte er, sei Indien „das schönste Land der Welt“.
+astronaut:polyakov|Waleri Poljakow|Der absolute Rekord: 437 Tage am Stück im All, an Bord der Station Mir.
+astronaut:krikalev|Sergei Krikaljow|1991 startete er in der UdSSR und kehrte in ein anderes Land zurück: Russland.
+astronaut:jemison||Die erste Afroamerikanerin im All, 1992. Sie ist auch Ärztin und Tänzerin.
+astronaut:eileen-collins||Die erste Frau, die ein Space Shuttle flog und später kommandierte.
+astronaut:hadfield||Er sang und spielte Gitarre auf der ISS, in einem millionenfach gesehenen Video.
+astronaut:haignere||Die erste Französin im All, 1996. Sie ist auch Ärztin.
+astronaut:wakata||2014 der erste Japaner als Kommandant der Internationalen Raumstation.
+astronaut:scott-kelly||Fast ein Jahr auf der ISS, während sein Zwillingsbruder zum Vergleich auf der Erde blieb.
+astronaut:tito||Der erste Weltraumtourist, 2001. Sein Ticket kostete 20 Millionen Dollar.
+astronaut:whitson||Insgesamt fast 700 Tage im All: der amerikanische Rekord.
+astronaut:yang-liwei||Der erste Chinese im All, 2003 an Bord von Shenzhou 5.
+astronaut:wang-yaping||Sie gab Millionen Schülern live aus dem All Physikunterricht.
+astronaut:cristoforetti||Die erste Europäerin als Kommandantin der ISS. Dort trank sie den ersten Espresso im All.
+astronaut:gerst||Er verbrachte 362 Tage im All und kommandierte 2018 die ISS.
+astronaut:peake||Er lief den London-Marathon auf dem Laufband der ISS.
+astronaut:pesquet||Kein Franzose war länger im All. 2021 kommandierte er die ISS.
+astronaut:koch||328 Tage am Stück im All und der erste Außeneinsatz nur mit Frauen.
+astronaut:hurley||Er steuerte 2011 den letzten Shuttle-Flug und dann den ersten bemannten Flug von Crew Dragon.
+astronaut:isaacman||Er leitete die erste rein zivile Crew und dann den ersten privaten Weltraumausstieg.

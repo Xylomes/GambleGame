@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 // "Studio photo" du booster 3D (objet Pack3DStudio de la scène Main, placé loin de l'écran, x = -5000).
@@ -34,6 +35,45 @@ public class Pack3DStudio : MonoBehaviour
     [SerializeField] Transform sweepLight;
     [SerializeField] float sweepRadius = 1.6f;
     [SerializeField] float sweepSpeed = 0.7f;
+
+    [System.Serializable]
+    class PackLook { public string set; public Material front; }
+
+    [Header("Un recto par album (même sachet, seul le matériau change)")]
+    [SerializeField] Renderer[] parts;            // PackBody et PackTop
+    [SerializeField] Material defaultFront;       // tous les albums, boosters rares et événements
+    [SerializeField] PackLook[] looks;
+    Material front;
+
+    // set : nom de l'album (CardDatabase.Sets) ; null, "" ou album sans booster à lui = « Tous les albums »
+    public void SetAlbum(string set)
+    {
+        if (front == null) front = defaultFront;
+        var look = System.Array.Find(looks, l => l.set == set);
+        var next = InLanguage(look != null ? look.front : defaultFront);
+        foreach (var part in parts)
+        {
+            var mats = part.sharedMaterials;
+            for (int i = 0; i < mats.Length; i++) if (mats[i] == front) mats[i] = next;
+            part.sharedMaterials = mats;
+        }
+        front = next;
+    }
+
+    // Hors du français : même matériau, avec le nom de l'album traduit sur l'image et sur la lueur
+    Material spoken;
+    Material InLanguage(Material french)
+    {
+        if (Lang.Code == "fr") return french;
+        if (spoken == null) spoken = new Material(french);
+        spoken.CopyPropertiesFromMaterial(french);
+        string album = french.name.Replace("Pack_", "");
+        spoken.SetTexture("_BaseMap", PackText.Write("front", french.GetTexture("_BaseMap"), PackText.OnFront, album));
+        spoken.SetTexture("_EmissionMap", PackText.Write("glow", french.GetTexture("_EmissionMap"), PackText.OnFront, album, 0.16f));
+        return spoken;
+    }
+
+    [HideInInspector] public float calm;   // 1 = sachet bien droit, comme les images du carrousel (PackCarousel)
 
     RenderTexture bodyRT, topRT;
     int users;
@@ -96,7 +136,7 @@ public class Pack3DStudio : MonoBehaviour
     {
         if (users == 0) return;
         float t = Time.time * swaySpeed;
-        pivot.localRotation = Quaternion.Euler(Mathf.Sin(t * 0.8f) * swayPitch, 180f + Mathf.Sin(t) * swayYaw, 0f);
+        pivot.localRotation = Quaternion.Euler(Mathf.Sin(t * 0.8f) * swayPitch * (1f - calm), 180f + Mathf.Sin(t) * swayYaw * (1f - calm), 0f);
         if (sweepLight != null)
         {
             float a = Time.time * sweepSpeed;

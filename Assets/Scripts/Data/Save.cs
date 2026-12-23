@@ -1,5 +1,8 @@
 using System;
 using System.Collections.Generic;
+using System.IO;
+using System.IO.Compression;
+using System.Text;
 using UnityEngine;
 
 // Progression du combat dans une zone de la carte du ciel (repérée par le nom de l'album)
@@ -39,13 +42,20 @@ public class SaveData
     public bool giftTaken;
     public int[] missions = new int[0], missionProgress = new int[0];
     public bool[] missionTaken = new bool[0];
+    public List<string> showcase = new List<string>();   // vitrine de l'accueil (clés des cartes)
+    public int quizDone;                    // questions du quiz déjà payées aujourd'hui (remis à 0 par Daily)
+    public string eventTaken = "";          // dernier événement du ciel récupéré (année:carte, voir SkyEvents)
+    public int towerBest;                   // dernier étage battu de la tour sans fin (23/12/2026)
+    public int tutorial = -1;               // étape du tuto (voir Tutorial) ; -1 = partie d'avant le tuto
 }
 
 // Sauvegarde locale (PlayerPrefs) + recharge des boosters gratuits
 public static class Save
 {
     // v2 (10/12/2026) : cartes réelles + identifiants stables. L'ancienne sauvegarde v1 (cartes inventées) est ignorée.
-    const string Key = "cielprofond_save_v2";
+    public const string Key = "cielprofond_save_v2";
+    const string BackupKey = Key + "_secours";   // copie de la dernière partie bien lue, si la principale est abîmée
+    const string UndoKey = Key + "_avant";       // partie d'avant un /reset ou une récupération par code (commande /annuler)
     public const int MaxPacks = 10;
     public static readonly TimeSpan PackInterval = TimeSpan.FromMinutes(10);
 
@@ -55,7 +65,13 @@ public static class Save
     public static void Load()
     {
         string json = PlayerPrefs.GetString(Key, "");
-        data = string.IsNullOrEmpty(json) ? new SaveData() : JsonUtility.FromJson<SaveData>(json);
+        data = new SaveData();
+        if (json != "")
+        {
+            var read = Parse(json);
+            if (read != null) PlayerPrefs.SetString(BackupKey, json);
+            data = read ?? Parse(PlayerPrefs.GetString(BackupKey, "")) ?? data;
+        }
         if (data.zones == null) data.zones = new List<ZoneProgress>();
         if (data.titles == null) data.titles = new List<string>();
         if (data.specialPacks == null) data.specialPacks = new List<string>();
@@ -82,7 +98,14 @@ public static class Save
         data.hyperCounts = hyper;
         data.gotAt = got;
         data.keys = CurrentKeys();
+        if (data.tutorial < 0) data.tutorial = Tutorial.FirstStep(data);
         UpdatePackTimer();
+    }
+
+    static SaveData Parse(string json)
+    {
+        try { return JsonUtility.FromJson<SaveData>(json); }   // null si le texte est vide
+        catch (ArgumentException) { Debug.LogWarning("Sauvegarde illisible"); return null; }
     }
 
     static string[] CurrentKeys()
@@ -99,12 +122,75 @@ public static class Save
         PlayerPrefs.Save();
     }
 
-    public static void ResetAll()
+    public static void ResetAll() => Replace("");
+
+    // Met une autre partie à la place (texte vide = partie neuve) ; l'actuelle est gardée pour /annuler
+    public static void Replace(string json)
     {
-        PlayerPrefs.DeleteKey(Key);
-        data = null;
+        Write();
+        PlayerPrefs.SetString(UndoKey, PlayerPrefs.GetString(Key));
+        PlayerPrefs.DeleteKey(BackupKey);
+        PlayerPrefs.SetString(Key, json);
         Load();
+        Write();
     }
+
+    public static bool Undo()
+    {
+        string old = PlayerPrefs.GetString(UndoKey, "");
+        if (old == "") return false;
+        Replace(old);
+        return true;
+    }
+
+    // ---------- Code de sauvegarde (Réglages) : toute la partie dans un texte à garder ailleurs que sur le téléphone ----------
+
+    const string CodePrefix = "SUPERNOVA1:";
+
+    public static string ToCode()
+    {
+        Write();
+        using (var mem = new MemoryStream())
+        {
+            using (var zip = new GZipStream(mem, System.IO.Compression.CompressionLevel.Optimal))
+            {
+                var bytes = Encoding.UTF8.GetBytes(PlayerPrefs.GetString(Key));
+                zip.Write(bytes, 0, bytes.Length);
+            }
+            return CodePrefix + Convert.ToBase64String(mem.ToArray());
+        }
+    }
+
+    // La partie contenue dans un code (null si le texte n'en contient pas, ou s'il est incomplet) ; ne change rien
+    public static string FromCode(string text, out SaveData found)
+    {
+        found = null;
+        int at = (text ?? "").IndexOf(CodePrefix, StringComparison.Ordinal);
+        if (at < 0) return null;
+        try
+        {
+            // Convert ignore les espaces et retours à la ligne ajoutés par une messagerie
+            using (var zip = new GZipStream(new MemoryStream(Convert.FromBase64String(text.Substring(at + CodePrefix.Length))), CompressionMode.Decompress))
+            using (var reader = new StreamReader(zip, Encoding.UTF8))
+            {
+                string json = reader.ReadToEnd();
+                found = Parse(json);
+                if (found == null || found.keys == null || found.keys.Length == 0) { found = null; return null; }
+                return json;
+            }
+        }
+        catch (Exception e) when (e is FormatException || e is IOException || e is InvalidDataException) { return null; }
+    }
+
+    // Cartes différentes d'une partie lue dans un code (ses tableaux suivent ses propres clés)
+    public static int CountCards(SaveData d)
+    {
+        int n = 0;
+        for (int i = 0; i < d.keys.Length; i++) if (At(d.counts, i) + At(d.prismCounts, i) + At(d.hyperCounts, i) > 0) n++;
+        return n;
+    }
+
+    static int At(int[] a, int i) => a != null && i < a.Length ? a[i] : 0;
 
     // Donne les boosters gratuits accumulés depuis la dernière fois
     public static void UpdatePackTimer()
@@ -136,6 +222,10 @@ public static class Save
     // Retient le moment où on vient d'obtenir un exemplaire (tri « RÉCENTES » de la collection).
     // order : rang dans le booster, pour que la dernière carte révélée soit la plus récente.
     public static void MarkGot(int id, int order = 0) => Data.gotAt[id] = DateTime.UtcNow.Ticks + order;
+
+    public const int MasterCount = 5;    // exemplaires pour le cadre doré (décoratif : la force de la carte ne change pas)
+    public static bool Mastered(int id) => Owned(id) >= MasterCount;
+    public const int ShowcaseSize = 6;
 
     public static bool OwnsHyper(int id) => Data.hyperCounts[id] > 0;
 

@@ -3,9 +3,10 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
-// Album de collection paginé (9 cartes par page) :
-// progression, filtres par rareté, par type et "mes cartes", recherche par nom, tri,
-// pages qu'on tourne au swipe ou avec les flèches.
+// Collection : progression, filtres par rareté, par type et "mes cartes", recherche par nom, tri.
+// Sur « Tout » : une étagère par rareté (CardShelf), les plus rares en haut et en plus grand.
+// Une rareté choisie (ou HYPER) : pages de 9 cartes, qu'on tourne au swipe ou avec les flèches.
+// Toucher une carte ouvre la vitrine (CardDetailPopup), où on passe d'une carte à l'autre.
 // Mise en page : objet Canvas/World/SafeArea/Screens/CollectionScreen de la scène.
 // Les cases sont créées à partir du prefab CollectionCell.
 public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEndDragHandler
@@ -24,6 +25,10 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
     [SerializeField] RectTransform area;           // zone masquée où glissent les pages
     [SerializeField] CollectionCell cellPrefab;
     [SerializeField] CardView cardPrefab;
+    [SerializeField] GameObject[] pageObjects;     // flèches et numéro de page (cachés avec les étagères)
+    [Header("Étagères (filtre « Tout »)")]
+    [SerializeField] ScrollRect shelvesScroll;
+    [SerializeField] CardShelf[] shelves;          // de la plus rare à la moins rare
     [Header("Boutons")]
     [SerializeField] JuicyButton ownedBtn;
     [Tooltip("Bouton qui change d'album : grand album (toutes les cartes), puis un album par set")]
@@ -54,11 +59,12 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
     const int HyperFilter = 5;
     int kind;                 // 0 = tous les types, sinon index dans CardDatabase.Kinds
     int sort;                 // 0 = numéro, 1 = rareté (les plus rares d'abord), 2 = nom, 3 = obtenues récemment
-    static readonly string[] SortNames = { "TRI : N°", "TRI : RARETÉ", "TRI : NOM", "TRI : RÉCENT" };
+    static readonly string[] SortNames = { "Tri : n°", "Tri : rareté", "Tri : nom", "Tri : récent" };
     bool ownedOnly;           // n'afficher que les cartes possédées
     int pageIndex;
     float dragX;
-    bool dragging;
+    bool dragging, shelvesToTop;
+    bool OnShelves => filter < 0;
 
     int PageCount => Mathf.Max(1, (list.Count + PerPage - 1) / PerPage);
     float BarWidth => barBg.rect.width;
@@ -75,7 +81,7 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
         pageIndex = 0;
         dragging = false;
         detailPopup.gameObject.SetActive(false);
-        if (page != null) { ReleasePage(page); page = null; }
+        ClearPage();
         barFill.sizeDelta = Vector2.zero;
         RefreshAll(true);
     }
@@ -98,7 +104,7 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
         kind = k; pageIndex = 0; RefreshAll(true);
     }
     public void NextSort() { sort = (sort + 1) % SortNames.Length; pageIndex = 0; RefreshAll(true); }
-    public void SetSearch(string s) { s = s.Trim(); if (s == search) return; search = s; pageIndex = 0; RefreshAll(false); }
+    public void SetSearch(string s) { s = s.Trim(); if (s == search) return; search = s; pageIndex = 0; shelvesToTop = true; RefreshAll(false); }
     // Cadeau d'album : dans le grand album, va d'abord à l'album qui a un cadeau ; sinon donne le cadeau
     public void TakeReward()
     {
@@ -113,6 +119,7 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
         string text = AlbumRewards.Claim(CardDatabase.Sets[setIndex]);
         if (text == null) return;
         RefreshAll(false);
+        GameManager.I.nav.Refresh();
         progressText.text = text;   // reste jusqu'au prochain changement de l'écran
         progressText.color = Gui.Gold;
         Tween.Punch(progressText.rectTransform, 0.2f, 0.4f);
@@ -188,13 +195,13 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
             if (Save.Owned(c.id) > 0) { owned++; ownedOfRarity[(int)c.rarity]++; }
             if (c.rarity == Rarity.Supernova && Save.OwnsHyper(c.id)) hyperOwned++;
         }
-        setBtn.label.text = setIndex < 0 ? "TOUTES LES CARTES" : CardDatabase.Sets[setIndex];
-        progressText.text = owned + " / " + total + " cartes   ·   " + (100f * owned / total).ToString("0.0") + "%";
-        progressText.color = new Color(0.85f, 0.85f, 1f);
+        setBtn.label.text = setIndex < 0 ? Lang.T("Toutes les cartes") : CardDatabase.SetTitle(CardDatabase.Sets[setIndex]);
+        progressText.text = Lang.F("{0} / {1} cartes", owned, total) + "   ·   " + (100f * owned / total).ToString("0.0") + "%";
+        progressText.color = Gui.Mute;
         if (setIndex >= 0)
         {
             int reached = AlbumRewards.Reached(owned, total);
-            progressText.text += reached < AlbumRewards.Tiers.Length ? "   ·   cadeau à " + AlbumRewards.Tiers[reached] + "%" : "   ·   ★ ALBUM MAÎTRISÉ ★";
+            progressText.text += reached < AlbumRewards.Tiers.Length ? "   ·   " + Lang.F("cadeau à {0}%", AlbumRewards.Tiers[reached]) : "   ·   " + Lang.T("★ ALBUM MAÎTRISÉ ★");
         }
         rewardBtn.gameObject.SetActive(setIndex < 0 ? AlbumRewards.FirstPending >= 0 : AlbumRewards.Pending(CardDatabase.Sets[setIndex]));
         dustText.text = d.dust.ToString();
@@ -214,25 +221,107 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
             var crt = chips[i].RT;
             crt.anchoredPosition = new Vector2((i - (shown - 1) * 0.5f) * spacing, crt.anchoredPosition.y);
             crt.sizeDelta = new Vector2(width, crt.sizeDelta.y);
-            if (r == HyperFilter) chips[i].label.text = hyperOwned + "/" + countOfRarity[(int)Rarity.Supernova];
-            else if (r >= 0) chips[i].label.text = ownedOfRarity[r] + "/" + countOfRarity[r];
             bool sel = r == filter;
-            chips[i].baseScale = sel ? 1.08f : 0.94f;
-            chips[i].GetComponent<CanvasGroup>().alpha = sel ? 1f : 0.55f;
+            // Nom de la rareté dans sa couleur, et nombre de cartes ; filtre choisi : fond de la couleur
+            Color rc = r < 0 ? Gui.Ivory : r == HyperFilter ? RarityInfo.HyperColor : RarityInfo.GetColor((Rarity)r);
+            chips[i].SetColor(sel ? rc : Gui.Grey);
+            if (!sel) chips[i].label.color = rc;
+            chips[i].label.text = (r < 0 ? Lang.T("Tout") : r == HyperFilter ? "Hyper" : RarityInfo.Name((Rarity)r)) + "\n<size=22>"
+                + (r < 0 ? owned + "/" + total : r == HyperFilter ? hyperOwned + "/" + countOfRarity[(int)Rarity.Supernova] : ownedOfRarity[r] + "/" + countOfRarity[r]) + "</size>";
+            chips[i].baseScale = sel ? 1.05f : 1f;
             Tween.Scale(chips[i].transform, chips[i].baseScale, 0.3f, Ease.OutBack);
         }
 
-        kindBtn.label.text = CardDatabase.Kinds[kind];
+        kindBtn.label.text = CardDatabase.SetTitle(CardDatabase.Kinds[kind]);
         kindBtn.SetColor(kind > 0 ? Gui.Gold : Gui.Grey);
-        sortBtn.label.text = SortNames[sort];
+        sortBtn.label.text = Lang.T(SortNames[sort]);
         sortBtn.SetColor(sort > 0 ? Gui.Gold : Gui.Grey);
 
-        ownedBtn.label.text = ownedOnly ? "TOUTES" : "MES CARTES";
+        ownedBtn.label.text = Lang.T("Mes cartes");
         ownedBtn.SetColor(ownedOnly ? Gui.Gold : Gui.Grey);
 
         emptyText.gameObject.SetActive(list.Count == 0);
-        BuildPage(0, animate);
+        foreach (var o in pageObjects) o.SetActive(!OnShelves);
+        shelvesScroll.gameObject.SetActive(OnShelves);
+        foreach (var s in shelves) s.Clear();
+        if (OnShelves) { ClearPage(); BuildShelves(animate); }
+        else BuildPage(0, animate);
     }
+
+    void ClearPage() { if (page != null) { ReleasePage(page); page = null; } }
+
+    // ---------- Étagères ----------
+
+    void BuildShelves(bool animate)
+    {
+        Canvas.ForceUpdateCanvases();   // tailles justes, même au premier affichage
+        bool top = animate || shelvesToTop;
+        shelvesToTop = false;
+        float y = 0f;
+        foreach (var s in shelves)
+        {
+            s.cards.Clear();
+            foreach (var c in list) if (c.rarity == s.Rarity) s.cards.Add(c);
+            s.Refresh(this, top, animate);
+            if (s.cards.Count == 0) continue;
+            s.rt.anchoredPosition = new Vector2(0f, -y);
+            y += s.rt.sizeDelta.y;
+        }
+        var content = shelvesScroll.content;
+        content.sizeDelta = new Vector2(0f, y);
+        shelvesScroll.StopMovement();
+        float max = Mathf.Max(0f, y - shelvesScroll.viewport.rect.height);
+        content.anchoredPosition = new Vector2(0f, top ? 0f : Mathf.Clamp(content.anchoredPosition.y, 0f, max));
+        UpdateShelves();
+    }
+
+    // Seules les étagères visibles ont des cases (On Value Changed du défilement vertical)
+    public void UpdateShelves()
+    {
+        float top = shelvesScroll.content.anchoredPosition.y, bottom = top + shelvesScroll.viewport.rect.height;
+        foreach (var s in shelves)
+        {
+            if (s.cards.Count == 0) continue;
+            float y = -s.rt.anchoredPosition.y;
+            s.SetInView(y < bottom && y + s.rt.sizeDelta.y > top);
+        }
+    }
+
+    public void KeepPhotos() { foreach (var s in shelves) s.KeepPhotos(); }
+
+    // Ouvre la vitrine sur une carte, avec les autres cartes affichées autour (dans l'ordre de l'écran).
+    // À la fermeture, tout est redessiné : la vitrine a pu faire oublier les photos des cases (40 au maximum).
+    void OpenCard(CardDef card)
+    {
+        var all = list;
+        if (OnShelves) { all = new List<CardDef>(); foreach (var s in shelves) all.AddRange(s.cards); }
+        detailPopup.Open(new List<CardDef>(all), all.IndexOf(card), () => RefreshAll(false), HyperAlbum);
+    }
+
+    // ---------- Cases (réserve commune aux étagères et aux pages) ----------
+
+    public CollectionCell TakeCell(Transform parent, CardDef card, bool strip)
+    {
+        var cell = cellPool.Count > 0 ? cellPool.Pop() : Instantiate(cellPrefab, parent, false);
+        cell.transform.SetParent(parent, false);
+        cell.gameObject.SetActive(true);
+        cell.name = "Cell_" + card.Number;
+        cell.rt.anchorMin = cell.rt.anchorMax = Vector2.one * 0.5f;
+        Tween.Scale(cell.rt, 1f, 0f);   // arrête les anciens tweens de la case réutilisée et remet l'échelle à 1
+        Tween.Move(cell.rt, cell.rt.anchoredPosition, 0f);
+        cell.Setup(card, cardPrefab, () => OpenCard(card), HyperAlbum, strip);
+        return cell;
+    }
+
+    public void ReleaseCell(CollectionCell cell)
+    {
+        if (cellPool.Count >= PerPage * 3) { Destroy(cell.gameObject); return; }   // assez en réserve
+        cell.gameObject.SetActive(false);
+        cell.transform.SetParent(transform, false);
+        cellPool.Push(cell);
+    }
+
+    // ---------- Pages ----------
 
     // Change de page ; dir = 1 (suivante, arrive par la droite) ou -1 (précédente)
     bool GoTo(int target, int dir)
@@ -259,23 +348,19 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
         {
             int col = k % Cols, row = k / Cols;
             var card = list[start + k];
-            var cell = cellPool.Count > 0 ? cellPool.Pop() : Instantiate(cellPrefab, grid, false);
-            cell.transform.SetParent(grid, false);
-            cell.gameObject.SetActive(true);
-            cell.name = "Cell_" + card.Number;
-            var holder = cell.rt;
+            var holder = TakeCell(grid, card, true).rt;
             holder.anchoredPosition = new Vector2((col - 1) * (CellW + GapX), (1 - row) * (CellH + GapY));
-            Tween.Scale(holder, 1f, 0f);   // arrête un ancien tween de la case réutilisée et remet l'échelle à 1
-            bool hyper = HyperAlbum;
-            cell.Setup(card, cardPrefab, () => detailPopup.Open(card, () => RefreshAll(false), hyper), hyper);
             if (pop)
             {
                 holder.localScale = Vector3.zero;
-                Tween.Scale(holder, 1f, 0.35f, Ease.OutBack, k * 0.03f);
+                Tween.Scale(holder, 1f, 0.5f, Ease.OutCubic, k * 0.03f);
+                Vector2 place = holder.anchoredPosition;   // les cartes arrivent du fond, depuis le centre
+                holder.anchoredPosition = Vector2.zero;
+                Tween.Move(holder, place, 0.5f, Ease.OutCubic, k * 0.03f);
             }
         }
 
-        pageText.text = "Page " + (pageIndex + 1) + " / " + PageCount;
+        pageText.text = Lang.F("Page {0} / {1}", pageIndex + 1, PageCount);
         Tween.Punch(pageText.rectTransform, 0.12f, 0.3f);
 
         if (old != null)
@@ -294,13 +379,7 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
     // Range les cases de la page dans la réserve (désactivées), puis détruit la page vide
     void ReleasePage(RectTransform p)
     {
-        foreach (var cell in p.GetComponentsInChildren<CollectionCell>(true))
-        {
-            if (cellPool.Count >= PerPage * 3) break;   // assez en réserve (pages tournées très vite) : le reste est détruit avec la page
-            cell.gameObject.SetActive(false);
-            cell.transform.SetParent(transform, false);
-            cellPool.Push(cell);
-        }
+        foreach (var cell in p.GetComponentsInChildren<CollectionCell>(true)) ReleaseCell(cell);
         Destroy(p.gameObject);
     }
 
@@ -310,7 +389,7 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
     {
         const float gridW = Cols * CellW + (Cols - 1) * GapX, gridH = Rows * CellH + (Rows - 1) * GapY;
         fitSize = area.rect.size;
-        float fit = (fitSize.x > 0f && fitSize.y > 0f) ? Mathf.Min(1.15f, fitSize.x / gridW, fitSize.y / gridH) : 1f;
+        float fit = (fitSize.x > 0f && fitSize.y > 0f) ? Mathf.Min(1.25f, fitSize.x / gridW, fitSize.y / gridH) : 1f;
         gridScale.localScale = Vector3.one * fit;
     }
 

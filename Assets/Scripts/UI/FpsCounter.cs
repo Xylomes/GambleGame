@@ -5,7 +5,7 @@ using UnityEngine.UI;
 // Objet Canvas/FX/FpsCounter de la scène (par-dessus tout) : fond sombre + texte enfant.
 // Ligne 1 : images par seconde (moyenne sur 0,5 s), le pire moment des 10 dernières secondes, la pire image.
 // Ligne 2 : particules de Juice, caméras de la carte 3D, booster 3D, vitesse du jeu (ralenti / hit-stop).
-// Ligne 3 : mémoire C#, température et état thermique du téléphone (Android).
+// Ligne 3 : mémoire C#, temps du processeur et de la puce graphique, taille de l'écran, état thermique (Android).
 // Sert à trouver pourquoi le jeu ralentit (ex. après la dernière carte d'un booster).
 public class FpsCounter : MonoBehaviour
 {
@@ -21,10 +21,10 @@ public class FpsCounter : MonoBehaviour
     bool shown;
     float nextCheatCheck, windowTime, worstFrame;
     int windowFrames;
-    float tempC = -1f;
     int thermal = -1;
     float nextThermal;
     string lastText;
+    readonly FrameTiming[] timing = new FrameTiming[1];
 
     void Start() => Show(SettingsScreen.CheatMode);
 
@@ -56,15 +56,18 @@ public class FpsCounter : MonoBehaviour
 
         string cam = card3D != null && card3D.CamerasOn ? "ON (" + card3D.CamerasRendering + " cam.)" : "off";
         string pack = Pack3DStudio.I != null && Pack3DStudio.I.Filming ? "ON" : "off";
-        string heat = tempC >= 0f ? tempC.ToString("0.0") + " °C" : "?";
-        if (thermal >= 0) heat += "  ·  chauffe " + ThermalName(thermal);
+        // Temps de calcul du processeur et de la puce graphique : au-dessus de 16 ms, on ne peut pas tenir 60 FPS
+        FrameTimingManager.CaptureFrameTimings();
+        string times = FrameTimingManager.GetLatestTimings(1, timing) > 0
+            ? "CPU " + timing[0].cpuMainThreadFrameTime.ToString("0") + " ms  ·  GPU " + timing[0].gpuFrameTime.ToString("0") + " ms" : "CPU ? GPU ?";
 
         string text =
             "<b>" + Mathf.RoundToInt(fps) + " FPS</b>   mini 10 s : " + Mathf.RoundToInt(minFps) +
             "   pire image : " + Mathf.RoundToInt(worstFrame * 1000f) + " ms\n" +
             "Particules " + Juice.ParticleCount + "  ·  carte 3D " + cam + "  ·  booster 3D " + pack +
             "  ·  vitesse ×" + Time.timeScale.ToString("0.00") + "\n" +
-            "Mémoire C# " + (System.GC.GetTotalMemory(false) >> 20) + " Mo  ·  téléphone " + heat;
+            "Mémoire C# " + (System.GC.GetTotalMemory(false) >> 20) + " Mo  ·  " + times + "  ·  " + Screen.width + "×" + Screen.height +
+            (thermal >= 0 ? "  ·  chauffe " + ThermalName(thermal) : "");
         if (text != lastText) { label.text = text; lastText = text; }   // le texte n'est refait que s'il change
 
         // Les particules de Juice sont créées dans FX après le compteur : on le remet par-dessus
@@ -101,7 +104,7 @@ public class FpsCounter : MonoBehaviour
         }
     }
 
-    // Android : température de la batterie (°C) et état thermique (PowerManager.getThermalStatus, Android 10+)
+    // Android 10+ : état thermique (PowerManager.getThermalStatus)
     void ReadThermal()
     {
 #if UNITY_ANDROID && !UNITY_EDITOR
@@ -109,18 +112,10 @@ public class FpsCounter : MonoBehaviour
         {
             using (var player = new AndroidJavaClass("com.unity3d.player.UnityPlayer"))
             using (var activity = player.GetStatic<AndroidJavaObject>("currentActivity"))
-            {
-                using (var filter = new AndroidJavaObject("android.content.IntentFilter", "android.intent.action.BATTERY_CHANGED"))
-                using (var intent = activity.Call<AndroidJavaObject>("registerReceiver", null, filter))
-                    if (intent != null) tempC = intent.Call<int>("getIntExtra", "temperature", -10) / 10f;
-
-                using (var version = new AndroidJavaClass("android.os.Build$VERSION"))
-                    if (version.GetStatic<int>("SDK_INT") >= 29)
-                        using (var power = activity.Call<AndroidJavaObject>("getSystemService", "power"))
-                            thermal = power.Call<int>("getThermalStatus");
-            }
+            using (var power = activity.Call<AndroidJavaObject>("getSystemService", "power"))
+                thermal = power.Call<int>("getThermalStatus");
         }
-        catch (System.Exception) { tempC = -1f; thermal = -1; }
+        catch (System.Exception) { thermal = -1; }
 #endif
     }
 }

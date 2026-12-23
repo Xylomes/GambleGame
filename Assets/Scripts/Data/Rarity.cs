@@ -37,7 +37,7 @@ public static class RarityInfo
     public const int HyperDustMultiplier = 5;     // doublon d'une Hyper
     public static readonly Color HyperColor = new Color(0.55f, 0.82f, 1f);   // bleu-blanc très chaud
 
-    public static string Name(Rarity r) => Names[(int)r];
+    public static string Name(Rarity r) => Lang.T(Names[(int)r]);
     public static Color GetColor(Rarity r) => Colors[(int)r];
 
     // Tire une rareté au hasard selon les poids (en option : rareté minimum)

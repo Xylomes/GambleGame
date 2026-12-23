@@ -1,38 +1,74 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
-// Vue d'une carte en grand : on peut la faire pivoter au doigt, et créer les cartes manquantes avec la poussière.
+// Vitrine : une carte en grand, qui éclaire l'écran de la couleur de sa rareté. On peut la faire pivoter au doigt,
+// passer aux cartes voisines (flèches ou petites photos du bas), et créer les cartes manquantes avec la poussière.
 // Mise en page : objet CollectionScreen/CardDetail de la scène (désactivé tant qu'il n'est pas ouvert).
 [RequireComponent(typeof(CanvasGroup))]
 public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHandler, IDragHandler, IEndDragHandler
 {
     [SerializeField] Image dim;
     [SerializeField] RectTransform pop, tiltRoot;
-    [SerializeField] Text info, dustText;
-    [SerializeField] JuicyButton craftBtn;
+    [SerializeField] Text info, rarityText, flavorText, dustText;
+    [SerializeField] JuicyButton craftBtn, showcaseBtn;   // au même endroit : CRÉER si on n'a pas la carte, VITRINE sinon
     [SerializeField] CardView cardPrefab;
     [SerializeField] Card3DDisplay card3D;   // Supernova : la carte s'affiche en vraie 3D
 
+    [Header("Couleur de la rareté")]
+    [SerializeField] Image halo;             // grande lueur derrière la carte
+    [SerializeField] Image[] stars;          // une étoile par niveau de rareté
+    [SerializeField] float starSpacing = 62f, cardScale = 1.2f;
+    [Header("Cartes voisines")]
+    [SerializeField] JuicyButton prevBtn, nextBtn;
+    [SerializeField] Thumb[] thumbs;         // celle du milieu = la carte montrée (On Pressed → Step)
+
+    [System.Serializable]
+    class Thumb { public JuicyButton button; public Image frame; public RawImage photo; public AspectRatioFitter fitter; public GameObject missing; }
+
+    List<CardDef> cards;
+    int index;
+    bool hyperAlbum;
     CardDef card;
     bool is3D;
-    System.Action onChanged;
-    bool changed, busy, dragging, closing;
+    System.Action onClosed;
+    bool busy, dragging, closing;
     CanvasGroup cg;
     CardView cv;
     Vector2 tilt;
 
-    // hyperAlbum : ouverte depuis le filtre HYPER de la collection (montre la version Hyper, ne se fabrique pas)
-    public void Open(CardDef c, System.Action onChangedCallback, bool hyperAlbum = false)
+    // list : les cartes parmi lesquelles on peut passer ; hyper : ouverte depuis le filtre HYPER de la collection (montre la version Hyper, ne se fabrique pas)
+    public void Open(List<CardDef> list, int at, System.Action onClosedCallback, bool hyper = false)
     {
-        card = c; onChanged = onChangedCallback;
-        changed = busy = dragging = closing = false;
-        tilt = Vector2.zero;
+        cards = list; index = at; onClosed = onClosedCallback; hyperAlbum = hyper;
+        busy = closing = false;
         gameObject.SetActive(true);
+        GameManager.I.nav.gameObject.SetActive(false);   // la carte prend tout l'écran
         transform.SetAsLastSibling();
         cg = GetComponent<CanvasGroup>();
         cg.blocksRaycasts = true;
+        cg.alpha = 0f;
+        Tween.Fade(cg, 1f, 0.2f);
+        Show(0);
+    }
 
+    // Flèches (-1, 1) et petites photos (-3 à 3)
+    public void Step(int by)
+    {
+        if (by == 0 || busy || closing) return;
+        if (index + by < 0 || index + by >= cards.Count) { Sfx.Error(); return; }
+        index += by;
+        Sfx.Whoosh(1.4f);
+        Show(by > 0 ? 1 : -1);
+    }
+
+    // dir = 0 : ouverture (la carte se retourne) ; sinon le côté d'où elle arrive
+    void Show(int dir)
+    {
+        card = cards[index];
+        dragging = false;
+        tilt = Vector2.zero;
         var d = Save.Data;
         bool owned = hyperAlbum ? Save.OwnsHyper(card.id) : Save.Owned(card.id) > 0;
         // Version montrée : la meilleure qu'on possède (la Hyper si on l'a), et toujours la Hyper dans le filtre HYPER
@@ -40,13 +76,14 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
         showHyper = hyper || hyperAlbum;
         if (card3D != null) card3D.Detach();   // avant de détruire l'ancienne carte
         if (cv != null) Destroy(cv.gameObject);
-        cv = CardView.Spawn(cardPrefab, tiltRoot, card, !hyper && d.prismCounts[card.id] > 0, false, hyper || hyperAlbum);
+        cv = CardView.Spawn(cardPrefab, tiltRoot, card, !hyper && d.prismCounts[card.id] > 0, owned && dir != 0, hyper || hyperAlbum);
         tiltRoot.localScale = Vector3.one;
         tiltRoot.localEulerAngles = Vector3.zero;
         is3D = card.Is3D && card3D != null;
         if (is3D)
         {
-            card3D.AttachTo(cv, false);   // face cachée ; se retourne juste après si on la possède
+            card3D.AttachTo(cv, owned && dir != 0);   // à l'ouverture : face cachée, se retourne juste après si on la possède
+            card3D.tapToFlip = owned && dir != 0;
             card3D.Studio.SetSupernovaCracks(true);   // Supernova : éclairs orange sur le dos
         }
 
@@ -54,18 +91,21 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
         if (!owned)
         {
             int cost = RarityInfo.CraftCost[(int)card.rarity];
-            craftBtn.label.text = "CRÉER  ·  " + cost + " poussière";
+            craftBtn.label.text = Lang.F("Créer  ·  {0} poussière", cost);
             craftBtn.SetColor(d.dust < cost ? Gui.Grey : Gui.Gold);
             craftBtn.RT.localScale = Vector3.one;
         }
         UpdateInfo();
 
-        // Entrée : la carte grossit avec un rebond puis se retourne si on la possède
-        cg.alpha = 0f;
-        Tween.Fade(cg, 1f, 0.2f);
-        pop.localScale = Vector3.one * 0.3f;
-        Tween.Scale(pop, 1.25f, 0.5f, Ease.OutBack);
-        if (owned)
+        UpdateLook();
+
+        // Entrée : la carte grossit avec un rebond puis se retourne si on la possède ; d'une carte à l'autre, elle glisse
+        if (place == null) place = pop.anchoredPosition;
+        pop.localScale = Vector3.one * (dir == 0 ? 0.3f : cardScale * 0.8f);
+        Tween.Scale(pop, cardScale, dir == 0 ? 0.5f : 0.3f, dir == 0 ? (System.Func<float, float>)Ease.OutBack : Ease.OutCubic);
+        pop.anchoredPosition = place.Value + new Vector2(dir * 420f, 0f);
+        Tween.Move(pop, place.Value, 0.3f, Ease.OutCubic);
+        if (owned && dir == 0)
         {
             var view = cv;
             System.Action burst = () => Juice.Burst(view.rt.position, RarityInfo.GetColor(card.rarity), 14, 600f, 0.5f, 28f, -300f);
@@ -75,25 +115,82 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
     }
 
     bool showHyper;   // la carte montrée est la version Hyper
+    Vector2? place;   // place de la carte dans la scène
+
+    // Couleur et étoiles de la rareté, phrase, cartes voisines
+    void UpdateLook()
+    {
+        Color rc = showHyper ? RarityInfo.HyperColor : RarityInfo.GetColor(card.rarity);
+        halo.color = new Color(rc.r, rc.g, rc.b, 0.25f + 0.09f * (int)card.rarity);
+        rarityText.text = showHyper ? "Hyper Supernova" : RarityInfo.Name(card.rarity);
+        rarityText.color = rc;
+        int n = (int)card.rarity + 1;
+        for (int i = 0; i < stars.Length; i++)
+        {
+            stars[i].gameObject.SetActive(i < n);
+            stars[i].color = rc;
+            stars[i].rectTransform.anchoredPosition = new Vector2((i - (n - 1) * 0.5f) * starSpacing, stars[i].rectTransform.anchoredPosition.y);
+        }
+        prevBtn.gameObject.SetActive(index > 0);
+        nextBtn.gameObject.SetActive(index < cards.Count - 1);
+        for (int i = 0; i < thumbs.Length; i++)
+        {
+            int k = index + i - thumbs.Length / 2;
+            var t = thumbs[i];
+            t.button.gameObject.SetActive(k >= 0 && k < cards.Count);
+            if (k < 0 || k >= cards.Count) continue;
+            var c = cards[k];
+            bool has = hyperAlbum ? Save.OwnsHyper(c.id) : Save.Owned(c.id) > 0;
+            Color tc = hyperAlbum ? RarityInfo.HyperColor : RarityInfo.GetColor(c.rarity);
+            t.frame.color = has ? tc : Color.Lerp(Color.black, tc, 0.35f);
+            var photo = has ? Proc.Photo(c) : null;
+            t.photo.gameObject.SetActive(photo != null);
+            t.missing.SetActive(photo == null);
+            if (photo != null) { t.photo.texture = photo; t.fitter.aspectRatio = photo.width / (float)photo.height; }
+        }
+    }
 
     void UpdateInfo()
     {
         var d = Save.Data;
-        string hex = ColorUtility.ToHtmlStringRGB(showHyper ? RarityInfo.HyperColor : RarityInfo.GetColor(card.rarity));
-        string head = "<color=#" + hex + ">" + (showHyper ? "HYPER SUPERNOVA" : RarityInfo.Name(card.rarity).ToUpper()) + "</color>   ·   #"
-                    + card.setNumber.ToString("00") + "/" + card.SetCount;
+        string head = CardDatabase.SetTitle(card.set) + "   ·   " + Lang.F("n° {0} / {1}", card.setNumber, card.SetCount);
+        flavorText.text = Save.Owned(card.id) > 0 ? card.flavor : "";
         if (showHyper && d.hyperCounts[card.id] == 0)
-            info.text = head + "\nPas encore découverte  ·  seulement dans les boosters";
+            info.text = head + "\n" + Lang.T("Pas encore découverte  ·  seulement dans les boosters");
         else if (Save.Owned(card.id) > 0)
         {
             // toutes les versions possédées (la Hyper en bleu)
-            string s = d.counts[card.id] > 0 || d.prismCounts[card.id] > 0 || d.hyperCounts[card.id] == 0 ? "Exemplaires : " + d.counts[card.id] : "";
-            if (d.prismCounts[card.id] > 0) s += "   ·   Prismatiques : " + d.prismCounts[card.id];
-            if (d.hyperCounts[card.id] > 0) s += (s.Length > 0 ? "   ·   " : "") + "<color=#8CD1FF>Hyper : " + d.hyperCounts[card.id] + "</color>";
+            string s = d.counts[card.id] > 0 || d.prismCounts[card.id] > 0 || d.hyperCounts[card.id] == 0 ? Lang.F("Exemplaires : {0}", d.counts[card.id]) : "";
+            if (d.prismCounts[card.id] > 0) s += "   ·   " + Lang.F("Prismatiques : {0}", d.prismCounts[card.id]);
+            if (d.hyperCounts[card.id] > 0) s += (s.Length > 0 ? "   ·   " : "") + "<color=#8CD1FF>" + Lang.F("Hyper : {0}", d.hyperCounts[card.id]) + "</color>";
+            s += Save.Mastered(card.id) ? "\n<color=#FFD24D>" + Lang.T("★ Cadre doré ★") + "</color>" : "\n" + Lang.F("Cadre doré : {0} / {1} exemplaires", Save.Owned(card.id), Save.MasterCount);
             info.text = head + "\n" + s;
         }
-        else info.text = head + "\nCarte pas encore découverte";
+        else info.text = head + "\n" + Lang.T("Carte pas encore découverte");
         dustText.text = d.dust.ToString();
+        showcaseBtn.gameObject.SetActive(Save.Owned(card.id) > 0);
+        bool shown = d.showcase.Contains(card.key);
+        showcaseBtn.label.text = Lang.T(shown ? "Retirer de l'accueil" : "Montrer sur l'accueil");
+        showcaseBtn.SetColor(shown ? Gui.Grey : Gui.Surface);
+    }
+
+    // Bouton « Montrer sur l'accueil » : ajoute ou retire la carte de l'accueil
+    public void ToggleShowcase()
+    {
+        var s = Save.Data.showcase;
+        if (!s.Remove(card.key))
+        {
+            if (s.Count >= Save.ShowcaseSize)
+            {
+                showcaseBtn.Wiggle();
+                info.text = Lang.F("<color=#FF6A6A>Accueil plein ({0} cartes)</color>\nRetire d'abord une carte de l'accueil", Save.ShowcaseSize);
+                return;
+            }
+            s.Add(card.key);
+            Juice.Burst(showcaseBtn.RT.position, Gui.Gold, 24, 800f, 0.6f, 30f, -400f);
+        }
+        Save.Write();
+        UpdateInfo();
     }
 
     // Bouton CRÉER (réglé dans l'Inspector)
@@ -105,14 +202,13 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
         {
             craftBtn.Wiggle();
             Juice.Shake(0.15f);
-            info.text = "<color=#FF6A6A>Pas assez de poussière d'étoile !</color>\n" + Save.Data.dust + " / " + cost;
+            info.text = "<color=#FF6A6A>" + Lang.T("Pas assez de poussière d'étoile !") + "</color>\n" + Save.Data.dust + " / " + cost;
             Tween.Punch(info.rectTransform, 0.15f, 0.3f);
             Tween.Delay(this, 1.6f, UpdateInfo);
             return;
         }
 
         busy = true;
-        changed = true;
         dustText.text = Save.Data.dust.ToString();
         Tween.Scale(craftBtn.RT, 0f, 0.25f, Ease.InBack);
         Tween.Delay(this, 0.25f, () => craftBtn.gameObject.SetActive(false)); // à part : un appui sur le bouton ne peut pas l'annuler
@@ -142,8 +238,8 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
                 cv.newBadge.transform.localScale = Vector3.zero;
                 Tween.Scale(cv.newBadge.transform, 1f, 0.6f, Ease.OutElastic, 0.1f);
             };
-            if (is3D) card3D.Flip(0.6f, reveal, () => { busy = false; card3D.tapToFlip = true; UpdateInfo(); });
-            else cv.Flip(0.34f, reveal, () => { busy = false; UpdateInfo(); });
+            if (is3D) card3D.Flip(0.6f, reveal, () => { busy = false; card3D.tapToFlip = true; UpdateInfo(); UpdateLook(); });
+            else cv.Flip(0.34f, reveal, () => { busy = false; UpdateInfo(); UpdateLook(); });
         });
     }
 
@@ -183,10 +279,11 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
         Tween.Scale(pop, 0.3f, 0.2f, Ease.InBack);
         Tween.Fade(cg, 0f, 0.2f, null, 0f, () =>
         {
-            if (changed) onChanged?.Invoke();
+            onClosed?.Invoke();
             if (card3D != null) card3D.Detach();   // avant de détruire la carte
             if (cv != null) { Destroy(cv.gameObject); cv = null; }
             gameObject.SetActive(false);
+            GameManager.I.nav.gameObject.SetActive(true);
         });
     }
 }

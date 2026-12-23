@@ -2,10 +2,12 @@ using UnityEngine;
 using UnityEngine.UI;
 
 // Une case de l'album (prefab Assets/Prefabs/CollectionCell.prefab) :
-// la carte si on la possède (avec le nombre d'exemplaires), sinon une silhouette "?" .
+// la carte si on la possède (avec le nombre d'exemplaires), sinon une silhouette "?" ;
+// en dessous, un bandeau de la couleur de sa rareté (caché sur les étagères, déjà rangées par rareté).
 public class CollectionCell : MonoBehaviour
 {
-    public const float W = 264f, H = 370f;
+    public const float W = 264f, StripH = 50f, H = CardH + StripH;   // carte + bandeau de rareté
+    const float CardH = 370f;
 
     [SerializeField] RectTransform cardSlot;      // la carte possédée est créée ici
     [SerializeField] GameObject silhouette;       // carte pas encore découverte
@@ -15,13 +17,16 @@ public class CollectionCell : MonoBehaviour
     [SerializeField] GameObject countBadge;
     [SerializeField] Text countText;
     [SerializeField] GameObject hyperBadge;       // petite étiquette « HYPER » : on possède la version Hyper de cette carte
+    [SerializeField] GameObject masterFrame;      // cadre doré : Save.MasterCount exemplaires ou plus
+    [SerializeField] Image rarityStrip;           // bandeau sous la carte : plein si on a la carte, sombre sinon
+    [SerializeField] Text rarityText;
     [SerializeField] JuicyButton button;
 
     public RectTransform rt => (RectTransform)transform;
     CardView cv;
 
     // hyperAlbum : album secret HYPER (seule la version Hyper compte)
-    public void Setup(CardDef card, CardView cardPrefab, System.Action onClick, bool hyperAlbum = false)
+    public void Setup(CardDef card, CardView cardPrefab, System.Action onClick, bool hyperAlbum = false, bool strip = true)
     {
         var d = Save.Data;
         int count = d.counts[card.id], prism = d.prismCounts[card.id], hyper = d.hyperCounts[card.id];
@@ -30,8 +35,16 @@ public class CollectionCell : MonoBehaviour
         // Toujours la meilleure version possédée : la Hyper si on l'a
         bool showHyper = hyper > 0;
 
+        rarityStrip.gameObject.SetActive(strip);
+        bool hyperStrip = hyperAlbum || showHyper;
+        Color stripColor = hyperStrip ? RarityInfo.HyperColor : RarityInfo.GetColor(card.rarity);
+        rarityStrip.color = owned ? stripColor : Gui.Grey;
+        rarityText.color = owned ? Gui.Ink : stripColor;
+        rarityText.text = hyperStrip ? "HYPER SUPERNOVA" : RarityInfo.Name(card.rarity).ToUpper();
+
         silhouette.SetActive(!owned);
         countBadge.SetActive(total > 1);
+        masterFrame.SetActive(owned && Save.Mastered(card.id));
         hyperBadge.SetActive(owned && showHyper && !hyperAlbum);   // inutile dans le filtre HYPER : elles le sont toutes
         // Case réutilisée (réserve de CollectionScreen) : on garde sa carte et on la reconfigure au lieu d'en recréer une
         if (cv != null) cv.gameObject.SetActive(owned);
@@ -53,7 +66,7 @@ public class CollectionCell : MonoBehaviour
                 silhouetteStars[k].gameObject.SetActive(on);
                 if (!on) continue;
                 silhouetteStars[k].color = new Color(rc.r, rc.g, rc.b, 0.5f);
-                silhouetteStars[k].rectTransform.anchoredPosition = new Vector2((k - r * 0.5f) * 30f, H * 0.5f - 40f);
+                silhouetteStars[k].rectTransform.anchoredPosition = new Vector2((k - r * 0.5f) * 30f, CardH * 0.5f - 40f);
             }
         }
         button.onClick = onClick;

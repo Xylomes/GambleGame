@@ -18,7 +18,7 @@ public class TeamPickCell : MonoBehaviour
         var cv = CardView.Spawn(cardPrefab, cardSlot, t.card, t.prismatic, true, t.hyper);
         cv.rt.localScale = Vector3.one * (cardSlot.rect.width / CardView.W);
         var s = BattleStats.For(t.card, t.prismatic, t.hyper);
-        caption.text = BattleStats.RoleNames[(int)s.role].ToUpper() + "\n" + s.hp + " PV · " + s.atk + " ATQ";
+        caption.text = BattleStats.RoleName(s.role).ToUpper() + "\n" + Lang.F("{0} PV · {1} ATQ", s.hp, s.atk);
         inTeamMark.SetActive(inTeam);
         group.alpha = inTeam ? 0.45f : 1f;
         button.onClick = onClick;

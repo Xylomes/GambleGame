@@ -1,0 +1,331 @@
+# Textes de l'interface : français ‖ anglais ‖ espagnol ‖ allemand ‖ italien ‖ portugais (Brésil)
+# Le français doit être exactement celui du code (Lang.T, Lang.F) ou de la scène. {0} = valeur, \n = retour à la ligne.
+
+# --- Raretés, rôles, albums, types
+Poussière ‖ Dust ‖ Polvo ‖ Staub ‖ Polvere ‖ Poeira
+Lunaire ‖ Lunar ‖ Lunar ‖ Lunar ‖ Lunare ‖ Lunar
+Stellaire ‖ Stellar ‖ Estelar ‖ Stellar ‖ Stellare ‖ Estelar
+Nébuleuse ‖ Nebula ‖ Nebulosa ‖ Nebel ‖ Nebulosa ‖ Nebulosa
+Supernova ‖ Supernova ‖ Supernova ‖ Supernova ‖ Supernova ‖ Supernova
+PRISMATIQUE ‖ PRISMATIC ‖ PRISMÁTICA ‖ PRISMATISCH ‖ PRISMATICA ‖ PRISMÁTICA
+prismatique ‖ prismatic ‖ prismática ‖ prismatisch ‖ prismatica ‖ prismática
+Gardien ‖ Guardian ‖ Guardián ‖ Wächter ‖ Guardiano ‖ Guardião
+Éclair ‖ Flash ‖ Relámpago ‖ Blitz ‖ Lampo ‖ Relâmpago
+Colosse ‖ Colossus ‖ Coloso ‖ Koloss ‖ Colosso ‖ Colosso
+Pouponnière ‖ Nursery ‖ Cuna ‖ Wiege ‖ Culla ‖ Berçário
+Essaim ‖ Swarm ‖ Enjambre ‖ Schwarm ‖ Sciame ‖ Enxame
+Guide ‖ Guide ‖ Guía ‖ Lotse ‖ Guida ‖ Guia
+Tireur ‖ Shooter ‖ Tirador ‖ Schütze ‖ Tiratore ‖ Atirador
+Pilote ‖ Pilot ‖ Piloto ‖ Pilot ‖ Pilota ‖ Piloto
+Brasier ‖ Blaze ‖ Hoguera ‖ Glut ‖ Rogo ‖ Brasa
+Système solaire ‖ Solar System ‖ Sistema solar ‖ Sonnensystem ‖ Sistema solare ‖ Sistema solar
+Constellations ‖ Constellations ‖ Constelaciones ‖ Sternbilder ‖ Costellazioni ‖ Constelações
+Étoiles célèbres ‖ Famous Stars ‖ Estrellas famosas ‖ Berühmte Sterne ‖ Stelle famose ‖ Estrelas famosas
+Ciel profond ‖ Deep Sky ‖ Cielo profundo ‖ Tiefer Himmel ‖ Cielo profondo ‖ Céu profundo
+Caldwell ‖ Caldwell ‖ Caldwell ‖ Caldwell ‖ Caldwell ‖ Caldwell
+NGC ‖ NGC ‖ NGC ‖ NGC ‖ NGC ‖ NGC
+Exploration ‖ Exploration ‖ Exploración ‖ Raumfahrt ‖ Esplorazione ‖ Exploração
+Astronautes ‖ Astronauts ‖ Astronautas ‖ Astronauten ‖ Astronauti ‖ Astronautas
+Tous les types ‖ All types ‖ Todos los tipos ‖ Alle Typen ‖ Tutti i tipi ‖ Todos os tipos
+Planètes et lunes ‖ Planets and moons ‖ Planetas y lunas ‖ Planeten und Monde ‖ Pianeti e lune ‖ Planetas e luas
+Petits corps ‖ Small bodies ‖ Cuerpos menores ‖ Kleinkörper ‖ Corpi minori ‖ Corpos menores
+Galaxies ‖ Galaxies ‖ Galaxias ‖ Galaxien ‖ Galassie ‖ Galáxias
+Nébuleuses ‖ Nebulae ‖ Nebulosas ‖ Nebel ‖ Nebulose ‖ Nebulosas
+Amas d'étoiles ‖ Star clusters ‖ Cúmulos estelares ‖ Sternhaufen ‖ Ammassi stellari ‖ Aglomerados estelares
+Engins spatiaux ‖ Spacecraft ‖ Naves espaciales ‖ Raumfahrzeuge ‖ Veicoli spaziali ‖ Naves espaciais
+Étoiles ‖ Stars ‖ Estrellas ‖ Sterne ‖ Stelle ‖ Estrelas
+
+# --- Titres gagnés
+Gardien du Système solaire ‖ Guardian of the Solar System ‖ Guardián del Sistema solar ‖ Wächter des Sonnensystems ‖ Guardiano del Sistema solare ‖ Guardião do Sistema Solar
+Maître des constellations ‖ Master of Constellations ‖ Maestro de las constelaciones ‖ Meister der Sternbilder ‖ Maestro delle costellazioni ‖ Mestre das constelações
+Navigateur des étoiles ‖ Navigator of the Stars ‖ Navegante de las estrellas ‖ Navigator der Sterne ‖ Navigatore delle stelle ‖ Navegador das estrelas
+Explorateur du ciel profond ‖ Deep Sky Explorer ‖ Explorador del cielo profundo ‖ Entdecker des tiefen Himmels ‖ Esploratore del cielo profondo ‖ Explorador do céu profundo
+Chasseur du ciel austral ‖ Hunter of the Southern Sky ‖ Cazador del cielo austral ‖ Jäger des Südhimmels ‖ Cacciatore del cielo australe ‖ Caçador do céu austral
+Cartographe des galaxies ‖ Cartographer of Galaxies ‖ Cartógrafo de galaxias ‖ Kartograf der Galaxien ‖ Cartografo delle galassie ‖ Cartógrafo das galáxias
+Commandant de mission ‖ Mission Commander ‖ Comandante de misión ‖ Missionskommandant ‖ Comandante di missione ‖ Comandante de missão
+Légende de l'espace ‖ Space Legend ‖ Leyenda del espacio ‖ Legende des Weltraums ‖ Leggenda dello spazio ‖ Lenda do espaço
+
+# --- Combat
+MÉTÉORE ! ‖ METEOR! ‖ ¡METEORO! ‖ METEOR! ‖ METEORA! ‖ METEORO!
+SOIN ! ‖ HEAL! ‖ ¡CURACIÓN! ‖ HEILUNG! ‖ CURA! ‖ CURA!
+BOUCLIER ! ‖ SHIELD! ‖ ¡ESCUDO! ‖ SCHILD! ‖ SCUDO! ‖ ESCUDO!
+GUIDES : + ATTAQUE ‖ GUIDES: + ATTACK ‖ GUÍAS: + ATAQUE ‖ LOTSEN: + ANGRIFF ‖ GUIDE: + ATTACCO ‖ GUIAS: + ATAQUE
+PILOTES : ENGINS BOOSTÉS ‖ PILOTS: SPACECRAFT BOOSTED ‖ PILOTOS: NAVES POTENCIADAS ‖ PILOTEN: RAUMFAHRZEUGE STÄRKER ‖ PILOTI: VEICOLI POTENZIATI ‖ PILOTOS: NAVES FORTALECIDAS
+Explosion solaire ‖ Solar Explosion ‖ Explosión solar ‖ Sonnenexplosion ‖ Esplosione solare ‖ Explosão solar
+Berceau de la vie ‖ Cradle of Life ‖ Cuna de la vida ‖ Wiege des Lebens ‖ Culla della vita ‖ Berço da vida
+Marées ‖ Tides ‖ Mareas ‖ Gezeiten ‖ Maree ‖ Marés
+Retour ‖ Return ‖ Regreso ‖ Rückkehr ‖ Ritorno ‖ Retorno
+Boussole céleste ‖ Celestial Compass ‖ Brújula celeste ‖ Himmelskompass ‖ Bussola celeste ‖ Bússola celeste
+Le Chasseur ‖ The Hunter ‖ El Cazador ‖ Der Jäger ‖ Il Cacciatore ‖ O Caçador
+Collision ‖ Collision ‖ Colisión ‖ Kollision ‖ Collisione ‖ Colisão
+Sept Sœurs ‖ Seven Sisters ‖ Siete Hermanas ‖ Sieben Schwestern ‖ Sette Sorelle ‖ Sete Irmãs
+Œil cosmique ‖ Cosmic Eye ‖ Ojo cósmico ‖ Kosmisches Auge ‖ Occhio cosmico ‖ Olho cósmico
+Renaissance ‖ Rebirth ‖ Renacimiento ‖ Wiedergeburt ‖ Rinascita ‖ Renascimento
+Galaxie voisine ‖ Neighbor Galaxy ‖ Galaxia vecina ‖ Nachbargalaxie ‖ Galassia vicina ‖ Galáxia vizinha
+Pouponnière d'étoiles ‖ Stellar Nursery ‖ Cuna de estrellas ‖ Sternenwiege ‖ Culla di stelle ‖ Berçário de estrelas
+Éblouissante ‖ Dazzling ‖ Deslumbrante ‖ Blendend ‖ Abbagliante ‖ Ofuscante
+Supernova imminente ‖ Imminent Supernova ‖ Supernova inminente ‖ Nahende Supernova ‖ Supernova imminente ‖ Supernova iminente
+Étoile du Nord ‖ North Star ‖ Estrella del Norte ‖ Nordstern ‖ Stella del Nord ‖ Estrela do Norte
+Un petit pas ‖ One Small Step ‖ Un pequeño paso ‖ Ein kleiner Schritt ‖ Un piccolo passo ‖ Um pequeno passo
+Équipage ‖ Crew ‖ Tripulación ‖ Besatzung ‖ Equipaggio ‖ Tripulação
+Œil de l'espace ‖ Eye in Space ‖ Ojo del espacio ‖ Auge im All ‖ Occhio dello spazio ‖ Olho do espaço
+Poyekhali ! ‖ Poyekhali! ‖ ¡Poyéjali! ‖ Pojechali! ‖ Poekhali! ‖ Poyekhali!
+Commandant de l'ISS ‖ ISS Commander ‖ Comandante de la ISS ‖ ISS-Kommandant ‖ Comandante della ISS ‖ Comandante da ISS
+Premier pas ‖ First Step ‖ Primer paso ‖ Erster Schritt ‖ Primo passo ‖ Primeiro passo
+ÉTAGE {0}\nTOUR SANS FIN ‖ FLOOR {0}\nENDLESS TOWER ‖ PISO {0}\nTORRE INFINITA ‖ ETAGE {0}\nENDLOSER TURM ‖ PIANO {0}\nTORRE INFINITA ‖ ANDAR {0}\nTORRE INFINITA
+BOSS ‖ BOSS ‖ JEFE ‖ BOSS ‖ BOSS ‖ CHEFE
+NIVEAU {0} ‖ LEVEL {0} ‖ NIVEL {0} ‖ LEVEL {0} ‖ LIVELLO {0} ‖ NÍVEL {0}
+MANCHE {0} ‖ ROUND {0} ‖ RONDA {0} ‖ RUNDE {0} ‖ ROUND {0} ‖ RODADA {0}
+ESQUIVE ‖ DODGE ‖ ESQUIVA ‖ AUSGEWICHEN ‖ SCHIVATA ‖ ESQUIVA
+RETOUR ! ‖ REVIVED! ‖ ¡REGRESO! ‖ ZURÜCK! ‖ RITORNO! ‖ VOLTOU!
+SUIVANT ‖ NEXT ‖ SIGUIENTE ‖ NÄCHSTER ‖ AVANTI ‖ PRÓXIMO
+REJOUER ‖ REPLAY ‖ REPETIR ‖ NOCHMAL ‖ RIGIOCA ‖ JOGAR DE NOVO
+VICTOIRE ! ‖ VICTORY! ‖ ¡VICTORIA! ‖ SIEG! ‖ VITTORIA! ‖ VITÓRIA!
+DÉFAITE ‖ DEFEAT ‖ DERROTA ‖ NIEDERLAGE ‖ SCONFITTA ‖ DERROTA
+(1er passage ×3) ‖ (first clear ×3) ‖ (1.ª vez ×3) ‖ (1. Mal ×3) ‖ (1ª volta ×3) ‖ (1ª vez ×3)
++{0} booster ‖ +{0} pack ‖ +{0} sobre ‖ +{0} Booster ‖ +{0} bustina ‖ +{0} pacote
+Nouveau record : étage {0} ! ‖ New record: floor {0}! ‖ ¡Nuevo récord: piso {0}! ‖ Neuer Rekord: Etage {0}! ‖ Nuovo record: piano {0}! ‖ Novo recorde: andar {0}!
+Nouveau titre :\n<color=#FFD24D>« {0} »</color> ‖ New title:\n<color=#FFD24D>“{0}”</color> ‖ Nuevo título:\n<color=#FFD24D>«{0}»</color> ‖ Neuer Titel:\n<color=#FFD24D>„{0}“</color> ‖ Nuovo titolo:\n<color=#FFD24D>«{0}»</color> ‖ Novo título:\n<color=#FFD24D>“{0}”</color>
+Nouvelle zone : {0} ! ‖ New zone: {0}! ‖ ¡Nueva zona: {0}! ‖ Neue Zone: {0}! ‖ Nuova zona: {0}! ‖ Nova zona: {0}!
+Essaie une autre équipe, ou un autre ordre :\nle Gardien devant, la Pouponnière derrière.\nOuvre des boosters pour trouver des cartes plus fortes. ‖ Try another team, or another order:\nthe Guardian in front, the Nursery behind.\nOpen packs to find stronger cards. ‖ Prueba otro equipo u otro orden:\nel Guardián delante, la Cuna detrás.\nAbre sobres para encontrar cartas más fuertes. ‖ Versuch ein anderes Team oder eine andere Reihenfolge:\nWächter vorne, Wiege hinten.\nÖffne Booster, um stärkere Karten zu finden. ‖ Prova un'altra squadra o un altro ordine:\nil Guardiano davanti, la Culla dietro.\nApri bustine per trovare carte più forti. ‖ Tente outra equipe ou outra ordem:\no Guardião na frente, o Berçário atrás.\nAbra pacotes para achar cartas mais fortes.
+{0} / {1} PV ‖ {0} / {1} HP ‖ {0} / {1} PV ‖ {0} / {1} LP ‖ {0} / {1} PV ‖ {0} / {1} PV
+{0} PV · {1} ATQ ‖ {0} HP · {1} ATK ‖ {0} PV · {1} ATQ ‖ {0} LP · {1} ANG ‖ {0} PV · {1} ATT ‖ {0} PV · {1} ATQ
+Bouclier\n<size=30>dégâts ÷ 2</size> ‖ Shield\n<size=30>damage ÷ 2</size> ‖ Escudo\n<size=30>daño ÷ 2</size> ‖ Schild\n<size=30>Schaden ÷ 2</size> ‖ Scudo\n<size=30>danni ÷ 2</size> ‖ Escudo\n<size=30>dano ÷ 2</size>
+Soin\n<size=30>+20 % de PV</size> ‖ Heal\n<size=30>+20% HP</size> ‖ Curación\n<size=30>+20 % de PV</size> ‖ Heilung\n<size=30>+20 % LP</size> ‖ Cura\n<size=30>+20% PV</size> ‖ Cura\n<size=30>+20% de PV</size>
+Météore\n<size=30>-12 % de PV</size> ‖ Meteor\n<size=30>-12% HP</size> ‖ Meteoro\n<size=30>-12 % de PV</size> ‖ Meteor\n<size=30>-12 % LP</size> ‖ Meteora\n<size=30>-12% PV</size> ‖ Meteoro\n<size=30>-12% de PV</size>
+K.O. ‖ K.O. ‖ K.O. ‖ K.O. ‖ K.O. ‖ K.O.
+PASSER ‖ SKIP ‖ SALTAR ‖ ZUM ENDE ‖ SALTA ‖ PULAR
+CONTINUER ‖ CONTINUE ‖ CONTINUAR ‖ WEITER ‖ CONTINUA ‖ CONTINUAR
+
+# --- Équipe, carte du ciel, tour
+Tour sans fin ‖ Endless Tower ‖ Torre infinita ‖ Endloser Turm ‖ Torre infinita ‖ Torre infinita
+TOUR SANS FIN ‖ ENDLESS TOWER ‖ TORRE INFINITA ‖ ENDLOSER TURM ‖ TORRE INFINITA ‖ TORRE INFINITA
+Étage {0} ‖ Floor {0} ‖ Piso {0} ‖ Etage {0} ‖ Piano {0} ‖ Andar {0}
+Commencer l'étage 1 ‖ Start floor 1 ‖ Empezar el piso 1 ‖ Etage 1 starten ‖ Inizia dal piano 1 ‖ Começar o andar 1
+Zone {0} / {1}   ·   {2} / {3} niveaux ‖ Zone {0} / {1}   ·   {2} / {3} levels ‖ Zona {0} / {1}   ·   {2} / {3} niveles ‖ Zone {0} / {1}   ·   {2} / {3} Level ‖ Zona {0} / {1}   ·   {2} / {3} livelli ‖ Zona {0} / {1}   ·   {2} / {3} níveis
+Bats le boss pour gagner le titre « {0} » ‖ Beat the boss to earn the title “{0}” ‖ Vence al jefe para ganar el título «{0}» ‖ Besiege den Boss für den Titel „{0}“ ‖ Batti il boss per vincere il titolo «{0}» ‖ Vença o chefe para ganhar o título “{0}”
+Zone verrouillée\nBats le boss de « {0} »\npour l'ouvrir ‖ Zone locked\nBeat the boss of “{0}”\nto open it ‖ Zona bloqueada\nVence al jefe de «{0}»\npara abrirla ‖ Zone gesperrt\nBesiege den Boss von „{0}“,\num sie zu öffnen ‖ Zona bloccata\nBatti il boss di «{0}»\nper aprirla ‖ Zona bloqueada\nVença o chefe de “{0}”\npara abri-la
+Titres ‖ Titles ‖ Títulos ‖ Titel ‖ Titoli ‖ Títulos
+TITRES ‖ TITLES ‖ TÍTULOS ‖ TITEL ‖ TITOLI ‖ TÍTULOS
+Boss de « {0} » battu ‖ Boss of “{0}” beaten ‖ Jefe de «{0}» vencido ‖ Boss von „{0}“ besiegt ‖ Boss di «{0}» battuto ‖ Chefe de “{0}” vencido
+Zone « {0} » verrouillée ‖ Zone “{0}” locked ‖ Zona «{0}» bloqueada ‖ Zone „{0}“ gesperrt ‖ Zona «{0}» bloccata ‖ Zona “{0}” bloqueada
+Bats {0} (niveau 10 de « {1} ») ‖ Beat {0} (level 10 of “{1}”) ‖ Vence a {0} (nivel 10 de «{1}») ‖ Besiege {0} (Level 10 von „{1}“) ‖ Batti {0} (livello 10 di «{1}») ‖ Vença {0} (nível 10 de “{1}”)
+{0} / {1} titres   ·   combats gagnés : {2}   ·   perdus : {3} ‖ {0} / {1} titles   ·   battles won: {2}   ·   lost: {3} ‖ {0} / {1} títulos   ·   combates ganados: {2}   ·   perdidos: {3} ‖ {0} / {1} Titel   ·   Kämpfe gewonnen: {2}   ·   verloren: {3} ‖ {0} / {1} titoli   ·   lotte vinte: {2}   ·   perse: {3} ‖ {0} / {1} títulos   ·   combates vencidos: {2}   ·   perdidos: {3}
+Boss ‖ Boss ‖ Jefe ‖ Boss ‖ Boss ‖ Chefe
+Boss {0} ‖ Boss {0} ‖ Jefe {0} ‖ Boss {0} ‖ Boss {0} ‖ Chefe {0}
+Niveau {0} ‖ Level {0} ‖ Nivel {0} ‖ Level {0} ‖ Livello {0} ‖ Nível {0}
+Choisis jusqu'à 5 cartes : la 1re est devant et prend les coups. ‖ Choose up to 5 cards: the 1st is in front and takes the hits. ‖ Elige hasta 5 cartas: la 1.ª va delante y recibe los golpes. ‖ Wähle bis zu 5 Karten: Die 1. steht vorne und steckt die Treffer ein. ‖ Scegli fino a 5 carte: la 1ª sta davanti e prende i colpi. ‖ Escolha até 5 cartas: a 1ª fica na frente e recebe os golpes.
+Synergies : {0} ‖ Synergy: {0} ‖ Sinergias: {0} ‖ Synergien: {0} ‖ Sinergie: {0} ‖ Sinergias: {0}
+Pas de synergie (mets des cartes du même type ou du même album) ‖ No synergy (use cards of the same type or album) ‖ Sin sinergia (usa cartas del mismo tipo o álbum) ‖ Keine Synergie (nimm Karten vom selben Typ oder Album) ‖ Nessuna sinergia (usa carte dello stesso tipo o album) ‖ Sem sinergia (use cartas do mesmo tipo ou álbum)
+Record : étage {0} ‖ Record: floor {0} ‖ Récord: piso {0} ‖ Rekord: Etage {0} ‖ Record: piano {0} ‖ Recorde: andar {0}
+Pas encore de record ‖ No record yet ‖ Aún sin récord ‖ Noch kein Rekord ‖ Ancora nessun record ‖ Ainda sem recorde
+Booster rare ‖ Rare pack ‖ Sobre raro ‖ Seltener Booster ‖ Bustina rara ‖ Pacote raro
+{0} booster ‖ {0} pack ‖ {0} sobre ‖ {0} Booster ‖ {0} bustina ‖ {0} pacote
+{0} poussière ‖ {0} dust ‖ {0} de polvo ‖ {0} Staub ‖ {0} polvere ‖ {0} de poeira
+À gagner : {0} ‖ Reward: {0} ‖ Premio: {0} ‖ Belohnung: {0} ‖ In palio: {0} ‖ Prêmio: {0}
+ennemis +{0} % ‖ enemies +{0}% ‖ enemigos +{0} % ‖ Gegner +{0} % ‖ nemici +{0}% ‖ inimigos +{0}%
+ÉQUIPE ‖ TEAM ‖ EQUIPO ‖ TEAM ‖ SQUADRA ‖ EQUIPE
+Ton équipe   <size=28><color=#B3B5BF>la carte de gauche est devant</color></size> ‖ Your team   <size=28><color=#B3B5BF>the card on the left is in front</color></size> ‖ Tu equipo   <size=28><color=#B3B5BF>la carta de la izquierda va delante</color></size> ‖ Dein Team   <size=28><color=#B3B5BF>die linke Karte steht vorne</color></size> ‖ La tua squadra   <size=28><color=#B3B5BF>la carta a sinistra è davanti</color></size> ‖ Sua equipe   <size=28><color=#B3B5BF>a carta da esquerda fica na frente</color></size>
+Adversaires ‖ Opponents ‖ Rivales ‖ Gegner ‖ Avversari ‖ Adversários
+Tes cartes ‖ Your cards ‖ Tus cartas ‖ Deine Karten ‖ Le tue carte ‖ Suas cartas
+Équipe conseillée ‖ Suggested team ‖ Equipo sugerido ‖ Team-Vorschlag ‖ Squadra consigliata ‖ Equipe sugerida
+Ranger l'équipe ‖ Clear team ‖ Vaciar equipo ‖ Team leeren ‖ Svuota squadra ‖ Limpar equipe
+Combattre ‖ Fight ‖ Combatir ‖ Kämpfen ‖ Combatti ‖ Combater
+Tu n'as pas encore de carte :\nouvre des boosters ! ‖ You have no cards yet:\nopen some packs! ‖ Aún no tienes cartas:\n¡abre sobres! ‖ Du hast noch keine Karten:\nÖffne Booster! ‖ Non hai ancora carte:\napri delle bustine! ‖ Você ainda não tem cartas:\nabra pacotes!
+
+# --- Accueil, boosters, missions
+Tous les albums ‖ All albums ‖ Todos los álbumes ‖ Alle Alben ‖ Tutti gli album ‖ Todos os álbuns
+{0} cartes sur {1} ‖ {0} of {1} cards ‖ {0} de {1} cartas ‖ {0} von {1} Karten ‖ {0} carte su {1} ‖ {0} de {1} cartas
+{0} carte sur {1} ‖ {0} of {1} cards ‖ {0} de {1} cartas ‖ {0} von {1} Karten ‖ {0} carta su {1} ‖ {0} de {1} cartas
+Dans ta vitrine : {0} ‖ In your showcase: {0} ‖ En tu vitrina: {0} ‖ In deiner Vitrine: {0} ‖ Nella tua vetrina: {0} ‖ Na sua vitrine: {0}
+Réserve de boosters pleine ‖ Pack storage full ‖ Reserva de sobres llena ‖ Booster-Vorrat voll ‖ Riserva di bustine piena ‖ Reserva de pacotes cheia
+Prochain booster dans {0} ‖ Next pack in {0} ‖ Próximo sobre en {0} ‖ Nächster Booster in {0} ‖ Prossima bustina tra {0} ‖ Próximo pacote em {0}
+SPÉCIAL  x{0} ‖ SPECIAL  x{0} ‖ ESPECIAL  x{0} ‖ SPEZIAL  x{0} ‖ SPECIALE  x{0} ‖ ESPECIAL  x{0}
+{0} : booster offert ‖ {0}: free pack ‖ {0}: sobre gratis ‖ {0}: Gratis-Booster ‖ {0}: bustina gratis ‖ {0}: pacote grátis
+Booster de l'événement déjà ouvert ‖ Event pack already opened ‖ Sobre del evento ya abierto ‖ Event-Booster schon geöffnet ‖ Bustina dell'evento già aperta ‖ Pacote do evento já aberto
+Il faut {0} cartes différentes pour combattre (tu en as {1}) ‖ You need {0} different cards to fight (you have {1}) ‖ Necesitas {0} cartas distintas para combatir (tienes {1}) ‖ Du brauchst {0} verschiedene Karten zum Kämpfen (du hast {1}) ‖ Servono {0} carte diverse per combattere (ne hai {1}) ‖ Você precisa de {0} cartas diferentes para combater (tem {1})
+Combat débloqué à {0} cartes : {1} / {0} ‖ Battles unlock at {0} cards: {1} / {0} ‖ Combate disponible con {0} cartas: {1} / {0} ‖ Kampf ab {0} Karten: {1} / {0} ‖ Lotta sbloccata a {0} carte: {1} / {0} ‖ Combate liberado com {0} cartas: {1} / {0}
+Environ 1 carte sur 2 viendra de cet album ‖ About 1 card in 2 will come from this album ‖ Cerca de 1 de cada 2 cartas será de este álbum ‖ Etwa jede 2. Karte kommt aus diesem Album ‖ Circa 1 carta su 2 verrà da questo album ‖ Cerca de 1 em cada 2 cartas virá deste álbum
+Les cartes viennent de tous les albums ‖ Cards come from all albums ‖ Las cartas vienen de todos los álbumes ‖ Die Karten kommen aus allen Alben ‖ Le carte vengono da tutti gli album ‖ As cartas vêm de todos os álbuns
+Ouvrir un booster ‖ Open a pack ‖ Abrir un sobre ‖ Booster öffnen ‖ Apri una bustina ‖ Abrir um pacote
+Ouvrir ‖ Open ‖ Abrir ‖ Öffnen ‖ Apri ‖ Abrir
+Boosters ‖ Packs ‖ Sobres ‖ Booster ‖ Bustine ‖ Pacotes
+Collection ‖ Collection ‖ Colección ‖ Sammlung ‖ Collezione ‖ Coleção
+Combat ‖ Battle ‖ Combate ‖ Kampf ‖ Lotta ‖ Combate
+Quiz ‖ Quiz ‖ Quiz ‖ Quiz ‖ Quiz ‖ Quiz
+Missions ‖ Missions ‖ Misiones ‖ Missionen ‖ Missioni ‖ Missões
+BOOSTER  ·  5 CARTES ‖ PACK  ·  5 CARDS ‖ SOBRE  ·  5 CARTAS ‖ BOOSTER  ·  5 KARTEN ‖ BUSTINA  ·  5 CARTE ‖ PACOTE  ·  5 CARTAS
+MISSIONS DU JOUR ‖ DAILY MISSIONS ‖ MISIONES DEL DÍA ‖ TAGESMISSIONEN ‖ MISSIONI DEL GIORNO ‖ MISSÕES DO DIA
+Nouvelles missions chaque jour à minuit ‖ New missions every day at midnight ‖ Nuevas misiones cada día a medianoche ‖ Neue Missionen jeden Tag um Mitternacht ‖ Nuove missioni ogni giorno a mezzanotte ‖ Novas missões todo dia à meia-noite
+Cadeau du jour {0} / {1} ‖ Daily gift {0} / {1} ‖ Regalo del día {0} / {1} ‖ Tagesgeschenk {0} / {1} ‖ Regalo del giorno {0} / {1} ‖ Presente do dia {0} / {1}
+reviens demain pour la suite ‖ come back tomorrow for more ‖ vuelve mañana por más ‖ morgen geht es weiter ‖ torna domani per il prossimo ‖ volte amanhã para mais
++{0} poussière et {1} booster ‖ +{0} dust and {1} pack ‖ +{0} de polvo y {1} sobre ‖ +{0} Staub und {1} Booster ‖ +{0} polvere e {1} bustina ‖ +{0} de poeira e {1} pacote
+PRIS ‖ TAKEN ‖ COBRADO ‖ ABGEHOLT ‖ PRESO ‖ RECEBIDO
+PRENDRE ‖ CLAIM ‖ COBRAR ‖ ABHOLEN ‖ PRENDI ‖ RECEBER
+Ouvre {0} boosters ‖ Open {0} packs ‖ Abre {0} sobres ‖ Öffne {0} Booster ‖ Apri {0} bustine ‖ Abra {0} pacotes
+Gagne {0} combats ‖ Win {0} battles ‖ Gana {0} combates ‖ Gewinne {0} Kämpfe ‖ Vinci {0} lotte ‖ Vença {0} combates
+Obtiens {0} cartes Stellaire ou mieux ‖ Get {0} Stellar cards or better ‖ Consigue {0} cartas Estelar o mejores ‖ Hol dir {0} Karten: Stellar oder besser ‖ Ottieni {0} carte Stellare o migliori ‖ Consiga {0} cartas Estelar ou melhores
+Obtiens {0} cartes : {1} ‖ Get {0} cards: {1} ‖ Consigue {0} cartas: {1} ‖ Hol dir {0} Karten: {1} ‖ Ottieni {0} carte: {1} ‖ Consiga {0} cartas: {1}
+1 booster rare ‖ 1 rare pack ‖ 1 sobre raro ‖ 1 seltener Booster ‖ 1 bustina rara ‖ 1 pacote raro
++{0} poussière d'étoile ‖ +{0} stardust ‖ +{0} de polvo de estrellas ‖ +{0} Sternenstaub ‖ +{0} polvere di stelle ‖ +{0} de poeira estelar
+un booster de cet album ‖ a pack from this album ‖ un sobre de este álbum ‖ ein Booster dieses Albums ‖ una bustina di questo album ‖ um pacote deste álbum
+un booster rare ‖ a rare pack ‖ un sobre raro ‖ ein seltener Booster ‖ una bustina rara ‖ um pacote raro
+un booster rare et l'album maîtrisé ‖ a rare pack and the album mastered ‖ un sobre raro y el álbum dominado ‖ ein seltener Booster und das Album gemeistert ‖ una bustina rara e l'album completato ‖ um pacote raro e o álbum dominado
+{0} % : {1} ! ‖ {0}%: {1}! ‖ {0} %: ¡{1}! ‖ {0} %: {1}! ‖ {0}%: {1}! ‖ {0}%: {1}!
+BOOSTER ÉVÉNEMENT\nCarte garantie : {0} ‖ EVENT PACK\nGuaranteed card: {0} ‖ SOBRE DE EVENTO\nCarta garantizada: {0} ‖ EVENT-BOOSTER\nGarantierte Karte: {0} ‖ BUSTINA EVENTO\nCarta garantita: {0} ‖ PACOTE DE EVENTO\nCarta garantida: {0}
+BOOSTER RARE ‖ RARE PACK ‖ SOBRE RARO ‖ SELTENER BOOSTER ‖ BUSTINA RARA ‖ PACOTE RARO
+BOOSTER {0} ‖ PACK: {0} ‖ SOBRE: {0} ‖ BOOSTER: {0} ‖ BUSTINA: {0} ‖ PACOTE: {0}
+Prévient quand ta réserve de boosters est pleine ‖ Tells you when your pack storage is full ‖ Te avisa cuando tu reserva de sobres está llena ‖ Sagt dir, wenn dein Booster-Vorrat voll ist ‖ Ti avvisa quando la riserva di bustine è piena ‖ Avisa quando sua reserva de pacotes está cheia
+Tes 10 boosters sont prêts ! ‖ Your 10 packs are ready! ‖ ¡Tus 10 sobres están listos! ‖ Deine 10 Booster sind bereit! ‖ Le tue 10 bustine sono pronte! ‖ Seus 10 pacotes estão prontos!
+Ta réserve est pleine : viens les ouvrir avant d'en perdre. ‖ Your storage is full: come open them before you miss out. ‖ Tu reserva está llena: ven a abrirlos antes de perder alguno. ‖ Dein Vorrat ist voll: Öffne sie, bevor dir welche entgehen. ‖ La riserva è piena: vieni ad aprirle prima di perderne. ‖ Sua reserva está cheia: venha abri-los antes de perder algum.
+
+# --- Ouverture
+Glisse ton doigt pour le déchirer ‖ Swipe to tear it open ‖ Desliza el dedo para rasgarlo ‖ Wische, um ihn aufzureißen ‖ Fai scorrere il dito per strapparla ‖ Deslize o dedo para rasgá-lo
+Glisse ton doigt sur le booster\npour le déchirer ‖ Swipe across the pack\nto tear it open ‖ Desliza el dedo sobre el sobre\npara rasgarlo ‖ Wische über den Booster,\num ihn aufzureißen ‖ Fai scorrere il dito sulla bustina\nper strapparla ‖ Deslize o dedo sobre o pacote\npara rasgá-lo
+DERNIÈRE CARTE ! ‖ LAST CARD! ‖ ¡ÚLTIMA CARTA! ‖ LETZTE KARTE! ‖ ULTIMA CARTA! ‖ ÚLTIMA CARTA!
+CARTE {0} / {1} ‖ CARD {0} / {1} ‖ CARTA {0} / {1} ‖ KARTE {0} / {1} ‖ CARTA {0} / {1} ‖ CARTA {0} / {1}
+Touche la carte pour la retourner ‖ Tap the card to flip it ‖ Toca la carta para girarla ‖ Tippe auf die Karte, um sie umzudrehen ‖ Tocca la carta per girarla ‖ Toque na carta para virá-la
+Touche pour continuer ‖ Tap to continue ‖ Toca para continuar ‖ Tippe, um fortzufahren ‖ Tocca per continuare ‖ Toque para continuar
+COLLECTION HYPER DÉBLOQUÉE ! ‖ HYPER COLLECTION UNLOCKED! ‖ ¡COLECCIÓN HYPER DESBLOQUEADA! ‖ HYPER-SAMMLUNG FREIGESCHALTET! ‖ COLLEZIONE HYPER SBLOCCATA! ‖ COLEÇÃO HYPER LIBERADA!
+NOUVELLE CARTE ! ‖ NEW CARD! ‖ ¡CARTA NUEVA! ‖ NEUE KARTE! ‖ NUOVA CARTA! ‖ CARTA NOVA!
+Doublon  ·  +{0} poussière d'étoile ‖ Duplicate  ·  +{0} stardust ‖ Repetida  ·  +{0} de polvo de estrellas ‖ Doppelt  ·  +{0} Sternenstaub ‖ Doppione  ·  +{0} polvere di stelle ‖ Repetida  ·  +{0} de poeira estelar
+Nouvelle version ! ‖ New version! ‖ ¡Nueva versión! ‖ Neue Version! ‖ Nuova versione! ‖ Nova versão!
+BOOSTER OUVERT ! ‖ PACK OPENED! ‖ ¡SOBRE ABIERTO! ‖ BOOSTER GEÖFFNET! ‖ BUSTINA APERTA! ‖ PACOTE ABERTO!
+{0} nouvelles cartes ‖ {0} new cards ‖ {0} cartas nuevas ‖ {0} neue Karten ‖ {0} nuove carte ‖ {0} cartas novas
+{0} nouvelle carte ‖ {0} new card ‖ {0} carta nueva ‖ {0} neue Karte ‖ {0} nuova carta ‖ {0} carta nova
+ENCORE !  (x{0}) ‖ AGAIN!  (x{0}) ‖ ¡OTRO!  (x{0}) ‖ NOCH EINER!  (x{0}) ‖ ANCORA!  (x{0}) ‖ MAIS UM!  (x{0})
+NOUVEAU ‖ NEW ‖ NUEVA ‖ NEU ‖ NUOVA ‖ NOVA
+HYPER ‖ HYPER ‖ HYPER ‖ HYPER ‖ HYPER ‖ HYPER
+
+# --- Collection et fiche d'une carte
+Toutes les cartes ‖ All cards ‖ Todas las cartas ‖ Alle Karten ‖ Tutte le carte ‖ Todas as cartas
+{0} / {1} cartes ‖ {0} / {1} cards ‖ {0} / {1} cartas ‖ {0} / {1} Karten ‖ {0} / {1} carte ‖ {0} / {1} cartas
+cadeau à {0}% ‖ gift at {0}% ‖ regalo al {0} % ‖ Geschenk bei {0} % ‖ regalo al {0}% ‖ presente em {0}%
+★ ALBUM MAÎTRISÉ ★ ‖ ★ ALBUM MASTERED ★ ‖ ★ ÁLBUM DOMINADO ★ ‖ ★ ALBUM GEMEISTERT ★ ‖ ★ ALBUM COMPLETATO ★ ‖ ★ ÁLBUM DOMINADO ★
+★ CADEAU ‖ ★ GIFT ‖ ★ REGALO ‖ ★ GESCHENK ‖ ★ REGALO ‖ ★ PRESENTE
+Tout ‖ All ‖ Todo ‖ Alle ‖ Tutte ‖ Tudo
+Mes cartes ‖ My cards ‖ Mis cartas ‖ Meine Karten ‖ Le mie carte ‖ Minhas cartas
+Tri : n° ‖ Sort: no. ‖ Orden: n.º ‖ Sort.: Nr. ‖ Ordine: n° ‖ Ordem: nº
+Tri : rareté ‖ Sort: rarity ‖ Orden: rareza ‖ Sort.: Rarität ‖ Ordine: rarità ‖ Ordem: raridade
+Tri : nom ‖ Sort: name ‖ Orden: nombre ‖ Sort.: Name ‖ Ordine: nome ‖ Ordem: nome
+Tri : récent ‖ Sort: recent ‖ Orden: reciente ‖ Sort.: Neueste ‖ Ordine: recenti ‖ Ordem: recentes
+Page {0} / {1} ‖ Page {0} / {1} ‖ Página {0} / {1} ‖ Seite {0} / {1} ‖ Pagina {0} / {1} ‖ Página {0} / {1}
+Chercher… ‖ Search… ‖ Buscar… ‖ Suchen… ‖ Cerca… ‖ Buscar…
+Aucune carte ici pour l'instant…\nOuvre des boosters ! ‖ No cards here yet…\nOpen some packs! ‖ Aún no hay cartas aquí…\n¡Abre sobres! ‖ Hier sind noch keine Karten …\nÖffne Booster! ‖ Ancora nessuna carta qui…\nApri delle bustine! ‖ Ainda não há cartas aqui…\nAbra pacotes!
+n° {0} / {1} ‖ no. {0} / {1} ‖ n.º {0} / {1} ‖ Nr. {0} / {1} ‖ n° {0} / {1} ‖ nº {0} / {1}
+Créer  ·  {0} poussière ‖ Craft  ·  {0} dust ‖ Crear  ·  {0} de polvo ‖ Herstellen  ·  {0} Staub ‖ Crea  ·  {0} polvere ‖ Criar  ·  {0} de poeira
+Pas encore découverte  ·  seulement dans les boosters ‖ Not found yet  ·  only in packs ‖ Aún sin descubrir  ·  solo en sobres ‖ Noch nicht entdeckt  ·  nur in Boostern ‖ Non ancora scoperta  ·  solo nelle bustine ‖ Ainda não descoberta  ·  só em pacotes
+Exemplaires : {0} ‖ Copies: {0} ‖ Copias: {0} ‖ Exemplare: {0} ‖ Copie: {0} ‖ Cópias: {0}
+Prismatiques : {0} ‖ Prismatic: {0} ‖ Prismáticas: {0} ‖ Prismatisch: {0} ‖ Prismatiche: {0} ‖ Prismáticas: {0}
+Hyper : {0} ‖ Hyper: {0} ‖ Hyper: {0} ‖ Hyper: {0} ‖ Hyper: {0} ‖ Hyper: {0}
+★ Cadre doré ★ ‖ ★ Golden frame ★ ‖ ★ Marco dorado ★ ‖ ★ Goldrahmen ★ ‖ ★ Cornice dorata ★ ‖ ★ Moldura dourada ★
+Cadre doré : {0} / {1} exemplaires ‖ Golden frame: {0} / {1} copies ‖ Marco dorado: {0} / {1} copias ‖ Goldrahmen: {0} / {1} Exemplare ‖ Cornice dorata: {0} / {1} copie ‖ Moldura dourada: {0} / {1} cópias
+Carte pas encore découverte ‖ Card not found yet ‖ Carta aún sin descubrir ‖ Karte noch nicht entdeckt ‖ Carta non ancora scoperta ‖ Carta ainda não descoberta
+Retirer de l'accueil ‖ Remove from home ‖ Quitar del inicio ‖ Von der Startseite entfernen ‖ Togli dalla home ‖ Tirar da tela inicial
+Montrer sur l'accueil ‖ Show on home ‖ Mostrar en el inicio ‖ Auf der Startseite zeigen ‖ Mostra nella home ‖ Mostrar na tela inicial
+<color=#FF6A6A>Accueil plein ({0} cartes)</color>\nRetire d'abord une carte de l'accueil ‖ <color=#FF6A6A>Home is full ({0} cards)</color>\nRemove a card from home first ‖ <color=#FF6A6A>Inicio lleno ({0} cartas)</color>\nQuita antes una carta del inicio ‖ <color=#FF6A6A>Startseite voll ({0} Karten)</color>\nEntferne zuerst eine Karte ‖ <color=#FF6A6A>Home piena ({0} carte)</color>\nTogli prima una carta dalla home ‖ <color=#FF6A6A>Tela inicial cheia ({0} cartas)</color>\nTire antes uma carta da tela inicial
+Pas assez de poussière d'étoile ! ‖ Not enough stardust! ‖ ¡No tienes suficiente polvo de estrellas! ‖ Nicht genug Sternenstaub! ‖ Polvere di stelle insufficiente! ‖ Poeira estelar insuficiente!
+
+# --- Quiz
+Quiz de l'espace ‖ Space Quiz ‖ Quiz del espacio ‖ Weltraum-Quiz ‖ Quiz dello spazio ‖ Quiz do espaço
+Qu'est-ce qu'on voit sur cette photo ? ‖ What is in this photo? ‖ ¿Qué se ve en esta foto? ‖ Was ist auf diesem Foto zu sehen? ‖ Cosa si vede in questa foto? ‖ O que aparece nesta foto?
+{0} ? ‖ {0}? ‖ ¿{0}? ‖ {0}? ‖ {0}? ‖ {0}?
+Encore {0} questions à +{1} poussière ‖ {0} questions left at +{1} dust ‖ Quedan {0} preguntas de +{1} de polvo ‖ Noch {0} Fragen für je +{1} Staub ‖ Ancora {0} domande da +{1} polvere ‖ Mais {0} perguntas de +{1} de poeira
+Encore {0} question à +{1} poussière ‖ {0} question left at +{1} dust ‖ Queda {0} pregunta de +{1} de polvo ‖ Noch {0} Frage für +{1} Staub ‖ Ancora {0} domanda da +{1} polvere ‖ Mais {0} pergunta de +{1} de poeira
+Récompenses du jour finies : tu joues pour le plaisir ‖ Today's rewards are done: you're playing for fun ‖ Premios del día agotados: juegas por diversión ‖ Belohnungen für heute aufgebraucht: Du spielst zum Spaß ‖ Premi del giorno finiti: giochi per divertimento ‖ Prêmios do dia encerrados: agora é só por diversão
+Bravo ! ‖ Well done! ‖ ¡Bravo! ‖ Richtig! ‖ Bravo! ‖ Muito bem!
+Raté ! ‖ Missed! ‖ ¡Fallaste! ‖ Daneben! ‖ Sbagliato! ‖ Errou!
+Question suivante ‖ Next question ‖ Siguiente pregunta ‖ Nächste Frage ‖ Prossima domanda ‖ Próxima pergunta
+
+# --- Réglages
+Réglages ‖ Settings ‖ Ajustes ‖ Einstellungen ‖ Impostazioni ‖ Configurações
+Musique ‖ Music ‖ Música ‖ Musik ‖ Musica ‖ Música
+Effets sonores ‖ Sound effects ‖ Efectos de sonido ‖ Soundeffekte ‖ Effetti sonori ‖ Efeitos sonoros
+Notifications  <size=26><color=#B3B3D9>(10 boosters prêts)</color></size> ‖ Notifications  <size=26><color=#B3B3D9>(10 packs ready)</color></size> ‖ Notificaciones  <size=26><color=#B3B3D9>(10 sobres listos)</color></size> ‖ Mitteilungen  <size=26><color=#B3B3D9>(10 Booster bereit)</color></size> ‖ Notifiche  <size=26><color=#B3B3D9>(10 bustine pronte)</color></size> ‖ Notificações  <size=26><color=#B3B3D9>(10 pacotes prontos)</color></size>
+Cheat mode  <size=26><color=#B4B6C0>(console de debug, boosters gratuits)</color></size> ‖ Cheat mode  <size=26><color=#B4B6C0>(debug console, free packs)</color></size> ‖ Modo trucos  <size=26><color=#B4B6C0>(consola de debug, sobres gratis)</color></size> ‖ Cheat-Modus  <size=26><color=#B4B6C0>(Debug-Konsole, Gratis-Booster)</color></size> ‖ Modalità trucchi  <size=26><color=#B4B6C0>(console di debug, bustine gratis)</color></size> ‖ Modo trapaça  <size=26><color=#B4B6C0>(console de debug, pacotes grátis)</color></size>
+Langue ‖ Language ‖ Idioma ‖ Sprache ‖ Lingua ‖ Idioma
+Langue : {0} ‖ Language: {0} ‖ Idioma: {0} ‖ Sprache: {0} ‖ Lingua: {0} ‖ Idioma: {0}
+Sauvegarder ma partie ‖ Back up my game ‖ Guardar mi partida ‖ Spielstand sichern ‖ Salva la mia partita ‖ Salvar meu jogo
+Récupérer une partie ‖ Restore a game ‖ Recuperar una partida ‖ Spielstand laden ‖ Recupera una partita ‖ Recuperar um jogo
+Crédits ‖ Credits ‖ Créditos ‖ Credits ‖ Crediti ‖ Créditos
+CRÉDITS ‖ CREDITS ‖ CRÉDITOS ‖ CREDITS ‖ CREDITI ‖ CRÉDITOS
+Fais défiler pour tout voir ‖ Scroll to see everything ‖ Desliza para verlo todo ‖ Scrolle, um alles zu sehen ‖ Scorri per vedere tutto ‖ Role para ver tudo
+FERMER ‖ CLOSE ‖ CERRAR ‖ SCHLIESSEN ‖ CHIUDI ‖ FECHAR
+Code copié ! ‖ Code copied! ‖ ¡Código copiado! ‖ Code kopiert! ‖ Codice copiato! ‖ Código copiado!
+Colle-le tout de suite dans un message à toi-même (WhatsApp, notes, mail...) et garde-le.\n\nIl contient tes {0} cartes d'aujourd'hui. Pense à en refaire un de temps en temps. ‖ Paste it right away into a message to yourself (WhatsApp, notes, email...) and keep it.\n\nIt holds the {0} cards you have today. Remember to make a new one now and then. ‖ Pégalo ahora mismo en un mensaje para ti (WhatsApp, notas, correo...) y guárdalo.\n\nContiene tus {0} cartas de hoy. Acuérdate de hacer uno nuevo de vez en cuando. ‖ Füge ihn gleich in eine Nachricht an dich selbst ein (WhatsApp, Notizen, E-Mail ...) und bewahre ihn auf.\n\nEr enthält deine {0} Karten von heute. Mach ab und zu einen neuen. ‖ Incollalo subito in un messaggio a te stesso (WhatsApp, note, email...) e conservalo.\n\nContiene le tue {0} carte di oggi. Ricordati di rifarlo ogni tanto. ‖ Cole-o agora mesmo em uma mensagem para você (WhatsApp, notas, e-mail...) e guarde-o.\n\nEle contém suas {0} cartas de hoje. Lembre-se de fazer um novo de vez em quando.
+Pas de code trouvé ‖ No code found ‖ No se encontró ningún código ‖ Kein Code gefunden ‖ Nessun codice trovato ‖ Nenhum código encontrado
+Copie d'abord ton code en entier (il commence par SUPERNOVA1), puis reviens ici. ‖ First copy your whole code (it starts with SUPERNOVA1), then come back here. ‖ Copia primero tu código entero (empieza por SUPERNOVA1) y vuelve aquí. ‖ Kopiere zuerst deinen ganzen Code (er beginnt mit SUPERNOVA1) und komm dann zurück. ‖ Copia prima il codice intero (inizia con SUPERNOVA1), poi torna qui. ‖ Primeiro copie seu código inteiro (ele começa com SUPERNOVA1) e depois volte aqui.
+Partie trouvée ‖ Game found ‖ Partida encontrada ‖ Spielstand gefunden ‖ Partita trovata ‖ Jogo encontrado
+Elle contient {0} cartes et {1} poussière d'étoile.\n\nElle va remplacer ta partie actuelle ({2} cartes). ‖ It has {0} cards and {1} stardust.\n\nIt will replace your current game ({2} cards). ‖ Tiene {0} cartas y {1} de polvo de estrellas.\n\nReemplazará tu partida actual ({2} cartas). ‖ Er enthält {0} Karten und {1} Sternenstaub.\n\nEr ersetzt deinen aktuellen Spielstand ({2} Karten). ‖ Contiene {0} carte e {1} polvere di stelle.\n\nSostituirà la partita attuale ({2} carte). ‖ Ele tem {0} cartas e {1} de poeira estelar.\n\nEle vai substituir seu jogo atual ({2} cartas).
+Remplacer ‖ Replace ‖ Reemplazar ‖ Ersetzen ‖ Sostituisci ‖ Substituir
+Annuler ‖ Cancel ‖ Cancelar ‖ Abbrechen ‖ Annulla ‖ Cancelar
+{0} photos ‖ {0} photos ‖ {0} fotos ‖ {0} Fotos ‖ {0} foto ‖ {0} fotos
+auteur inconnu ‖ unknown author ‖ autor desconocido ‖ Urheber unbekannt ‖ autore sconosciuto ‖ autor desconhecido
+domaine public ‖ public domain ‖ dominio público ‖ gemeinfrei ‖ pubblico dominio ‖ domínio público
+attribution ‖ attribution ‖ atribución ‖ Namensnennung ‖ attribuzione ‖ atribuição
+<size=44><b><color=#FFCD6E>SUPERNOVA TCG</color></b></size>\nUn jeu de collection de cartes de l'espace.\n\n<b><color=#FFCD6E>Création</color></b>\nIdée et création : Antonin Paille\nProgrammation, images et modèles 3D : avec l'aide de Claude (Anthropic)\nMoteur de jeu : Unity 6 — modèle 3D du booster : Blender\nSons : tous fabriqués par le jeu lui-même\nPolice du logo : Bahnschrift (Microsoft)\n\n<b><color=#FFCD6E>Données et photos</color></b>\nInformations des cartes : Wikidata et Wikipédia (phrases écrites pour le jeu)\nPhotos : NASA, ESA, ESO, JAXA, observatoires et astronomes amateurs, via Wikimedia Commons\nLicences : domaine public, CC0, CC BY et CC BY-SA (creativecommons.org/licenses)\nLes photos n'ont pas été modifiées, sauf recadrage et réduction de taille.\n\nCe jeu n'est ni soutenu ni approuvé par la NASA, l'ESA, l'ESO ou une autre agence spatiale.\n\n<b><color=#FFCD6E>Photos des cartes, album par album</color></b> ‖ <size=44><b><color=#FFCD6E>SUPERNOVA TCG</color></b></size>\nA space card collecting game.\n\n<b><color=#FFCD6E>Creation</color></b>\nIdea and creation: Antonin Paille\nProgramming, images and 3D models: with help from Claude (Anthropic)\nGame engine: Unity 6 — 3D pack model: Blender\nSounds: all made by the game itself\nLogo font: Bahnschrift (Microsoft)\n\n<b><color=#FFCD6E>Data and photos</color></b>\nCard information: Wikidata and Wikipedia (sentences written for the game)\nPhotos: NASA, ESA, ESO, JAXA, observatories and amateur astronomers, via Wikimedia Commons\nLicenses: public domain, CC0, CC BY and CC BY-SA (creativecommons.org/licenses)\nThe photos have not been altered, except for cropping and resizing.\n\nThis game is not supported or endorsed by NASA, ESA, ESO or any other space agency.\n\n<b><color=#FFCD6E>Card photos, album by album</color></b> ‖ <size=44><b><color=#FFCD6E>SUPERNOVA TCG</color></b></size>\nUn juego de colección de cartas del espacio.\n\n<b><color=#FFCD6E>Creación</color></b>\nIdea y creación: Antonin Paille\nProgramación, imágenes y modelos 3D: con ayuda de Claude (Anthropic)\nMotor del juego: Unity 6 — modelo 3D del sobre: Blender\nSonidos: todos creados por el propio juego\nTipografía del logo: Bahnschrift (Microsoft)\n\n<b><color=#FFCD6E>Datos y fotos</color></b>\nInformación de las cartas: Wikidata y Wikipedia (frases escritas para el juego)\nFotos: NASA, ESA, ESO, JAXA, observatorios y astrónomos aficionados, vía Wikimedia Commons\nLicencias: dominio público, CC0, CC BY y CC BY-SA (creativecommons.org/licenses)\nLas fotos no se han modificado, salvo recorte y reducción de tamaño.\n\nEste juego no cuenta con el apoyo ni la aprobación de la NASA, la ESA, el ESO ni otra agencia espacial.\n\n<b><color=#FFCD6E>Fotos de las cartas, álbum por álbum</color></b> ‖ <size=44><b><color=#FFCD6E>SUPERNOVA TCG</color></b></size>\nEin Sammelkartenspiel über den Weltraum.\n\n<b><color=#FFCD6E>Entwicklung</color></b>\nIdee und Entwicklung: Antonin Paille\nProgrammierung, Bilder und 3D-Modelle: mit Hilfe von Claude (Anthropic)\nSpiel-Engine: Unity 6 — 3D-Modell des Boosters: Blender\nSounds: alle vom Spiel selbst erzeugt\nSchrift des Logos: Bahnschrift (Microsoft)\n\n<b><color=#FFCD6E>Daten und Fotos</color></b>\nKarteninfos: Wikidata und Wikipedia (Sätze für das Spiel geschrieben)\nFotos: NASA, ESA, ESO, JAXA, Sternwarten und Amateurastronomen, über Wikimedia Commons\nLizenzen: gemeinfrei, CC0, CC BY und CC BY-SA (creativecommons.org/licenses)\nDie Fotos wurden nur zugeschnitten und verkleinert.\n\nDieses Spiel wird weder von der NASA, der ESA, der ESO noch einer anderen Raumfahrtorganisation unterstützt oder empfohlen.\n\n<b><color=#FFCD6E>Kartenfotos, Album für Album</color></b> ‖ <size=44><b><color=#FFCD6E>SUPERNOVA TCG</color></b></size>\nUn gioco di carte da collezione sullo spazio.\n\n<b><color=#FFCD6E>Creazione</color></b>\nIdea e creazione: Antonin Paille\nProgrammazione, immagini e modelli 3D: con l'aiuto di Claude (Anthropic)\nMotore di gioco: Unity 6 — modello 3D della bustina: Blender\nSuoni: tutti creati dal gioco stesso\nCarattere del logo: Bahnschrift (Microsoft)\n\n<b><color=#FFCD6E>Dati e foto</color></b>\nInformazioni delle carte: Wikidata e Wikipedia (frasi scritte per il gioco)\nFoto: NASA, ESA, ESO, JAXA, osservatori e astrofili, tramite Wikimedia Commons\nLicenze: pubblico dominio, CC0, CC BY e CC BY-SA (creativecommons.org/licenses)\nLe foto non sono state modificate, a parte ritaglio e riduzione.\n\nQuesto gioco non è sostenuto né approvato da NASA, ESA, ESO o altre agenzie spaziali.\n\n<b><color=#FFCD6E>Foto delle carte, album per album</color></b> ‖ <size=44><b><color=#FFCD6E>SUPERNOVA TCG</color></b></size>\nUm jogo de coleção de cartas do espaço.\n\n<b><color=#FFCD6E>Criação</color></b>\nIdeia e criação: Antonin Paille\nProgramação, imagens e modelos 3D: com a ajuda de Claude (Anthropic)\nMotor do jogo: Unity 6 — modelo 3D do pacote: Blender\nSons: todos criados pelo próprio jogo\nFonte do logo: Bahnschrift (Microsoft)\n\n<b><color=#FFCD6E>Dados e fotos</color></b>\nInformações das cartas: Wikidata e Wikipédia (frases escritas para o jogo)\nFotos: NASA, ESA, ESO, JAXA, observatórios e astrônomos amadores, via Wikimedia Commons\nLicenças: domínio público, CC0, CC BY e CC BY-SA (creativecommons.org/licenses)\nAs fotos não foram modificadas, exceto corte e redução de tamanho.\n\nEste jogo não é apoiado nem aprovado pela NASA, ESA, ESO ou outra agência espacial.\n\n<b><color=#FFCD6E>Fotos das cartas, álbum por álbum</color></b>
+
+# --- Événements du ciel
+Pluie d'étoiles filantes : lève les yeux cette nuit ! ‖ Meteor shower: look up tonight! ‖ Lluvia de estrellas: ¡mira al cielo esta noche! ‖ Sternschnuppen: Schau heute Nacht nach oben! ‖ Pioggia di stelle cadenti: stanotte guarda il cielo! ‖ Chuva de meteoros: olhe para o céu esta noite!
+QUADRANTIDES ‖ QUADRANTIDS ‖ CUADRÁNTIDAS ‖ QUADRANTIDEN ‖ QUADRANTIDI ‖ QUADRÂNTIDAS
+PLUTON ‖ PLUTO ‖ PLUTÓN ‖ PLUTO ‖ PLUTONE ‖ PLUTÃO
+18 février 1930 : découverte de Pluton ‖ February 18, 1930: Pluto is discovered ‖ 18 de febrero de 1930: descubrimiento de Plutón ‖ 18. Februar 1930: Entdeckung des Pluto ‖ 18 febbraio 1930: scoperta di Plutone ‖ 18 de fevereiro de 1930: descoberta de Plutão
+URANUS ‖ URANUS ‖ URANO ‖ URANUS ‖ URANO ‖ URANO
+13 mars 1781 : découverte d'Uranus ‖ March 13, 1781: Uranus is discovered ‖ 13 de marzo de 1781: descubrimiento de Urano ‖ 13. März 1781: Entdeckung des Uranus ‖ 13 marzo 1781: scoperta di Urano ‖ 13 de março de 1781: descoberta de Urano
+GAGARINE ‖ GAGARIN ‖ GAGARIN ‖ GAGARIN ‖ GAGARIN ‖ GAGARIN
+12 avril 1961 : premier humain dans l'espace ‖ April 12, 1961: first human in space ‖ 12 de abril de 1961: primer humano en el espacio ‖ 12. April 1961: erster Mensch im All ‖ 12 aprile 1961: primo essere umano nello spazio ‖ 12 de abril de 1961: primeiro humano no espaço
+LYRIDES ‖ LYRIDS ‖ LÍRIDAS ‖ LYRIDEN ‖ LIRIDI ‖ LÍRIDAS
+HUBBLE ‖ HUBBLE ‖ HUBBLE ‖ HUBBLE ‖ HUBBLE ‖ HUBBLE
+24 avril 1990 : lancement du télescope Hubble ‖ April 24, 1990: the Hubble telescope is launched ‖ 24 de abril de 1990: lanzamiento del telescopio Hubble ‖ 24. April 1990: Start des Hubble-Teleskops ‖ 24 aprile 1990: lancio del telescopio Hubble ‖ 24 de abril de 1990: lançamento do telescópio Hubble
+ÊTA AQUARIDES ‖ ETA AQUARIIDS ‖ ETA ACUÁRIDAS ‖ ETA-AQUARIIDEN ‖ ETA AQUARIDI ‖ ETA AQUÁRIDAS
+Étoiles filantes laissées par la comète de Halley ‖ Shooting stars left by Halley's Comet ‖ Estrellas fugaces que dejó el cometa Halley ‖ Sternschnuppen vom Halleyschen Kometen ‖ Stelle cadenti lasciate dalla cometa di Halley ‖ Estrelas cadentes deixadas pelo cometa Halley
+TERECHKOVA ‖ TERESHKOVA ‖ TERESHKOVA ‖ TERESCHKOWA ‖ TERESHKOVA ‖ TERESHKOVA
+16 juin 1963 : première femme dans l'espace ‖ June 16, 1963: first woman in space ‖ 16 de junio de 1963: primera mujer en el espacio ‖ 16. Juni 1963: erste Frau im All ‖ 16 giugno 1963: prima donna nello spazio ‖ 16 de junho de 1963: primeira mulher no espaço
+APOLLO 11 ‖ APOLLO 11 ‖ APOLO 11 ‖ APOLLO 11 ‖ APOLLO 11 ‖ APOLLO 11
+20 juillet 1969 : premiers pas sur la Lune ‖ July 20, 1969: first steps on the Moon ‖ 20 de julio de 1969: primeros pasos en la Luna ‖ 20. Juli 1969: erste Schritte auf dem Mond ‖ 20 luglio 1969: primi passi sulla Luna ‖ 20 de julho de 1969: primeiros passos na Lua
+PERSÉIDES ‖ PERSEIDS ‖ PERSEIDAS ‖ PERSEIDEN ‖ PERSEIDI ‖ PERSEIDAS
+VOYAGER 1 ‖ VOYAGER 1 ‖ VOYAGER 1 ‖ VOYAGER 1 ‖ VOYAGER 1 ‖ VOYAGER 1
+5 septembre 1977 : lancement de Voyager 1 ‖ September 5, 1977: Voyager 1 is launched ‖ 5 de septiembre de 1977: lanzamiento de la Voyager 1 ‖ 5. September 1977: Start von Voyager 1 ‖ 5 settembre 1977: lancio di Voyager 1 ‖ 5 de setembro de 1977: lançamento da Voyager 1
+SPOUTNIK 1 ‖ SPUTNIK 1 ‖ SPUTNIK 1 ‖ SPUTNIK 1 ‖ SPUTNIK 1 ‖ SPUTNIK 1
+4 octobre 1957 : premier satellite artificiel ‖ October 4, 1957: first artificial satellite ‖ 4 de octubre de 1957: primer satélite artificial ‖ 4. Oktober 1957: erster künstlicher Satellit ‖ 4 ottobre 1957: primo satellite artificiale ‖ 4 de outubro de 1957: primeiro satélite artificial
+ORIONIDES ‖ ORIONIDS ‖ ORIÓNIDAS ‖ ORIONIDEN ‖ ORIONIDI ‖ ORIÔNIDAS
+LÉONIDES ‖ LEONIDS ‖ LEÓNIDAS ‖ LEONIDEN ‖ LEONIDI ‖ LEÔNIDAS
+ISS ‖ ISS ‖ ISS ‖ ISS ‖ ISS ‖ ISS
+20 novembre 1998 : premier module de l'ISS ‖ November 20, 1998: first ISS module ‖ 20 de noviembre de 1998: primer módulo de la ISS ‖ 20. November 1998: erstes Modul der ISS ‖ 20 novembre 1998: primo modulo della ISS ‖ 20 de novembro de 1998: primeiro módulo da ISS
+GÉMINIDES ‖ GEMINIDS ‖ GEMÍNIDAS ‖ GEMINIDEN ‖ GEMINIDI ‖ GEMÍNIDAS
+URSIDES ‖ URSIDS ‖ ÚRSIDAS ‖ URSIDEN ‖ URSIDI ‖ ÚRSIDAS
+JAMES-WEBB ‖ JAMES WEBB ‖ JAMES WEBB ‖ JAMES WEBB ‖ JAMES WEBB ‖ JAMES WEBB
+25 décembre 2021 : lancement du télescope James-Webb ‖ December 25, 2021: the James Webb telescope is launched ‖ 25 de diciembre de 2021: lanzamiento del telescopio James Webb ‖ 25. Dezember 2021: Start des James-Webb-Teleskops ‖ 25 dicembre 2021: lancio del telescopio James Webb ‖ 25 de dezembro de 2021: lançamento do telescópio James Webb
+
+# --- Tuto
+Touche ici ‖ Tap here ‖ Toca aquí ‖ Hier tippen ‖ Tocca qui ‖ Toque aqui
+Passer le tuto ‖ Skip tutorial ‖ Saltar el tutorial ‖ Tutorial überspringen ‖ Salta il tutorial ‖ Pular o tutorial
+Suivant ‖ Next ‖ Siguiente ‖ Weiter ‖ Avanti ‖ Próximo
+C'est parti ‖ Let's go ‖ ¡Vamos! ‖ Los geht's ‖ Si parte ‖ Vamos lá
+Jouer ‖ Play ‖ Jugar ‖ Spielen ‖ Gioca ‖ Jogar
+Bienvenue ! ‖ Welcome! ‖ ¡Te damos la bienvenida! ‖ Willkommen! ‖ Ti diamo il benvenuto! ‖ Boas-vindas!
+Ici, tu collectionnes l'espace : plus de 600 cartes avec de vraies photos de planètes, d'étoiles, de galaxies et d'astronautes.\n\nOn te montre tout en une minute. ‖ Here you collect space itself: over 600 cards with real photos of planets, stars, galaxies and astronauts.\n\nWe'll show you everything in one minute. ‖ Aquí coleccionas el espacio: más de 600 cartas con fotos reales de planetas, estrellas, galaxias y astronautas.\n\nTe lo enseñamos todo en un minuto. ‖ Hier sammelst du den Weltraum: über 600 Karten mit echten Fotos von Planeten, Sternen, Galaxien und Astronauten.\n\nWir zeigen dir alles in einer Minute. ‖ Qui collezioni lo spazio: più di 600 carte con vere foto di pianeti, stelle, galassie e astronauti.\n\nTi mostriamo tutto in un minuto. ‖ Aqui você coleciona o espaço: mais de 600 cartas com fotos reais de planetas, estrelas, galáxias e astronautas.\n\nMostramos tudo em um minuto.
+Un booster offert ‖ A free pack ‖ Un sobre gratis ‖ Ein Gratis-Booster ‖ Una bustina gratis ‖ Um pacote grátis
+Un booster contient 5 cartes. Dans celui-ci, une carte rare est garantie ! ‖ A pack holds 5 cards. This one has a guaranteed rare card! ‖ Un sobre contiene 5 cartas. ¡En este hay una carta rara garantizada! ‖ Ein Booster enthält 5 Karten. In diesem ist eine seltene Karte garantiert! ‖ Una bustina contiene 5 carte. In questa una carta rara è garantita! ‖ Um pacote contém 5 cartas. Neste, uma carta rara é garantida!
+Tes 5 premières cartes ‖ Your first 5 cards ‖ Tus 5 primeras cartas ‖ Deine ersten 5 Karten ‖ Le tue prime 5 carte ‖ Suas 5 primeiras cartas
+Chaque carte a une rareté, de la plus courante à la plus rare :\n<size=32><b><color=#B8C2DB>Poussière</color></b> < <b><color=#59CCFF>Lunaire</color></b> < <b><color=#FFCC40>Stellaire</color></b> < <b><color=#C766FF>Nébuleuse</color></b> < <b><color=#FF6B38>Supernova</color></b></size>\nPlus une carte est rare, plus elle est forte. ‖ Every card has a rarity, from most common to rarest:\n<size=32><b><color=#B8C2DB>Dust</color></b> < <b><color=#59CCFF>Lunar</color></b> < <b><color=#FFCC40>Stellar</color></b> < <b><color=#C766FF>Nebula</color></b> < <b><color=#FF6B38>Supernova</color></b></size>\nThe rarer a card, the stronger it is. ‖ Cada carta tiene una rareza, de la más común a la más rara:\n<size=32><b><color=#B8C2DB>Polvo</color></b> < <b><color=#59CCFF>Lunar</color></b> < <b><color=#FFCC40>Estelar</color></b> < <b><color=#C766FF>Nebulosa</color></b> < <b><color=#FF6B38>Supernova</color></b></size>\nCuanto más rara es una carta, más fuerte es. ‖ Jede Karte hat eine Seltenheit, von der häufigsten zur seltensten:\n<size=32><b><color=#B8C2DB>Staub</color></b> < <b><color=#59CCFF>Lunar</color></b> < <b><color=#FFCC40>Stellar</color></b> < <b><color=#C766FF>Nebel</color></b> < <b><color=#FF6B38>Supernova</color></b></size>\nJe seltener eine Karte ist, desto stärker ist sie. ‖ Ogni carta ha una rarità, dalla più comune alla più rara:\n<size=32><b><color=#B8C2DB>Polvere</color></b> < <b><color=#59CCFF>Lunare</color></b> < <b><color=#FFCC40>Stellare</color></b> < <b><color=#C766FF>Nebulosa</color></b> < <b><color=#FF6B38>Supernova</color></b></size>\nPiù una carta è rara, più è forte. ‖ Cada carta tem uma raridade, da mais comum à mais rara:\n<size=32><b><color=#B8C2DB>Poeira</color></b> < <b><color=#59CCFF>Lunar</color></b> < <b><color=#FFCC40>Estelar</color></b> < <b><color=#C766FF>Nebulosa</color></b> < <b><color=#FF6B38>Supernova</color></b></size>\nQuanto mais rara a carta, mais forte ela é.
+Où sont tes cartes ? ‖ Where are your cards? ‖ ¿Dónde están tus cartas? ‖ Wo sind deine Karten? ‖ Dove sono le tue carte? ‖ Onde estão suas cartas?
+Elles sont toutes rangées dans ta collection. ‖ They are all stored in your collection. ‖ Están todas guardadas en tu colección. ‖ Sie liegen alle in deiner Sammlung. ‖ Sono tutte nella tua collezione. ‖ Estão todas guardadas na sua coleção.
+Voici tes cartes ‖ Here are your cards ‖ Aquí están tus cartas ‖ Hier sind deine Karten ‖ Ecco le tue carte ‖ Aqui estão suas cartas
+Il y a une rangée par rareté, la plus rare en haut.\n\nTouche une carte pour la voir en grand, avec ses infos. ‖ There is one row per rarity, with the rarest at the top.\n\nTap a card to see it large, with its facts. ‖ Hay una fila por rareza, con la más rara arriba.\n\nToca una carta para verla en grande, con sus datos. ‖ Es gibt eine Reihe pro Seltenheit, die seltenste ganz oben.\n\nTippe auf eine Karte, um sie groß mit ihren Infos zu sehen. ‖ C'è una fila per ogni rarità, con la più rara in alto.\n\nTocca una carta per vederla in grande, con le sue informazioni. ‖ Há uma fileira por raridade, com a mais rara no alto.\n\nToque em uma carta para vê-la grande, com suas informações.
+La poussière d'étoile ‖ Stardust ‖ El polvo de estrellas ‖ Sternenstaub ‖ La polvere di stelle ‖ A poeira estelar
+Les cartes avec un « ? » sont celles que tu n'as pas encore.\n\nQuand tu retombes sur une carte que tu as déjà, tu gagnes de la poussière d'étoile. Avec elle, tu peux créer la carte de ton choix : touche un « ? » pour voir son prix. ‖ Cards with a “?” are the ones you don't have yet.\n\nWhen you get a card you already own, you earn stardust. Use it to craft any card you want: tap a “?” to see its price. ‖ Las cartas con un «?» son las que aún no tienes.\n\nCuando te sale una carta que ya tienes, ganas polvo de estrellas. Con él puedes crear la carta que quieras: toca un «?» para ver su precio. ‖ Karten mit einem „?“ hast du noch nicht.\n\nBekommst du eine Karte, die du schon hast, erhältst du Sternenstaub. Damit kannst du jede Karte herstellen: Tippe auf ein „?“, um den Preis zu sehen. ‖ Le carte con un «?» sono quelle che non hai ancora.\n\nQuando trovi una carta che hai già, guadagni polvere di stelle. Con questa puoi creare la carta che vuoi: tocca un «?» per vederne il prezzo. ‖ As cartas com um “?” são as que você ainda não tem.\n\nQuando sai uma carta que você já tem, você ganha poeira estelar. Com ela, pode criar a carta que quiser: toque em um “?” para ver o preço.
+Reviens chaque jour ‖ Come back every day ‖ Vuelve cada día ‖ Komm jeden Tag wieder ‖ Torna ogni giorno ‖ Volte todos os dias
+Un cadeau et 3 missions t'attendent tous les jours. ‖ A gift and 3 missions are waiting for you every day. ‖ Cada día te esperan un regalo y 3 misiones. ‖ Jeden Tag warten ein Geschenk und 3 Missionen auf dich. ‖ Ogni giorno ti aspettano un regalo e 3 missioni. ‖ Um presente e 3 missões esperam por você todos os dias.
+Ton premier cadeau ‖ Your first gift ‖ Tu primer regalo ‖ Dein erstes Geschenk ‖ Il tuo primo regalo ‖ Seu primeiro presente
+Il grossit chaque jour où tu reviens. Les missions, elles, te donnent des boosters. ‖ It grows every day you come back. Missions give you packs. ‖ Crece cada día que vuelves. Las misiones, en cambio, te dan sobres. ‖ Es wird mit jedem Tag größer, an dem du wiederkommst. Missionen bringen dir Booster. ‖ Cresce ogni giorno in cui torni. Le missioni, invece, ti danno bustine. ‖ Ele cresce a cada dia que você volta. Já as missões dão pacotes.
+Ton objectif ‖ Your goal ‖ Tu objetivo ‖ Dein Ziel ‖ Il tuo obiettivo ‖ Seu objetivo
+Réunis 50 cartes différentes pour débloquer le combat.\n\nTu reçois un booster gratuit toutes les 10 minutes, avec 10 boosters en réserve au maximum. ‖ Collect 50 different cards to unlock battles.\n\nYou get a free pack every 10 minutes, with up to 10 packs in storage. ‖ Reúne 50 cartas distintas para desbloquear el combate.\n\nRecibes un sobre gratis cada 10 minutos, con un máximo de 10 en reserva. ‖ Sammle 50 verschiedene Karten, um den Kampf freizuschalten.\n\nAlle 10 Minuten bekommst du einen Gratis-Booster, höchstens 10 im Vorrat. ‖ Raccogli 50 carte diverse per sbloccare la lotta.\n\nRicevi una bustina gratis ogni 10 minuti, con un massimo di 10 in riserva. ‖ Junte 50 cartas diferentes para liberar o combate.\n\nVocê recebe um pacote grátis a cada 10 minutos, com no máximo 10 em reserva.
+Combat débloqué ! ‖ Battles unlocked! ‖ ¡Combate desbloqueado! ‖ Kampf freigeschaltet! ‖ Lotta sbloccata! ‖ Combate liberado!
+Bravo, tu as 50 cartes ! Tu peux maintenant te battre avec elles. ‖ Well done, you have 50 cards! You can now fight with them. ‖ ¡Bravo, tienes 50 cartas! Ahora puedes combatir con ellas. ‖ Super, du hast 50 Karten! Jetzt kannst du mit ihnen kämpfen. ‖ Bravo, hai 50 carte! Ora puoi usarle per combattere. ‖ Parabéns, você tem 50 cartas! Agora pode combater com elas.
+La carte du ciel ‖ The sky map ‖ El mapa del cielo ‖ Die Himmelskarte ‖ La mappa del cielo ‖ O mapa do céu
+Chaque album est une zone de 10 niveaux, avec un boss à la fin.\n\nCommence par le niveau 1. ‖ Each album is a zone of 10 levels, with a boss at the end.\n\nStart with level 1. ‖ Cada álbum es una zona de 10 niveles, con un jefe al final.\n\nEmpieza por el nivel 1. ‖ Jedes Album ist eine Zone mit 10 Leveln und einem Boss am Ende.\n\nBeginne mit Level 1. ‖ Ogni album è una zona di 10 livelli, con un boss alla fine.\n\nInizia dal livello 1. ‖ Cada álbum é uma zona de 10 níveis, com um chefe no final.\n\nComece pelo nível 1.
+Ton équipe ‖ Your team ‖ Tu equipo ‖ Dein Team ‖ La tua squadra ‖ Sua equipe
+Il te faut 5 cartes. La première est devant et prend les coups.\n\nCe bouton choisit une bonne équipe pour toi. ‖ You need 5 cards. The first one is in front and takes the hits.\n\nThis button picks a good team for you. ‖ Necesitas 5 cartas. La primera va delante y recibe los golpes.\n\nEste botón elige un buen equipo por ti. ‖ Du brauchst 5 Karten. Die erste steht vorne und steckt die Treffer ein.\n\nDieser Knopf wählt ein gutes Team für dich. ‖ Ti servono 5 carte. La prima sta davanti e prende i colpi.\n\nQuesto pulsante sceglie una buona squadra per te. ‖ Você precisa de 5 cartas. A primeira fica na frente e recebe os golpes.\n\nEste botão escolhe uma boa equipe para você.
+À l'attaque ! ‖ Attack! ‖ ¡Al ataque! ‖ Zum Angriff! ‖ All'attacco! ‖ Ao ataque!
+Tes cartes se battent toutes seules, mais tu as un pouvoir à utiliser une seule fois : météore, soin ou bouclier.\n\nChoisis le bon moment ! ‖ Your cards fight on their own, but you have one power to use a single time: meteor, heal or shield.\n\nPick the right moment! ‖ Tus cartas combaten solas, pero tienes un poder que puedes usar una sola vez: meteoro, curación o escudo.\n\n¡Elige el buen momento! ‖ Deine Karten kämpfen von allein, aber du hast eine Kraft, die du nur einmal einsetzen kannst: Meteor, Heilung oder Schild.\n\nWähle den richtigen Moment! ‖ Le tue carte lottano da sole, ma hai un potere da usare una sola volta: meteora, cura o scudo.\n\nScegli il momento giusto! ‖ Suas cartas combatem sozinhas, mas você tem um poder para usar uma única vez: meteoro, cura ou escudo.\n\nEscolha o momento certo!

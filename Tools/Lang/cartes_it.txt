@@ -1,0 +1,664 @@
+star:sun|Sole|Ogni secondo trasforma 4 milioni di tonnellate di materia in luce.
+planet:mercury|Mercurio|Di giorno si arrostisce, di notte si gela. Nessun cappotto è fatto per questo.
+planet:venus|Venere|Sotto le sue nubi di acido fa più caldo che in un forno per pizza.
+planet:earth|Terra|L'unico pianeta conosciuto dove qualcuno colleziona carte di pianeti.
+moon:moon|Luna|Dodici esseri umani ci hanno camminato. Le loro impronte sono ancora lì.
+planet:mars|Marte|La sua polvere rossa nasconde il vulcano più alto del sistema solare.
+moon:phobos||Ogni anno si avvicina un po' a Marte. Un giorno andrà in pezzi.
+moon:deimos|Deimos|Così piccola che potresti farne il giro in bicicletta in un giorno.
+dwarf:ceres|Cerere|La regina della fascia degli asteroidi porta macchie di sale brillante.
+planet:jupiter|Giove|La sua Grande Macchia Rossa è una tempesta più larga della Terra.
+moon:io||Il mondo più vulcanico conosciuto: i suoi vulcani non si fermano mai.
+moon:europa|Europa|Sotto il suo ghiaccio dorme un oceano più grande di tutti quelli della Terra.
+moon:ganymede|Ganimede|La luna più grande del sistema solare. Più grande di Mercurio!
+moon:callisto||Coperta di crateri da cima a fondo: niente ha cancellato il suo passato.
+planet:saturn|Saturno|I suoi anelli sono miliardi di cubetti di ghiaccio che danzano in cerchio.
+moon:mimas||Un cratere gigante la fa sembrare una stazione spaziale del cinema.
+moon:enceladus|Encelado|I suoi geyser spruzzano acqua salata fin nello spazio.
+moon:rhea|Rea|Una palla di ghiaccio e roccia, fredda come un congelatore gigante.
+moon:titan|Titano|Piove metano su laghi di metano. Che atmosfera!
+moon:iapetus|Giapeto|Un lato bianco come la neve, l'altro nero come il carbone.
+planet:uranus|Urano|Rotola intorno al Sole sdraiato su un fianco, come una biglia.
+moon:miranda||Ospita una scogliera alta 20 km. Attenti al gradino.
+moon:titania||La più grande luna di Urano porta il nome di una regina delle fate.
+planet:neptune|Nettuno|Qui soffiano i venti più veloci del sistema solare.
+moon:triton|Tritone|Gira al contrario intorno a Nettuno. Una ribelle venuta da altrove.
+dwarf:pluto|Plutone|Non è più un pianeta, ma il suo cuore di ghiaccio si vede benissimo.
+moon:charon|Caronte|Così grande accanto a Plutone che i due si girano intorno a vicenda.
+dwarf:haumea|Haumea|Gira così veloce che si è allungato come un pallone da rugby.
+dwarf:makemake|Makemake|Scoperto subito dopo Pasqua, porta il nome di un dio dell'Isola di Pasqua.
+dwarf:eris|Eris|È per colpa sua che Plutone ha perso il titolo di pianeta.
+moon:amalthea|Amaltea|Più rossa di ogni altra cosa nel sistema solare, gira intorno a Giove in meno di 12 ore.
+moon:hyperion|Iperione|Una spugna gigante che rotola a caso, senza mai tenere lo stesso ritmo.
+moon:tethys|Teti|Quasi tutta di ghiaccio, è spaccata da un canyon lungo 2.000 km.
+moon:dione|Dione|Le sue scogliere di ghiaccio brillano come segni di gesso su una lavagna.
+moon:phoebe|Febe|Gira al contrario intorno a Saturno: forse è una viaggiatrice catturata.
+moon:janus|Giano|Ogni quattro anni scambia l'orbita con la vicina Epimeteo.
+moon:epimetheus|Epimeteo|Condivide quasi la stessa strada con Giano, senza mai urtarla.
+moon:pan||Sembra un raviolo e tiene pulito un varco negli anelli di Saturno.
+moon:atlas|Atlante|Un disco volante di ghiaccio che raccoglie la polvere degli anelli.
+moon:prometheus|Prometeo|Passando, disegna onde sottili nell'anello F di Saturno.
+moon:pandora|Pandora|Con Prometeo sorveglia l'anello F come due pastori con il loro gregge.
+moon:daphnis|Dafni|Non più grande di una città, solleva negli anelli onde alte più di un chilometro.
+moon:helene|Elena|Precede sempre Dione sulla stessa strada, e non viene mai raggiunta.
+moon:ariel||La più brillante delle lune di Urano, solcata da lunghi canyon ghiacciati.
+moon:umbriel||La più scura delle grandi lune di Urano porta un misterioso anello chiaro.
+moon:oberon|Oberon|Porta il nome del re delle fate e una montagna alta 11 km.
+moon:proteus|Proteo|Così scura che è stata scoperta solo al passaggio della sonda Voyager 2.
+moon:nix||Una patatina di ghiaccio che gira intorno a Plutone e Caronte.
+moon:dimorphos||Nel 2022 la sonda DART l'ha colpita apposta per deviarla. Missione compiuta.
+asteroid:vesta||In fondo al suo cratere più grande si alza una montagna di 22 km.
+asteroid:pallas|Pallade|La sua strada è così inclinata che nessuna sonda è ancora andata a vederla.
+asteroid:hygiea|Igea|Quasi rotonda, un giorno potrebbe diventare il più piccolo pianeta nano.
+asteroid:gaspra||Il primissimo asteroide fotografato da vicino da una sonda.
+asteroid:ida||Il primo asteroide a cui è stata trovata una luna: la minuscola Dactyl.
+asteroid:mathilde||Nero come il carbone, con crateri immensi per le sue dimensioni.
+asteroid:eros|Eros|Il primo asteroide su cui si è posata una sonda, nel 2001.
+asteroid:itokawa||Un mucchio di ghiaia a forma di arachide. Una sonda ne ha riportato qualche granello.
+asteroid:ryugu||Una trottola di rocce nere. Un pizzico del suo suolo è arrivato sulla Terra nel 2020.
+asteroid:bennu|Bennu|Quando la sonda l'ha toccato, il suolo è affondato come una piscina di palline.
+asteroid:lutetia|Lutetia|Porta il nome latino di Parigi, la città dove è stato scoperto.
+asteroid:steins||Un diamante tagliato di 5 km, incontrato da Rosetta in viaggio verso la sua cometa.
+asteroid:didymos||Il suo nome significa «gemello»: non viaggia mai senza la sua piccola luna Dimorphos.
+asteroid:dinkinesh||Lo credevamo solo. La sonda Lucy ha scoperto che ha una luna doppia.
+asteroid:toutatis||Rotola nello spazio come una palla lanciata male, senza un asse fisso.
+asteroid:arrokoth||L'oggetto più lontano mai visitato: due palle attaccate come un pupazzo di neve.
+comet:halley|Cometa di Halley|Torna ogni 76 anni. Appuntamento al 2061: non fare tardi.
+comet:hale-bopp||Nel 1997 si è vista a occhio nudo per 18 mesi: un record.
+comet:67p|Churyumov-Gerasimenko|Una papera di ghiaccio e polvere: il primo nucleo di cometa su cui si è posato un robot.
+comet:shoemaker-levy-9||Spezzata in 21 frammenti, si è schiantata su Giove davanti agli occhi del mondo.
+comet:tempel-1||Nel 2005 una sonda le ha lanciato un proiettile per vedere cosa nascondeva dentro.
+comet:hartley-2||Un ossicino di ghiaccio che sputa getti di anidride carbonica.
+comet:wild-2||La sonda Stardust ne ha attraversato la chioma e ha riportato la polvere sulla Terra.
+comet:borrelly||Un nucleo a forma di birillo, tra gli oggetti più scuri del sistema solare.
+comet:hyakutake||La sua coda era lunga quasi quattro volte la distanza dalla Terra al Sole.
+comet:mcnaught||La cometa più brillante degli ultimi 40 anni, con una coda a ventaglio nel cielo del sud.
+comet:neowise||Nel luglio 2020 si poteva ammirare dal giardino, a occhio nudo.
+comet:tsuchinshan-atlas||Venuta dalla lontana nube di Oort, ha illuminato il cielo della sera nell'ottobre 2024.
+comet:borisov||La prima cometa conosciuta arrivata da un altro sistema solare. È solo di passaggio.
+constellation:aql|Aquila|L'aquila di Zeus, con Altair che brilla come un occhio.
+constellation:and|Andromeda|Una principessa incatenata a una roccia, che ospita la grande galassia più vicina alla nostra.
+constellation:ara|Altare|L'altare dove gli dei dell'Olimpo si sarebbero giurati fedeltà.
+constellation:lib|Bilancia|La bilancia della giustizia, l'unico oggetto dello zodiaco.
+constellation:cet|Balena|Il mostro marino che doveva divorare Andromeda.
+constellation:ari|Ariete|L'ariete dal vello d'oro che Giasone cercò con gli Argonauti.
+constellation:pyx|Bussola|La bussola dei marinai, per non perdere mai la rotta nel cielo australe.
+constellation:boo|Boote|Il guardiano delle orse, che le segue intorno al polo fin dall'Antichità.
+constellation:cae|Bulino|Lo scalpello dell'incisore: una piccola costellazione australe e discreta.
+constellation:cha|Camaleonte|Un piccolo camaleonte nascosto vicinissimo al polo sud del cielo.
+constellation:cnc|Cancro|Un granchio discreto che custodisce nel cuore l'ammasso del Presepe.
+constellation:cap|Capricorno|Metà capra, metà pesce: una delle figure più antiche del cielo.
+constellation:car|Carena|La chiglia di una nave leggendaria, e Canopo, la 2ª stella più brillante.
+constellation:cas|Cassiopea|Una W gigante vicino al polo, visibile tutto l'anno al nord.
+constellation:cen|Centauro|Il centauro che ospita Alfa Centauri, il sistema stellare più vicino.
+constellation:cep|Cefeo|Il re Cefeo, sposo di Cassiopea e padre di Andromeda.
+constellation:com|Chioma di Berenice|La chioma di una regina, offerta agli dei e trasformata in stelle.
+constellation:cvn|Cani da caccia|I due cani di Boote, che nascondono la galassia Vortice.
+constellation:aur|Auriga|Un cocchiere che porta una capra: Capella brilla sulla sua spalla.
+constellation:col|Colomba|La colomba tornata all'arca di Noè con un ramo d'ulivo.
+constellation:cir|Compasso|Il compasso del geometra, una delle costellazioni più piccole.
+constellation:crv|Corvo|Il corvo di Apollo, punito per aver mentito.
+constellation:crt|Cratere|La coppa di Apollo, posata sul dorso dell'Idra.
+constellation:cra|Corona australe|Una corona di stelle ai piedi del Sagittario.
+constellation:crb|Corona boreale|Un semicerchio di stelle: la corona della principessa Arianna.
+constellation:cru|Croce del Sud|La più piccola delle 88 costellazioni, e la più famosa del cielo australe.
+constellation:cyg|Cigno|Un cigno che vola lungo la Via Lattea, con Deneb sulla coda.
+constellation:del|Delfino|Un piccolo delfino che salta fuori dalla Via Lattea.
+constellation:dor|Dorado|Un pesce dorato che custodisce la Grande Nube di Magellano.
+constellation:dra|Dragone|Un drago arrotolato intorno al polo nord del cielo.
+constellation:sct|Scudo|Uno scudo coperto di stelle in onore di un re di Polonia.
+constellation:eri|Eridano|Un fiume di stelle che scorre da Orione fino al cielo australe.
+constellation:sge|Freccia|Una piccola freccia, scoccata verso l'Aquila.
+constellation:for|Fornace|Una fornace da chimico: qui Hubble ha scattato la sua foto più profonda.
+constellation:gem|Gemelli|Castore e Polluce, fratelli gemelli che brillano fianco a fianco.
+constellation:cam|Giraffa|Una giraffa immensa, così debole che si intuisce appena.
+constellation:cma|Cane Maggiore|Il grande cane di Orione, con Sirio, la stella più brillante della notte.
+constellation:uma|Orsa Maggiore|Ospita il Grande Carro, che indica la strada per la Stella Polare.
+constellation:gru|Gru|Una gru dal lungo collo che vola nel cielo del sud.
+constellation:her|Ercole|L'eroe delle dodici fatiche, con il più bell'ammasso di stelle del nord.
+constellation:hor|Orologio|Un orologio a pendolo appeso nel cielo australe.
+constellation:hya|Idra|Un lungo serpente d'acqua: la più grande delle 88 costellazioni.
+constellation:hyi|Idra maschio|Un piccolo serpente d'acqua tra le due Nubi di Magellano.
+constellation:ind|Indiano|Un cacciatore indigeno immaginato da navigatori olandesi.
+constellation:lac|Lucertola|Una piccola lucertola che sfreccia tra il Cigno e Andromeda.
+constellation:mon|Unicorno|Un unicorno discreto posato sulla Via Lattea d'inverno.
+constellation:lep|Lepre|Una lepre nascosta ai piedi del cacciatore Orione.
+constellation:leo|Leone|Un leone sdraiato la cui testa disegna un punto interrogativo rovesciato.
+constellation:lup|Lupo|Un lupo che il Centauro tiene in punta di lancia.
+constellation:lyn|Lince|Servono occhi di lince per vedere questa costellazione debolissima.
+constellation:lyr|Lira|La lira di Orfeo, con Vega, una delle stelle più brillanti.
+constellation:ant|Macchina pneumatica|Una pompa ad aria del Settecento, persa tra le stelle del sud.
+constellation:mic|Microscopio|Un microscopio, lo strumento che ha aperto il mondo del piccolissimo.
+constellation:mus|Mosca|Una mosca proprio sotto la Croce del Sud.
+constellation:oct|Ottante|Uno strumento da marinai che contiene il polo sud del cielo.
+constellation:aps|Uccello del Paradiso|L'uccello del paradiso, dai racconti dei marinai che esploravano il sud.
+constellation:oph|Ofiuco|Il portatore del serpente, la 13ª costellazione attraversata dal Sole.
+constellation:ori|Orione|Il cacciatore gigante, con la sua cintura di tre stelle allineate.
+constellation:pav|Pavone|Un pavone che fa la ruota nel cielo del sud.
+constellation:peg|Pegaso|Il cavallo alato, facile da trovare grazie al suo grande quadrato di stelle.
+constellation:pic|Pittore|Il cavalletto del pittore, dove una giovane stella brilla in un disco di polvere.
+constellation:per|Perseo|L'eroe che tagliò la testa a Medusa e salvò Andromeda.
+constellation:equ|Cavallino|Il cavallino, la 2ª costellazione più piccola del cielo.
+constellation:cmi|Cane Minore|Il cagnolino di Orione: solo due stelle, tra cui la brillante Procione.
+constellation:lmi|Leone Minore|Il piccolo leone, un cucciolo addormentato vicino all'Orsa Maggiore.
+constellation:vul|Volpetta|Una piccola volpe che custodisce la nebulosa Manubrio.
+constellation:umi|Orsa Minore|La piccola orsa, con la Stella Polare in punta di coda.
+constellation:phe|Fenice|L'uccello che rinasce dalle sue ceneri, nel cielo australe.
+constellation:psa|Pesce australe|Il pesce del sud, che beve l'acqua versata dall'Acquario.
+constellation:vol|Pesce volante|Un pesce volante che balza fuori dai mari del sud.
+constellation:psc|Pesci|Due pesci legati da un nastro, che nuotano nello zodiaco.
+constellation:pup|Poppa|La poppa della nave degli Argonauti, sulla Via Lattea.
+constellation:nor|Squadra|Il righello e la squadra dell'architetto, nella Via Lattea del sud.
+constellation:ret|Reticolo|Un reticolo, il mirino di uno strumento da astronomo.
+constellation:sgr|Sagittario|Un arciere che mira al cuore della nostra Galassia.
+constellation:sco|Scorpione|Uno scorpione gigante dal cuore rosso: la supergigante Antares.
+constellation:scl|Scultore|La bottega dello scultore, di spalle alla Via Lattea.
+constellation:ser|Serpente|L'unica costellazione divisa in due: la testa del serpente e la sua coda.
+constellation:sex|Sestante|Il sestante di un astronomo, tra il Leone e l'Idra.
+constellation:men|Mensa|La Table Mountain, in Sudafrica: l'unica montagna del cielo.
+constellation:tau|Toro|Un toro dall'occhio rosso che porta le Pleiadi sulla spalla.
+constellation:tel|Telescopio|Un telescopio nel cielo del sud: ben riposto, ma molto debole.
+constellation:tuc|Tucano|Un tucano dal becco enorme che custodisce la Piccola Nube di Magellano.
+constellation:tri|Triangolo|Tre stelle a triangolo e una galassia a spirale vicina.
+constellation:tra|Triangolo australe|Un triangolo di stelle ben netto vicino al polo sud.
+constellation:aqr|Acquario|Un portatore d'acqua che versa la sua brocca su un intero angolo di cielo.
+constellation:vir|Vergine|La 2ª costellazione più grande, piena di galassie lontane.
+constellation:vel|Vele|Le vele della nave Argo, gonfiate dal vento del sud.
+star:achernar||«La fine del fiume» gira così veloce che è molto più larga che alta.
+star:acrux||Il piede della Croce del Sud brilla su varie bandiere, come quelle di Australia e Brasile.
+star:albireo|Albireo|Al telescopio, una stella dorata e una blu fianco a fianco: un gioiello del cielo.
+star:alcor||Un tempo, vederla accanto a Mizar era una prova di buona vista.
+star:aldebaran|Aldebaran|L'occhio rosso del Toro. La sonda Pioneer 10 va verso di lei: arrivo tra 2 milioni di anni.
+star:alioth||La stella più brillante del Grande Carro, nel timone.
+star:alkaid|Alkaid|Segna la punta del timone del Grande Carro.
+star:alnilam||Al centro della cintura di Orione, brilla come centinaia di migliaia di Soli.
+star:alnitak||L'estremità della cintura di Orione, proprio accanto alla nebulosa Testa di Cavallo.
+star:alpha-centauri|Alfa Centauri|Le nostre vicine più prossime: due soli gialli che danzano insieme, e la piccola Proxima.
+star:altair|Altair|Gira su se stessa in 9 ore, e questo la rende tutta schiacciata.
+star:antares|Antares|Il suo nome significa «rivale di Marte»: nel cielo hanno lo stesso colore rosso.
+star:arcturus|Arturo|Nel 1933 la sua luce, raccolta da un telescopio, accese l'Esposizione di Chicago.
+star:bellatrix||«La guerriera» segna la spalla di Orione, il cacciatore del cielo d'inverno.
+star:betelgeuse|Betelgeuse|Al posto del Sole, inghiottirebbe Marte. Un giorno esploderà in supernova.
+star:canopus|Canopo|La seconda stella più brillante della notte. Le sonde spaziali la usano per orientarsi.
+star:capella||«La capretta» in realtà sono quattro stelle: due giganti gialle e due nane rosse.
+star:castor|Castore|A occhio nudo, una sola stella. Da vicino: sei soli che girano insieme.
+star:deneb||Così lontana eppure così brillante: una delle stelle più luminose visibili a occhio nudo.
+star:epsilon-eridani||Una giovane stella vicinissima, circondata da anelli di polvere e da almeno un pianeta.
+star:eta-carinae|Eta Carinae|Nel 1843 eruttò senza morire e divenne una delle stelle più brillanti del cielo.
+star:barnard|Stella di Barnard|La stella che si muove più in fretta nel nostro cielo: la larghezza della Luna in 180 anni.
+star:tabby|Stella di Tabby|A volte la sua luce cala del 20% senza preavviso. Si è parlato perfino di extraterrestri!
+star:pistol-star|Stella Pistola|Nascosta vicino al centro della Via Lattea, brilla come più di un milione di Soli.
+star:methuselah|Stella Matusalemme|Una delle stelle più vecchie conosciute: brillava già poco dopo la nascita dell'Universo.
+star:polaris|Stella Polare|Si muove appena nel cielo: da secoli indica il nord ai viaggiatori.
+star:fomalhaut||La circonda un grande anello di polvere, come un occhio gigante posato nello spazio.
+star:gamma-cas||Il centro della «W» di Cassiopea. Gira così veloce che perde gas all'equatore.
+star:hadar||Insieme ad Alfa Centauri, indica la Croce del Sud.
+star:mimosa||Palpita: la sua luce cambia leggermente ogni 6 ore.
+star:mintaka||Quasi esattamente sull'equatore del cielo: si vede da ogni parte della Terra.
+star:mira||«La meravigliosa» scompare e riappare nel cielo ogni 11 mesi.
+star:mizar||La prima stella doppia trovata con un telescopio, verso il 1617. In realtà sono quattro.
+star:pollux|Polluce|Più brillante della gemella Castore, e un pianeta gigante le gira intorno.
+star:procyon|Procione|Il suo nome significa «prima del cane»: sorge poco prima di Sirio.
+star:proxima-centauri|Proxima Centauri|La stella più vicina al Sole. Eppure è troppo debole per vederla a occhio nudo.
+star:r136a1||La stella più massiccia conosciuta, nascosta nella nebulosa Tarantola.
+star:regulus|Regolo|Il cuore del Leone gira così veloce che un po' di più e si spezzerebbe.
+star:rho-cas|Rho Cassiopeiae|Una stella rarissima: ogni 50 anni circa espelle la materia di 10.000 Terre.
+star:rigel||Il piede di Orione brilla quanto 100.000 Soli messi insieme.
+star:rs-pup||Si gonfia e si sgonfia ogni 41 giorni, e i suoi lampi illuminano la polvere intorno.
+star:sirius|Sirio|La stella più brillante della notte. Nasconde una piccola compagna: una nana bianca.
+star:spica|Spica|«La spiga di grano»: due stelle blu che si girano intorno in 4 giorni.
+star:thuban||Quando gli Egizi costruivano le piramidi, la Stella Polare era lei.
+star:uy-scuti||A lungo la stella più grande conosciuta: ci starebbero centinaia di milioni di Soli.
+star:v838-mon||Nel 2002 si è accesa all'improvviso, e il suo lampo ha illuminato la polvere intorno.
+star:vega|Vega|La prima stella fotografata, nel 1850. Tra 12.000 anni sarà la Stella Polare.
+star:vy-cma||Una delle stelle più grandi conosciute: un aereo impiegherebbe quasi 800 anni a farne il giro.
+star:wr124||Sputa il suo gas nello spazio: James Webb ha fotografato questi fuochi d'artificio nel 2023.
+star:zeta-oph|Zeta Ophiuchi|Corre veloce e spinge davanti a sé un'onda di gas, come la prua di una nave.
+messier:m1|Nebulosa del Granchio|I resti di una stella esplosa nel 1054. Gli astronomi cinesi la videro in pieno giorno.
+messier:m2||Una palla di 150.000 stelle, tra le più vecchie della Galassia.
+messier:m3||Uno sciame di mezzo milione di stelle, nate quasi tutte insieme.
+messier:m4||Uno degli ammassi globulari più vicini a noi, proprio accanto alla stella Antares.
+messier:m5||Con 13 miliardi di anni, è vecchio quasi quanto l'Universo.
+messier:m6|Ammasso Farfalla|Guarda bene: le sue stelle formano una farfalla con le ali aperte.
+messier:m7|Ammasso di Tolomeo|Visibile a occhio nudo, fu annotato da Tolomeo quasi 2.000 anni fa.
+messier:m8|Nebulosa Laguna|Una culla di stelle così grande che si vede a occhio nudo sotto un cielo nero.
+messier:m9||Nascosto dietro nubi di polvere, sembra più debole di quanto sia.
+messier:m10||Una città di 100.000 stelle che gira intorno al centro della Galassia.
+messier:m11|Ammasso Anatra Selvatica|Le sue stelle più brillanti disegnano una V, come anatre in volo.
+messier:m12||Ha perso molte delle sue piccole stelle, strappate dalla Via Lattea.
+messier:m13|Ammasso di Ercole|Nel 1974 gli abbiamo mandato un messaggio radio. Arriverà tra 25.000 anni.
+messier:m14||Una stella vi si accese nel 1938, ma nessuno se ne accorse fino al 1964.
+messier:m15||Il suo cuore è così denso che forse nasconde un buco nero.
+messier:m16|Nebulosa Aquila|I suoi Pilastri della Creazione ospitano stelle che stanno nascendo.
+messier:m17|Nebulosa Omega|Detta anche nebulosa Cigno: sembra un cigno che nuota.
+messier:m18||Un gruppetto di giovani stelle, spesso dimenticato tra le vicine famose.
+messier:m19||Uno degli ammassi globulari più appiattiti, come una palla un po' schiacciata.
+messier:m20|Nebulosa Trifida|Tre bande scure la tagliano in tre fette, come una torta.
+messier:m21||Un ammasso di stelle giovanissime, nate solo qualche milione di anni fa.
+messier:m22||Uno degli ammassi globulari più brillanti del cielo. Nasconde due buchi neri.
+messier:m23||Un gruppo di un centinaio di stelle, facile da trovare con il binocolo.
+messier:m24|Nube del Sagittario|Una finestra nella polvere: migliaia di stelle di un braccio della nostra Galassia.
+messier:m25||Un ammasso abbastanza brillante da vedersi a occhio nudo, lontano dalle città.
+messier:m26||Un ammasso piccolo e discreto nello Scudo, costellazione creata in onore di un re.
+messier:m27|Nebulosa Manubrio|La prima nebulosa planetaria scoperta: l'ultimo respiro di una stella.
+messier:m28||Il primo ammasso globulare dove si è trovata una pulsar: una stella che gira 300 volte al secondo.
+messier:m29||Soprannominato la «torre di raffreddamento» per la sua forma.
+messier:m30||Nel corso di miliardi di anni, le sue stelle si sono ammassate al centro.
+messier:m31|Galassia di Andromeda|L'oggetto più lontano visibile a occhio nudo. Tra 4,5 miliardi di anni si scontrerà con la nostra Galassia.
+messier:m32||Una piccola galassia vicinissima ad Andromeda, che forse le ha rubato delle stelle.
+messier:m33|Galassia del Triangolo|La terza galassia più grande del nostro gruppo, dopo Andromeda e la nostra.
+messier:m34||Un ammasso di giovani stelle in Perseo, grazioso al binocolo.
+messier:m35||Proprio accanto si nasconde un altro ammasso molto più lontano: NGC 2158.
+messier:m36||Le sue stelle hanno circa 25 milioni di anni: neonate, sulla scala del cosmo.
+messier:m37||Il più ricco dei tre ammassi dell'Auriga, con più di 500 stelle.
+messier:m38||Le sue stelle disegnano una croce inclinata, o la lettera greca pi.
+messier:m39||Un ammasso vicino e sparso, splendido al binocolo nel Cigno.
+messier:m40||Messier cercava una nebulosa. Trovò... due stelle. La tenne lo stesso.
+messier:m41||Proprio sotto Sirio, forse era già noto ad Aristotele.
+messier:m42|Nebulosa di Orione|Una culla di stelle visibile a occhio nudo, nella spada di Orione.
+messier:m43||Una piccola nebulosa separata dalla grande nebulosa di Orione da una banda scura.
+messier:m44|Ammasso del Presepe|Un alveare di stelle visibile a occhio nudo, noto fin dall'Antichità.
+messier:m45|Pleiadi|Le Sette Sorelle: a occhio nudo se ne vedono sei o sette, ma sono più di mille.
+messier:m46||Davanti c'è una nebulosa planetaria, ma i due non hanno niente a che fare.
+messier:m47||Messier sbagliò la posizione: lo si credette perduto per quasi 200 anni.
+messier:m48||Un altro ammasso «perduto» per un errore di Messier, e ritrovato molto più tardi.
+messier:m49||La galassia più brillante dell'ammasso della Vergine.
+messier:m50||Un ammasso a forma di cuore, nascosto nell'Unicorno.
+messier:m51|Galassia Vortice|Una spirale perfetta che dà la mano a una piccola galassia vicina.
+messier:m52||Un ammasso ricco in Cassiopea, vicino alla nebulosa Bolla.
+messier:m53||Uno degli ammassi globulari più lontani dal centro della nostra Galassia.
+messier:m54||Non è nostro: viene da una piccola galassia inghiottita dalla Via Lattea.
+messier:m55||Un ammasso globulare molto esteso, facile al binocolo dall'emisfero sud.
+messier:m56||Un ammasso modesto, stretto tra due stelle brillanti della Lira e del Cigno.
+messier:m57|Nebulosa Anello|Un anello di gas soffiato da una stella morente. Sembra una ciambella cosmica.
+messier:m58||Una delle rare galassie a spirale barrata dell'ammasso della Vergine.
+messier:m59||Una palla di miliardi di vecchie stelle, nell'ammasso della Vergine.
+messier:m60||Una galassia gigante con una piccola vicina a spirale, NGC 4647.
+messier:m61||Una delle galassie dove si sono viste esplodere più supernove.
+messier:m62||Un ammasso globulare deformato dal vicino centro della Galassia.
+messier:m63|Galassia Girasole|Le sue braccia a pezzetti sembrano i semi di un girasole.
+messier:m64|Galassia Occhio Nero|Una banda di polvere scura le fa un occhio nero.
+messier:m65||Con M66 e NGC 3628 forma il famoso Tripletto del Leone.
+messier:m66||La più grande del Tripletto del Leone, un po' deformata dalle vicine.
+messier:m67||Uno degli ammassi aperti più vecchi: circa 4 miliardi di anni, come il Sole.
+messier:m68||Un vecchio ammasso nell'Idra quasi senza metalli: materia dell'inizio dell'Universo.
+messier:m69||Un ammasso globulare ricco di metalli, vicinissimo al centro della Galassia.
+messier:m70||Fu guardandolo che nel 1995 si scoprì la cometa Hale-Bopp.
+messier:m71||Ammasso aperto o globulare? Se n'è discusso a lungo. È globulare.
+messier:m72||Un ammasso debole e lontano, ai confini dell'Acquario.
+messier:m73||Quattro stelle che sembrano farsi compagnia... ma in realtà sono lontanissime tra loro.
+messier:m74||Una spirale perfetta vista di fronte, detta «galassia fantasma» perché è così debole.
+messier:m75||Uno degli ammassi globulari più fitti di tutti.
+messier:m76|Piccola Manubrio|Una delle nebulose di Messier più deboli, detta Piccola Manubrio.
+messier:m77||Il suo cuore brilla come un faro: un buco nero gigante vi divora materia.
+messier:m78||Una nebulosa che non brilla da sola: riflette la luce delle stelle vicine.
+messier:m79||Un ammasso globulare che forse viene da una galassia nana inghiottita dalla nostra.
+messier:m80||Nel 1860 una stella vi brillò all'improvviso quanto l'intero ammasso.
+messier:m81|Galassia di Bode|Una grande spirale facile da vedere, scoperta da Johann Bode nel 1774.
+messier:m82|Galassia Sigaro|Produce stelle circa dieci volte più in fretta della nostra Galassia.
+messier:m83|Girandola del Sud|La Girandola del Sud: vi si sono già viste sei supernove.
+messier:m84||Una galassia che sputa due getti di materia dal suo centro.
+messier:m85||La galassia più a nord dell'ammasso della Vergine.
+messier:m86||Corre verso di noi, al contrario di quasi tutte le altre galassie.
+messier:m87||Il suo buco nero gigante è stato il primo mai fotografato, nel 2019.
+messier:m88||Una delle più belle spirali dell'ammasso della Vergine.
+messier:m89||Una galassia quasi perfettamente rotonda.
+messier:m90||Una spirale che ha perso il suo gas: ormai non produce quasi più stelle.
+messier:m91||L'ultimo mistero di Messier: è stata identificata solo nel 1969.
+messier:m92||Più brillante di quanto si creda, ma sempre oscurato dal vicino M13.
+messier:m93||Un ammasso a forma di punta di freccia, nella Poppa.
+messier:m94||Una galassia circondata da due anelli, nei Cani da caccia.
+messier:m95||Una spirale barrata con il cuore circondato da un anello di stelle nascenti.
+messier:m96||La più brillante di un piccolo gruppo di galassie nel Leone.
+messier:m97|Nebulosa Gufo|Due macchie scure le disegnano grandi occhi da gufo.
+messier:m98||Una spirale vista quasi di taglio, che corre verso di noi.
+messier:m99||Una spirale asimmetrica, con un braccio più lungo dell'altro.
+messier:m100||Una delle più grandi galassie dell'ammasso della Vergine, vista di fronte.
+messier:m101|Galassia Girandola|Una spirale immensa, larga quasi il doppio della Via Lattea.
+messier:m102||Messier stesso dubitò di averla vista: si discute ancora su cosa sia.
+messier:m103||Un piccolo ammasso in Cassiopea, l'ultimo aggiunto da Messier in persona.
+messier:m104|Galassia Sombrero|Con il suo anello di polvere, sembra un cappello messicano.
+messier:m105||Una galassia ellittica aggiunta alla lista molto dopo la morte di Messier.
+messier:m106||Ha due braccia in più, invisibili all'occhio, che si vedono solo ai raggi X e in radio.
+messier:m107||L'ultimo ammasso globulare del catalogo, aggiunto nel 1947.
+messier:m108||Una galassia di taglio, vicinissima alla nebulosa Gufo nel cielo.
+messier:m109||L'ultima galassia della lista, con una barra bella dritta al centro.
+messier:m110||La seconda piccola vicina di Andromeda, l'ultimissima aggiunta al catalogo.
+caldwell:c1||Uno degli ammassi di stelle più vecchi della Galassia: quasi 7 miliardi di anni.
+caldwell:c2|Nebulosa Papillon|Una stella morente ha soffiato due ali di gas: ecco il papillon cosmico.
+caldwell:c3||Una galassia a spirale debole e molto inclinata, vista quasi di profilo.
+caldwell:c4|Nebulosa Iris|Un fiore di polvere blu, illuminato da una stella nascosta nel cuore.
+caldwell:c5|Galassia Nascosta|Sarebbe una delle galassie più brillanti del cielo se la nostra polvere non la coprisse.
+caldwell:c6|Nebulosa Occhio di Gatto|Anelli e bolle di gas, come un occhio di gatto che ci fissa.
+caldwell:c7||Una galassia a spirale vicina, piena di zone rosa dove nascono stelle.
+caldwell:c8||Un piccolo ammasso di stelle nascosto nelle nubi di polvere di Cassiopea.
+caldwell:c9|Nebulosa Caverna|Un'ombra affonda in questa nube luminosa, come l'ingresso di una caverna.
+caldwell:c10||Uno sciame di giovani stelle blu, perfetto per un piccolo telescopio.
+caldwell:c11|Nebulosa Bolla|Una stella gigante soffia così forte da aver gonfiato una bolla di gas larga vari anni luce.
+caldwell:c12|Galassia Fuochi d'Artificio|Dieci supernove vi sono esplose in un secolo: un vero spettacolo pirotecnico.
+caldwell:c13|Ammasso Civetta|Due stelle brillanti fanno da occhi: c'è chi vede una civetta, chi E.T.
+caldwell:c14|Ammasso doppio di Perseo|Due ammassi di stelle fianco a fianco, visibili a occhio nudo lontano dalle città.
+caldwell:c15|Nebulosa Ammiccante|Guardala, poi guarda accanto: scompare e ritorna, come se facesse l'occhiolino.
+caldwell:c16||Un ammasso di stelle sparpagliato nella Lucertola, piccolo ma affascinante.
+caldwell:c17||Una piccola galassia satellite di Andromeda che non produce più stelle.
+caldwell:c18||Una nana vicina di Andromeda che produce ancora qualche stella.
+caldwell:c19|Nebulosa Bozzolo|Un nido di gas rosa in fondo a una lunga scia scura, dove si schiudono le stelle.
+caldwell:c20|Nebulosa Nord America|La sua forma ricorda il Nord America, golfo del Messico compreso.
+caldwell:c21||Una galassia irregolare che produce stelle a pieno ritmo, come un falò.
+caldwell:c22|Nebulosa Palla di Neve Blu|In un piccolo telescopio sembra una palla di neve bluastra.
+caldwell:c23||Vista esattamente di taglio, somiglia alla nostra Via Lattea vista da fuori.
+caldwell:c24|Perseo A|Una galassia gigante il cui buco nero fa vibrare il gas: la nota più grave conosciuta nell'Universo.
+caldwell:c25|Vagabondo Intergalattico|Un ammasso così lontano che si credeva fuggisse dalla nostra galassia.
+caldwell:c26||Una galassia sottile come una lama, vista esattamente di taglio.
+caldwell:c27|Nebulosa Crescente|Una stella gigante ha soffiato questo guscio di gas a forma di mezzaluna.
+caldwell:c28||Un vecchio ammasso così sparso che si vede meglio con il binocolo.
+caldwell:c29||Una grande galassia a spirale dal cuore molto brillante, nei Cani da caccia.
+caldwell:c30||A volte la chiamano la gemella della nostra Via Lattea.
+caldwell:c31|Nebulosa Stella Fiammeggiante|Una stella scagliata via da Orione attraversa questa nube e la fa ardere.
+caldwell:c32|Galassia Balena|Una galassia di profilo, a forma di balena, seguita dal suo piccolo, NGC 4627.
+caldwell:c33|Nebulosa Velo Est|I resti in pizzo di una stella esplosa circa 10.000 anni fa.
+caldwell:c34|Nebulosa Velo Ovest|Soprannominato la Scopa della Strega, questo pizzo di gas sfiora una stella brillante.
+caldwell:c35||La galassia più grande dell'ammasso della Chioma, con un buco nero gigante nel cuore.
+caldwell:c36||Una spirale dalle braccia sfilacciate, punteggiata di nubi rosa.
+caldwell:c37||Un discreto ammasso di stelle nella Volpetta.
+caldwell:c38|Galassia Ago|Una delle galassie più sottili del cielo: un ago di luce visto di taglio.
+caldwell:c39|Nebulosa Eschimese|Dalla Terra sembra un volto incorniciato da un cappuccio di pelliccia.
+caldwell:c40||Una tranquilla galassia a spirale nella costellazione del Leone.
+caldwell:c41|Iadi|L'ammasso di stelle più vicino alla Terra: disegna la testa del Toro.
+caldwell:c42||Un ammasso globulare perso lontanissimo nell'alone della nostra galassia.
+caldwell:c43|Piccolo Sombrero|Vista di taglio, sembra una piccola galassia Sombrero.
+caldwell:c44||Una galassia a spirale attraversata da una lunga barra di stelle, come una S allungata.
+caldwell:c45||Una galassia con un anello di stelle nascenti tutt'intorno al cuore.
+caldwell:c46|Nebulosa Variabile di Hubble|Cambia forma in poche settimane: ombre passano davanti alla stella che la illumina.
+caldwell:c47||Un fitto ammasso globulare nel piccolo Delfino.
+caldwell:c48||Una galassia dal cuore liscio, circondata da braccia sottili e spezzate.
+caldwell:c49|Nebulosa Rosetta|Un'immensa rosa di gas rosso, con stelle nuove di zecca nel cuore.
+caldwell:c50|Ammasso della Rosetta|Le stelle brillanti che illuminano la nebulosa Rosetta.
+caldwell:c51||Una galassia nana così pulita e calma che serve da righello per misurare le distanze.
+caldwell:c52||Una grande galassia ellittica, rotonda e luminosa, nella Vergine.
+caldwell:c53|Galassia Fuso|Una galassia di profilo, affusolata come un fuso per filare.
+caldwell:c54||Un vecchio ammasso di stelle ben fornito, nell'Unicorno.
+caldwell:c55|Nebulosa Saturno|Con i suoi due manici di gas, in un piccolo telescopio sembra il pianeta Saturno.
+caldwell:c56|Nebulosa Teschio|Le sue macchie scure disegnano un teschio. Perfetta per Halloween.
+caldwell:c57|Galassia di Barnard|Una galassia nana vicina, con nebulose rosa come bolle.
+caldwell:c58|Ammasso di Caroline|Un ammasso scoperto da Caroline Herschel, la sorella di William.
+caldwell:c59|Fantasma di Giove|In un piccolo telescopio è grande come Giove, in versione fantasma bluastro.
+caldwell:c60|Antenne (NGC 4038)|Due galassie in pieno scontro, che si lasciano dietro due lunghe antenne di stelle.
+caldwell:c61|Antenne (NGC 4039)|L'altra metà dello scontro delle Antenne: dall'incidente nascono miliardi di stelle.
+caldwell:c62||Una galassia a spirale con un grande buco vuoto di stelle su un lato.
+caldwell:c63|Nebulosa Elica|Soprannominata l'Occhio di Dio, è una delle nebulose planetarie più vicine a noi.
+caldwell:c64|Ammasso di Tau Canis Majoris|Un ammasso giovanissimo attorno a una stella brillante, Tau Canis Majoris.
+caldwell:c65|Galassia dello Scultore|Una galassia polverosa che produce stelle a tutta velocità, visibile al binocolo.
+caldwell:c66||Un ammasso globulare così lontano che forse viene da un'altra galassia.
+caldwell:c67||Una galassia barrata con un anello di fuoco intorno al buco nero.
+caldwell:c68||Una nebulosa a ventaglio che cambia luminosità con la sua stella, R Coronae Australis.
+caldwell:c69|Nebulosa Farfalla|Due ali di gas rovente intorno a una delle stelle più calde conosciute.
+caldwell:c70||Una galassia a spirale vicina vista quasi di fronte, come una Via Lattea più debole.
+caldwell:c71||Un ammasso ricchissimo di oltre 300 stelle, nella Poppa.
+caldwell:c72||Una galassia vista quasi di taglio, tra le più vicine a noi.
+caldwell:c73||Un ammasso globulare molto fitto, noto per i suoi lampi di raggi X.
+caldwell:c74|Nebulosa Anello del Sud|Un guscio di gas soffiato da una stella doppia. Il telescopio Webb vi ha visto dettagli incredibili.
+caldwell:c75||Un grande ammasso di stelle nella coda dello Scorpione.
+caldwell:c76||Un ammasso di giovani stelle blu brillantissime, nel cuore dello Scorpione.
+caldwell:c77||Una galassia sbarrata dalla polvere, che sputa getti giganti dal suo buco nero.
+caldwell:c78||Un brillante ammasso globulare nella Corona australe.
+caldwell:c79||Un ammasso globulare che gira al contrario intorno alla nostra galassia.
+caldwell:c80|Omega Centauri|Il più grande ammasso di stelle della Via Lattea: circa 10 milioni di stelle.
+caldwell:c81||Un vecchio ammasso globulare nell'Altare.
+caldwell:c82||Un giovane ammasso di stelle che illumina la nebulosa accanto.
+caldwell:c83||Una galassia a spirale di profilo, che nasconde un buco nero attivo sotto la polvere.
+caldwell:c84||Un ammasso globulare proprio accanto a una stella brillante del Centauro.
+caldwell:c85||Un ammasso di stelle visibile a occhio nudo nel cielo australe.
+caldwell:c86||Uno dei due ammassi globulari più vicini a noi.
+caldwell:c87||Un lontano ammasso globulare nell'Orologio.
+caldwell:c88||Un ammasso di stelle al confine tra il Compasso e il Lupo.
+caldwell:c89||Un ammasso raccolto intorno a una stella che palpita, S Normae.
+caldwell:c90||Una piccola nebulosa planetaria rotonda e blu, nella Carena.
+caldwell:c91|Ammasso Pozzo dei Desideri|Le sue stelle scintillano come monete gettate in fondo a un pozzo.
+caldwell:c92|Nebulosa della Carena|Un'immensa culla di stelle, quattro volte più grande della nebulosa di Orione.
+caldwell:c93||Uno degli ammassi globulari più brillanti del cielo, nel Pavone.
+caldwell:c94|Scrigno dei Gioielli|Stelle blu e una rossa, come pietre preziose in un cofanetto.
+caldwell:c95||Un ammasso visibile al binocolo, nel Triangolo australe.
+caldwell:c96|Presepe del Sud|Un brillante ammasso visibile a occhio nudo, detto il Presepe del Sud.
+caldwell:c97|Ammasso delle Perle|Un ammasso di stelle che brilla come una collana di perle.
+caldwell:c98||Un piccolo ammasso posato sul bordo del Sacco di Carbone.
+caldwell:c99|Sacco di Carbone|Una macchia nera nella Via Lattea: polvere che nasconde la luce delle stelle.
+caldwell:c100|Nebulosa Pollo in Corsa|C'è chi ci vede un pollo in piena corsa. Le sue stelle sono giovanissime.
+caldwell:c101||Una grande galassia a spirale che somiglia molto alla nostra Via Lattea.
+caldwell:c102|Pleiadi del Sud|Un brillante ammasso visibile a occhio nudo, cugino del sud delle Pleiadi.
+caldwell:c103|Nebulosa Tarantola|La più grande culla di stelle dei dintorni, nella Grande Nube di Magellano.
+caldwell:c104||Un ammasso globulare posato proprio davanti alla Piccola Nube di Magellano.
+caldwell:c105||Un ammasso globulare velato dalla polvere, nella Mosca.
+caldwell:c106|47 Tucanae|Il secondo ammasso globulare più brillante del cielo, visibile a occhio nudo.
+caldwell:c107||Un lontano ammasso globulare nell'Uccello del Paradiso.
+caldwell:c108||Un debole ammasso globulare nascosto dietro una banda di polvere.
+caldwell:c109||La nebulosa planetaria più a sud del catalogo, nel Camaleonte.
+ngc:281|Nebulosa Pac-Man|Una bocca spalancata di gas rosa: sembra Pac-Man pronto a mangiare le stelle.
+ngc:290||Uno scrigno di stelle blu nella Piccola Nube di Magellano.
+ngc:292|Piccola Nube di Magellano|Una piccola galassia vicina, visibile a occhio nudo dall'emisfero sud.
+ngc:346||La culla di stelle più brillante della Piccola Nube di Magellano.
+ngc:404|Fantasma di Mirach|Attaccata alla stella Mirach, scompare nella sua luce: il Fantasma di Mirach.
+ngc:520||Due galassie in pieno scontro, mescolate in un'unica nube contorta.
+ngc:602||Giovani stelle in un nido di gas, ai margini della Piccola Nube di Magellano.
+ngc:604||Una regione di stelle nascenti così grande che la vediamo in un'altra galassia.
+ngc:1232||Un'immensa galassia a spirale vista di fronte, con una piccola compagna che si avvicina.
+ngc:1277||Una galassia fossile: le sue stelle non cambiano quasi da miliardi di anni.
+ngc:1300||La galassia a spirale barrata perfetta: una barra di stelle e due grandi braccia.
+ngc:1313||Una galassia contorta in pieno boom di nascite di stelle.
+ngc:1316||Una galassia gigante che ne ha inghiottite altre e che emette onde radio.
+ngc:1333||Un nido di polvere dove stanno nascendo centinaia di stelle neonate.
+ngc:1365|Grande Spirale Barrata|La grande galassia a spirale barrata della Fornace, larga il doppio della nostra.
+ngc:1433||Una galassia barrata con un anello interno, come un occhio che ci fissa.
+ngc:1491||Un'onda di gas illuminata da una sola stella gigante, sul bordo di una nube scura.
+ngc:1499|Nebulosa California|Ha la forma della California, ma è lunga 100 anni luce.
+ngc:1512||Un anello blu di stelle nuovissime circonda il suo cuore dorato.
+ngc:1514|Nebulosa Sfera di Cristallo|Una sfera di cristallo di gas, con una stella doppia al centro.
+ngc:1535|Occhio di Cleopatra|Un occhio blu circondato da un alone: lo chiamano l'Occhio di Cleopatra.
+ngc:1566|Galassia Ballerina Spagnola|Le sue braccia volteggiano come l'abito di una ballerina spagnola.
+ngc:1569||Una galassia nana con la febbre: produce stelle a pieno ritmo.
+ngc:1579|Trifida del Nord|Una piccola cugina della Trifida, rossa e blu, nascosta in Perseo.
+ngc:1672||Una galassia a spirale barrata, punteggiata di zone rosa dove nascono stelle.
+ngc:1808||Una galassia a spirale il cui cuore ribolle di stelle nascenti.
+ngc:1850||Un ammasso doppio, giovane e brillante, nella Grande Nube di Magellano.
+ngc:1866||Un ammasso giovane e fitto, come una sfera di diamanti nella Grande Nube di Magellano.
+ngc:1999||Un buco nero nel gas? No: un vuoto senza polvere, a forma di serratura.
+ngc:2022||Un piccolo anello di gas perso in Orione, lontano dalle grandi nebulose.
+ngc:2023||Una bolla di polvere blu, illuminata da una giovane stella di Orione.
+ngc:2024|Nebulosa Fiamma|Proprio accanto alla Testa di Cavallo, un fuoco di gas attraversato da vene scure.
+ngc:2080|Nebulosa Testa di Fantasma|Una nebulosa della Grande Nube di Magellano che sembra la testa di un fantasma.
+ngc:2158||Un ammasso lontano e fitto, proprio accanto all'ammasso M35.
+ngc:2174|Nebulosa Testa di Scimmia|Da lontano, questa nebulosa di Orione sembra una scimmia di profilo.
+ngc:2207||Due galassie che iniziano a sfiorarsi, come due occhi nella notte.
+ngc:2264|Ammasso Albero di Natale|Un ammasso a forma di albero di Natale, con un cono scuro in cima.
+ngc:2346||Una stella doppia ha soffiato due ali di gas: una farfalla nell'Unicorno.
+ngc:2359|Elmo di Thor|Una stella furiosa ha soffiato questo elmo alato degno di un dio vichingo.
+ngc:2371||Due lobi di gas ai lati di una stella che muore, come un'arachide.
+ngc:2440||Al centro brucia una delle stelle più calde mai misurate.
+ngc:2442|Galassia Amo|Un braccio ricurvo come un amo, deformato da un antico incontro.
+ngc:2467||Un misto di giovani ammassi e gas brillante, in fondo alla Poppa.
+ngc:2683|Galassia UFO|Vista quasi di profilo, sembra un disco volante.
+ngc:2808||Un ammasso globulare dove convivono tre generazioni di stelle.
+ngc:2818||Una nebulosa planetaria persa in un ammasso di stelle, o solo davanti?
+ngc:2841||Braccia piene di ciuffetti di gas intorno a un tranquillo cuore giallo.
+ngc:2899||Due ali finissime di gas rosso, scolpite da una stella che si spegne.
+ngc:2997||Una grande spirale vista di fronte, con una collana di ammassi intorno al cuore.
+ngc:3077||Una piccola galassia scossa dalle grandi vicine, M81 e M82.
+ngc:3184||Una spirale vista di fronte dove si sono già viste diverse supernove.
+ngc:3310||Deve aver inghiottito una piccola galassia: il suo cuore forma stelle a tutta velocità.
+ngc:3314||Due galassie perfettamente allineate: una si vede attraverso l'altra.
+ngc:3324|Scogliere Cosmiche|Il telescopio James Webb ha visto qui scogliere di gas alte vari anni luce.
+ngc:3521||Una spirale vaporosa con tante braccia corte.
+ngc:3576|Nebulosa Statua della Libertà|Una nube di gas brillante che ricorda la Statua della Libertà, con la fiaccola alzata.
+ngc:3603||Uno degli ammassi più massicci della nostra Galassia, circondato dal gas che illumina.
+ngc:3628|Galassia Hamburger|Vista di taglio, con la sua banda di polvere, sembra un hamburger.
+ngc:3918|Nebulosa Planetaria Blu|Una piccola bolla blu che al telescopio si scambia facilmente per un pianeta.
+ngc:4013||Vista esattamente di taglio, divisa in due da una linea di polvere.
+ngc:4151|Occhio di Sauron|Il suo cuore brilla come un occhio intorno a un buco nero che divora gas.
+ngc:4414||Una galassia vaporosa senza braccia nette, come una nuvola di cotone.
+ngc:4567|Gemelle Siamesi|Due galassie attaccate l'una all'altra: le chiamano le Siamesi.
+ngc:4622|Galassia al Contrario|Una galassia che sembra girare al contrario, con le braccia nel verso sbagliato.
+ngc:4656|Galassia Mazza da Hockey|Piegata dalla vicina, ha preso la forma di una mazza da hockey.
+ngc:4676|Galassie Topi|Due galassie che allungano code lunghissime: le chiamano i Topi.
+ngc:4993||Due stelle di neutroni si sono scontrate qui: si sono persino rilevate le onde gravitazionali.
+ngc:5189||Una stella doppia morente ha disegnato questa spirale di gas.
+ngc:5195||La piccola vicina che la galassia Vortice sta tirando per un braccio.
+ngc:5253||Una piccola galassia nana che produce ammassi di stelle giganti.
+ngc:5315||Una stella morente circondata da gas caldo, come un fiore dai petali blu.
+ngc:5474||Una galassia nana deformata dalla grande vicina, la galassia Girandola.
+ngc:5907|Galassia Scheggia|Una galassia di taglio, così sottile che sembra una scheggia di luce.
+ngc:6153||Una bolla di gas appena visibile, nascosta dietro la polvere dello Scorpione.
+ngc:6164||Una stella enorme ha soffiato intorno a sé due lobi di gas, come ali.
+ngc:6188|Draghi dell'Altare|I venti di giovani stelle scolpiscono due draghi di gas faccia a faccia.
+ngc:6210|Nebulosa Tartaruga|Una tartaruga di gas blu, nata dall'ultimo respiro di una stella come il Sole.
+ngc:6240||Due galassie che si fondono, con due buchi neri giganti al centro.
+ngc:6334|Nebulosa Zampa di Gatto|Quattro nubi rosa disegnano l'impronta di un gatto gigante, nello Scorpione.
+ngc:6357|Nebulosa Aragosta|Un vivaio di stelle giganti, detto anche «Guerra e Pace».
+ngc:6369|Nebulosa Piccolo Fantasma|Un piccolo fantasma di gas, quasi invisibile in un telescopio amatoriale.
+ngc:6537|Nebulosa Ragno Rosso|Una stella morente ha tessuto una ragnatela di gas rosso: ecco il Ragno.
+ngc:6559||Un angolo della Via Lattea dove si mescolano gas rosso, polvere blu e buio.
+ngc:6572||Una piccola perla verde brillantissima, in Ofiuco.
+ngc:6751|Nebulosa Occhio Lucente|Un grande occhio di gas che sembra sorvegliarci dalla costellazione dell'Aquila.
+ngc:6781||Un anello di gas rosso e dorato, come un anello caduto nell'Aquila.
+ngc:6791||Uno degli ammassi aperti più vecchi e ricchi di metalli della Galassia.
+ngc:6814||Una bella spirale vista di fronte, con un buco nero molto attivo al centro.
+ngc:6820||Pilastri di gas scuro puntano verso le stelle che li divorano.
+ngc:6872|Galassia Condor|Una delle più grandi galassie a spirale conosciute, allungata come un condor in volo.
+ngc:6886||Una nebulosa piccola, rotonda e lontana, nella discreta costellazione della Freccia.
+ngc:6914||Una nuvoletta di polvere blu persa tra le grandi nubi rosse del Cigno.
+ngc:7008|Nebulosa Feto|Una nebulosa a forma di bimbo rannicchiato, nel Cigno.
+ngc:7026|Nebulosa Cheeseburger|Una stella morente ha sputato due getti di gas, come un cheeseburger cosmico.
+ngc:7027||Una delle nebulose planetarie più giovani conosciute: solo 600 anni.
+ngc:7129||Una rosa di polvere bluastra, illuminata da una famiglia di giovani stelle.
+ngc:7320|Quintetto di Stephan (NGC 7320)|Parte del Quintetto di Stephan, in realtà è molto più vicina delle altre quattro.
+ngc:7354||Un guscio di gas con getti che partono in due direzioni.
+ngc:7380|Nebulosa Mago|Un mago di gas e polvere, con il cappello a punta, veglia su un giovane ammasso.
+ngc:7538||Un bozzolo di gas dove nascono alcune delle stelle più pesanti della Galassia.
+ngc:7714||Una galassia a spirale deformata dal passaggio di una vicina, con un anello di stelle.
+ngc:7742|Galassia Uovo Fritto|Un anello di stelle blu intorno a un cuore giallo: un uovo fritto cosmico.
+ngc:7789|Rosa di Caroline|Le sue stelle disegnano i petali di una rosa: la Rosa di Caroline.
+ngc:7793||Una galassia a spirale vaporosa vicinissima, nello Scultore.
+ngc:7822||Montagne di gas erose da stelle calde, in Cefeo.
+explo:sputnik-1|Sputnik 1|Il primissimo satellite artificiale. Il suo «bip-bip» fece il giro del mondo nel 1957.
+explo:sputnik-2|Sputnik 2|A bordo c'era la cagnetta Laika, il primo essere vivente mandato in orbita.
+explo:explorer-1||Il primo satellite americano. Scoprì le fasce di radiazione della Terra.
+explo:vostok-1||Jurij Gagarin vi compì il primo giro della Terra, in 108 minuti.
+explo:apollo-8||I primi umani a girare intorno alla Luna. Fotografarono un sorgere della Terra.
+explo:apollo-11||«Un piccolo passo per un uomo...» I primi passi sulla Luna, nel luglio 1969.
+explo:apollo-13||«Houston, abbiamo avuto un problema.» Un'esplosione, ma tutti tornarono vivi.
+explo:apollo-lm|Modulo lunare Apollo|Portò dodici astronauti sulla Luna. Le sue pareti erano sottili quasi come carta.
+explo:lunar-rover|Rover lunare Apollo|Un'auto elettrica sulla Luna! Tre esemplari sono ancora lassù.
+explo:space-shuttle|Space Shuttle|Decollava come un razzo e atterrava come un aereo.
+explo:soyuz-spacecraft|Navicella Sojuz|In servizio dal 1967: nessuna navicella con equipaggio ha volato di più.
+explo:crew-dragon||La prima navicella di un'azienda privata a portare astronauti sulla ISS.
+explo:orion|Navicella Orion|La navicella che deve riportare gli umani intorno alla Luna.
+explo:artemis-1||Nel 2022 la navicella Orion girò intorno alla Luna con dei manichini a bordo.
+explo:shenzhou-5||Nel 2003 Yang Liwei fu il primo astronauta cinese nello spazio.
+explo:salyut-1|Saljut 1|La primissima stazione spaziale, lanciata nel 1971.
+explo:skylab||La prima stazione americana. Ricadde sull'Australia nel 1979.
+explo:mir||Girò 15 anni intorno alla Terra. Un cosmonauta vi restò 437 giorni di fila.
+explo:iss|Stazione spaziale ISS|Grande come un campo da calcio, fa il giro della Terra in 90 minuti.
+explo:tiangong|Stazione Tiangong|La stazione spaziale cinese, a forma di T, abitata dal 2021.
+explo:r7|R-7 Semërka|Il primo missile intercontinentale, diventato il razzo che lanciò lo Sputnik.
+explo:saturn-v||Il razzo delle missioni Apollo, alto come un palazzo di 36 piani.
+explo:soyuz-rocket|Razzo Sojuz|La famiglia di razzi più lanciata della storia: più di 1.900 voli.
+explo:ariane-5||Il razzo europeo che ha lanciato il telescopio James Webb.
+explo:ariane-6||Il nuovo razzo europeo, che ha preso il posto di Ariane 5 nel 2024.
+explo:falcon-9||Il suo primo stadio torna a posarsi da solo per volare di nuovo.
+explo:falcon-heavy||Al suo primo volo mandò un'auto rossa nello spazio.
+explo:starship||Il razzo più grande mai costruito. SpaceX vuole mandarlo su Marte.
+explo:sls||Il razzo gigante della NASA, che ha lanciato la missione Artemis I verso la Luna.
+explo:long-march-5|Lunga Marcia 5|Il razzo più potente della Cina. Ha lanciato il rover Zhurong verso Marte.
+explo:hubble|Telescopio Hubble|Dal 1990 ci manda le immagini del cielo più belle mai viste fino ad allora.
+explo:jwst|Telescopio James Webb|Il suo specchio dorato di 6,5 m vede la luce delle primissime galassie.
+explo:spitzer|Telescopio Spitzer|Vedeva il calore di stelle e pianeti grazie all'infrarosso.
+explo:chandra|Telescopio Chandra|Guarda il cielo ai raggi X: buchi neri e stelle che esplodono.
+explo:kepler|Telescopio Kepler|Ha scoperto più di 2.600 pianeti intorno ad altre stelle.
+explo:tess||Sorveglia quasi tutto il cielo per trovare pianeti vicini a noi.
+explo:gaia||Ha misurato la posizione di quasi due miliardi di stelle.
+explo:planck||Ha fotografato la luce più antica dell'Universo.
+explo:herschel|Telescopio Herschel|Il suo specchio di 3,5 m fu il più grande nello spazio fino al James Webb.
+explo:euclid||Mappa l'Universo oscuro: materia oscura ed energia oscura.
+explo:soho||Sorveglia il Sole dal 1995 e ha scoperto migliaia di comete.
+explo:luna-2||Il primo oggetto umano a toccare la Luna, nel 1959.
+explo:luna-9||Il primo veicolo a posarsi dolcemente sulla Luna, nel 1966.
+explo:mariner-4||Scattò le prime foto ravvicinate di Marte, nel 1965.
+explo:mariner-10||La prima sonda a visitare Mercurio.
+explo:venera-7||Il primo veicolo a trasmettere dal suolo di un altro pianeta: Venere.
+explo:pioneer-10||La prima sonda ad attraversare la fascia degli asteroidi e a visitare Giove.
+explo:pioneer-11||La prima sonda a sorvolare Saturno, nel 1979.
+explo:voyager-1||L'oggetto umano più lontano. Porta un disco d'oro con i suoni della Terra.
+explo:voyager-2||L'unica sonda ad aver visitato Urano e Nettuno.
+explo:giotto||Sfiorò il cuore della cometa di Halley nel 1986.
+explo:galileo||La prima sonda in orbita intorno a Giove.
+explo:ulysses||La prima sonda a volare sopra i poli del Sole.
+explo:cassini||Per 13 anni ha esplorato Saturno, poi ci si è tuffata nel 2017.
+explo:messenger||La prima sonda in orbita intorno a Mercurio.
+explo:new-horizons||Ha viaggiato 9 anni per mostrarci finalmente il vero volto di Plutone.
+explo:rosetta||Ha seguito una cometa per due anni: una prima assoluta.
+explo:philae||Il primo robot posato su una cometa. Rimbalzò due volte prima di fermarsi.
+explo:dawn||L'unica sonda ad aver orbitato intorno a due mondi: Vesta, poi Cerere.
+explo:juno||Gira intorno a Giove e guarda sotto le sue nubi.
+explo:hayabusa2||Ha riportato sulla Terra granelli dell'asteroide Ryugu.
+explo:osiris-rex||Ha riportato sulla Terra polvere dell'asteroide Bennu nel 2023.
+explo:parker||L'oggetto umano più veloce: sfiora il Sole a più di 600.000 km/h.
+explo:bepicolombo||Una missione europea e giapponese in viaggio verso Mercurio.
+explo:dart||Nel 2022 ha colpito apposta un asteroide per deviarlo. Ha funzionato!
+explo:juice||Va a studiare le lune ghiacciate di Giove, che forse nascondono oceani.
+explo:europa-clipper||Sorvolerà la luna Europa per capire se la vita potrebbe esistervi.
+explo:lunokhod-1|Lunochod 1|Il primo robot telecomandato a muoversi su un altro mondo, nel 1970.
+explo:viking-1||Il primo lander a lavorare a lungo su Marte: più di sei anni.
+explo:sojourner||Il primo rover su Marte, nel 1997. Era grande come un microonde.
+explo:spirit||Previsto per 90 giorni, ha viaggiato su Marte per sei anni.
+explo:opportunity||Previsto per 90 giorni, ha esplorato Marte per quasi 15 anni.
+explo:curiosity||Un laboratorio grande come un'auto, che viaggia su Marte dal 2012.
+explo:insight||Ha ascoltato i terremoti... di Marte.
+explo:perseverance||Raccoglie rocce marziane che speriamo di riportare un giorno sulla Terra.
+explo:ingenuity||Il primo elicottero ad aver volato su un altro pianeta.
+explo:zhurong||Il primo rover cinese su Marte, nel 2021.
+explo:chandrayaan-3||Nel 2023 l'India si è posata vicino al polo sud della Luna: una prima assoluta.
+astronaut:gagarin|Jurij Gagarin|Il 12 aprile 1961 fu il primo essere umano nello spazio: 108 minuti intorno alla Terra.
+astronaut:titov|German Titov|Secondo uomo in orbita, fu il primo a dormire nello spazio... e ad avere il mal di spazio.
+astronaut:shepard||Il primo americano nello spazio; più tardi giocò a golf sulla Luna.
+astronaut:glenn||Primo americano in orbita nel 1962, tornò nello spazio a 77 anni.
+astronaut:tereshkova|Valentina Tereškova|Nel 1963 fu la prima donna nello spazio, sola a bordo per tre giorni.
+astronaut:leonov|Aleksej Leonov|Il primo a fluttuare nel vuoto, nel 1965. La tuta gonfia quasi gli impedì di rientrare.
+astronaut:ed-white||Il primo americano a uscire nello spazio. Non voleva più rientrare.
+astronaut:armstrong||«Un piccolo passo per un uomo...» Il primo a camminare sulla Luna, nel luglio 1969.
+astronaut:aldrin||Il secondo uomo sulla Luna, qualche minuto dopo Neil Armstrong.
+astronaut:collins||Mentre gli altri camminavano sulla Luna, lui le girava intorno, più solo di ogni umano prima di lui.
+astronaut:lovell||Comandante di Apollo 13: riportò vivo l'equipaggio dopo l'esplosione di un serbatoio.
+astronaut:borman||Comandante di Apollo 8, il primo volo con equipaggio intorno alla Luna.
+astronaut:anders||Scattò la foto «Il sorgere della Terra» dall'orbita lunare, a Natale del 1968.
+astronaut:conrad||Terzo uomo sulla Luna, saltando dalla scaletta scherzò sulla propria statura.
+astronaut:bean||Quarto uomo sulla Luna, divenne pittore e metteva polvere lunare nei suoi quadri.
+astronaut:young||Camminò sulla Luna, poi comandò il primissimo volo dello Space Shuttle.
+astronaut:duke||Il più giovane ad aver camminato sulla Luna, a 36 anni. Vi lasciò una foto della famiglia.
+astronaut:cernan||L'ultimo uomo ad aver camminato sulla Luna, nel dicembre 1972.
+astronaut:schmitt||L'unico geologo ad aver camminato sulla Luna. Sapeva quali rocce raccogliere.
+astronaut:savitskaya|Svetlana Savickaja|La prima donna a uscire nello spazio, nel 1984.
+astronaut:chretien||Il primo francese nello spazio, nel 1982, a bordo di una stazione sovietica.
+astronaut:sally-ride||La prima americana nello spazio, nel 1983, a bordo dello shuttle Challenger.
+astronaut:bluford||Il primo afroamericano nello spazio, nel 1983.
+astronaut:merbold||Il primo astronauta dell'Agenzia Spaziale Europea, nel 1983.
+astronaut:musgrave||Volò su tutti e cinque gli shuttle e aiutò a riparare Hubble.
+astronaut:mccandless||Nel 1984 si allontanò dallo shuttle senza alcun cavo, su una poltrona a propulsione.
+astronaut:sharma||Il primo indiano nello spazio. Vista dall'alto, disse che l'India era «la migliore del mondo».
+astronaut:polyakov|Valerij Poljakov|Il record assoluto: 437 giorni di fila nello spazio, a bordo della stazione Mir.
+astronaut:krikalev|Sergej Krikalëv|Partì dall'URSS nel 1991 e tornò sulla Terra in un altro Paese: la Russia.
+astronaut:jemison||La prima afroamericana nello spazio, nel 1992. È anche medico e ballerina.
+astronaut:eileen-collins||La prima donna a pilotare, poi a comandare, uno Space Shuttle.
+astronaut:hadfield||Cantò e suonò la chitarra sulla ISS in un video visto milioni di volte.
+astronaut:haignere||La prima francese nello spazio, nel 1996. È anche medico.
+astronaut:wakata||Il primo giapponese a comandare la Stazione Spaziale Internazionale, nel 2014.
+astronaut:scott-kelly||Quasi un anno sulla ISS mentre il gemello restava sulla Terra, per fare il confronto.
+astronaut:tito||Il primo turista spaziale, nel 2001. Il suo biglietto costò 20 milioni di dollari.
+astronaut:whitson||Quasi 700 giorni nello spazio in totale: il record americano.
+astronaut:yang-liwei||Il primo cinese nello spazio, nel 2003, a bordo di Shenzhou 5.
+astronaut:wang-yaping||Ha tenuto una lezione di fisica in diretta dallo spazio per milioni di studenti.
+astronaut:cristoforetti||La prima europea a comandare la ISS. Lassù bevve il primo espresso dello spazio.
+astronaut:gerst||Ha passato 362 giorni nello spazio e ha comandato la ISS nel 2018.
+astronaut:peake||Ha corso la maratona di Londra sul tapis roulant della ISS.
+astronaut:pesquet||Il francese che ha passato più tempo nello spazio. Ha comandato la ISS nel 2021.
+astronaut:koch||328 giorni di fila nello spazio e la prima passeggiata spaziale tutta al femminile.
+astronaut:hurley||Pilotò l'ultimo volo dello shuttle nel 2011, poi il primo volo con equipaggio di Crew Dragon.
+astronaut:isaacman||Ha guidato il primo equipaggio tutto civile, poi la prima passeggiata spaziale privata.

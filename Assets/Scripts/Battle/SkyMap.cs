@@ -22,6 +22,7 @@ public static class SkyMap
     public static bool Unlocked => Save.UniqueOwned >= CardsToUnlock;
     static readonly int[] PackLevels = { 3, 6, 9 };   // 1er passage : un booster normal
 
+    // En français, comme dans la sauvegarde : à traduire (Lang.T) seulement à l'affichage.
     // Titres gagnés en battant le boss d'une zone (sinon « Champion : <album> »)
     static readonly Dictionary<string, string> Titles = new Dictionary<string, string>
     {
@@ -38,6 +39,20 @@ public static class SkyMap
     public static int ZoneCount => CardDatabase.Sets.Count;
     public static string ZoneSet(int zone) => CardDatabase.Sets[zone];
     public static string Title(int zone) => Titles.TryGetValue(ZoneSet(zone), out var t) ? t : "Champion : " + ZoneSet(zone);
+
+    // Force des ennemis (PV et attaque), pour que la difficulté monte sans à-coups : certains albums sont plus forts que d'autres à raretés égales.
+    // Par zone : niveau 1, niveau 9, boss (entre les deux : progressif). Réglé avec BattleBalance le 23/12/2026.
+    static readonly float[][] ZonePower =
+    {
+        new[] { 1.00f, 1.00f, 0.96f }, new[] { 1.00f, 0.95f, 1.00f }, new[] { 0.95f, 1.00f, 0.97f }, new[] { 1.16f, 1.12f, 1.21f },
+        new[] { 1.16f, 1.07f, 1.25f }, new[] { 0.88f, 0.93f, 1.10f }, new[] { 0.88f, 0.88f, 1.02f }, new[] { 0.87f, 0.92f, 1.20f },
+    };
+    public static float Power(int zone, int level)
+    {
+        if (zone >= ZonePower.Length) return 1f;   // nouvel album : à régler
+        var p = ZonePower[zone];
+        return level >= LevelsPerZone ? p[2] : Mathf.Lerp(p[0], p[1], (level - 1) / (LevelsPerZone - 2f));
+    }
 
     // Boss de la zone : une Supernova de l'album (toujours la même), sinon la carte la plus rare
     public static CardDef Boss(int zone)
@@ -75,12 +90,12 @@ public static class SkyMap
         var z = Find(set);
         if (z == null) { z = new ZoneProgress { set = set }; d.zones.Add(z); }
 
-        int difficulty = zone * LevelsPerZone + level;   // 1 à 60
+        int difficulty = zone * LevelsPerZone + level;   // 1 à 80
         var r = new BattleReward { firstClear = level > z.cleared, specialPacks = new List<string>() };
-        r.dust = 10 + 2 * difficulty;
+        r.dust = 5 + difficulty / 8;   // rejouer un niveau battu : presque rien, sinon refaire le dernier rapporte plus que les boosters
         if (r.firstClear)
         {
-            r.dust *= 3;
+            r.dust = 3 * (10 + 2 * difficulty);
             z.cleared = Mathf.Max(z.cleared, level);
             if (System.Array.IndexOf(PackLevels, level) >= 0) r.packs = 1;
             if (level == LevelsPerZone)
@@ -92,13 +107,20 @@ public static class SkyMap
             }
         }
 
+        Give(r);
+        return r;
+    }
+
+    // Donne les récompenses d'une victoire et enregistre (carte du ciel et tour sans fin)
+    public static void Give(BattleReward r)
+    {
+        var d = Save.Data;
         d.dust += r.dust;
         d.packs += r.packs;   // peut dépasser la réserve de 10 : ce sont des cadeaux
         d.specialPacks.AddRange(r.specialPacks);
         d.battlesWon++;
         Daily.OnBattleWon();
         Save.Write();
-        return r;
     }
 
     public static void Lose()

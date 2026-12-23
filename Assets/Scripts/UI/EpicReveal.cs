@@ -3,12 +3,13 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
-// Révélation « épique » des cartes Nébuleuse et Supernova dans un booster (objet OpeningScreen/EpicFX de la scène).
-// Piloté par OpeningScreen : Anticipate (carte de dos) → retournement 3D → Impact → Release (la carte est rangée).
-// - Nébuleuse : la carte grossit et tremble, lueur violette/rose, énergie qui converge, écran assombri ;
-//   puis flash, onde de choc, nuages de nébuleuse qui explosent derrière la carte, rayons qui tournent.
-// - Supernova : plus long et plus fort, fissures de lumière orange sur le dos (Card3DStudio), énorme flash,
-//   3 ondes de choc, ralenti d'un instant, explosion de braises ; la couronne (SupernovaFX) s'allume à l'impact.
+// Révélation « Suspense » des cartes les plus rares dans un booster (objet OpeningScreen/EpicFX de la scène).
+// Piloté par OpeningScreen : Suspense (carte de dos) → retournement 3D → Impact → Release (la carte est rangée).
+// - Suspense : la couleur monte cran par cran, de Poussière à la rareté de la carte ; une étoile s'allume à chaque cran.
+//   Tout est pareil jusqu'au dernier cran, pour ne pas deviner où ça s'arrête.
+//   Hyper Supernova : on croit que c'est fini à 5 étoiles, le dos se fissure, puis la 6e étoile (bleue) arrive.
+// - Impact Nébuleuse : flash, onde de choc, nuages qui explosent derrière la carte, rayons qui tournent.
+// - Impact Supernova : énorme flash, 3 ondes de choc, ralenti d'un instant, braises ; la couronne (SupernovaFX) s'allume.
 // Prototype : scène Assets/Scenes/TestReveal.unity (RevealFXTest). Tous les réglages sont dans l'Inspector.
 public class EpicReveal : MonoBehaviour
 {
@@ -18,20 +19,8 @@ public class EpicReveal : MonoBehaviour
         public Color color = Color.white;          // couleur principale (lueur, énergie, ondes)
         public Color color2 = Color.white;         // 2e couleur (rayons, nuages)
 
-        [Header("Anticipation (carte de dos)")]
-        public float anticipation = 1.8f;          // durée (secondes)
-        public float scaleUp = 1.15f;              // la carte grossit (elle « avance »)
-        public float tremble = 8f;                 // tremblement de la carte (pixels)
-        public float trembleAngle = 2f;            // tremblement de la carte (degrés)
-        public float shake = 1.2f;                 // tremblement de l'écran qui monte
         public float glowSize = 1500f;             // lueur derrière la carte (pixels)
         public float glowAlpha = 0.8f;
-        public int implode = 60;                   // grains d'énergie qui convergent (en tout)
-        public float implodeRadius = 750f;
-        public float dim = 0.85f;                  // écran assombri (transparence du fond noir)
-        public float vignette = 1f;                // bords de l'écran assombris
-        public bool cracks;                        // fissures de lumière sur le dos (Supernova)
-        public float riser = 0.6f;                 // volume du son de montée
 
         [Header("Impact")]
         public float flash = 0.75f;                // flash blanc (0..1)
@@ -63,20 +52,29 @@ public class EpicReveal : MonoBehaviour
     [SerializeField] float raysSpin = 22f;
     [SerializeField] float raysSize = 1900f;
 
-    [Header("Les 2 niveaux")]
+    [Header("Suspense")]
+    [Tooltip("À partir de quelle rareté on a le suspense (en dessous : révélation rapide)")]
+    [SerializeField] Rarity suspenseFrom = Rarity.Nebuleuse;
+    [SerializeField] Image frame;                  // contour lumineux, posé derrière la carte
+    [SerializeField] RectTransform starRow;        // les étoiles au-dessus de la carte (la 6e : Hyper)
+    [SerializeField] Image[] stars = new Image[6];
+    [SerializeField] Color starOff = new Color(0.17f, 0.18f, 0.23f);
+    [SerializeField] float firstStep = 0.35f, stepTime = 0.33f, stepSlowdown = 0.11f;   // chaque cran est un peu plus long que le précédent
+    [SerializeField] float hyperDoubt = 1.1f;      // Hyper : on croit que c'est fini, la carte se fissure
+    [SerializeField] float dimAmount = 0.85f;      // écran assombri
+
+    [Header("L'explosion, selon la rareté")]
     [SerializeField] Tier nebuleuse = new Tier
     {
         color = new Color(0.95f, 0.45f, 1f), color2 = new Color(0.45f, 0.65f, 1f),
-        anticipation = 1.8f, scaleUp = 1.12f, tremble = 7f, trembleAngle = 2f, shake = 1.2f,
-        glowSize = 1500f, glowAlpha = 0.85f, implode = 70, dim = 0.85f, vignette = 0.8f, riser = 0.55f,
+        glowSize = 1500f, glowAlpha = 0.85f,
         flash = 0.7f, flashTime = 0.45f, shockwaves = 1, shockwaveSize = 2200f, impactShake = 0.5f, hitStop = 0.05f, bloom = 3f,
         sparks = 60, sparkSpeed = 1400f, sparkSize = 40f, clouds = 24, raysAlpha = 0.45f, raysTime = 2.2f, aura = 0.18f
     };
     [SerializeField] Tier supernova = new Tier
     {
         color = new Color(1f, 0.6f, 0.15f), color2 = new Color(1f, 0.3f, 0.06f),
-        anticipation = 3f, scaleUp = 1.22f, tremble = 14f, trembleAngle = 3.5f, shake = 2.2f,
-        glowSize = 1800f, glowAlpha = 1f, implode = 200, dim = 0.95f, vignette = 1f, cracks = true, riser = 0.85f,
+        glowSize = 1800f, glowAlpha = 1f,
         flash = 1f, flashTime = 0.45f, shockwaves = 3, shockwaveSize = 2800f, shockwaveDelay = 0.13f, impactShake = 1f, hitStop = 0f,
         slowMoScale = 0.15f, slowMoTime = 0.35f, bloom = 6f, sparks = 160, sparkSpeed = 2200f, sparkSize = 46f, clouds = 0,
         raysAlpha = 0.7f, raysTime = 2f, aura = 0.2f
@@ -92,7 +90,7 @@ public class EpicReveal : MonoBehaviour
     Vector2 center;
     Coroutine fade;
 
-    public bool Handles(Pull p) => p.card.rarity >= Rarity.Nebuleuse;
+    public bool Handles(Pull p) => p.card.rarity >= suspenseFrom;
     Tier TierOf(Pull p) => p.card.rarity == Rarity.Supernova ? supernova : nebuleuse;
 
     // Remise à zéro (ouverture d'un nouveau booster)
@@ -105,55 +103,115 @@ public class EpicReveal : MonoBehaviour
         foreach (var c in clouds) { c.img.gameObject.SetActive(false); cloudPool.Push(c); }
         clouds.Clear();
         cloudTemplate.gameObject.SetActive(false);
+        HideSuspense();
         Apply();
     }
 
-    // ---------- Anticipation : la carte (déjà en 3D, de dos) tremble, grossit et se charge ----------
-    public IEnumerator Anticipate(CardView cv, Card3DStudio studio, Pull p)
+    // ---------- Suspense : la carte (déjà en 3D, de dos) change de couleur cran par cran ----------
+    public IEnumerator Suspense(CardView cv, Card3DStudio studio, Pull p)
     {
         if (fade != null) { StopCoroutine(fade); fade = null; }
-        var t = cur = TierOf(p);
-        tint = t.color; tint2 = t.color2;
+        cur = nebuleuse;   // même lueur pour toutes : la rareté ne se devine pas
         center = ((RectTransform)transform).InverseTransformPoint(cv.rt.position);
-        raysK = 0f;
+        raysK = glowK = 0f;
+        hurry = false;
         Vector2 basePos = cv.rt.anchoredPosition;
+        int last = p.hyper ? 5 : (int)p.card.rarity;
 
-        Sfx.StartRiser(t.anticipation, t.riser);
-        Sfx.DuckMusic(true);   // la musique baisse jusqu'à ce que la carte soit rangée
-        Tween.Fade(dim, t.dim, t.anticipation * 0.7f);
-        Juice.SetVignette(t.vignette);
-        float implodeAcc = 0f;
-        for (float u = 0f; u < t.anticipation; u += Time.deltaTime)
+        for (int i = 0; i < stars.Length; i++)
         {
-            float k = u / t.anticipation, e = k * k;
-            cv.rt.anchoredPosition = basePos + Random.insideUnitCircle * (t.tremble * e);
-            cv.rt.localEulerAngles = new Vector3(0f, 0f, Random.Range(-1f, 1f) * t.trembleAngle * e);
-            float squash = k > 0.9f ? Mathf.Lerp(1f, 0.95f, (k - 0.9f) / 0.1f) : 1f;   // la carte « se ramasse » avant d'exploser
-            cv.rt.localScale = Vector3.one * Mathf.Lerp(1f, t.scaleUp, 1f - (1f - k) * (1f - k)) * squash;
-            glowK = Mathf.Lerp(0.15f, 1f, e);
-            glowSizeK = 0.55f + 0.45f * e;
-            Juice.Shake(Time.deltaTime * t.shake * e);
-            if (t.cracks) studio.SetSupernovaCracks(true, Mathf.Lerp(0.05f, 1.05f, k), Mathf.Lerp(0.5f, 1f, e));
-            // l'énergie arrive de plus en plus vite
-            implodeAcc += t.implode * (0.4f + 1.2f * k) / t.anticipation * Time.deltaTime;
-            if (implodeAcc >= 4f)
-            {
-                int n = (int)implodeAcc;
-                implodeAcc -= n;
-                Juice.Implode(cv.rt.position, Color.Lerp(tint, tint2, Random.value), n, t.implodeRadius, Mathf.Lerp(0.8f, 0.45f, k));
-            }
-            yield return null;
+            stars[i].gameObject.SetActive(i < 5);
+            stars[i].color = starOff;
+            stars[i].rectTransform.localScale = Vector3.one * 0.8f;
+        }
+        starRow.anchoredPosition = new Vector2(center.x, starRow.anchoredPosition.y);
+        starRow.gameObject.SetActive(true);
+        frame.transform.SetParent(cv.transform, false);   // suit la carte ; premier enfant = derrière elle
+        frame.transform.SetAsFirstSibling();
+
+        Sfx.DuckMusic(true);   // la musique baisse jusqu'à ce que la carte soit rangée
+        Tween.Fade(dim, dimAmount, 0.6f);
+        Juice.SetVignette(0.8f);
+        yield return Tremble(cv, basePos, firstStep, 0f);
+        for (int i = 0; i <= last; i++)
+        {
+            if (i == 5) yield return Doubt(cv, basePos, studio);
+            Step(cv, i);
+            yield return Tremble(cv, basePos, i == last ? stepTime : stepTime + stepSlowdown * i, i * 1.6f);
         }
         cv.rt.anchoredPosition = basePos;
-        cv.rt.localEulerAngles = Vector3.zero;
+        studio.SetSupernovaCracks(false);
+        frame.gameObject.SetActive(false);   // sinon on le voit quand la carte tourne
+    }
+
+    bool hurry;
+    public void Hurry() => hurry = true;   // l'écran est touché : la suite du suspense passe d'un coup
+
+    // Un cran : couleur suivante, une étoile de plus
+    void Step(CardView cv, int i)
+    {
+        tint = i == 5 ? RarityInfo.HyperColor : RarityInfo.GetColor((Rarity)i);
+        glowK = 0.35f + 0.12f * i;
+        glowSizeK = 0.6f + 0.08f * i;
+        frame.gameObject.SetActive(true);
+        frame.color = tint;
+        if (i == 5)
+        {
+            stars[5].gameObject.SetActive(true);
+            float gap = stars[5].rectTransform.anchoredPosition.x - stars[4].rectTransform.anchoredPosition.x;
+            Tween.Move(starRow, starRow.anchoredPosition + new Vector2(-gap / 2f, 0f), 0.2f);   // la rangée reste centrée
+        }
+        for (int s = 0; s <= i; s++) stars[s].color = tint;
+        if (hurry) { stars[i].rectTransform.localScale = Vector3.one; return; }
+        stars[i].rectTransform.localScale = Vector3.one * 2.6f;
+        Tween.Scale(stars[i].rectTransform, 1f, 0.35f, Ease.OutCubic);
+        Tween.Punch(cv.rt, 0.05f + 0.02f * i, 0.3f);
+        Juice.Ring(cv.rt.position, tint, 900f + 150f * i, 0.5f);
+        Juice.Shake(0.05f * i);
+        Sfx.Step(i);
+    }
+
+    // Attente entre deux crans ; la carte tremble de plus en plus
+    IEnumerator Tremble(CardView cv, Vector2 basePos, float time, float force)
+    {
+        for (float u = 0f; u < time && !hurry; u += Time.deltaTime)
+        {
+            cv.rt.anchoredPosition = basePos + Random.insideUnitCircle * force;
+            yield return null;
+        }
+    }
+
+    // Hyper : plus rien ne bouge... puis des fissures de lumière poussent sur le dos
+    IEnumerator Doubt(CardView cv, Vector2 basePos, Card3DStudio studio)
+    {
+        for (float u = 0f; u < hyperDoubt && !hurry; u += Time.deltaTime)
+        {
+            float k = Mathf.Clamp01((u / hyperDoubt - 0.3f) / 0.7f);
+            if (k > 0f)
+            {
+                studio.SetSupernovaCracks(true, k * 1.05f, 0.5f + 0.5f * k);
+                Juice.Shake(Time.deltaTime * 2.5f * k);
+                if (Random.value < 0.08f) Sfx.Zap();
+            }
+            cv.rt.anchoredPosition = basePos + Random.insideUnitCircle * (14f * k * k);
+            yield return null;
+        }
+    }
+
+    void HideSuspense()
+    {
+        starRow.gameObject.SetActive(false);
+        frame.gameObject.SetActive(false);
+        frame.transform.SetParent(transform, false);   // ne pas la laisser sur une carte qui va être détruite
     }
 
     // ---------- Impact (au milieu du retournement) ----------
-    public void Impact(CardView cv, Pull p, Card3DStudio studio)
+    public void Impact(CardView cv, Pull p)
     {
         var t = cur = TierOf(p);
+        tint = p.hyper ? RarityInfo.HyperColor : t.color;
+        tint2 = p.hyper ? Color.Lerp(tint, Color.white, 0.3f) : t.color2;
         Vector3 pos = cv.rt.position;
-        if (studio != null) studio.SetSupernovaCracks(false);
         Sfx.StopRiser();
         Sfx.Reveal(p.card.rarity, p.prismatic);
         Juice.SetVignette(0f);
@@ -192,6 +250,7 @@ public class EpicReveal : MonoBehaviour
     // La carte est rangée : tout s'efface
     public void Release()
     {
+        HideSuspense();
         Sfx.DuckMusic(false);
         if (fade != null) StopCoroutine(fade);
         fade = StartCoroutine(FadeOut());
@@ -208,13 +267,6 @@ public class EpicReveal : MonoBehaviour
         }
         glowK = raysK = 0f;
         fade = null;
-    }
-
-    // Hyper Supernova : les rayons et la lueur passent au bleu pendant la transformation
-    public void SetTint(Color c)
-    {
-        tint = c;
-        tint2 = Color.Lerp(c, Color.white, 0.3f);
     }
 
     void SpawnCloud(Tier t)

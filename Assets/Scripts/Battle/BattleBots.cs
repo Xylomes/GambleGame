@@ -19,14 +19,15 @@ public static class BattleBots
         return Mathf.RoundToInt(Mathf.Lerp(ZoneStart(zone), ZoneEnd(zone), (level - 1) / (SkyMap.LevelsPerZone - 2f)));
     }
 
-    public static List<TeamCard> TeamFor(int zone, int level)
+    public static List<TeamCard> TeamFor(int zone, int level) => Build(zone, Points(zone, level), level == SkyMap.LevelsPerZone, level);
+
+    // Équipe de l'album d'une zone : points à répartir, boss (une Supernova en plus), graine
+    public static List<TeamCard> Build(int zone, int points, bool boss, int seed)
     {
         string set = SkyMap.ZoneSet(zone);
         var album = CardDatabase.InSet(set);
-        var rng = new System.Random((int)BattleStats.StableHash(set) ^ (level * 7919));   // toujours la même équipe pour ce niveau
+        var rng = new System.Random((int)BattleStats.StableHash(set) ^ (seed * 7919));   // toujours la même équipe pour ce niveau
         var rarities = new int[Battle.TeamSize];
-        int points = Points(zone, level);
-        bool boss = level == SkyMap.LevelsPerZone;
         if (boss) { rarities[0] = (int)Rarity.Supernova; points -= (int)Rarity.Supernova; }
         int max = points > 15 ? (int)Rarity.Supernova : (int)Rarity.Nebuleuse;   // Supernova seulement pour les bots les plus forts
         for (int p = 0, slot = boss ? 1 : 0; p < points; p++)

@@ -1,0 +1,158 @@
+# Familles, noms des statistiques et mots des statistiques des cartes : français ‖ anglais ‖ espagnol ‖ allemand ‖ italien ‖ portugais (Brésil)
+
+# --- Familles
+Étoile ‖ Star ‖ Estrella ‖ Stern ‖ Stella ‖ Estrela
+Planète ‖ Planet ‖ Planeta ‖ Planet ‖ Pianeta ‖ Planeta
+Lune de la Terre ‖ Moon of Earth ‖ Luna de la Tierra ‖ Mond der Erde ‖ Luna della Terra ‖ Lua da Terra
+Lune de Mars ‖ Moon of Mars ‖ Luna de Marte ‖ Mond des Mars ‖ Luna di Marte ‖ Lua de Marte
+Planète naine ‖ Dwarf planet ‖ Planeta enano ‖ Zwergplanet ‖ Pianeta nano ‖ Planeta anão
+Lune de Jupiter ‖ Moon of Jupiter ‖ Luna de Júpiter ‖ Mond des Jupiter ‖ Luna di Giove ‖ Lua de Júpiter
+Lune de Saturne ‖ Moon of Saturn ‖ Luna de Saturno ‖ Mond des Saturn ‖ Luna di Saturno ‖ Lua de Saturno
+Lune d'Uranus ‖ Moon of Uranus ‖ Luna de Urano ‖ Mond des Uranus ‖ Luna di Urano ‖ Lua de Urano
+Lune de Neptune ‖ Moon of Neptune ‖ Luna de Neptuno ‖ Mond des Neptun ‖ Luna di Nettuno ‖ Lua de Netuno
+Lune de Pluton ‖ Moon of Pluto ‖ Luna de Plutón ‖ Mond des Pluto ‖ Luna di Plutone ‖ Lua de Plutão
+Lune d'astéroïde ‖ Asteroid moon ‖ Luna de asteroide ‖ Asteroidenmond ‖ Luna di asteroide ‖ Lua de asteroide
+Astéroïde ‖ Asteroid ‖ Asteroide ‖ Asteroid ‖ Asteroide ‖ Asteroide
+Objet de Kuiper ‖ Kuiper object ‖ Objeto de Kuiper ‖ Kuipergürtel-Objekt ‖ Oggetto di Kuiper ‖ Objeto de Kuiper
+Comète ‖ Comet ‖ Cometa ‖ Komet ‖ Cometa ‖ Cometa
+Comète interstellaire ‖ Interstellar comet ‖ Cometa interestelar ‖ Interstellarer Komet ‖ Cometa interstellare ‖ Cometa interestelar
+Constellation ‖ Constellation ‖ Constelación ‖ Sternbild ‖ Costellazione ‖ Constelação
+Constellation du zodiaque ‖ Zodiac constellation ‖ Constelación del zodiaco ‖ Tierkreissternbild ‖ Costellazione dello zodiaco ‖ Constelação do zodíaco
+Étoile bleue ‖ Blue star ‖ Estrella azul ‖ Blauer Stern ‖ Stella blu ‖ Estrela azul
+Étoile multiple ‖ Multiple star ‖ Estrella múltiple ‖ Mehrfachstern ‖ Stella multipla ‖ Estrela múltipla
+Étoile double colorée ‖ Colorful double star ‖ Estrella doble de colores ‖ Bunter Doppelstern ‖ Stella doppia colorata ‖ Estrela dupla colorida
+Étoile blanche ‖ White star ‖ Estrella blanca ‖ Weißer Stern ‖ Stella bianca ‖ Estrela branca
+Géante orange ‖ Orange giant ‖ Gigante naranja ‖ Oranger Riese ‖ Gigante arancione ‖ Gigante laranja
+Supergéante bleue ‖ Blue supergiant ‖ Supergigante azul ‖ Blauer Überriese ‖ Supergigante blu ‖ Supergigante azul
+Étoile triple ‖ Triple star ‖ Estrella triple ‖ Dreifachstern ‖ Stella tripla ‖ Estrela tripla
+Supergéante rouge ‖ Red supergiant ‖ Supergigante roja ‖ Roter Überriese ‖ Supergigante rossa ‖ Supergigante vermelha
+Géante bleue ‖ Blue giant ‖ Gigante azul ‖ Blauer Riese ‖ Gigante blu ‖ Gigante azul
+Géante blanche ‖ White giant ‖ Gigante blanca ‖ Weißer Riese ‖ Gigante bianca ‖ Gigante branca
+Géante jaune ‖ Yellow giant ‖ Gigante amarilla ‖ Gelber Riese ‖ Gigante gialla ‖ Gigante amarela
+Étoile sextuple ‖ Sextuple star ‖ Estrella séxtuple ‖ Sechsfachstern ‖ Stella sestupla ‖ Estrela sêxtupla
+Supergéante blanche ‖ White supergiant ‖ Supergigante blanca ‖ Weißer Überriese ‖ Supergigante bianca ‖ Supergigante branca
+Naine orange ‖ Orange dwarf ‖ Enana naranja ‖ Oranger Zwerg ‖ Nana arancione ‖ Anã laranja
+Hypergéante bleue ‖ Blue hypergiant ‖ Hipergigante azul ‖ Blauer Hyperriese ‖ Ipergigante blu ‖ Hipergigante azul
+Naine rouge ‖ Red dwarf ‖ Enana roja ‖ Roter Zwerg ‖ Nana rossa ‖ Anã vermelha
+Étoile variable ‖ Variable star ‖ Estrella variable ‖ Veränderlicher Stern ‖ Stella variabile ‖ Estrela variável
+Étoile sous-géante ‖ Subgiant star ‖ Estrella subgigante ‖ Unterriese ‖ Stella subgigante ‖ Estrela subgigante
+Supergéante jaune ‖ Yellow supergiant ‖ Supergigante amarilla ‖ Gelber Überriese ‖ Supergigante gialla ‖ Supergigante amarela
+Géante rouge ‖ Red giant ‖ Gigante roja ‖ Roter Riese ‖ Gigante rossa ‖ Gigante vermelha
+Étoile quadruple ‖ Quadruple star ‖ Estrella cuádruple ‖ Vierfachstern ‖ Stella quadrupla ‖ Estrela quádrupla
+Étoile Wolf-Rayet ‖ Wolf-Rayet star ‖ Estrella Wolf-Rayet ‖ Wolf-Rayet-Stern ‖ Stella di Wolf-Rayet ‖ Estrela Wolf-Rayet
+Hypergéante jaune ‖ Yellow hypergiant ‖ Hipergigante amarilla ‖ Gelber Hyperriese ‖ Ipergigante gialla ‖ Hipergigante amarela
+Hypergéante rouge ‖ Red hypergiant ‖ Hipergigante roja ‖ Roter Hyperriese ‖ Ipergigante rossa ‖ Hipergigante vermelha
+Reste de supernova ‖ Supernova remnant ‖ Resto de supernova ‖ Supernovaüberrest ‖ Resto di supernova ‖ Remanescente de supernova
+Amas globulaire ‖ Globular cluster ‖ Cúmulo globular ‖ Kugelsternhaufen ‖ Ammasso globulare ‖ Aglomerado globular
+Amas ouvert ‖ Open cluster ‖ Cúmulo abierto ‖ Offener Sternhaufen ‖ Ammasso aperto ‖ Aglomerado aberto
+Nuage d'étoiles ‖ Star cloud ‖ Nube de estrellas ‖ Sternwolke ‖ Nube di stelle ‖ Nuvem de estrelas
+Nébuleuse planétaire ‖ Planetary nebula ‖ Nebulosa planetaria ‖ Planetarischer Nebel ‖ Nebulosa planetaria ‖ Nebulosa planetária
+Galaxie spirale ‖ Spiral galaxy ‖ Galaxia espiral ‖ Spiralgalaxie ‖ Galassia a spirale ‖ Galáxia espiral
+Galaxie naine ‖ Dwarf galaxy ‖ Galaxia enana ‖ Zwerggalaxie ‖ Galassia nana ‖ Galáxia anã
+Étoile double ‖ Double star ‖ Estrella doble ‖ Doppelstern ‖ Stella doppia ‖ Estrela dupla
+Galaxie elliptique ‖ Elliptical galaxy ‖ Galaxia elíptica ‖ Elliptische Galaxie ‖ Galassia ellittica ‖ Galáxia elíptica
+Astérisme ‖ Asterism ‖ Asterismo ‖ Asterismus ‖ Asterismo ‖ Asterismo
+Galaxie irrégulière ‖ Irregular galaxy ‖ Galaxia irregular ‖ Irreguläre Galaxie ‖ Galassia irregolare ‖ Galáxia irregular
+Galaxie lenticulaire ‖ Lenticular galaxy ‖ Galaxia lenticular ‖ Linsenförmige Galaxie ‖ Galassia lenticolare ‖ Galáxia lenticular
+Galaxies en collision ‖ Colliding galaxies ‖ Galaxias en colisión ‖ Kollidierende Galaxien ‖ Galassie in collisione ‖ Galáxias em colisão
+Nébuleuse obscure ‖ Dark nebula ‖ Nebulosa oscura ‖ Dunkelnebel ‖ Nebulosa oscura ‖ Nebulosa escura
+Satellite ‖ Satellite ‖ Satélite ‖ Satellit ‖ Satellite ‖ Satélite
+Mission habitée ‖ Crewed mission ‖ Misión tripulada ‖ Bemannte Mission ‖ Missione con equipaggio ‖ Missão tripulada
+Vaisseau habité ‖ Crewed spacecraft ‖ Nave tripulada ‖ Bemanntes Raumschiff ‖ Navicella con equipaggio ‖ Nave tripulada
+Véhicule lunaire ‖ Lunar vehicle ‖ Vehículo lunar ‖ Mondfahrzeug ‖ Veicolo lunare ‖ Veículo lunar
+Mission ‖ Mission ‖ Misión ‖ Mission ‖ Missione ‖ Missão
+Station spatiale ‖ Space station ‖ Estación espacial ‖ Raumstation ‖ Stazione spaziale ‖ Estação espacial
+Fusée ‖ Rocket ‖ Cohete ‖ Rakete ‖ Razzo ‖ Foguete
+Télescope spatial ‖ Space telescope ‖ Telescopio espacial ‖ Weltraumteleskop ‖ Telescopio spaziale ‖ Telescópio espacial
+Observatoire solaire ‖ Solar observatory ‖ Observatorio solar ‖ Sonnenobservatorium ‖ Osservatorio solare ‖ Observatório solar
+Sonde spatiale ‖ Space probe ‖ Sonda espacial ‖ Raumsonde ‖ Sonda spaziale ‖ Sonda espacial
+Atterrisseur ‖ Lander ‖ Módulo de aterrizaje ‖ Landegerät ‖ Lander ‖ Módulo de pouso
+Rover ‖ Rover ‖ Róver ‖ Rover ‖ Rover ‖ Rover
+Hélicoptère ‖ Helicopter ‖ Helicóptero ‖ Hubschrauber ‖ Elicottero ‖ Helicóptero
+Cosmonaute ‖ Cosmonaut ‖ Cosmonauta ‖ Kosmonaut/in ‖ Cosmonauta ‖ Cosmonauta
+Astronaute ‖ Astronaut ‖ Astronauta ‖ Astronaut/in ‖ Astronauta ‖ Astronauta
+Spationaute ‖ Astronaut ‖ Astronauta ‖ Astronaut/in ‖ Astronauta ‖ Astronauta
+Touriste spatial ‖ Space tourist ‖ Turista espacial ‖ Weltraumtourist ‖ Turista spaziale ‖ Turista espacial
+Taïkonaute ‖ Taikonaut ‖ Taikonauta ‖ Taikonaut/in ‖ Taikonauta ‖ Taikonauta
+Astronaute privé ‖ Private astronaut ‖ Astronauta privado ‖ Privater Astronaut ‖ Astronauta privato ‖ Astronauta privado
+
+# --- Noms des statistiques
+Diamètre ‖ Diameter ‖ Diámetro ‖ Durchmesser ‖ Diametro ‖ Diâmetro
+Surface ‖ Surface ‖ Superficie ‖ Oberfläche ‖ Superficie ‖ Superfície
+Âge ‖ Age ‖ Edad ‖ Alter ‖ Età ‖ Idade
+Distance au Soleil ‖ Distance to Sun ‖ Distancia al Sol ‖ Abstand zur Sonne ‖ Distanza dal Sole ‖ Distância ao Sol
+Une année ‖ One year ‖ Un año ‖ Ein Jahr ‖ Un anno ‖ Um ano
+Lunes ‖ Moons ‖ Lunas ‖ Monde ‖ Lune ‖ Luas
+Distance à la Terre ‖ Distance to Earth ‖ Distancia a la Tierra ‖ Abstand zur Erde ‖ Distanza dalla Terra ‖ Distância à Terra
+Premiers pas ‖ First steps ‖ Primeros pasos ‖ Erste Schritte ‖ Primi passi ‖ Primeiros passos
+Tour de Mars ‖ Orbits Mars in ‖ Vuelta a Marte ‖ Umlauf um Mars ‖ Giro di Marte ‖ Volta em Marte
+Découverte ‖ Discovered ‖ Descubrimiento ‖ Entdeckt ‖ Scoperta ‖ Descoberta
+Lunes connues ‖ Known moons ‖ Lunas conocidas ‖ Bekannte Monde ‖ Lune note ‖ Luas conhecidas
+Volcans actifs ‖ Active volcanoes ‖ Volcanes activos ‖ Aktive Vulkane ‖ Vulcani attivi ‖ Vulcões ativos
+Rang ‖ Rank ‖ Puesto ‖ Rang ‖ Primato ‖ Posição
+Âge de sa surface ‖ Surface age ‖ Edad de la superficie ‖ Alter der Oberfläche ‖ Età della superficie ‖ Idade da superfície
+Cratère Herschel ‖ Herschel crater ‖ Cráter Herschel ‖ Krater Herschel ‖ Cratere Herschel ‖ Cratera Herschel
+Atmosphère ‖ Atmosphere ‖ Atmósfera ‖ Atmosphäre ‖ Atmosfera ‖ Atmosfera
+Particularité ‖ Special feature ‖ Particularidad ‖ Besonderheit ‖ Particolarità ‖ Particularidade
+Inclinaison ‖ Tilt ‖ Inclinación ‖ Neigung ‖ Inclinazione ‖ Inclinação
+Plus haute falaise ‖ Highest cliff ‖ Acantilado más alto ‖ Höchste Klippe ‖ Scogliera più alta ‖ Penhasco mais alto
+Vents ‖ Winds ‖ Vientos ‖ Winde ‖ Venti ‖ Ventos
+Distance à Pluton ‖ Distance to Pluto ‖ Distancia a Plutón ‖ Abstand zu Pluto ‖ Distanza da Plutone ‖ Distância a Plutão
+Une journée ‖ One day ‖ Un día ‖ Ein Tag ‖ Un giorno ‖ Um dia
+Tour de Jupiter ‖ Orbits Jupiter in ‖ Vuelta a Júpiter ‖ Umlauf um Jupiter ‖ Giro di Giove ‖ Volta em Júpiter
+Tour de Saturne ‖ Orbits Saturn in ‖ Vuelta a Saturno ‖ Umlauf um Saturn ‖ Giro di Saturno ‖ Volta em Saturno
+Tour d'Uranus ‖ Orbits Uranus in ‖ Vuelta a Urano ‖ Umlauf um Uranus ‖ Giro di Urano ‖ Volta em Urano
+Tour de Neptune ‖ Orbits Neptune in ‖ Vuelta a Neptuno ‖ Umlauf um Neptun ‖ Giro di Nettuno ‖ Volta em Netuno
+Tour de Pluton ‖ Orbits Pluto in ‖ Vuelta a Plutón ‖ Umlauf um Pluto ‖ Giro di Plutone ‖ Volta em Plutão
+Tour de Didymos ‖ Orbits Didymos in ‖ Vuelta a Didymos ‖ Umlauf um Didymos ‖ Giro di Didymos ‖ Volta em Didymos
+Visité par ‖ Visited by ‖ Visitado por ‖ Besucht von ‖ Visitato da ‖ Visitado por
+Visitée par ‖ Visited by ‖ Visitado por ‖ Besucht von ‖ Visitata da ‖ Visitado por
+Taille ‖ Size ‖ Tamaño ‖ Größe ‖ Dimensioni ‖ Tamanho
+Noyau ‖ Nucleus ‖ Núcleo ‖ Kern ‖ Nucleo ‖ Núcleo
+Prochain passage ‖ Next visit ‖ Próximo paso ‖ Nächster Besuch ‖ Prossimo passaggio ‖ Próxima passagem
+Morceaux ‖ Pieces ‖ Fragmentos ‖ Bruchstücke ‖ Pezzi ‖ Pedaços
+Chute sur Jupiter ‖ Hit Jupiter in ‖ Caída en Júpiter ‖ Einschlag auf Jupiter ‖ Caduta su Giove ‖ Queda em Júpiter
+Plus près de nous ‖ Closest to us ‖ Mínima distancia ‖ Größte Nähe ‖ Più vicina a noi ‖ Mais perto de nós
+Queue ‖ Tail ‖ Cola ‖ Schweif ‖ Coda ‖ Cauda
+Visible en plein jour ‖ Seen in daylight ‖ Visible de día ‖ Am Tag sichtbar ‖ Visibile di giorno ‖ Visível de dia
+Spectacle ‖ Best show ‖ Espectáculo ‖ Schauspiel ‖ Spettacolo ‖ Espetáculo
+Origine ‖ Origin ‖ Origen ‖ Herkunft ‖ Origine ‖ Origem
+Vitesse ‖ Speed ‖ Velocidad ‖ Tempo ‖ Velocità ‖ Velocidade
+Étoile principale ‖ Main star ‖ Estrella principal ‖ Hauptstern ‖ Stella principale ‖ Estrela principal
+Distance ‖ Distance ‖ Distancia ‖ Entfernung ‖ Distanza ‖ Distância
+Masse ‖ Mass ‖ Masa ‖ Masse ‖ Massa ‖ Massa
+Éruption ‖ Outburst ‖ Erupción ‖ Ausbruch ‖ Eruzione ‖ Erupção
+Catalogue ‖ Catalog ‖ Catálogo ‖ Katalog ‖ Catalogo ‖ Catálogo
+Lancement ‖ Launch ‖ Lanzamiento ‖ Start ‖ Lancio ‖ Lançamento
+Agence ‖ Agency ‖ Agencia ‖ Agentur ‖ Agenzia ‖ Agência
+1er vol ‖ 1st flight ‖ 1.er vuelo ‖ 1. Flug ‖ 1° volo ‖ 1º voo
+Pays ‖ Country ‖ País ‖ Land ‖ Paese ‖ País
+Dans l'espace ‖ Time in space ‖ En el espacio ‖ Im All ‖ Nello spazio ‖ No espaço
+
+# --- Valeurs qui ne suivent pas les règles de build_lang.py
+plus grande lune ‖ largest moon ‖ luna más grande ‖ größter Mond ‖ luna più grande ‖ maior lua
+plus grande lune d'Uranus ‖ largest moon of Uranus ‖ mayor luna de Urano ‖ größter Uranusmond ‖ più grande luna di Urano ‖ maior lua de Urano
+plus épaisse que la nôtre ‖ thicker than ours ‖ más densa que la nuestra ‖ dichter als unsere ‖ più densa della nostra ‖ mais densa que a nossa
+deux couleurs ‖ two colors ‖ dos colores ‖ zwei Farben ‖ due colori ‖ duas cores
+aucune sonde ‖ no probe ‖ ninguna sonda ‖ keiner Sonde ‖ nessuna sonda ‖ nenhuma sonda
+nuage d'Oort ‖ Oort cloud ‖ nube de Oort ‖ Oortsche Wolke ‖ nube di Oort ‖ nuvem de Oort
+une autre étoile ‖ another star ‖ otra estrella ‖ anderer Stern ‖ un'altra stella ‖ outra estrela
+Antiquité ‖ Antiquity ‖ Antigüedad ‖ Antike ‖ Antichità ‖ Antiguidade
+janvier 2007 ‖ January 2007 ‖ enero de 2007 ‖ Januar 2007 ‖ gennaio 2007 ‖ janeiro de 2007
+octobre 2024 ‖ October 2024 ‖ octubre de 2024 ‖ Oktober 2024 ‖ ottobre 2024 ‖ outubro de 2024
+Alphératz ‖ Alpheratz ‖ Alpheratz ‖ Alpheratz ‖ Alpheratz ‖ Alpheratz
+15 pays ‖ 15 countries ‖ 15 países ‖ 15 Länder ‖ 15 Paesi ‖ 15 países
+URSS ‖ USSR ‖ URSS ‖ UdSSR ‖ URSS ‖ URSS
+Russie ‖ Russia ‖ Rusia ‖ Russland ‖ Russia ‖ Rússia
+États-Unis ‖ United States ‖ Estados Unidos ‖ USA ‖ Stati Uniti ‖ Estados Unidos
+Chine ‖ China ‖ China ‖ China ‖ Cina ‖ China
+Europe (ESA) ‖ Europe (ESA) ‖ Europa (ESA) ‖ Europa (ESA) ‖ Europa (ESA) ‖ Europa (ESA)
+Italie ‖ Italy ‖ Italia ‖ Italien ‖ Italia ‖ Itália
+Japon ‖ Japan ‖ Japón ‖ Japan ‖ Giappone ‖ Japão
+Japon (JAXA) ‖ Japan (JAXA) ‖ Japón (JAXA) ‖ Japan (JAXA) ‖ Giappone (JAXA) ‖ Japão (JAXA)
+Inde ‖ India ‖ India ‖ Indien ‖ India ‖ Índia
+Inde (ISRO) ‖ India (ISRO) ‖ India (ISRO) ‖ Indien (ISRO) ‖ India (ISRO) ‖ Índia (ISRO)
+France ‖ France ‖ Francia ‖ Frankreich ‖ Francia ‖ França
+Allemagne ‖ Germany ‖ Alemania ‖ Deutschland ‖ Germania ‖ Alemanha
+Canada ‖ Canada ‖ Canadá ‖ Kanada ‖ Canada ‖ Canadá
+Royaume-Uni ‖ United Kingdom ‖ Reino Unido ‖ Großbritannien ‖ Regno Unito ‖ Reino Unido

@@ -9,7 +9,10 @@ public class SkyMapScreen : GameScreen
     [SerializeField] Text zoneName, zoneInfo, zoneTitle, lockedText;
     [SerializeField] JuicyButton prevBtn, nextBtn;
     [SerializeField] LevelNode[] nodes = new LevelNode[SkyMap.LevelsPerZone];
-    [SerializeField] Text dustText;
+    [SerializeField] Text dustText, towerText;
+    [SerializeField] RectTransform progressFill;        // ancre droite = part des niveaux battus
+    [SerializeField] RawImage back;                     // photo du boss de la zone, en fond
+    [SerializeField] AspectRatioFitter backFitter;
 
     [Header("Titres (bouton TITRES en haut à gauche → fenêtre TitlesPanel)")]
     [SerializeField] JuicyButton titlesBtn;
@@ -40,20 +43,25 @@ public class SkyMapScreen : GameScreen
         zone = Mathf.Clamp(zone, 0, SkyMap.ZoneCount - 1);
         bool unlocked = SkyMap.ZoneUnlocked(zone);
         int cleared = SkyMap.Cleared(zone);
-        zoneName.text = SkyMap.ZoneSet(zone);
-        zoneInfo.text = "Zone " + (zone + 1) + " / " + SkyMap.ZoneCount + "   ·   " + cleared + " / " + SkyMap.LevelsPerZone + " niveaux";
+        zoneName.text = CardDatabase.SetTitle(SkyMap.ZoneSet(zone));
+        progressFill.anchorMax = new Vector2(cleared / (float)SkyMap.LevelsPerZone, 1f);
+        towerText.text = Lang.T("Tour sans fin") + "\n<size=32>" + (Tower.Record > 0 ? Lang.F("Étage {0}", Tower.Next) : Lang.T("Commencer l'étage 1")) + "</size>";
+        zoneInfo.text = Lang.F("Zone {0} / {1}   ·   {2} / {3} niveaux", zone + 1, SkyMap.ZoneCount, cleared, SkyMap.LevelsPerZone);
         string title = SkyMap.Title(zone);
         bool hasTitle = Save.Data.titles.Contains(title);
-        zoneTitle.text = hasTitle ? "★ " + title + " ★" : "Bats le boss pour gagner le titre « " + title + " »";
-        zoneTitle.color = hasTitle ? Gui.Gold : new Color(0.75f, 0.75f, 0.9f);
+        zoneTitle.text = hasTitle ? "★ " + Lang.T(title) + " ★" : Lang.F("Bats le boss pour gagner le titre « {0} »", Lang.T(title));
+        zoneTitle.color = hasTitle ? Gui.Gold : Gui.Mute;
         lockedText.gameObject.SetActive(!unlocked);
-        if (!unlocked) lockedText.text = "Zone verrouillée\nBats le boss de « " + SkyMap.ZoneSet(zone - 1) + " » pour l'ouvrir";
-        prevBtn.SetColor(zone > 0 ? Gui.Purple : Gui.Grey);
-        nextBtn.SetColor(zone < SkyMap.ZoneCount - 1 ? Gui.Purple : Gui.Grey);
+        if (!unlocked) lockedText.text = Lang.F("Zone verrouillée\nBats le boss de « {0} »\npour l'ouvrir", CardDatabase.SetTitle(SkyMap.ZoneSet(zone - 1)));
+        prevBtn.SetColor(zone > 0 ? Gui.Surface : Gui.Grey);
+        nextBtn.SetColor(zone < SkyMap.ZoneCount - 1 ? Gui.Surface : Gui.Grey);
         dustText.text = Save.Data.dust.ToString();
-        titlesBtn.label.text = "TITRES " + OwnedTitles() + "/" + SkyMap.ZoneCount;
+        titlesBtn.label.text = Lang.T("Titres") + "\n<size=32>" + OwnedTitles() + " / " + SkyMap.ZoneCount + "</size>";
 
         var boss = SkyMap.Boss(zone);
+        var photo = boss != null ? Proc.Photo(boss) : null;
+        back.gameObject.SetActive(photo != null);
+        if (photo != null) { back.texture = photo; backFitter.aspectRatio = photo.width / (float)photo.height; }
         for (int i = 0; i < nodes.Length; i++)
         {
             int level = i + 1;
@@ -97,16 +105,16 @@ public class SkyMapScreen : GameScreen
             row.gameObject.SetActive(true);
             var name = row.Find("Syntax").GetComponent<Text>();
             var desc = row.Find("Desc").GetComponent<Text>();
-            name.text = owned ? "★ " + title : title;
-            name.color = owned ? Gui.Gold : new Color(0.55f, 0.55f, 0.7f);
+            name.text = (owned ? "★ " : "") + Lang.T(title);
+            name.color = owned ? Gui.Gold : Gui.Mute;
             var boss = SkyMap.Boss(z);
-            desc.text = owned ? "Boss de « " + SkyMap.ZoneSet(z) + " » battu"
-                : !SkyMap.ZoneUnlocked(z) ? "Zone « " + SkyMap.ZoneSet(z) + " » verrouillée"
-                : "Bats " + (boss != null ? boss.name : "le boss") + " (niveau 10 de « " + SkyMap.ZoneSet(z) + " »)";
-            row.GetComponent<Graphic>().color = owned ? new Color(0.35f, 0.27f, 0.08f, 0.9f) : new Color(0.12f, 0.12f, 0.22f, 0.9f);
+            desc.text = owned ? Lang.F("Boss de « {0} » battu", CardDatabase.SetTitle(SkyMap.ZoneSet(z)))
+                : !SkyMap.ZoneUnlocked(z) ? Lang.F("Zone « {0} » verrouillée", CardDatabase.SetTitle(SkyMap.ZoneSet(z)))
+                : Lang.F("Bats {0} (niveau 10 de « {1} »)", boss.name, CardDatabase.SetTitle(SkyMap.ZoneSet(z)));
+            row.GetComponent<Graphic>().color = owned ? new Color(0.35f, 0.27f, 0.08f, 0.9f) : Gui.Surface;
         }
         var d = Save.Data;
-        titlesHint.text = OwnedTitles() + " / " + SkyMap.ZoneCount + " titres   ·   combats gagnés : " + d.battlesWon + "   ·   perdus : " + d.battlesLost;
+        titlesHint.text = Lang.F("{0} / {1} titres   ·   combats gagnés : {2}   ·   perdus : {3}", OwnedTitles(), SkyMap.ZoneCount, d.battlesWon, d.battlesLost);
     }
 
     // ---------- Actions des boutons (réglées dans l'Inspector) ----------
@@ -125,5 +133,6 @@ public class SkyMapScreen : GameScreen
 
     public void PrevZone() { if (zone <= 0) { prevBtn.Wiggle(); return; } zone--; Sfx.Whoosh(1.3f); Refresh(true); }
     public void NextZone() { if (zone >= SkyMap.ZoneCount - 1) { nextBtn.Wiggle(); return; } zone++; Sfx.Whoosh(1.3f); Refresh(true); }
+    public void OpenTower() => GameManager.I.Show<TowerScreen>();
     public void Back() => GameManager.I.Show<HomeScreen>();
 }

@@ -1,0 +1,154 @@
+using UnityEngine;
+using UnityEngine.Events;
+using UnityEngine.UI;
+
+// Tuto des nouveaux joueurs : l'écran s'assombrit sauf un « trou » autour de la chose à toucher, avec une bulle d'explication.
+// Mise en page et textes : objet Canvas/World/SafeArea/Tuto de la scène (liste « Steps » dans l'Inspector).
+// Une étape attend que son écran soit affiché et que sa cible soit visible : pendant ce temps, le joueur joue normalement.
+// SaveData.tutorial est un numéro d'étape : n'ajouter des étapes qu'à la fin d'une partie du tuto, et corriger les « resume ».
+public class Tutorial : MonoBehaviour
+{
+    [System.Serializable]
+    class Step
+    {
+        public string title;
+        [TextArea(2, 6)] public string text;
+        public GameScreen screen;
+        [Tooltip("Ce qui reste éclairé (vide = rien, bulle au milieu)")]
+        public RectTransform target;
+        [Tooltip("Il faut toucher la cible (un JuicyButton) pour continuer ; sinon un bouton « Suivant »")]
+        public bool tap;
+        public string button = "Suivant";
+        [Tooltip("Étape où reprendre si le jeu est fermé pendant celle-ci")]
+        public int resume;
+        public UnityEvent onShow;
+    }
+
+    public const int CombatStep = 9;   // début de la 2e partie : attend que le combat soit débloqué
+    public const int Done = 99;
+
+    [SerializeField] Step[] steps;
+    [SerializeField] GameObject view;
+    [Tooltip("Bandes sombres autour du trou : haut, bas, gauche, droite")]
+    [SerializeField] RectTransform[] shades;
+    [SerializeField] GameObject holeBlocker;     // empêche de toucher la cible quand elle est seulement montrée
+    [SerializeField] RectTransform frame, bubble, here;
+    [SerializeField] Text title, body;
+    [SerializeField] JuicyButton nextBtn;
+    [SerializeField] float padding = 14f, gap = 40f, hereSpace = 110f, readyDelay = 0.45f;
+
+    int step, shown = -1;
+    float readyAt = -1f;
+    JuicyButton tapped;
+    readonly Vector3[] corners = new Vector3[4];
+    RectTransform RT => (RectTransform)transform;
+
+    // Étape de départ d'une partie d'avant le tuto (tutorial = -1) : seul un nouveau joueur voit le début
+    public static int FirstStep(SaveData d) => d.packsOpened == 0 ? 0 : d.battlesWon + d.battlesLost > 0 ? Done : CombatStep;
+
+    void Start() { view.SetActive(false); step = Save.Data.tutorial; }
+
+    void Update()
+    {
+        if (Save.Data.tutorial != ResumeOf(step)) { Hide(); step = Save.Data.tutorial; }   // partie effacée ou remplacée
+        if (step >= steps.Length) return;
+        if (shown == step) { Layout(); return; }
+        if (!Ready(steps[step])) { readyAt = -1f; return; }
+        if (readyAt < 0f) readyAt = Time.unscaledTime + readyDelay;   // laisse finir le changement d'écran
+        else if (Time.unscaledTime >= readyAt) Open();
+    }
+
+    int ResumeOf(int i) => i < steps.Length ? steps[i].resume : Done;
+
+    bool Ready(Step s) => GameManager.I.Current == s.screen
+        && (!s.tap || s.target.gameObject.activeInHierarchy)
+        && (step < CombatStep || SkyMap.Unlocked);
+
+    void Open()
+    {
+        var s = steps[step];
+        if (s.tap)
+        {
+            tapped = s.target.GetComponent<JuicyButton>();
+            if (!tapped.interactable) { tapped = null; Next(); return; }   // rien à toucher (cadeau déjà pris...) : étape suivante
+            tapped.onPressed.AddListener(Next);
+        }
+        shown = step;
+        s.onShow.Invoke();
+        title.text = Lang.T(s.title);
+        body.text = Lang.T(s.text);
+        nextBtn.gameObject.SetActive(!s.tap);
+        nextBtn.label.text = Lang.T(s.button);
+        holeBlocker.SetActive(!s.tap);
+        view.SetActive(true);
+        bubble.sizeDelta = new Vector2(bubble.sizeDelta.x, body.preferredHeight + 275f);   // 275 : titre + boutons + marges
+        Layout();
+        bubble.localScale = Vector3.one * 0.85f;
+        Tween.Scale(bubble, 1f, 0.3f, Ease.OutBack);
+        Sfx.Whoosh(1.2f);
+    }
+
+    // Place le trou sur la cible (elle peut bouger ou grandir), et la bulle du côté où il y a de la place
+    void Layout()
+    {
+        var s = steps[step];
+        var area = RT.rect;
+        bool hole = s.target != null && s.target.gameObject.activeInHierarchy;
+        var r = new Rect(0f, area.yMin - 2000f, 0f, 0f);   // pas de cible : trou hors de l'écran
+        if (hole) r = Around(s.target);
+        float far = 3000f;
+        Set(shades[0], -far, r.yMax, far, far);
+        Set(shades[1], -far, -far, far, r.yMin);
+        Set(shades[2], -far, r.yMin, r.xMin, r.yMax);
+        Set(shades[3], r.xMax, r.yMin, far, r.yMax);
+        Set(frame, r.xMin, r.yMin, r.xMax, r.yMax);
+        frame.gameObject.SetActive(hole);
+
+        float h = bubble.rect.height, y = 0f;
+        bool above = r.center.y < area.center.y;
+        float space = s.tap ? hereSpace : gap;
+        if (hole) y = above ? r.yMax + space + h / 2f : r.yMin - space - h / 2f;
+        y = Mathf.Clamp(y, area.yMin + h / 2f + 20f, area.yMax - h / 2f - 20f);
+        bubble.anchoredPosition = new Vector2(0f, y);
+
+        here.gameObject.SetActive(hole && s.tap);
+        float bob = 8f * Mathf.Sin(Time.unscaledTime * 6f);
+        here.anchoredPosition = new Vector2(Mathf.Clamp(r.center.x, area.xMin + 150f, area.xMax - 150f), above ? r.yMax + 55f + bob : r.yMin - 55f - bob);
+    }
+
+    Rect Around(RectTransform t)
+    {
+        t.GetWorldCorners(corners);
+        Vector2 min = RT.InverseTransformPoint(corners[0]), max = RT.InverseTransformPoint(corners[2]);
+        var area = RT.rect;
+        return Rect.MinMaxRect(Mathf.Max(min.x - padding, area.xMin + 6f), min.y - padding, Mathf.Min(max.x + padding, area.xMax - 6f), max.y + padding);
+    }
+
+    static void Set(RectTransform t, float x0, float y0, float x1, float y1)
+    {
+        t.anchoredPosition = new Vector2((x0 + x1) / 2f, (y0 + y1) / 2f);
+        t.sizeDelta = new Vector2(x1 - x0, y1 - y0);
+    }
+
+    // Bouton « Suivant », ou cible touchée
+    public void Next() { Hide(); GoTo(step + 1); }
+
+    // Bouton « Passer » : saute la partie en cours (débuts, ou combat)
+    public void Skip() { Hide(); GoTo(step < CombatStep ? CombatStep : Done); }
+
+    void Hide()
+    {
+        if (tapped != null) tapped.onPressed.RemoveListener(Next);
+        tapped = null;
+        shown = -1;
+        view.SetActive(false);
+    }
+
+    void GoTo(int i)
+    {
+        step = i < steps.Length ? i : Done;
+        readyAt = -1f;
+        Save.Data.tutorial = ResumeOf(step);
+        Save.Write();
+    }
+}

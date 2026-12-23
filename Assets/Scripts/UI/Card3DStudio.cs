@@ -66,14 +66,6 @@ public class Card3DStudio : MonoBehaviour
     }
 
     // ---------- Transformation Supernova → Hyper (ouverture d'un booster) ----------
-    // blend : 0 = Supernova, 1 = Hyper (couronne, tranche, plasma de la bordure, filets, éclairs) ;
-    // charge : la couronne gonfle et les éclairs s'accélèrent.
-    public void SetHyperBlend(float blend, float charge)
-    {
-        frontView.hyperBlend = blend;
-        if (fx != null) { fx.hyperBlend = blend; fx.charge = charge; }
-    }
-
     // Explosion : tout le reste passe en Hyper d'un coup (cadre, étoiles, photo, dos, braises) ; l'anneau part de 0
     public void BecomeHyper()
     {

@@ -18,8 +18,15 @@ public class Starfield : MonoBehaviour
     readonly List<RectTransform> clouds = new List<RectTransform>();
     readonly List<Vector2> cloudBase = new List<Vector2>();
 
+    // Changement d'écran : les étoiles filent vers les bords (dir = 1, on avance) ou vers le centre (dir = -1)
+    static Starfield I;
+    const float WarpTime = 0.6f;
+    float warpStart = -10f, warpDir;
+    public static void Warp(float dir) { if (I) { I.warpStart = Time.unscaledTime; I.warpDir = dir; } }
+
     void Awake()
     {
+        I = this;
         foreach (var c in cloudRects) { clouds.Add(c); cloudBase.Add(c.anchoredPosition); }
         var rt = starsRoot != null ? starsRoot : (RectTransform)transform;
         for (int i = 0; i < starCount; i++)
@@ -41,15 +48,27 @@ public class Starfield : MonoBehaviour
         }
     }
 
+    bool warping;
+
     void Update()
     {
         float dt = Time.unscaledDeltaTime, t = Time.unscaledTime;
         Vector2 tilt = TiltInput.Value;
+        float w = (t - warpStart) / WarpTime;
+        bool wasWarping = warping;
+        warping = w < 1f;
+        float push = warping ? Mathf.Sin(w * Mathf.PI) : 0f;
         foreach (var s in stars)
         {
             s.pos.y -= s.speed * dt;
             if (s.pos.y < -AH * 0.5f) { s.pos.y += AH; s.pos.x = Random.Range(-0.5f, 0.5f) * AW; }
-            s.rt.anchoredPosition = s.pos - tilt * (40f * s.depth);
+            s.rt.anchoredPosition = s.pos * (1f + warpDir * push * (0.15f + 0.35f * s.depth)) - tilt * (40f * s.depth);
+            if (warping)   // l'étoile s'étire en trait, dans le sens du mouvement
+            {
+                s.rt.localEulerAngles = new Vector3(0f, 0f, Mathf.Atan2(s.pos.y, s.pos.x) * Mathf.Rad2Deg);
+                s.rt.localScale = new Vector3(1f + push * 14f, 1f, 1f);
+            }
+            else if (wasWarping) { s.rt.localRotation = Quaternion.identity; s.rt.localScale = Vector3.one; }
             // Scintillement via l'alpha du CanvasRenderer : ne reconstruit pas la forme (changer .color la reconstruirait à chaque image)
             s.img.canvasRenderer.SetAlpha(s.baseA * (0.55f + 0.45f * Mathf.Sin(t * s.freq + s.phase)));
         }

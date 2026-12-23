@@ -26,6 +26,21 @@ public class SettingsScreen : GameScreen
         set { PlayerPrefs.SetInt("cheat_mode", value ? 1 : 0); PlayerPrefs.Save(); }
     }
 
+    [Header("Ma partie : code de sauvegarde à garder ailleurs (Save.ToCode)")]
+    [SerializeField] GameObject savePanel;
+    [SerializeField] RectTransform saveWindow;
+    [SerializeField] Text saveTitle, saveBody;
+    [SerializeField] JuicyButton saveConfirm, saveClose;
+    string foundSave;   // partie lue dans le presse-papiers, en attente de confirmation
+
+    [Header("Langue du jeu (Lang) : un bouton par langue, dans l'ordre de Lang.Codes")]
+    [SerializeField] JuicyButton langBtn;
+    [SerializeField] GameObject langPanel;
+    [SerializeField] RectTransform langWindow;
+    [SerializeField] JuicyButton[] langChoices;
+    [SerializeField] Image langFlag;       // drapeau de la langue actuelle, sur langBtn
+    [SerializeField] Sprite[] langFlags;   // dans l'ordre de Lang.Codes (Tools/Lang/make_flags.py)
+
     [Header("Commandes de debug")]
     [Tooltip("Objets de la console (titre, champ, OK, COMMANDES, réponses) : visibles seulement en cheat mode")]
     [SerializeField] GameObject[] consoleObjects;
@@ -62,6 +77,10 @@ public class SettingsScreen : GameScreen
         commandField.SetTextWithoutNotify("");
         helpPanel.SetActive(false);
         creditsPanel.SetActive(false);
+        savePanel.SetActive(false);
+        langPanel.SetActive(false);
+        langBtn.label.text = Lang.F("Langue : {0}", Lang.Name);
+        langFlag.sprite = langFlags[System.Array.IndexOf(Lang.Codes, Lang.Code)];
         if (lines.Count == 0) Print("Tape une commande puis Entrée, ou touche COMMANDES pour les voir toutes.");
     }
 
@@ -90,6 +109,69 @@ public class SettingsScreen : GameScreen
         Sfx.SetVolume(v);
         UpdateValues();
         if (Time.unscaledTime - lastSfxTest > 0.12f) { lastSfxTest = Time.unscaledTime; Sfx.Click(); }   // pour entendre le volume choisi
+    }
+
+    // ---------- Langue ----------
+
+    public void ShowLanguages()
+    {
+        for (int i = 0; i < langChoices.Length; i++)
+        {
+            langChoices[i].label.text = Lang.Names[i];
+            langChoices[i].SetColor(Lang.Codes[i] == Lang.Code ? Gui.Gold : Gui.Grey);
+        }
+        langPanel.SetActive(true);
+        langPanel.transform.SetAsLastSibling();
+        langWindow.localScale = Vector3.one * 0.8f;
+        Tween.Scale(langWindow, 1f, 0.35f, Ease.OutBack);
+    }
+
+    public void HideLanguages() => langPanel.SetActive(false);
+
+    public void PickLanguage(int i)
+    {
+        if (Lang.Codes[i] == Lang.Code) HideLanguages();
+        else Lang.Set(Lang.Codes[i]);
+    }
+
+    // ---------- Ma partie ----------
+
+    public void CopySave()
+    {
+        GUIUtility.systemCopyBuffer = Save.ToCode();
+        ShowSave(Lang.T("Code copié !"), Lang.F("Colle-le tout de suite dans un message à toi-même (WhatsApp, notes, mail...) et garde-le.\n\nIl contient tes {0} cartes d'aujourd'hui. Pense à en refaire un de temps en temps.", Save.UniqueOwned), null);
+    }
+
+    public void FindSave()
+    {
+        foundSave = Save.FromCode(GUIUtility.systemCopyBuffer, out var found);
+        if (foundSave == null)
+            ShowSave(Lang.T("Pas de code trouvé"), Lang.T("Copie d'abord ton code en entier (il commence par SUPERNOVA1), puis reviens ici."), null);
+        else
+            ShowSave(Lang.T("Partie trouvée"), Lang.F("Elle contient {0} cartes et {1} poussière d'étoile.\n\nElle va remplacer ta partie actuelle ({2} cartes).",
+                Save.CountCards(found), found.dust, Save.UniqueOwned), Lang.T("Remplacer"));
+    }
+
+    // confirm : texte du bouton qui remplace la partie (null = simple message)
+    void ShowSave(string head, string text, string confirm)
+    {
+        saveTitle.text = head;
+        saveBody.text = text;
+        saveConfirm.gameObject.SetActive(confirm != null);
+        if (confirm != null) saveConfirm.label.text = confirm;
+        saveClose.label.text = confirm != null ? Lang.T("Annuler") : "OK";
+        savePanel.SetActive(true);
+        savePanel.transform.SetAsLastSibling();
+        saveWindow.localScale = Vector3.one * 0.8f;
+        Tween.Scale(saveWindow, 1f, 0.35f, Ease.OutBack);
+    }
+
+    public void CloseSave() => savePanel.SetActive(false);
+
+    public void ReplaceSave()
+    {
+        Save.Replace(foundSave);
+        GameManager.I.Show<HomeScreen>();
     }
 
     // Champ de commande : On Submit (touche Entrée), ou bouton OK
@@ -166,7 +248,7 @@ public class SettingsScreen : GameScreen
             var cards = CardDatabase.InSet(set);
             var title = Instantiate(creditsSectionTemplate, content, false);
             title.name = "Section " + set;
-            title.text = set + "  <size=26><color=#B3B3D9>(" + cards.Count + " photos)</color></size>";
+            title.text = CardDatabase.SetUpper(set) + "  <size=26><color=#B3B3D9>(" + Lang.F("{0} photos", cards.Count) + ")</color></size>";
             title.gameObject.SetActive(true);
             for (int i = 0; i < cards.Count; i += creditsLinesPerBlock)
             {
@@ -176,7 +258,7 @@ public class SettingsScreen : GameScreen
                     var c = cards[k];
                     if (sb.Length > 0) sb.Append('\n');
                     sb.Append("<b>").Append(c.name).Append("</b>  ");
-                    sb.Append(string.IsNullOrEmpty(c.credit) ? "auteur inconnu" : c.credit);
+                    sb.Append(string.IsNullOrEmpty(c.credit) ? Lang.T("auteur inconnu") : c.credit);
                     if (!string.IsNullOrEmpty(c.license)) sb.Append("  <color=#8F8FB8>· ").Append(License(c.license)).Append("</color>");
                 }
                 var body = Instantiate(creditsBodyTemplate, content, false);
@@ -191,8 +273,8 @@ public class SettingsScreen : GameScreen
     {
         switch (l)
         {
-            case "Public domain": return "domaine public";
-            case "Attribution": return "attribution";
+            case "Public domain": return Lang.T("domaine public");
+            case "Attribution": return Lang.T("attribution");
             default: return l;
         }
     }

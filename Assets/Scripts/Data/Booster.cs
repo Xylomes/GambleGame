@@ -23,12 +23,18 @@ public static class Booster
     public static bool ForcePrism;
 
     // ---------- Boosters spéciaux (gagnés au combat, gardés dans SaveData.specialPacks) ----------
-    // "album:<NOM DU SET>" : les 5 cartes viennent de cet album ; "rare" : au moins une Nébuleuse ou Supernova.
+    // "album:<NOM DU SET>" : les 5 cartes viennent de cet album ; "rare" : au moins une Nébuleuse ou Supernova ;
+    // "event:<clé de carte>" : contient cette carte (événements du ciel, SkyEvents).
     public const string SpecialRare = "rare";
-    const string AlbumPrefix = "album:";
+    const string AlbumPrefix = "album:", EventPrefix = "event:";
+    public static string SpecialEvent(string cardKey) => EventPrefix + cardKey;
+    static CardDef EventCard(string special) => special.StartsWith(EventPrefix) ? CardDatabase.ByKey(special.Substring(EventPrefix.Length)) : null;
     public static string SpecialAlbum(string set) => AlbumPrefix + set;
+    // Album d'un booster spécial (null s'il n'est pas lié à un album)
+    public static string SpecialSet(string special) => special.StartsWith(AlbumPrefix) ? special.Substring(AlbumPrefix.Length) : null;
     public static string SpecialName(string special) =>
-        special == SpecialRare ? "BOOSTER RARE" : special.StartsWith(AlbumPrefix) ? "BOOSTER " + special.Substring(AlbumPrefix.Length) : special;
+        EventCard(special) != null ? Lang.F("BOOSTER ÉVÉNEMENT\nCarte garantie : {0}", EventCard(special).name) :
+        special == SpecialRare ? Lang.T("BOOSTER RARE") : SpecialSet(special) != null ? Lang.F("BOOSTER {0}", CardDatabase.SetUpper(SpecialSet(special))) : special;
 
     // Ouvre le booster spécial n° index de la réserve (et le retire de la réserve)
     public static List<Pull> OpenSpecial(int index)
@@ -37,15 +43,15 @@ public static class Booster
         if (index < 0 || index >= list.Count) return null;
         string s = list[index];
         list.RemoveAt(index);
-        return s == SpecialRare ? Open(null, true) : Open(s.StartsWith(AlbumPrefix) ? s.Substring(AlbumPrefix.Length) : null, false);
+        return s == SpecialRare ? Open(null, true) : Open(SpecialSet(s), false, 1f, EventCard(s));
     }
 
     // Album favori (choisi sur l'accueil) : chance que chaque carte d'un booster normal vienne de cet album
     public const float FavoriteChance = 0.5f;
 
     // onlySet : seulement les cartes de cet album (null ou "" = toutes) ; rare : la dernière carte est au moins Nébuleuse ;
-    // setChance : chance que chaque carte vienne de onlySet
-    public static List<Pull> Open(string onlySet = null, bool rare = false, float setChance = 1f)
+    // setChance : chance que chaque carte vienne de onlySet ; star : carte garantie
+    public static List<Pull> Open(string onlySet = null, bool rare = false, float setChance = 1f, CardDef star = null)
     {
         var d = Save.Data;
 
@@ -53,6 +59,8 @@ public static class Booster
         var rarities = new List<Rarity>();
         for (int i = 0; i < CardsPerPack - 1; i++) rarities.Add(RarityInfo.Roll());
         rarities.Add(RarityInfo.Roll(rare ? Rarity.Nebuleuse : Rarity.Lunaire));
+
+        if (star != null) rarities[0] = star.rarity;   // pas la dernière : la pitié peut la changer
 
         // 2) Compteur de pitié
         if (rarities.Exists(r => r >= Rarity.Nebuleuse)) d.pity = 0;
@@ -66,6 +74,7 @@ public static class Booster
 
         // 3) Trier : la meilleure carte est révélée en dernier (suspense)
         rarities.Sort();
+        int starAt = star != null ? rarities.LastIndexOf(star.rarity) : -1;
 
         // 4) Choisir les cartes et les ajouter à la collection
         var pulls = new List<Pull>();
@@ -79,9 +88,9 @@ public static class Booster
                 if (inSet.Count > 0) pool = inSet;   // album sans carte de cette rareté : on prend dans toutes
             }
             // Jamais deux fois la même carte dans un booster (sauf s'il ne reste aucune autre carte de cette rareté)
-            var notYet = pool.FindAll(c => !pulls.Exists(p0 => p0.card == c));
+            var notYet = pool.FindAll(c => c != star && !pulls.Exists(p0 => p0.card == c));
             if (notYet.Count > 0) pool = notYet;
-            var card = pool[Random.Range(0, pool.Count)];
+            var card = i == starAt ? star : pool[Random.Range(0, pool.Count)];
             bool hyper = r == Rarity.Supernova && (Random.value < RarityInfo.HyperChance || (forceHyper && i == rarities.Count - 1));
             bool prism = !hyper && (Random.value < RarityInfo.PrismaticChance || (forcePrism && i == rarities.Count - 1));
 

@@ -228,4 +228,9 @@ Album favori sur l'accueil : environ 1 carte sur 2 en vient.
 3 missions par jour + cadeau sur 7 jours.
 
 ### 12. Autres idées proposées le 23/12/2026 — 💡
-Étoiles pour les doubles (cadre seulement, car « pas de niveaux de cartes » est décidé), une action à déclencher pendant le combat, tour sans fin, quiz avec les photos, événements liés au vrai ciel (Perséides, Apollo 11), vitrine de 5 cartes sur l'accueil.
+**Faits le 23/12/2026** : cadre doré pour les doubles (5 exemplaires, décoratif car « pas de niveaux de cartes » est décidé), un pouvoir à déclencher pendant le combat, tour sans fin, quiz avec les photos, vitrine de 6 cartes sur l'accueil, 18 événements liés au vrai ciel (étoiles filantes, anniversaires spatiaux).
+
+- **Refaire toute l'interface** (demande du 23/12/2026) : 3 propositions dessinées (A Observatoire, B Programme spatial, C Système vivant), https://claude.ai/artifact/SZhqbyboaNaYXXMpEWYnZW. L'utilisateur préfère la **A** (23/12/2026) ; 3 variantes de la A dessinées au même endroit (A1 Horizon, A2 Astrolabe, A3 Plein cadre), il aime la **A1 et la A3** : mélange construit dans la scène d'essai `Assets/Scenes/TestUI.unity` (interface seule), **en attente de son avis** ; rien n'est changé dans le jeu. **Dans `Main` le 23/12/2026** (mélange A1 + A3) ; la mosaïque n'a pas plu (rareté pas assez visible) : vraies cartes gardées, bandeau de rareté ajouté. À retravailler avec l'utilisateur quand il aura tout vu.
+
+### 13. Jeu en plusieurs langues — ✅ (23/12/2026)
+- Français, anglais, espagnol, allemand, italien, portugais du Brésil ; choix dans les Réglages avec un drapeau. Pas d'API de traduction (décidé avec l'utilisateur).

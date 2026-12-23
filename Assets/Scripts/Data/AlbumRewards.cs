@@ -42,12 +42,12 @@ public static class AlbumRewards
         string text;
         switch (tier)
         {
-            case 0: d.dust += FirstTierDust; text = "+" + FirstTierDust + " poussière d'étoile"; break;
-            case 1: d.specialPacks.Add(Booster.SpecialAlbum(set)); text = "un booster de cet album"; break;
-            case 2: d.specialPacks.Add(Booster.SpecialRare); text = "un booster rare"; break;
-            default: d.specialPacks.Add(Booster.SpecialRare); text = "un booster rare et l'album maîtrisé"; break;
+            case 0: d.dust += FirstTierDust; text = Lang.F("+{0} poussière d'étoile", FirstTierDust); break;
+            case 1: d.specialPacks.Add(Booster.SpecialAlbum(set)); text = Lang.T("un booster de cet album"); break;
+            case 2: d.specialPacks.Add(Booster.SpecialRare); text = Lang.T("un booster rare"); break;
+            default: d.specialPacks.Add(Booster.SpecialRare); text = Lang.T("un booster rare et l'album maîtrisé"); break;
         }
         Save.Write();
-        return Tiers[tier] + " % : " + text + " !";
+        return Lang.F("{0} % : {1} !", Tiers[tier], text);
     }
 }

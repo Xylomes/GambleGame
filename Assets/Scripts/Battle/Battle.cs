@@ -17,8 +17,12 @@ public struct TeamCard
     public CardDef card;
     public bool prismatic;
     public bool hyper;   // Hyper Supernova : plus forte, pouvoir renforcé
+    public UnityEngine.Color Color => hyper ? RarityInfo.HyperColor : RarityInfo.GetColor(card.rarity);
     public TeamCard(CardDef card, bool prismatic = false, bool hyper = false) { this.card = card; this.prismatic = prismatic; this.hyper = hyper; }
 }
+
+// Pouvoir du joueur : un seul par combat, il agit au début d'une manche
+public enum BattleAction { None, Meteor, Heal, Shield }
 
 public enum BattleEventType { Buff, Attack, Hit, Dodge, Heal, KO, Power, Revive, Round, End }
 
@@ -70,6 +74,9 @@ public static class Battle
     const float GuideBuff = 0.10f;           // chaque Guide : +10 % d'attaque à toute l'équipe...
     const float GuideMax = 0.25f;            // ... mais +25 % au plus
     const float PilotBuff = 0.20f;           // chaque Pilote : +20 % attaque et vitesse aux Tireurs (engins)
+    const float MeteorDamage = 0.12f;        // pouvoir du joueur : chaque ennemi perd 12 % de ses PV max
+    const float ActionHeal = 0.20f;          // ... ou chaque allié vivant regagne 20 % de ses PV max
+    const float ShieldArmor = 0.5f;          // ... ou dégâts reçus × 0,5 pendant la manche
     static readonly float[] TypeSynergy = { 0f, 0f, 0.05f, 0.10f, 0.15f, 0.20f };   // n cartes du même type : + PV et attaque
     static readonly float[] SetSynergy = { 0f, 0f, 0.04f, 0.08f, 0.12f, 0.15f };    // n cartes du même album : + PV et attaque (cumulé : +35 % au plus)
     public static float TypeBonus(int n) => TypeSynergy[Mathf.Clamp(n, 0, TypeSynergy.Length - 1)];
@@ -102,9 +109,10 @@ public static class Battle
     };
 
     // ---------- Combat ----------
-    public static BattleResult Run(IList<TeamCard> player, IList<TeamCard> bot, int seed)
+    public static BattleResult Run(IList<TeamCard> player, IList<TeamCard> bot, int seed, float botPower = 1f,   // botPower : PV et attaque du bot (tour sans fin)
+        BattleAction action = BattleAction.None, int actionRound = 0)   // tout ce qui précède actionRound est identique au combat sans pouvoir
     {
-        var sim = new Sim(seed);
+        var sim = new Sim(seed, botPower) { action = action, actionRound = actionRound };
         return sim.Run(player, bot);
     }
 
@@ -115,7 +123,12 @@ public static class Battle
         readonly List<Fighter> all = new List<Fighter>();
         readonly bool[] reviveUsed = new bool[2];   // Renaissance (Nébuleuse de la Carène) : une fois par équipe
 
-        public Sim(int seed) { rng = new System.Random(seed); }
+        readonly float botPower;
+        public BattleAction action;
+        public int actionRound;
+        int round;
+
+        public Sim(int seed, float botPower) { rng = new System.Random(seed); this.botPower = botPower; }
 
         float Rand(float a, float b) => a + (float)rng.NextDouble() * (b - a);
         void Emit(BattleEventType t, int src, int dst, int amount = 0, string text = null) =>
@@ -139,11 +152,15 @@ public static class Battle
             res.fighters = all.ToArray();
             for (int side = 0; side < 2; side++) StartOfBattle(side);
 
-            int round = 0;
             while (TeamAlive(0) && TeamAlive(1) && round < MaxRounds)
             {
                 round++;
                 Emit(BattleEventType.Round, -1, -1, round);
+                if (round == actionRound)
+                {
+                    PlayerAction();
+                    if (!TeamAlive(0) || !TeamAlive(1)) break;   // la météorite peut finir le combat
+                }
                 // Ordre : la plus rapide d'abord ; égalité tirée au sort
                 var order = new List<Fighter>();
                 foreach (var f in all) if (f.Alive) order.Add(f);
@@ -166,6 +183,16 @@ public static class Battle
             return res;
         }
 
+        void PlayerAction()
+        {
+            if (action == BattleAction.None) return;
+            Emit(BattleEventType.Power, -1, -1, 0, Lang.T(action == BattleAction.Meteor ? "MÉTÉORE !" : action == BattleAction.Heal ? "SOIN !" : "BOUCLIER !"));
+            if (action == BattleAction.Meteor)
+                foreach (var f in new List<Fighter>(Team(1))) { if (f.Alive) Damage(null, f, Mathf.RoundToInt(f.maxHp * MeteorDamage)); }
+            if (action == BattleAction.Heal)
+                foreach (var f in Team(0)) if (f.Alive) Heal(f, f, Mathf.RoundToInt(f.maxHp * ActionHeal));
+        }
+
         float HpShare(int side)
         {
             float hp = 0f, max = 0f;
@@ -178,6 +205,7 @@ public static class Battle
             for (int i = 0; i < team.Count && i < TeamSize; i++)
             {
                 var s = BattleStats.For(team[i].card, team[i].prismatic, team[i].hyper);
+                if (side == 1) { s.hp = Mathf.RoundToInt(s.hp * botPower); s.atk = Mathf.RoundToInt(s.atk * botPower); }
                 all.Add(new Fighter
                 {
                     index = side * TeamSize + i, side = side, slot = i, card = team[i].card, prismatic = team[i].prismatic, hyper = team[i].hyper,
@@ -204,10 +232,10 @@ public static class Battle
             }
             foreach (var kv in byRole)
                 if (TypeSynergy[kv.Value.Count] > 0f)
-                    Boost(kv.Value, TypeSynergy[kv.Value.Count], kv.Value.Count + " × " + BattleStats.RoleNames[(int)kv.Key].ToUpper());
+                    Boost(kv.Value, TypeSynergy[kv.Value.Count], kv.Value.Count + " × " + BattleStats.RoleName(kv.Key).ToUpper());
             foreach (var kv in bySet)
                 if (SetSynergy[kv.Value.Count] > 0f)
-                    Boost(kv.Value, SetSynergy[kv.Value.Count], kv.Value.Count + " × " + kv.Key);
+                    Boost(kv.Value, SetSynergy[kv.Value.Count], kv.Value.Count + " × " + CardDatabase.SetUpper(kv.Key));
 
             // Guides : + attaque pour toute l'équipe
             int guides = 0;
@@ -216,7 +244,7 @@ public static class Battle
             {
                 float g = Mathf.Min(GuideBuff * guides, GuideMax);
                 foreach (var f in team) f.atk *= 1f + g;
-                Emit(BattleEventType.Buff, team[0].index, -1, Mathf.RoundToInt(g * 100f), "GUIDES : + ATTAQUE");
+                Emit(BattleEventType.Buff, team[0].index, -1, Mathf.RoundToInt(g * 100f), Lang.T("GUIDES : + ATTAQUE"));
             }
 
             // Pilotes : + attaque et vitesse pour les Tireurs (engins spatiaux)
@@ -227,7 +255,7 @@ public static class Battle
                 bool any = false;
                 foreach (var f in team)
                     if (f.role == Role.Tireur) { f.atk *= 1f + PilotBuff * pilots; f.spd *= 1f + PilotBuff * pilots; any = true; }
-                if (any) Emit(BattleEventType.Buff, team[0].index, -1, Mathf.RoundToInt(PilotBuff * pilots * 100f), "PILOTES : ENGINS BOOSTÉS");
+                if (any) Emit(BattleEventType.Buff, team[0].index, -1, Mathf.RoundToInt(PilotBuff * pilots * 100f), Lang.T("PILOTES : ENGINS BOOSTÉS"));
             }
 
             // Pouvoirs de départ des Supernova
@@ -300,7 +328,7 @@ public static class Battle
             Emit(BattleEventType.Buff, fs[0].index, -1, Mathf.RoundToInt(k * 100f), text);
         }
 
-        void Power(Fighter f) => Emit(BattleEventType.Power, f.index, -1, 0, Powers[f.card.key][0]);
+        void Power(Fighter f) => Emit(BattleEventType.Power, f.index, -1, 0, Lang.T(Powers[f.card.key][0]));
 
         // ---------- Fin de manche ----------
         void EndOfRound(int side)
@@ -400,6 +428,7 @@ public static class Battle
 
         void Damage(Fighter src, Fighter dst, int dmg)
         {
+            if (action == BattleAction.Shield && round == actionRound && dst.side == 0) dmg = Mathf.Max(1, Mathf.RoundToInt(dmg * ShieldArmor));
             dmg = Mathf.Min(dmg, dst.hp);
             dst.hp -= dmg;
             Emit(BattleEventType.Hit, src != null ? src.index : -1, dst.index, dmg);

@@ -3,11 +3,12 @@ using UnityEngine;
 using UnityEngine.UI;
 
 // Préparation d'un combat : l'équipe adverse, ton équipe (5 cartes, la 1re devant), les synergies,
-// et tes cartes (pages de 8) : toucher une carte l'ajoute, toucher une carte de l'équipe la retire.
+// et tes cartes (pages de 8, ou 12 sur un écran long) : toucher une carte l'ajoute, toucher une carte de l'équipe la retire.
 // Mise en page : objet Canvas/World/SafeArea/Screens/TeamScreen de la scène.
 public class TeamScreen : GameScreen
 {
-    const int PerPage = 8;
+    int Rows => pickArea.rect.height >= pickCell.y * 2.6f ? 3 : 2;   // 3 rangées si l'écran est assez long
+    int PerPage => 4 * Rows;
 
     [SerializeField] Text title, subtitle, synergyText, pageText, emptyText;
     [SerializeField] RectTransform[] enemySlots = new RectTransform[Battle.TeamSize];
@@ -30,10 +31,12 @@ public class TeamScreen : GameScreen
 
     protected override void OnShow()
     {
+        bool tower = zone == Tower.Zone;
+        if (tower) level = Tower.Next;   // après une victoire, on passe à l'étage suivant
         bool boss = level == SkyMap.LevelsPerZone;
-        title.text = boss ? "BOSS" : "NIVEAU " + level;
-        subtitle.text = SkyMap.ZoneSet(zone);
-        enemy = BattleBots.TeamFor(zone, level);
+        title.text = tower ? Lang.F("Étage {0}", level) : boss ? Lang.T("Boss") : Lang.F("Niveau {0}", level);
+        subtitle.text = tower ? Lang.T("Tour sans fin") + TowerScreen.PowerLabel(level) : CardDatabase.SetTitle(SkyMap.ZoneSet(zone));
+        enemy = tower ? Tower.TeamFor(level) : BattleBots.TeamFor(zone, level);
         owned = BattleBots.OwnedCards();
         owned.Sort((a, b) => Strength(b).CompareTo(Strength(a)));   // les plus fortes d'abord
 
@@ -89,7 +92,7 @@ public class TeamScreen : GameScreen
     // Bonus de synergie de l'équipe (même calcul que Battle) : « 2 × GARDIEN +5 % · 3 × SYSTÈME SOLAIRE +8 % »
     static string Synergies(List<TeamCard> t)
     {
-        if (t.Count == 0) return "Choisis jusqu'à 5 cartes : la 1re est devant et prend les coups.";
+        if (t.Count == 0) return Lang.T("Choisis jusqu'à 5 cartes : la 1re est devant et prend les coups.");
         var roles = new Dictionary<Role, int>();
         var sets = new Dictionary<string, int>();
         foreach (var c in t)
@@ -99,9 +102,9 @@ public class TeamScreen : GameScreen
             sets[c.card.set] = sets.TryGetValue(c.card.set, out var m) ? m + 1 : 1;
         }
         var parts = new List<string>();
-        foreach (var kv in roles) if (Battle.TypeBonus(kv.Value) > 0f) parts.Add(kv.Value + " × " + BattleStats.RoleNames[(int)kv.Key].ToUpper() + " +" + Mathf.RoundToInt(Battle.TypeBonus(kv.Value) * 100f) + " %");
-        foreach (var kv in sets) if (Battle.SetBonus(kv.Value) > 0f) parts.Add(kv.Value + " × " + kv.Key + " +" + Mathf.RoundToInt(Battle.SetBonus(kv.Value) * 100f) + " %");
-        return parts.Count > 0 ? "Synergies : " + string.Join("   ·   ", parts) : "Pas de synergie (mets des cartes du même type ou du même album)";
+        foreach (var kv in roles) if (Battle.TypeBonus(kv.Value) > 0f) parts.Add(kv.Value + " × " + BattleStats.RoleName(kv.Key).ToUpper() + " +" + Mathf.RoundToInt(Battle.TypeBonus(kv.Value) * 100f) + " %");
+        foreach (var kv in sets) if (Battle.SetBonus(kv.Value) > 0f) parts.Add(kv.Value + " × " + CardDatabase.SetUpper(kv.Key) + " +" + Mathf.RoundToInt(Battle.SetBonus(kv.Value) * 100f) + " %");
+        return parts.Count > 0 ? Lang.F("Synergies : {0}", string.Join("   ·   ", parts)) : Lang.T("Pas de synergie (mets des cartes du même type ou du même album)");
     }
 
     // ---------- Tes cartes (pages) ----------
@@ -119,20 +122,20 @@ public class TeamScreen : GameScreen
         foreach (var t in enemy) Proc.Photo(t.card);
         foreach (var t in team) Proc.Photo(t.card);
         int start = page * PerPage;
-        // La zone s'adapte à la hauteur de l'écran : les cartes rapetissent si les 2 rangées ne tiennent pas
-        float rowH = Mathf.Min(pickCell.y, pickArea.rect.height / 2f);
+        // La zone s'adapte à la hauteur de l'écran : les cartes rapetissent si les rangées ne tiennent pas
+        float rowH = Mathf.Min(pickCell.y, pickArea.rect.height / Rows);
         float cellScale = rowH / pickCell.y;
         for (int k = 0; k < PerPage && start + k < owned.Count; k++)
         {
             var t = owned[start + k];
             int col = k % 4, row = k / 4;
             var cell = Instantiate(pickPrefab, pickPage, false);
-            cell.rt.anchoredPosition = new Vector2((col - 1.5f) * pickCell.x, (0.5f - row) * rowH);
+            cell.rt.anchoredPosition = new Vector2((col - 1.5f) * pickCell.x, ((Rows - 1) / 2f - row) * rowH);
             cell.rt.localScale = Vector3.one * cellScale;
             bool inTeam = team.Exists(x => x.card == t.card);
             cell.Setup(cardPrefab, t, inTeam, () => Toggle(t));
         }
-        pageText.text = "Page " + (page + 1) + " / " + PageCount;
+        pageText.text = (page + 1) + " / " + PageCount;
     }
 
     void Toggle(TeamCard t)
@@ -195,5 +198,9 @@ public class TeamScreen : GameScreen
         Tween.Delay(this, 0.15f, () => GameManager.I.Show<BattleScreen>());
     }
 
-    public void Back() => GameManager.I.Show<SkyMapScreen>();
+    public void Back()
+    {
+        if (zone == Tower.Zone) GameManager.I.Show<TowerScreen>();
+        else GameManager.I.Show<SkyMapScreen>();
+    }
 }

@@ -25,9 +25,9 @@ public class MissionsPanel : MonoBehaviour
     {
         Daily.Check();
         var d = Save.Data;
-        SetRow(0, "Cadeau du jour " + d.streak + " / " + Daily.StreakDays, Daily.GiftText + "   ·   reviens demain pour la suite", d.giftTaken, true, "");
+        SetRow(0, Lang.F("Cadeau du jour {0} / {1}", d.streak, Daily.StreakDays), Daily.GiftText + "   ·   " + Lang.T("reviens demain pour la suite"), d.giftTaken, true, "");
         for (int i = 0; i < Daily.MissionCount; i++)
-            SetRow(i + 1, Daily.Name(i), "+" + Daily.MissionDust + " poussière et " + Daily.MissionPacks + " booster",
+            SetRow(i + 1, Daily.Name(i), Lang.F("+{0} poussière et {1} booster", Daily.MissionDust, Daily.MissionPacks),
                 d.missionTaken[i], Daily.CanTake(i), d.missionProgress[i] + " / " + Daily.Goal(i));
     }
 
@@ -37,7 +37,7 @@ public class MissionsPanel : MonoBehaviour
         descs[row].text = desc;
         var b = buttons[row];
         b.interactable = !taken && ready;
-        b.label.text = taken ? "PRIS" : ready ? "PRENDRE" : progress;
+        b.label.text = taken ? Lang.T("PRIS") : ready ? Lang.T("PRENDRE") : progress;
         b.SetColor(b.interactable ? Gui.Gold : Gui.Grey);
     }
 

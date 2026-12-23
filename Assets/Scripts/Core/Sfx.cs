@@ -107,6 +107,7 @@ public class Sfx : MonoBehaviour
     public static void Click() { if (I) Play(I.click, 0.45f, 1f, 0.08f); }
     public static void Error() { if (I) Play(I.error, 0.5f); }
     public static void Ding() { if (I) Play(I.ding, 0.55f); }
+    public static void Step(int i) { if (I) Play(I.ding, 0.5f, 0.75f + 0.12f * i, 0f); }   // un cran du suspense, de plus en plus aigu
     public static void Dust() { if (I) Play(I.dust, 0.5f, 1f, 0.03f); }
 
     // Son de révélation : plus c'est rare, plus c'est le jackpot

@@ -154,11 +154,25 @@ public static class BattleBalance
                 foreach (var ps in playerTeams)
                 {
                     int wins = 0;
-                    foreach (var team in ps) for (int i = 0; i < 10; i++) if (Battle.Run(team, bot, seed++).winner == 0) wins++;
+                    foreach (var team in ps) for (int i = 0; i < 10; i++) if (Battle.Run(team, bot, seed++, SkyMap.Power(zone, level)).winner == 0) wins++;
                     sb.Append(wins.ToString().PadLeft(7));   // sur 100 combats (10 joueurs × 10)
                 }
-                sb.AppendLine("   bot : " + BattleBots.Points(zone, level) + " pts");
+                sb.AppendLine("   bot : " + BattleBots.Points(zone, level) + " pts × " + SkyMap.Power(zone, level).ToString("0.00"));
             }
+        // Tour sans fin : mêmes joueurs, étage par étage
+        sb.AppendLine("--- TOUR SANS FIN ---");
+        foreach (int floor in new[] { 1, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 80 })
+        {
+            sb.Append(("étage " + floor + (Tower.IsBoss(floor) ? " (boss)" : "")).PadRight(26));
+            var bot = Tower.TeamFor(floor);
+            foreach (var ps in playerTeams)
+            {
+                int wins = 0;
+                foreach (var team in ps) for (int i = 0; i < 10; i++) if (Battle.Run(team, bot, seed++, Tower.Power(floor)).winner == 0) wins++;
+                sb.Append(wins.ToString().PadLeft(7));
+            }
+            sb.AppendLine("   bot : " + Tower.Points(floor) + " pts × " + Tower.Power(floor).ToString("0.00"));
+        }
         for (int i = 0; i < ks.Length; i++)
             sb.AppendLine("  équipe après " + ks[i] + " boosters : " + string.Join(", ", teams[i].Select(t => t.card.name + " (" + RarityInfo.Names[(int)t.card.rarity].Substring(0, 3) + ")")));
         sb.AppendLine("  boss : " + string.Join(", ", Enumerable.Range(0, SkyMap.ZoneCount).Select(z => SkyMap.Boss(z).name)));

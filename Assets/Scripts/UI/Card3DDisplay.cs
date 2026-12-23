@@ -19,6 +19,9 @@ public class Card3DDisplay : MonoBehaviour, IPointerDownHandler, IDragHandler, I
     [SerializeField] float idleSway = 4f;         // petit balancement quand on ne touche pas
     [SerializeField] float bobHeight = 0.04f;     // petite flottaison
 
+    [Tooltip("Carte dans l'ombre (shader CielProfond/UI Card Shade)")]
+    [SerializeField] Material shadeMaterial;
+
     [HideInInspector] public bool tapToFlip;
     public System.Action onTap;
 
@@ -46,6 +49,7 @@ public class Card3DDisplay : MonoBehaviour, IPointerDownHandler, IDragHandler, I
         target.flipper.gameObject.SetActive(false);
 
         image.texture = studio.Output;
+        SetShade(0f);
         studio.Show(target.card, target.prismatic, target.hyper);
         drag = dragVel = Vector2.zero;
         pressing = false;
@@ -56,6 +60,17 @@ public class Card3DDisplay : MonoBehaviour, IPointerDownHandler, IDragHandler, I
         tapToFlip = false;
         gameObject.SetActive(true);
         UpdatePose();
+    }
+
+    // k = part de la carte encore dans l'ombre (1 = toute, 0 = aucune) ; un trait de lumière suit le bord.
+    // Fait dans l'image de la carte : l'ombre a toujours sa forme exacte, même quand elle tourne.
+    Material shade;   // copie : l'asset ne change pas
+    public void SetShade(float k)
+    {
+        if (k <= 0f) { image.material = null; return; }
+        if (shade == null) shade = new Material(shadeMaterial);
+        shade.SetFloat("_Shade", k);
+        image.material = shade;
     }
 
     // Rend la place à la carte 2D (affichée du côté où était la carte 3D)

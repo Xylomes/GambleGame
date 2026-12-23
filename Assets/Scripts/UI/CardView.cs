@@ -65,8 +65,12 @@ public class CardView : MonoBehaviour
     [SerializeField] RawImage backCracks;              // dos : fissures de lumière (shader CielProfond/UI Hyper Cracks)
     [Tooltip("Dos d'une Supernova dans la vue détaillée : éclairs orange (même shader, autre couleur)")]
     [SerializeField] Material supernovaCracksMaterial;
-    [SerializeField] RectTransform backPattern;        // dos : motif, réduit pour épaissir le bord
-    [SerializeField] Image emblemGlow;
+    [SerializeField] RawImage backPattern;             // dos : motif de l'album, réduit pour épaissir le bord
+    [SerializeField] Image emblemGlow;                 // dos : halo bleu, Hyper seulement
+    [System.Serializable]
+    class BackLook { public string set; public Texture texture; }
+    [Tooltip("Un dos par album (images : Assets/Art/CardBacks, fabriquées par Tools/Pack3D/make_card_back_proposals.py)")]
+    [SerializeField] BackLook[] backLooks;
     [SerializeField] float normalBackInset = 12f, hyperBackInset = 22f;
 
     [Header("Infos réelles")]
@@ -74,13 +78,11 @@ public class CardView : MonoBehaviour
     [SerializeField] Text[] statValues = new Text[3];  // ex. "6 779 km"
 
     [Header("Verso")]
-    [SerializeField] Text logoText;
-    [SerializeField] Image emblem, backTint;
+    [SerializeField] Image backTint;
 
     float ambientGlow, seed;
     bool defaultsSaved;
     Color[] cornerStarDefault;
-    Color emblemDefault, emblemGlowDefault, logoDefault;
 
     public RectTransform rt => (RectTransform)transform;
 
@@ -132,8 +134,8 @@ public class CardView : MonoBehaviour
             bool has = card.stats != null && k < card.stats.Length;
             statLabels[k].transform.parent.gameObject.SetActive(has);
             if (!has) continue;
-            statLabels[k].text = card.stats[k].label;
-            statValues[k].text = card.stats[k].value;
+            statLabels[k].text = Lang.T(card.stats[k].label);
+            statValues[k].text = Lang.T(card.stats[k].value);
         }
         for (int k = 0; k < stars.Length; k++)
         {
@@ -145,8 +147,8 @@ public class CardView : MonoBehaviour
             stars[k].material = r >= (int)Rarity.Stellaire ? Proc.Hdr(1.5f + 0.4f * r) : null;
         }
         // Ligne « FAMILLE · RARETÉ » sur une étiquette sombre, pour qu'elle reste lisible sur les photos
-        rarityText.text = "<color=#FFFFFFDD>" + card.family.ToUpper() + "</color>  ·  "
-                        + RarityInfo.Name(card.rarity).ToUpper() + (prismatic ? "  ·  PRISMATIQUE" : "");
+        rarityText.text = "<color=#FFFFFFDD>" + Lang.T(card.family).ToUpper() + "</color>  ·  "
+                        + RarityInfo.Name(card.rarity).ToUpper() + (prismatic ? "  ·  " + Lang.T("PRISMATIQUE") : "");
         rarityText.color = Color.Lerp(rc, Color.white, 0.2f);
         rarityText.fontSize = 18;
         while (rarityText.preferredWidth > rarityMaxWidth && rarityText.fontSize > 12) rarityText.fontSize--;
@@ -166,7 +168,7 @@ public class CardView : MonoBehaviour
         innerLine.gameObject.SetActive(solar);
         foreach (var st in cornerStars) st.gameObject.SetActive(solar);
         flavorText.text = card.flavor;
-        setText.text = card.set;
+        setText.text = CardDatabase.SetUpper(card.set);
         numberText.text = card.setNumber.ToString("00") + "/" + card.SetCount;
 
         // Holo (Nébuleuse, Supernova, Prismatique) et reflet (Stellaire et plus)
@@ -177,7 +179,8 @@ public class CardView : MonoBehaviour
         shine.enabled = r >= (int)Rarity.Stellaire || prismatic;
 
         // ---------- Verso ----------
-        logoText.text = CardDatabase.GameName;
+        var look = System.Array.Find(backLooks, l => l.set == card.set);
+        if (look != null) backPattern.texture = look.texture;
         SetBackTint(Color.white, 0f);
 
         newBadge.SetActive(false);
@@ -192,9 +195,6 @@ public class CardView : MonoBehaviour
         defaultsSaved = true;
         cornerStarDefault = new Color[cornerStars.Length];
         for (int i = 0; i < cornerStars.Length; i++) cornerStarDefault[i] = cornerStars[i].GetComponent<Graphic>().color;
-        emblemDefault = emblem.color;
-        emblemGlowDefault = emblemGlow.color;
-        logoDefault = logoText.color;
     }
 
     // Passe la carte en Hyper Supernova (ou la remet normale). Seulement pour une Supernova non prismatique.
@@ -223,11 +223,9 @@ public class CardView : MonoBehaviour
         backCracks.canvasRenderer.SetAlpha(1f);
         backCracks.gameObject.SetActive(hyper);
         float inset = hyper ? hyperBackInset : normalBackInset;
-        backPattern.offsetMin = new Vector2(inset, inset);
-        backPattern.offsetMax = new Vector2(-inset, -inset);
-        emblem.color = hyper ? hyperStarColor : emblemDefault;
-        emblemGlow.color = hyper ? new Color(RarityInfo.HyperColor.r, RarityInfo.HyperColor.g, RarityInfo.HyperColor.b, 0.7f) : emblemGlowDefault;
-        logoText.color = hyper ? Color.Lerp(RarityInfo.HyperColor, Color.white, 0.5f) : logoDefault;
+        backPattern.rectTransform.offsetMin = new Vector2(inset, inset);
+        backPattern.rectTransform.offsetMax = new Vector2(-inset, -inset);
+        emblemGlow.gameObject.SetActive(hyper);
         if (!hyper) return;
 
         Color hc = RarityInfo.HyperColor;
@@ -302,11 +300,7 @@ public class CardView : MonoBehaviour
             if (ambientGlow > 0f) SetGlow(ambientGlow * (0.75f + 0.25f * Mathf.Sin(t * 2.5f)));
             if (solarPlasma.gameObject.activeSelf) AnimateSolarBorder(t);
         }
-        else
-        {
-            emblem.rectTransform.localEulerAngles = new Vector3(0f, 0f, t * 15f);
-            if (hyper) backPlasma.uvRect = new Rect(t * plasmaFlow.x, t * plasmaFlow.y, plasmaScale, plasmaScale * 1.4f);
-        }
+        else if (hyper) backPlasma.uvRect = new Rect(t * plasmaFlow.x, t * plasmaFlow.y, plasmaScale, plasmaScale * 1.4f);
     }
 
     // Bordure solaire : le plasma coule, les filets respirent, les étoiles scintillent

@@ -16,13 +16,14 @@ public class CardDef
 {
     public int id;          // position dans la liste (change si on ajoute des cartes) : sert seulement pendant la partie
     public string key;      // identifiant STABLE (ex. "planet:mars") : c'est lui qui est enregistré dans la sauvegarde
-    public string name;
+    public string name;     // dans la langue du jeu (CardDatabase.Translate)
     public string family;   // ex. "Planète", "Lune de Jupiter"
     public Rarity rarity;
     public Visual visual;
     public Color c1, c2;    // couleurs principales (illustration de secours)
     public float size;      // taille de l'objet dans l'illustration de secours (0..1)
-    public string flavor;   // petite phrase d'ambiance
+    public string flavor;   // petite phrase d'ambiance, dans la langue du jeu
+    public string frName, frFlavor;   // en français
     public CardStat[] stats = new CardStat[0];
     public string photo;    // nom de la photo dans Resources/Cards/Photos (vide = illustration générée)
     public string credit, license, source;   // crédits de la photo
@@ -71,6 +72,8 @@ public static class CardDatabase
             foreach (var j in file.cards) AddFromJson(j, string.IsNullOrEmpty(j.set) ? (file.set ?? GameName) : j.set);
         }
 
+        Translate();
+
         // Listes par rareté, préparées une fois pour les tirages
         for (int i = 0; i < RarityInfo.Count; i++)
         {
@@ -88,9 +91,9 @@ public static class CardDatabase
         }
         var c = new CardDef
         {
-            id = All.Count, key = j.key, name = j.name, family = j.family ?? "",
+            id = All.Count, key = j.key, frName = j.name, family = j.family ?? "",
             rarity = ParseRarity(j.rarity), visual = ParseVisual(j.visual),
-            c1 = Hex(j.c1), c2 = Hex(j.c2), size = j.size, flavor = j.flavor ?? "",
+            c1 = Hex(j.c1), c2 = Hex(j.c2), size = j.size, frFlavor = j.flavor ?? "",
             stats = j.stats ?? new CardStat[0],
             photo = j.photo ?? "", credit = j.credit ?? "", license = j.license ?? "", source = j.source ?? "",
         };
@@ -101,8 +104,18 @@ public static class CardDatabase
         c.set = set;
         c.setNumber = list.Count;
         c.kind = KindOf(c.family);
-        c.searchText = c.name + " | " + ShortCode(c.key);
-        foreach (var s in c.stats) if (s.label == "Catalogue") c.searchText += " | " + s.value;
+    }
+
+    // Noms et phrases dans la langue du jeu (le reste, comme set et family, reste en français : il sert aussi au code)
+    public static void Translate()
+    {
+        foreach (var c in All)
+        {
+            c.name = Lang.Card("@" + c.key, c.frName);
+            c.flavor = Lang.Card("@" + c.key + "#", c.frFlavor);
+            c.searchText = c.name + " | " + ShortCode(c.key);
+            foreach (var s in c.stats) if (s.label == "Catalogue") c.searchText += " | " + s.value;
+        }
     }
 
     // ---------- Grands types (filtre de la collection) ----------
@@ -139,6 +152,10 @@ public static class CardDatabase
     public static int Count => All.Count;
 
     public static List<CardDef> OfRarity(Rarity r) => byRarity[(int)r];
+
+    // Nom d'album (ou de type) affiché, dans la langue du jeu : « Système solaire » (NGC reste en majuscules), et tout en majuscules
+    public static string SetTitle(string set) => Lang.T(set.Length <= 3 ? set : set[0] + set.Substring(1).ToLowerInvariant());
+    public static string SetUpper(string set) => SetTitle(set).ToUpperInvariant();
 
     public static List<CardDef> InSet(string set) => set != null && bySet.TryGetValue(set, out var l) ? l : All;
 

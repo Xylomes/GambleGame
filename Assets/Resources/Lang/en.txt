@@ -1,0 +1,2491 @@
+Étoile	Star
+Planète	Planet
+Lune de la Terre	Moon of Earth
+Lune de Mars	Moon of Mars
+Planète naine	Dwarf planet
+Lune de Jupiter	Moon of Jupiter
+Lune de Saturne	Moon of Saturn
+Lune d'Uranus	Moon of Uranus
+Lune de Neptune	Moon of Neptune
+Lune de Pluton	Moon of Pluto
+Lune d'astéroïde	Asteroid moon
+Astéroïde	Asteroid
+Objet de Kuiper	Kuiper object
+Comète	Comet
+Comète interstellaire	Interstellar comet
+Constellation	Constellation
+Constellation du zodiaque	Zodiac constellation
+Étoile bleue	Blue star
+Étoile multiple	Multiple star
+Étoile double colorée	Colorful double star
+Étoile blanche	White star
+Géante orange	Orange giant
+Supergéante bleue	Blue supergiant
+Étoile triple	Triple star
+Supergéante rouge	Red supergiant
+Géante bleue	Blue giant
+Géante blanche	White giant
+Géante jaune	Yellow giant
+Étoile sextuple	Sextuple star
+Supergéante blanche	White supergiant
+Naine orange	Orange dwarf
+Hypergéante bleue	Blue hypergiant
+Naine rouge	Red dwarf
+Étoile variable	Variable star
+Étoile sous-géante	Subgiant star
+Supergéante jaune	Yellow supergiant
+Géante rouge	Red giant
+Étoile quadruple	Quadruple star
+Étoile Wolf-Rayet	Wolf-Rayet star
+Hypergéante jaune	Yellow hypergiant
+Hypergéante rouge	Red hypergiant
+Reste de supernova	Supernova remnant
+Amas globulaire	Globular cluster
+Amas ouvert	Open cluster
+Nuage d'étoiles	Star cloud
+Nébuleuse planétaire	Planetary nebula
+Galaxie spirale	Spiral galaxy
+Galaxie naine	Dwarf galaxy
+Étoile double	Double star
+Galaxie elliptique	Elliptical galaxy
+Astérisme	Asterism
+Galaxie irrégulière	Irregular galaxy
+Galaxie lenticulaire	Lenticular galaxy
+Galaxies en collision	Colliding galaxies
+Nébuleuse obscure	Dark nebula
+Satellite	Satellite
+Mission habitée	Crewed mission
+Vaisseau habité	Crewed spacecraft
+Véhicule lunaire	Lunar vehicle
+Mission	Mission
+Station spatiale	Space station
+Fusée	Rocket
+Télescope spatial	Space telescope
+Observatoire solaire	Solar observatory
+Sonde spatiale	Space probe
+Atterrisseur	Lander
+Rover	Rover
+Hélicoptère	Helicopter
+Cosmonaute	Cosmonaut
+Astronaute	Astronaut
+Spationaute	Astronaut
+Touriste spatial	Space tourist
+Taïkonaute	Taikonaut
+Astronaute privé	Private astronaut
+Diamètre	Diameter
+Surface	Surface
+Âge	Age
+Distance au Soleil	Distance to Sun
+Une année	One year
+Lunes	Moons
+Distance à la Terre	Distance to Earth
+Premiers pas	First steps
+Tour de Mars	Orbits Mars in
+Découverte	Discovered
+Lunes connues	Known moons
+Volcans actifs	Active volcanoes
+Rang	Rank
+Âge de sa surface	Surface age
+Cratère Herschel	Herschel crater
+Atmosphère	Atmosphere
+Particularité	Special feature
+Inclinaison	Tilt
+Plus haute falaise	Highest cliff
+Vents	Winds
+Distance à Pluton	Distance to Pluto
+Une journée	One day
+Tour de Jupiter	Orbits Jupiter in
+Tour de Saturne	Orbits Saturn in
+Tour d'Uranus	Orbits Uranus in
+Tour de Neptune	Orbits Neptune in
+Tour de Pluton	Orbits Pluto in
+Tour de Didymos	Orbits Didymos in
+Visité par	Visited by
+Visitée par	Visited by
+Taille	Size
+Noyau	Nucleus
+Prochain passage	Next visit
+Morceaux	Pieces
+Chute sur Jupiter	Hit Jupiter in
+Plus près de nous	Closest to us
+Queue	Tail
+Visible en plein jour	Seen in daylight
+Spectacle	Best show
+Origine	Origin
+Vitesse	Speed
+Étoile principale	Main star
+Distance	Distance
+Masse	Mass
+Éruption	Outburst
+Catalogue	Catalog
+Lancement	Launch
+Agence	Agency
+1er vol	1st flight
+Pays	Country
+Dans l'espace	Time in space
+plus grande lune	largest moon
+plus grande lune d'Uranus	largest moon of Uranus
+plus épaisse que la nôtre	thicker than ours
+deux couleurs	two colors
+aucune sonde	no probe
+nuage d'Oort	Oort cloud
+une autre étoile	another star
+Antiquité	Antiquity
+janvier 2007	January 2007
+octobre 2024	October 2024
+Alphératz	Alpheratz
+15 pays	15 countries
+URSS	USSR
+Russie	Russia
+États-Unis	United States
+Chine	China
+Europe (ESA)	Europe (ESA)
+Italie	Italy
+Japon	Japan
+Japon (JAXA)	Japan (JAXA)
+Inde	India
+Inde (ISRO)	India (ISRO)
+France	France
+Allemagne	Germany
+Canada	Canada
+Royaume-Uni	United Kingdom
+Poussière	Dust
+Lunaire	Lunar
+Stellaire	Stellar
+Nébuleuse	Nebula
+Supernova	Supernova
+PRISMATIQUE	PRISMATIC
+prismatique	prismatic
+Gardien	Guardian
+Éclair	Flash
+Colosse	Colossus
+Pouponnière	Nursery
+Essaim	Swarm
+Guide	Guide
+Tireur	Shooter
+Pilote	Pilot
+Brasier	Blaze
+Système solaire	Solar System
+Constellations	Constellations
+Étoiles célèbres	Famous Stars
+Ciel profond	Deep Sky
+Caldwell	Caldwell
+NGC	NGC
+Exploration	Exploration
+Astronautes	Astronauts
+Tous les types	All types
+Planètes et lunes	Planets and moons
+Petits corps	Small bodies
+Galaxies	Galaxies
+Nébuleuses	Nebulae
+Amas d'étoiles	Star clusters
+Engins spatiaux	Spacecraft
+Étoiles	Stars
+Gardien du Système solaire	Guardian of the Solar System
+Maître des constellations	Master of Constellations
+Navigateur des étoiles	Navigator of the Stars
+Explorateur du ciel profond	Deep Sky Explorer
+Chasseur du ciel austral	Hunter of the Southern Sky
+Cartographe des galaxies	Cartographer of Galaxies
+Commandant de mission	Mission Commander
+Légende de l'espace	Space Legend
+MÉTÉORE !	METEOR!
+SOIN !	HEAL!
+BOUCLIER !	SHIELD!
+GUIDES : + ATTAQUE	GUIDES: + ATTACK
+PILOTES : ENGINS BOOSTÉS	PILOTS: SPACECRAFT BOOSTED
+Explosion solaire	Solar Explosion
+Berceau de la vie	Cradle of Life
+Marées	Tides
+Retour	Return
+Boussole céleste	Celestial Compass
+Le Chasseur	The Hunter
+Collision	Collision
+Sept Sœurs	Seven Sisters
+Œil cosmique	Cosmic Eye
+Renaissance	Rebirth
+Galaxie voisine	Neighbor Galaxy
+Pouponnière d'étoiles	Stellar Nursery
+Éblouissante	Dazzling
+Supernova imminente	Imminent Supernova
+Étoile du Nord	North Star
+Un petit pas	One Small Step
+Équipage	Crew
+Œil de l'espace	Eye in Space
+Poyekhali !	Poyekhali!
+Commandant de l'ISS	ISS Commander
+Premier pas	First Step
+ÉTAGE {0}\nTOUR SANS FIN	FLOOR {0}\nENDLESS TOWER
+BOSS	BOSS
+NIVEAU {0}	LEVEL {0}
+MANCHE {0}	ROUND {0}
+ESQUIVE	DODGE
+RETOUR !	REVIVED!
+SUIVANT	NEXT
+REJOUER	REPLAY
+VICTOIRE !	VICTORY!
+DÉFAITE	DEFEAT
+(1er passage ×3)	(first clear ×3)
++{0} booster	+{0} pack
+Nouveau record : étage {0} !	New record: floor {0}!
+Nouveau titre :\n<color=#FFD24D>« {0} »</color>	New title:\n<color=#FFD24D>“{0}”</color>
+Nouvelle zone : {0} !	New zone: {0}!
+Essaie une autre équipe, ou un autre ordre :\nle Gardien devant, la Pouponnière derrière.\nOuvre des boosters pour trouver des cartes plus fortes.	Try another team, or another order:\nthe Guardian in front, the Nursery behind.\nOpen packs to find stronger cards.
+{0} / {1} PV	{0} / {1} HP
+{0} PV · {1} ATQ	{0} HP · {1} ATK
+Bouclier\n<size=30>dégâts ÷ 2</size>	Shield\n<size=30>damage ÷ 2</size>
+Soin\n<size=30>+20 % de PV</size>	Heal\n<size=30>+20% HP</size>
+Météore\n<size=30>-12 % de PV</size>	Meteor\n<size=30>-12% HP</size>
+K.O.	K.O.
+PASSER	SKIP
+CONTINUER	CONTINUE
+Tour sans fin	Endless Tower
+TOUR SANS FIN	ENDLESS TOWER
+Étage {0}	Floor {0}
+Commencer l'étage 1	Start floor 1
+Zone {0} / {1}   ·   {2} / {3} niveaux	Zone {0} / {1}   ·   {2} / {3} levels
+Bats le boss pour gagner le titre « {0} »	Beat the boss to earn the title “{0}”
+Zone verrouillée\nBats le boss de « {0} »\npour l'ouvrir	Zone locked\nBeat the boss of “{0}”\nto open it
+Titres	Titles
+TITRES	TITLES
+Boss de « {0} » battu	Boss of “{0}” beaten
+Zone « {0} » verrouillée	Zone “{0}” locked
+Bats {0} (niveau 10 de « {1} »)	Beat {0} (level 10 of “{1}”)
+{0} / {1} titres   ·   combats gagnés : {2}   ·   perdus : {3}	{0} / {1} titles   ·   battles won: {2}   ·   lost: {3}
+Boss	Boss
+Boss {0}	Boss {0}
+Niveau {0}	Level {0}
+Choisis jusqu'à 5 cartes : la 1re est devant et prend les coups.	Choose up to 5 cards: the 1st is in front and takes the hits.
+Synergies : {0}	Synergy: {0}
+Pas de synergie (mets des cartes du même type ou du même album)	No synergy (use cards of the same type or album)
+Record : étage {0}	Record: floor {0}
+Pas encore de record	No record yet
+Booster rare	Rare pack
+{0} booster	{0} pack
+{0} poussière	{0} dust
+À gagner : {0}	Reward: {0}
+ennemis +{0} %	enemies +{0}%
+ÉQUIPE	TEAM
+Ton équipe   <size=28><color=#B3B5BF>la carte de gauche est devant</color></size>	Your team   <size=28><color=#B3B5BF>the card on the left is in front</color></size>
+Adversaires	Opponents
+Tes cartes	Your cards
+Équipe conseillée	Suggested team
+Ranger l'équipe	Clear team
+Combattre	Fight
+Tu n'as pas encore de carte :\nouvre des boosters !	You have no cards yet:\nopen some packs!
+Tous les albums	All albums
+{0} cartes sur {1}	{0} of {1} cards
+{0} carte sur {1}	{0} of {1} cards
+Dans ta vitrine : {0}	In your showcase: {0}
+Réserve de boosters pleine	Pack storage full
+Prochain booster dans {0}	Next pack in {0}
+SPÉCIAL  x{0}	SPECIAL  x{0}
+{0} : booster offert	{0}: free pack
+Booster de l'événement déjà ouvert	Event pack already opened
+Il faut {0} cartes différentes pour combattre (tu en as {1})	You need {0} different cards to fight (you have {1})
+Combat débloqué à {0} cartes : {1} / {0}	Battles unlock at {0} cards: {1} / {0}
+Environ 1 carte sur 2 viendra de cet album	About 1 card in 2 will come from this album
+Les cartes viennent de tous les albums	Cards come from all albums
+Ouvrir un booster	Open a pack
+Ouvrir	Open
+Boosters	Packs
+Collection	Collection
+Combat	Battle
+Quiz	Quiz
+Missions	Missions
+BOOSTER  ·  5 CARTES	PACK  ·  5 CARDS
+MISSIONS DU JOUR	DAILY MISSIONS
+Nouvelles missions chaque jour à minuit	New missions every day at midnight
+Cadeau du jour {0} / {1}	Daily gift {0} / {1}
+reviens demain pour la suite	come back tomorrow for more
++{0} poussière et {1} booster	+{0} dust and {1} pack
+PRIS	TAKEN
+PRENDRE	CLAIM
+Ouvre {0} boosters	Open {0} packs
+Gagne {0} combats	Win {0} battles
+Obtiens {0} cartes Stellaire ou mieux	Get {0} Stellar cards or better
+Obtiens {0} cartes : {1}	Get {0} cards: {1}
+1 booster rare	1 rare pack
++{0} poussière d'étoile	+{0} stardust
+un booster de cet album	a pack from this album
+un booster rare	a rare pack
+un booster rare et l'album maîtrisé	a rare pack and the album mastered
+{0} % : {1} !	{0}%: {1}!
+BOOSTER ÉVÉNEMENT\nCarte garantie : {0}	EVENT PACK\nGuaranteed card: {0}
+BOOSTER RARE	RARE PACK
+BOOSTER {0}	PACK: {0}
+Prévient quand ta réserve de boosters est pleine	Tells you when your pack storage is full
+Tes 10 boosters sont prêts !	Your 10 packs are ready!
+Ta réserve est pleine : viens les ouvrir avant d'en perdre.	Your storage is full: come open them before you miss out.
+Glisse ton doigt pour le déchirer	Swipe to tear it open
+Glisse ton doigt sur le booster\npour le déchirer	Swipe across the pack\nto tear it open
+DERNIÈRE CARTE !	LAST CARD!
+CARTE {0} / {1}	CARD {0} / {1}
+Touche la carte pour la retourner	Tap the card to flip it
+Touche pour continuer	Tap to continue
+COLLECTION HYPER DÉBLOQUÉE !	HYPER COLLECTION UNLOCKED!
+NOUVELLE CARTE !	NEW CARD!
+Doublon  ·  +{0} poussière d'étoile	Duplicate  ·  +{0} stardust
+Nouvelle version !	New version!
+BOOSTER OUVERT !	PACK OPENED!
+{0} nouvelles cartes	{0} new cards
+{0} nouvelle carte	{0} new card
+ENCORE !  (x{0})	AGAIN!  (x{0})
+NOUVEAU	NEW
+HYPER	HYPER
+Toutes les cartes	All cards
+{0} / {1} cartes	{0} / {1} cards
+cadeau à {0}%	gift at {0}%
+★ ALBUM MAÎTRISÉ ★	★ ALBUM MASTERED ★
+★ CADEAU	★ GIFT
+Tout	All
+Mes cartes	My cards
+Tri : n°	Sort: no.
+Tri : rareté	Sort: rarity
+Tri : nom	Sort: name
+Tri : récent	Sort: recent
+Page {0} / {1}	Page {0} / {1}
+Chercher…	Search…
+Aucune carte ici pour l'instant…\nOuvre des boosters !	No cards here yet…\nOpen some packs!
+n° {0} / {1}	no. {0} / {1}
+Créer  ·  {0} poussière	Craft  ·  {0} dust
+Pas encore découverte  ·  seulement dans les boosters	Not found yet  ·  only in packs
+Exemplaires : {0}	Copies: {0}
+Prismatiques : {0}	Prismatic: {0}
+Hyper : {0}	Hyper: {0}
+★ Cadre doré ★	★ Golden frame ★
+Cadre doré : {0} / {1} exemplaires	Golden frame: {0} / {1} copies
+Carte pas encore découverte	Card not found yet
+Retirer de l'accueil	Remove from home
+Montrer sur l'accueil	Show on home
+<color=#FF6A6A>Accueil plein ({0} cartes)</color>\nRetire d'abord une carte de l'accueil	<color=#FF6A6A>Home is full ({0} cards)</color>\nRemove a card from home first
+Pas assez de poussière d'étoile !	Not enough stardust!
+Quiz de l'espace	Space Quiz
+Qu'est-ce qu'on voit sur cette photo ?	What is in this photo?
+{0} ?	{0}?
+Encore {0} questions à +{1} poussière	{0} questions left at +{1} dust
+Encore {0} question à +{1} poussière	{0} question left at +{1} dust
+Récompenses du jour finies : tu joues pour le plaisir	Today's rewards are done: you're playing for fun
+Bravo !	Well done!
+Raté !	Missed!
+Question suivante	Next question
+Réglages	Settings
+Musique	Music
+Effets sonores	Sound effects
+Notifications  <size=26><color=#B3B3D9>(10 boosters prêts)</color></size>	Notifications  <size=26><color=#B3B3D9>(10 packs ready)</color></size>
+Cheat mode  <size=26><color=#B4B6C0>(console de debug, boosters gratuits)</color></size>	Cheat mode  <size=26><color=#B4B6C0>(debug console, free packs)</color></size>
+Langue	Language
+Langue : {0}	Language: {0}
+Sauvegarder ma partie	Back up my game
+Récupérer une partie	Restore a game
+Crédits	Credits
+CRÉDITS	CREDITS
+Fais défiler pour tout voir	Scroll to see everything
+FERMER	CLOSE
+Code copié !	Code copied!
+Colle-le tout de suite dans un message à toi-même (WhatsApp, notes, mail...) et garde-le.\n\nIl contient tes {0} cartes d'aujourd'hui. Pense à en refaire un de temps en temps.	Paste it right away into a message to yourself (WhatsApp, notes, email...) and keep it.\n\nIt holds the {0} cards you have today. Remember to make a new one now and then.
+Pas de code trouvé	No code found
+Copie d'abord ton code en entier (il commence par SUPERNOVA1), puis reviens ici.	First copy your whole code (it starts with SUPERNOVA1), then come back here.
+Partie trouvée	Game found
+Elle contient {0} cartes et {1} poussière d'étoile.\n\nElle va remplacer ta partie actuelle ({2} cartes).	It has {0} cards and {1} stardust.\n\nIt will replace your current game ({2} cards).
+Remplacer	Replace
+Annuler	Cancel
+{0} photos	{0} photos
+auteur inconnu	unknown author
+domaine public	public domain
+attribution	attribution
+<size=44><b><color=#FFCD6E>SUPERNOVA TCG</color></b></size>\nUn jeu de collection de cartes de l'espace.\n\n<b><color=#FFCD6E>Création</color></b>\nIdée et création : Antonin Paille\nProgrammation, images et modèles 3D : avec l'aide de Claude (Anthropic)\nMoteur de jeu : Unity 6 — modèle 3D du booster : Blender\nSons : tous fabriqués par le jeu lui-même\nPolice du logo : Bahnschrift (Microsoft)\n\n<b><color=#FFCD6E>Données et photos</color></b>\nInformations des cartes : Wikidata et Wikipédia (phrases écrites pour le jeu)\nPhotos : NASA, ESA, ESO, JAXA, observatoires et astronomes amateurs, via Wikimedia Commons\nLicences : domaine public, CC0, CC BY et CC BY-SA (creativecommons.org/licenses)\nLes photos n'ont pas été modifiées, sauf recadrage et réduction de taille.\n\nCe jeu n'est ni soutenu ni approuvé par la NASA, l'ESA, l'ESO ou une autre agence spatiale.\n\n<b><color=#FFCD6E>Photos des cartes, album par album</color></b>	<size=44><b><color=#FFCD6E>SUPERNOVA TCG</color></b></size>\nA space card collecting game.\n\n<b><color=#FFCD6E>Creation</color></b>\nIdea and creation: Antonin Paille\nProgramming, images and 3D models: with help from Claude (Anthropic)\nGame engine: Unity 6 — 3D pack model: Blender\nSounds: all made by the game itself\nLogo font: Bahnschrift (Microsoft)\n\n<b><color=#FFCD6E>Data and photos</color></b>\nCard information: Wikidata and Wikipedia (sentences written for the game)\nPhotos: NASA, ESA, ESO, JAXA, observatories and amateur astronomers, via Wikimedia Commons\nLicenses: public domain, CC0, CC BY and CC BY-SA (creativecommons.org/licenses)\nThe photos have not been altered, except for cropping and resizing.\n\nThis game is not supported or endorsed by NASA, ESA, ESO or any other space agency.\n\n<b><color=#FFCD6E>Card photos, album by album</color></b>
+Pluie d'étoiles filantes : lève les yeux cette nuit !	Meteor shower: look up tonight!
+QUADRANTIDES	QUADRANTIDS
+PLUTON	PLUTO
+18 février 1930 : découverte de Pluton	February 18, 1930: Pluto is discovered
+URANUS	URANUS
+13 mars 1781 : découverte d'Uranus	March 13, 1781: Uranus is discovered
+GAGARINE	GAGARIN
+12 avril 1961 : premier humain dans l'espace	April 12, 1961: first human in space
+LYRIDES	LYRIDS
+HUBBLE	HUBBLE
+24 avril 1990 : lancement du télescope Hubble	April 24, 1990: the Hubble telescope is launched
+ÊTA AQUARIDES	ETA AQUARIIDS
+Étoiles filantes laissées par la comète de Halley	Shooting stars left by Halley's Comet
+TERECHKOVA	TERESHKOVA
+16 juin 1963 : première femme dans l'espace	June 16, 1963: first woman in space
+APOLLO 11	APOLLO 11
+20 juillet 1969 : premiers pas sur la Lune	July 20, 1969: first steps on the Moon
+PERSÉIDES	PERSEIDS
+VOYAGER 1	VOYAGER 1
+5 septembre 1977 : lancement de Voyager 1	September 5, 1977: Voyager 1 is launched
+SPOUTNIK 1	SPUTNIK 1
+4 octobre 1957 : premier satellite artificiel	October 4, 1957: first artificial satellite
+ORIONIDES	ORIONIDS
+LÉONIDES	LEONIDS
+ISS	ISS
+20 novembre 1998 : premier module de l'ISS	November 20, 1998: first ISS module
+GÉMINIDES	GEMINIDS
+URSIDES	URSIDS
+JAMES-WEBB	JAMES WEBB
+25 décembre 2021 : lancement du télescope James-Webb	December 25, 2021: the James Webb telescope is launched
+Touche ici	Tap here
+Passer le tuto	Skip tutorial
+Suivant	Next
+C'est parti	Let's go
+Jouer	Play
+Bienvenue !	Welcome!
+Ici, tu collectionnes l'espace : plus de 600 cartes avec de vraies photos de planètes, d'étoiles, de galaxies et d'astronautes.\n\nOn te montre tout en une minute.	Here you collect space itself: over 600 cards with real photos of planets, stars, galaxies and astronauts.\n\nWe'll show you everything in one minute.
+Un booster offert	A free pack
+Un booster contient 5 cartes. Dans celui-ci, une carte rare est garantie !	A pack holds 5 cards. This one has a guaranteed rare card!
+Tes 5 premières cartes	Your first 5 cards
+Chaque carte a une rareté, de la plus courante à la plus rare :\n<size=32><b><color=#B8C2DB>Poussière</color></b> < <b><color=#59CCFF>Lunaire</color></b> < <b><color=#FFCC40>Stellaire</color></b> < <b><color=#C766FF>Nébuleuse</color></b> < <b><color=#FF6B38>Supernova</color></b></size>\nPlus une carte est rare, plus elle est forte.	Every card has a rarity, from most common to rarest:\n<size=32><b><color=#B8C2DB>Dust</color></b> < <b><color=#59CCFF>Lunar</color></b> < <b><color=#FFCC40>Stellar</color></b> < <b><color=#C766FF>Nebula</color></b> < <b><color=#FF6B38>Supernova</color></b></size>\nThe rarer a card, the stronger it is.
+Où sont tes cartes ?	Where are your cards?
+Elles sont toutes rangées dans ta collection.	They are all stored in your collection.
+Voici tes cartes	Here are your cards
+Il y a une rangée par rareté, la plus rare en haut.\n\nTouche une carte pour la voir en grand, avec ses infos.	There is one row per rarity, with the rarest at the top.\n\nTap a card to see it large, with its facts.
+La poussière d'étoile	Stardust
+Les cartes avec un « ? » sont celles que tu n'as pas encore.\n\nQuand tu retombes sur une carte que tu as déjà, tu gagnes de la poussière d'étoile. Avec elle, tu peux créer la carte de ton choix : touche un « ? » pour voir son prix.	Cards with a “?” are the ones you don't have yet.\n\nWhen you get a card you already own, you earn stardust. Use it to craft any card you want: tap a “?” to see its price.
+Reviens chaque jour	Come back every day
+Un cadeau et 3 missions t'attendent tous les jours.	A gift and 3 missions are waiting for you every day.
+Ton premier cadeau	Your first gift
+Il grossit chaque jour où tu reviens. Les missions, elles, te donnent des boosters.	It grows every day you come back. Missions give you packs.
+Ton objectif	Your goal
+Réunis 50 cartes différentes pour débloquer le combat.\n\nTu reçois un booster gratuit toutes les 10 minutes, avec 10 boosters en réserve au maximum.	Collect 50 different cards to unlock battles.\n\nYou get a free pack every 10 minutes, with up to 10 packs in storage.
+Combat débloqué !	Battles unlocked!
+Bravo, tu as 50 cartes ! Tu peux maintenant te battre avec elles.	Well done, you have 50 cards! You can now fight with them.
+La carte du ciel	The sky map
+Chaque album est une zone de 10 niveaux, avec un boss à la fin.\n\nCommence par le niveau 1.	Each album is a zone of 10 levels, with a boss at the end.\n\nStart with level 1.
+Ton équipe	Your team
+Il te faut 5 cartes. La première est devant et prend les coups.\n\nCe bouton choisit une bonne équipe pour toi.	You need 5 cards. The first one is in front and takes the hits.\n\nThis button picks a good team for you.
+À l'attaque !	Attack!
+Tes cartes se battent toutes seules, mais tu as un pouvoir à utiliser une seule fois : météore, soin ou bouclier.\n\nChoisis le bon moment !	Your cards fight on their own, but you have one power to use a single time: meteor, heal or shield.\n\nPick the right moment!
+@star:sun	Sun
+@star:sun#	Every second, it turns 4 million tons of matter into light.
+@planet:mercury	Mercury
+@planet:mercury#	You roast by day and freeze by night. No coat is made for that.
+@planet:venus	Venus
+@planet:venus#	Under its acid clouds, it is hotter than a pizza oven.
+@planet:earth	Earth
+@planet:earth#	The only known planet where someone collects planet cards.
+@moon:moon	Moon
+@moon:moon#	Twelve humans have walked on it. Their footprints are still there.
+@planet:mars#	Its red dust hides the tallest volcano in the solar system.
+@moon:phobos#	It gets a little closer to Mars every year. One day, it will break apart.
+@moon:deimos	Deimos
+@moon:deimos#	So small you could cycle around it in a day.
+@dwarf:ceres	Ceres
+@dwarf:ceres#	The queen of the asteroid belt wears bright patches of salt.
+@planet:jupiter#	Its Great Red Spot is a storm wider than Earth.
+@moon:io#	The most volcanic world known: its volcanoes never stop.
+@moon:europa	Europa
+@moon:europa#	Beneath its ice sleeps an ocean bigger than all of Earth's oceans.
+@moon:ganymede	Ganymede
+@moon:ganymede#	The largest moon in the solar system. Bigger than Mercury!
+@moon:callisto#	Covered in craters from top to bottom: nothing has erased its past.
+@planet:saturn	Saturn
+@planet:saturn#	Its rings are made of billions of ice cubes dancing in circles.
+@moon:mimas#	A giant crater makes it look like a movie space station.
+@moon:enceladus	Enceladus
+@moon:enceladus#	Its geysers spray salty water all the way into space.
+@moon:rhea	Rhea
+@moon:rhea#	A ball of ice and rock, as cold as a giant freezer.
+@moon:titan#	It rains methane on lakes of methane. Quite the atmosphere.
+@moon:iapetus	Iapetus
+@moon:iapetus#	One side white as snow, the other black as coal.
+@planet:uranus#	It rolls around the Sun lying on its side, like a marble.
+@moon:miranda#	It is home to a cliff 20 km high. Mind the step.
+@moon:titania#	The largest moon of Uranus is named after a fairy queen.
+@planet:neptune#	The fastest winds in the solar system blow here.
+@moon:triton#	It orbits Neptune backwards. A rebel from somewhere else.
+@dwarf:pluto	Pluto
+@dwarf:pluto#	It is no longer a planet, but its icy heart is plain to see.
+@moon:charon#	So big next to Pluto that the two circle each other as a pair.
+@dwarf:haumea	Haumea
+@dwarf:haumea#	It spins so fast that it has stretched into the shape of a rugby ball.
+@dwarf:makemake	Makemake
+@dwarf:makemake#	Discovered just after Easter, it is named after a god of Easter Island.
+@dwarf:eris	Eris
+@dwarf:eris#	It is the reason Pluto lost its title of planet.
+@moon:amalthea	Amalthea
+@moon:amalthea#	Redder than anything else in the solar system, it races around Jupiter in under 12 hours.
+@moon:hyperion	Hyperion
+@moon:hyperion#	A giant sponge that tumbles at random, never keeping the same rhythm.
+@moon:tethys	Tethys
+@moon:tethys#	Made almost entirely of ice, it is split by a canyon 2,000 km long.
+@moon:dione	Dione
+@moon:dione#	Its ice cliffs shine like chalk lines on a blackboard.
+@moon:phoebe	Phoebe
+@moon:phoebe#	It orbits Saturn backwards: probably a captured traveler.
+@moon:janus#	Every four years, it swaps orbits with its neighbor Epimetheus.
+@moon:epimetheus	Epimetheus
+@moon:epimetheus#	It shares almost the same path as Janus, without ever hitting it.
+@moon:pan#	It looks like a ravioli and sweeps a gap clean in Saturn's rings.
+@moon:atlas#	A flying saucer of ice that gathers dust from the rings.
+@moon:prometheus	Prometheus
+@moon:prometheus#	As it passes, it carves fine waves into Saturn's F ring.
+@moon:pandora	Pandora
+@moon:pandora#	With Prometheus, it guards the F ring like two shepherds with a flock.
+@moon:daphnis#	No bigger than a town, it raises waves over a kilometer high in the rings.
+@moon:helene	Helene
+@moon:helene#	It always travels ahead of Dione on the same path, and never gets caught.
+@moon:ariel#	The brightest of Uranus's moons, scored with long frozen canyons.
+@moon:umbriel#	The darkest of Uranus's large moons wears a mysterious bright ring.
+@moon:oberon	Oberon
+@moon:oberon#	It bears the name of the king of the fairies and a mountain 11 km high.
+@moon:proteus	Proteus
+@moon:proteus#	So dark that it was only found when the Voyager 2 probe flew by.
+@moon:nix#	A little potato of ice that circles Pluto and Charon.
+@moon:dimorphos#	In 2022, the DART probe hit it on purpose to change its path. Mission accomplished.
+@asteroid:vesta#	At the bottom of its largest crater stands a mountain 22 km high.
+@asteroid:pallas#	Its path is so tilted that no probe has gone to see it yet.
+@asteroid:hygiea	Hygiea
+@asteroid:hygiea#	Almost round, it could one day become the smallest dwarf planet.
+@asteroid:gaspra#	The very first asteroid photographed up close by a probe.
+@asteroid:ida#	The first asteroid found to have a moon: tiny Dactyl.
+@asteroid:mathilde#	Black as coal, with craters that are huge for its size.
+@asteroid:eros	Eros
+@asteroid:eros#	The first asteroid a probe ever landed on, in 2001.
+@asteroid:itokawa#	A peanut-shaped pile of rubble. A probe brought some grains of it home.
+@asteroid:ryugu#	A spinning top of black rocks. A pinch of its soil reached Earth in 2020.
+@asteroid:bennu	Bennu
+@asteroid:bennu#	When the probe touched it, its surface gave way like a ball pit.
+@asteroid:lutetia	Lutetia
+@asteroid:lutetia#	It bears the Latin name of Paris, the city where it was discovered.
+@asteroid:steins#	A 5 km cut diamond, passed by Rosetta on the way to its comet.
+@asteroid:didymos#	Its name means "twin": it never travels without its little moon Dimorphos.
+@asteroid:dinkinesh#	We thought it was alone. The Lucy probe found it has a double moon.
+@asteroid:toutatis#	It tumbles through space like a badly thrown ball, with no fixed axis.
+@asteroid:arrokoth#	The most distant object ever visited: two balls stuck together like a snowman.
+@comet:halley	Halley's Comet
+@comet:halley#	It returns every 76 years. See you in 2061: don't be late.
+@comet:hale-bopp#	In 1997, it could be seen with the naked eye for 18 months: a record.
+@comet:67p	Churyumov-Gerasimenko
+@comet:67p#	A duck of ice and dust: the first comet nucleus a robot ever landed on.
+@comet:shoemaker-levy-9#	Broken into 21 pieces, it crashed into Jupiter as the whole world watched.
+@comet:tempel-1#	In 2005, a probe fired a projectile at it to see what was hidden inside.
+@comet:hartley-2#	A little bone of ice that spits jets of carbon dioxide.
+@comet:wild-2#	The Stardust probe flew through its coma and brought its dust back to Earth.
+@comet:borrelly#	A nucleus shaped like a bowling pin, one of the darkest objects in the solar system.
+@comet:hyakutake#	Its tail was nearly four times as long as the distance from Earth to the Sun.
+@comet:mcnaught#	The brightest comet in 40 years, with a fan-shaped tail in the southern sky.
+@comet:neowise#	In July 2020, you could admire it from your garden with the naked eye.
+@comet:tsuchinshan-atlas#	From the distant Oort cloud, it lit up the evening sky in October 2024.
+@comet:borisov#	The first comet known to come from another solar system. It is just passing through.
+@constellation:aql	Aquila
+@constellation:aql#	The eagle of Zeus, with Altair shining like an eye.
+@constellation:and	Andromeda
+@constellation:and#	A princess chained to a rock, hiding the nearest large galaxy to our own.
+@constellation:ara	Ara
+@constellation:ara#	The altar where the gods of Olympus are said to have sworn loyalty.
+@constellation:lib	Libra
+@constellation:lib#	The scales of justice, the only object in the zodiac.
+@constellation:cet	Cetus
+@constellation:cet#	The sea monster that was meant to devour Andromeda.
+@constellation:ari	Aries
+@constellation:ari#	The ram with the golden fleece that Jason sought with the Argonauts.
+@constellation:pyx	Pyxis
+@constellation:pyx#	The sailors' compass, so you never lose your way in the southern sky.
+@constellation:boo	Boötes
+@constellation:boo#	The keeper of the bears, following them around the pole since Antiquity.
+@constellation:cae	Caelum
+@constellation:cae#	The engraver's chisel: a small, discreet constellation of the southern sky.
+@constellation:cha	Chamaeleon
+@constellation:cha#	A little chameleon hiding right next to the south pole of the sky.
+@constellation:cnc#	A discreet crab that keeps the Beehive Cluster in its heart.
+@constellation:cap	Capricornus
+@constellation:cap#	Half goat, half fish: one of the oldest figures in the sky.
+@constellation:car	Carina
+@constellation:car#	The keel of a legendary ship, and Canopus, the 2nd brightest star.
+@constellation:cas	Cassiopeia
+@constellation:cas#	A giant W near the pole, visible all year in the northern sky.
+@constellation:cen	Centaurus
+@constellation:cen#	The centaur that is home to Alpha Centauri, the nearest star system.
+@constellation:cep	Cepheus
+@constellation:cep#	King Cepheus, husband of Cassiopeia and father of Andromeda.
+@constellation:com	Coma Berenices
+@constellation:com#	A queen's hair, offered to the gods and turned into stars.
+@constellation:cvn	Canes Venatici
+@constellation:cvn#	The two dogs of Boötes, hiding the Whirlpool Galaxy.
+@constellation:aur	Auriga
+@constellation:aur#	A charioteer carrying a goat: Capella shines on his shoulder.
+@constellation:col	Columba
+@constellation:col#	The dove that came back to Noah's ark with an olive branch.
+@constellation:cir	Circinus
+@constellation:cir#	The geometer's compass, one of the smallest constellations.
+@constellation:crv	Corvus
+@constellation:crv#	Apollo's crow, punished for telling a lie.
+@constellation:crt	Crater
+@constellation:crt#	Apollo's cup, resting on the back of the Hydra.
+@constellation:cra	Corona Australis
+@constellation:cra#	A crown of stars laid at the feet of Sagittarius.
+@constellation:crb	Corona Borealis
+@constellation:crb#	A half circle of stars: the crown of Princess Ariadne.
+@constellation:cru	Crux
+@constellation:cru#	The smallest of the 88 constellations, and the most famous in the southern sky.
+@constellation:cyg	Cygnus
+@constellation:cyg#	A swan flying along the Milky Way, with Deneb at its tail.
+@constellation:del	Delphinus
+@constellation:del#	A little dolphin leaping out of the Milky Way.
+@constellation:dor	Dorado
+@constellation:dor#	A golden fish that guards the Large Magellanic Cloud.
+@constellation:dra	Draco
+@constellation:dra#	A dragon coiled around the north pole of the sky.
+@constellation:sct	Scutum
+@constellation:sct#	A star-covered shield in honor of a king of Poland.
+@constellation:eri	Eridanus
+@constellation:eri#	A river of stars flowing from Orion to the southern sky.
+@constellation:sge	Sagitta
+@constellation:sge#	A little arrow, shot toward the Eagle.
+@constellation:for	Fornax
+@constellation:for#	A chemist's furnace: this is where Hubble took its deepest photo.
+@constellation:gem	Gemini
+@constellation:gem#	Castor and Pollux, twin brothers shining side by side.
+@constellation:cam	Camelopardalis
+@constellation:cam#	A huge giraffe, so faint you can barely make it out.
+@constellation:cma	Canis Major
+@constellation:cma#	Orion's big dog, with Sirius, the brightest star of the night.
+@constellation:uma	Ursa Major
+@constellation:uma#	Home of the Big Dipper, which points the way to the North Star.
+@constellation:gru	Grus
+@constellation:gru#	A long-necked crane flying through the southern sky.
+@constellation:her	Hercules
+@constellation:her#	The hero of the twelve labors, with the finest star cluster in the north.
+@constellation:hor	Horologium
+@constellation:hor#	A pendulum clock hanging in the southern sky.
+@constellation:hya	Hydra
+@constellation:hya#	A long water snake: the largest of the 88 constellations.
+@constellation:hyi	Hydrus
+@constellation:hyi#	A little water snake slipping between the two Magellanic Clouds.
+@constellation:ind	Indus
+@constellation:ind#	A native hunter, imagined by Dutch navigators.
+@constellation:lac	Lacerta
+@constellation:lac#	A little lizard darting between the Swan and Andromeda.
+@constellation:mon	Monoceros
+@constellation:mon#	A discreet unicorn resting on the winter Milky Way.
+@constellation:lep	Lepus
+@constellation:lep#	A hare hiding at the feet of Orion the hunter.
+@constellation:leo	Leo
+@constellation:leo#	A resting lion whose head draws a backwards question mark.
+@constellation:lup	Lupus
+@constellation:lup#	A wolf that the Centaur holds on the tip of his spear.
+@constellation:lyn#	You need the eyes of a lynx to see this very faint constellation.
+@constellation:lyr	Lyra
+@constellation:lyr#	The lyre of Orpheus, with Vega, one of the brightest stars.
+@constellation:ant	Antlia
+@constellation:ant#	An 18th-century air pump, lost among the southern stars.
+@constellation:mic	Microscopium
+@constellation:mic#	A microscope, the tool that opened up the world of the tiny.
+@constellation:mus	Musca
+@constellation:mus#	A fly just below the Southern Cross.
+@constellation:oct	Octans
+@constellation:oct#	A sailor's instrument that contains the south pole of the sky.
+@constellation:aps	Apus
+@constellation:aps#	The bird of paradise, from the tales of sailors exploring the South.
+@constellation:oph#	The snake bearer, the 13th constellation the Sun passes through.
+@constellation:ori#	The giant hunter, with his belt of three stars in a row.
+@constellation:pav	Pavo
+@constellation:pav#	A peacock spreading its tail in the southern sky.
+@constellation:peg	Pegasus
+@constellation:peg#	The winged horse, easy to spot by its great square of stars.
+@constellation:pic	Pictor
+@constellation:pic#	The painter's easel, where a young star shines inside a disk of dust.
+@constellation:per	Perseus
+@constellation:per#	The hero who cut off Medusa's head and saved Andromeda.
+@constellation:equ	Equuleus
+@constellation:equ#	The little horse, the 2nd smallest constellation in the sky.
+@constellation:cmi	Canis Minor
+@constellation:cmi#	Orion's little dog: just two stars, including bright Procyon.
+@constellation:lmi	Leo Minor
+@constellation:lmi#	The little lion, a cub sleeping near the Great Bear.
+@constellation:vul	Vulpecula
+@constellation:vul#	A little fox that guards the Dumbbell Nebula.
+@constellation:umi	Ursa Minor
+@constellation:umi#	The Little Bear, with the North Star at the tip of its tail.
+@constellation:phe	Phoenix
+@constellation:phe#	The bird that rises from its ashes, in the southern sky.
+@constellation:psa	Piscis Austrinus
+@constellation:psa#	The southern fish, drinking the water poured by Aquarius.
+@constellation:vol	Volans
+@constellation:vol#	A flying fish leaping out of the southern seas.
+@constellation:psc	Pisces
+@constellation:psc#	Two fish tied by a ribbon, swimming through the zodiac.
+@constellation:pup	Puppis
+@constellation:pup#	The stern of the Argonauts' ship, on the Milky Way.
+@constellation:nor	Norma
+@constellation:nor#	The architect's ruler and square, in the southern Milky Way.
+@constellation:ret	Reticulum
+@constellation:ret#	A reticle, the crosshairs of an astronomer's instrument.
+@constellation:sgr	Sagittarius
+@constellation:sgr#	An archer aiming at the heart of our Galaxy.
+@constellation:sco	Scorpius
+@constellation:sco#	A giant scorpion with a red heart: the supergiant Antares.
+@constellation:scl	Sculptor
+@constellation:scl#	The sculptor's workshop, looking away from the Milky Way.
+@constellation:ser	Serpens
+@constellation:ser#	The only constellation cut in two: the snake's head and its tail.
+@constellation:sex	Sextans
+@constellation:sex#	An astronomer's sextant, between the Lion and the Hydra.
+@constellation:men	Mensa
+@constellation:men#	Table Mountain in South Africa: the only mountain in the sky.
+@constellation:tau	Taurus
+@constellation:tau#	A red-eyed bull carrying the Pleiades on its shoulder.
+@constellation:tel	Telescopium
+@constellation:tel#	A telescope in the southern sky: neatly put away, but very faint.
+@constellation:tuc	Tucana
+@constellation:tuc#	A big-billed toucan that guards the Small Magellanic Cloud.
+@constellation:tri	Triangulum
+@constellation:tri#	Three stars in a triangle, and a neighboring spiral galaxy.
+@constellation:tra	Triangulum Australe
+@constellation:tra#	A neat triangle of stars near the south pole.
+@constellation:aqr	Aquarius
+@constellation:aqr#	A water bearer pouring his jug over a whole corner of the sky.
+@constellation:vir	Virgo
+@constellation:vir#	The 2nd largest constellation, full of distant galaxies.
+@constellation:vel	Vela
+@constellation:vel#	The sails of the ship Argo, filled by the southern wind.
+@star:achernar#	"The river's end" spins so fast that it is much wider than it is tall.
+@star:acrux#	The foot of the Southern Cross shines on several flags, including Australia's and Brazil's.
+@star:albireo	Albireo
+@star:albireo#	Through a telescope, a golden star and a blue star side by side: a jewel of the sky.
+@star:alcor#	Long ago, seeing it next to Mizar was a test of good eyesight.
+@star:aldebaran	Aldebaran
+@star:aldebaran#	The red eye of Taurus. The Pioneer 10 probe is heading its way: arrival in 2 million years.
+@star:alioth#	The brightest star of the Big Dipper, in its handle.
+@star:alkaid	Alkaid
+@star:alkaid#	It marks the end of the Big Dipper's handle.
+@star:alnilam#	In the middle of Orion's belt, it shines like hundreds of thousands of Suns.
+@star:alnitak#	The end of Orion's belt, right next to the Horsehead Nebula.
+@star:alpha-centauri	Alpha Centauri
+@star:alpha-centauri#	Our nearest neighbors: two yellow suns dancing together, and little Proxima.
+@star:altair	Altair
+@star:altair#	It spins once every 9 hours, which leaves it quite flattened.
+@star:antares	Antares
+@star:antares#	Its name means "rival of Mars": both have the same red color in the sky.
+@star:arcturus#	In 1933, its light, caught by a telescope, switched on the Chicago World's Fair.
+@star:bellatrix#	"The female warrior" marks the shoulder of Orion, hunter of the winter sky.
+@star:betelgeuse	Betelgeuse
+@star:betelgeuse#	In place of the Sun, it would swallow Mars. One day, it will explode as a supernova.
+@star:canopus#	The second brightest star of the night. Space probes use it to find their way.
+@star:capella#	"The little goat" is really four stars: two yellow giants and two red dwarfs.
+@star:castor#	To the naked eye, a single star. Up close: six suns circling together.
+@star:deneb#	So far away and yet so bright: one of the most luminous stars visible to the naked eye.
+@star:epsilon-eridani#	A young star close by, circled by rings of dust and at least one planet.
+@star:eta-carinae	Eta Carinae
+@star:eta-carinae#	In 1843, it erupted without dying and became one of the brightest stars in the sky.
+@star:barnard	Barnard's Star
+@star:barnard#	The star that moves fastest across our sky: one Moon's width in 180 years.
+@star:tabby	Tabby's Star
+@star:tabby#	Its light sometimes drops by 20% without warning. Some even talked of aliens!
+@star:pistol-star	Pistol Star
+@star:pistol-star#	Hidden near the center of the Milky Way, it shines like more than a million Suns.
+@star:methuselah	Methuselah Star
+@star:methuselah#	One of the oldest stars known: it was already shining soon after the birth of the Universe.
+@star:polaris	North Star
+@star:polaris#	It barely moves in the sky: for centuries, it has shown travelers the way north.
+@star:fomalhaut#	A huge ring of dust surrounds it, like a giant eye set in space.
+@star:gamma-cas#	The middle of Cassiopeia's "W". It spins so fast that it loses gas from its equator.
+@star:hadar#	Together with Alpha Centauri, it points to the Southern Cross.
+@star:mimosa#	It pulses: its light changes ever so slightly every 6 hours.
+@star:mintaka#	Almost exactly on the sky's equator: it can be seen from everywhere on Earth.
+@star:mira#	"The wonderful" disappears and reappears in the sky every 11 months.
+@star:mizar#	The first double star found with a telescope, around 1617. In fact, it is four stars.
+@star:pollux#	Brighter than its twin Castor, and a giant planet circles it.
+@star:procyon#	Its name means "before the dog": it rises just before Sirius.
+@star:proxima-centauri	Proxima Centauri
+@star:proxima-centauri#	The star nearest to the Sun. Yet it is too faint to see with the naked eye.
+@star:r136a1#	The most massive star known, hidden in the Tarantula Nebula.
+@star:regulus	Regulus
+@star:regulus#	The heart of the Lion spins so fast that a little more would tear it apart.
+@star:rho-cas	Rho Cassiopeiae
+@star:rho-cas#	A very rare star: about every 50 years, it throws out as much matter as 10,000 Earths.
+@star:rigel#	Orion's foot shines as brightly as 100,000 Suns put together.
+@star:rs-pup#	It swells and shrinks every 41 days, and its flashes light up the dust around it.
+@star:sirius#	The brightest star of the night. It hides a small companion: a white dwarf.
+@star:spica#	"The ear of wheat": two blue stars that circle each other in 4 days.
+@star:thuban#	When the Egyptians were building the pyramids, this was the North Star.
+@star:uy-scuti#	For a long time the largest star known: hundreds of millions of Suns would fit inside.
+@star:v838-mon#	In 2002, it suddenly flared up, and its flash lit the dust all around it.
+@star:vega	Vega
+@star:vega#	The first star ever photographed, in 1850. In 12,000 years, it will be the North Star.
+@star:vy-cma#	One of the largest stars known: a plane would take nearly 800 years to fly around it.
+@star:wr124#	It spews its gas into space: James Webb photographed these fireworks in 2023.
+@star:zeta-oph	Zeta Ophiuchi
+@star:zeta-oph#	It races through space, pushing a wave of gas ahead of it like the bow of a ship.
+@messier:m1	Crab Nebula
+@messier:m1#	The remains of a star that exploded in 1054. Chinese astronomers saw it in broad daylight.
+@messier:m2#	A ball of 150,000 stars, among the oldest in the Galaxy.
+@messier:m3#	A swarm of half a million stars, all born at about the same time.
+@messier:m4#	One of the globular clusters nearest to us, right next to the star Antares.
+@messier:m5#	At 13 billion years old, it is almost as old as the Universe.
+@messier:m6	Butterfly Cluster
+@messier:m6#	Look closely: its stars form a butterfly with open wings.
+@messier:m7	Ptolemy Cluster
+@messier:m7#	Visible to the naked eye, it was noted by Ptolemy nearly 2,000 years ago.
+@messier:m8	Lagoon Nebula
+@messier:m8#	A star nursery so large that you can see it with the naked eye under a dark sky.
+@messier:m9#	Hidden behind clouds of dust, it looks fainter than it really is.
+@messier:m10#	A city of 100,000 stars circling the center of the Galaxy.
+@messier:m11	Wild Duck Cluster
+@messier:m11#	Its brightest stars form a V, like ducks in flight.
+@messier:m12#	It has lost many of its small stars, torn away by the Milky Way.
+@messier:m13	Hercules Cluster
+@messier:m13#	In 1974, we sent it a radio message. It will arrive in 25,000 years.
+@messier:m14#	A star flared up there in 1938, but no one noticed until 1964.
+@messier:m15#	Its core is so dense that it may be hiding a black hole.
+@messier:m16	Eagle Nebula
+@messier:m16#	Its Pillars of Creation shelter stars being born.
+@messier:m17	Omega Nebula
+@messier:m17#	Also called the Swan Nebula: it looks like a swimming swan.
+@messier:m18#	A small group of young stars, often forgotten among its famous neighbors.
+@messier:m19#	One of the flattest globular clusters, like a slightly squashed ball.
+@messier:m20	Trifid Nebula
+@messier:m20#	Three dark bands cut it into three slices, like a pie.
+@messier:m21#	A cluster of very young stars, born only a few million years ago.
+@messier:m22#	One of the brightest globular clusters in the sky. It hides two black holes.
+@messier:m23#	A group of about a hundred stars, easy to find with binoculars.
+@messier:m24	Sagittarius Star Cloud
+@messier:m24#	A window in the dust: thousands of stars from one arm of our Galaxy.
+@messier:m25#	A cluster bright enough to see with the naked eye, far from city lights.
+@messier:m26#	A small, discreet cluster in Scutum, a constellation created in honor of a king.
+@messier:m27	Dumbbell Nebula
+@messier:m27#	The first planetary nebula discovered: the last breath of a star.
+@messier:m28#	The first globular cluster where a pulsar was found: a star spinning 300 times a second.
+@messier:m29#	Nicknamed the "Cooling Tower" because of its shape.
+@messier:m30#	Over billions of years, its stars have packed together at its center.
+@messier:m31	Andromeda Galaxy
+@messier:m31#	The most distant object visible to the naked eye. In 4.5 billion years, it will collide with our Galaxy.
+@messier:m32#	A small galaxy right beside Andromeda, which probably stole its stars.
+@messier:m33	Triangulum Galaxy
+@messier:m33#	The third largest galaxy in our group, after Andromeda and our own.
+@messier:m34#	A cluster of young stars, pretty through binoculars, in Perseus.
+@messier:m35#	Right beside it hides another, much more distant cluster: NGC 2158.
+@messier:m36#	Its stars are about 25 million years old: babies on the scale of the cosmos.
+@messier:m37#	The richest of the three clusters in Auriga, with more than 500 stars.
+@messier:m38#	Its stars form a tilted cross, or the Greek letter pi.
+@messier:m39#	A close, spread-out cluster, superb through binoculars in Cygnus.
+@messier:m40#	Messier was looking for a nebula. He found... two stars. He kept it anyway.
+@messier:m41#	Just below Sirius, it may already have been known to Aristotle.
+@messier:m42	Orion Nebula
+@messier:m42#	A star nursery visible to the naked eye, in Orion's sword.
+@messier:m43#	A small nebula separated from the great Orion Nebula by a dark lane.
+@messier:m44	Beehive Cluster
+@messier:m44#	A hive of stars visible to the naked eye, known since Antiquity.
+@messier:m45	Pleiades
+@messier:m45#	The Seven Sisters: you can see six or seven with the naked eye, but there are over a thousand.
+@messier:m46#	A planetary nebula lies in front of it, but the two are unrelated.
+@messier:m47#	Messier got its position wrong: it was thought lost for nearly 200 years.
+@messier:m48#	Another cluster "lost" through one of Messier's errors, and found much later.
+@messier:m49#	The brightest galaxy in the Virgo Cluster.
+@messier:m50#	A cluster shaped like a heart, hidden in Monoceros.
+@messier:m51	Whirlpool Galaxy
+@messier:m51#	A perfect spiral holding hands with a small neighboring galaxy.
+@messier:m52#	A rich cluster in Cassiopeia, next door to the Bubble Nebula.
+@messier:m53#	One of the globular clusters farthest from the center of our Galaxy.
+@messier:m54#	It isn't ours: it comes from a small galaxy swallowed by the Milky Way.
+@messier:m55#	A widely spread globular cluster, easy with binoculars from the southern hemisphere.
+@messier:m56#	A modest cluster, wedged between two bright stars of Lyra and Cygnus.
+@messier:m57	Ring Nebula
+@messier:m57#	A ring of gas blown off by a dying star. It looks like a cosmic donut.
+@messier:m58#	One of the few barred spiral galaxies in the Virgo Cluster.
+@messier:m59#	A ball of billions of old stars, in the Virgo Cluster.
+@messier:m60#	A giant galaxy with a small spiral neighbor, NGC 4647.
+@messier:m61#	One of the galaxies where the most supernovae have been seen to explode.
+@messier:m62#	A globular cluster pulled out of shape by the nearby center of the Galaxy.
+@messier:m63	Sunflower Galaxy
+@messier:m63#	Its patchy arms look like the seeds of a sunflower.
+@messier:m64	Black Eye Galaxy
+@messier:m64#	A band of dark dust gives it a black eye.
+@messier:m65#	With M66 and NGC 3628, it forms the famous Leo Triplet.
+@messier:m66#	The largest of the Leo Triplet, slightly warped by its neighbors.
+@messier:m67#	One of the oldest open clusters known: about 4 billion years, like the Sun.
+@messier:m68#	An old cluster in Hydra with almost no metals: matter from the early Universe.
+@messier:m69#	A metal-rich globular cluster, very near the center of the Galaxy.
+@messier:m70#	It was while looking at it that Comet Hale-Bopp was discovered in 1995.
+@messier:m71#	Open cluster or globular cluster? It was long debated. It is globular.
+@messier:m72#	A faint, distant cluster, at the far end of Aquarius.
+@messier:m73#	Four stars that seem to keep each other company... but are really very far apart.
+@messier:m74#	A perfect face-on spiral, nicknamed the Phantom Galaxy because it is so faint.
+@messier:m75#	One of the most tightly packed globular clusters of all.
+@messier:m76	Little Dumbbell
+@messier:m76#	One of the faintest Messier nebulae, nicknamed the Little Dumbbell.
+@messier:m77#	Its core shines like a lighthouse: a giant black hole is devouring matter there.
+@messier:m78#	A nebula that does not shine by itself: it reflects the light of nearby stars.
+@messier:m79#	A globular cluster that may come from a dwarf galaxy swallowed by ours.
+@messier:m80#	In 1860, a star there suddenly shone as brightly as the whole cluster.
+@messier:m81	Bode's Galaxy
+@messier:m81#	A large spiral that is easy to see, discovered by Johann Bode in 1774.
+@messier:m82	Cigar Galaxy
+@messier:m82#	It makes stars about ten times faster than our Galaxy.
+@messier:m83	Southern Pinwheel Galaxy
+@messier:m83#	The Southern Pinwheel: six supernovae have already been seen there.
+@messier:m84#	A galaxy that spits two jets of matter from its center.
+@messier:m85#	The northernmost galaxy of the Virgo Cluster.
+@messier:m86#	It is racing toward us, unlike almost every other galaxy.
+@messier:m87#	Its giant black hole was the first ever photographed, in 2019.
+@messier:m88#	One of the most beautiful spirals in the Virgo Cluster.
+@messier:m89#	An almost perfectly round galaxy.
+@messier:m90#	A spiral that has lost its gas: it hardly makes any more stars.
+@messier:m91#	Messier's last mystery: it was only identified in 1969.
+@messier:m92#	Brighter than you might think, but always outshone by its neighbor M13.
+@messier:m93#	A cluster shaped like an arrowhead, in Puppis.
+@messier:m94#	A galaxy surrounded by two rings, in Canes Venatici.
+@messier:m95#	A barred spiral whose core is circled by a ring of newborn stars.
+@messier:m96#	The brightest of a small group of galaxies in Leo.
+@messier:m97	Owl Nebula
+@messier:m97#	Two dark patches give it big owl eyes.
+@messier:m98#	A spiral seen almost edge-on, racing toward us.
+@messier:m99#	A lopsided spiral, with one arm longer than the other.
+@messier:m100#	One of the largest galaxies in the Virgo Cluster, seen face-on.
+@messier:m101	Pinwheel Galaxy
+@messier:m101#	A huge spiral, almost twice as wide as the Milky Way.
+@messier:m102#	Messier himself doubted he had seen it: people still argue about what it is.
+@messier:m103#	A small cluster in Cassiopeia, the last one added by Messier himself.
+@messier:m104	Sombrero Galaxy
+@messier:m104#	With its ring of dust, it looks like a Mexican hat.
+@messier:m105#	An elliptical galaxy added to the list long after Messier's death.
+@messier:m106#	It has two extra arms, invisible to the eye, seen only in X-rays and radio.
+@messier:m107#	The last globular cluster in the catalog, added in 1947.
+@messier:m108#	An edge-on galaxy, very close to the Owl Nebula in the sky.
+@messier:m109#	The last galaxy on the list, with a neat straight bar at its center.
+@messier:m110#	Andromeda's second little neighbor, the very last addition to the catalog.
+@caldwell:c1#	One of the oldest star clusters in the Galaxy: nearly 7 billion years old.
+@caldwell:c2	Bow Tie Nebula
+@caldwell:c2#	A dying star blew out two wings of gas: meet the cosmic bow tie.
+@caldwell:c3#	A faint, steeply tilted spiral galaxy, seen almost in profile.
+@caldwell:c4	Iris Nebula
+@caldwell:c4#	A blue flower of dust, lit by a star hidden in its heart.
+@caldwell:c5	Hidden Galaxy
+@caldwell:c5#	It would be one of the brightest galaxies in the sky if our own dust did not hide it.
+@caldwell:c6	Cat's Eye Nebula
+@caldwell:c6#	Rings and bubbles of gas, like a cat's eye staring at us.
+@caldwell:c7#	A neighboring spiral galaxy, full of pink regions where stars are born.
+@caldwell:c8#	A small star cluster hidden in the dust clouds of Cassiopeia.
+@caldwell:c9	Cave Nebula
+@caldwell:c9#	A shadow sinks into this glowing cloud, like the mouth of a cave.
+@caldwell:c10#	A swarm of young blue stars, perfect for a small telescope.
+@caldwell:c11	Bubble Nebula
+@caldwell:c11#	A giant star blows so hard that it has inflated a bubble of gas several light-years wide.
+@caldwell:c12	Fireworks Galaxy
+@caldwell:c12#	Ten supernovae exploded there in a century: true fireworks.
+@caldwell:c13	Owl Cluster
+@caldwell:c13#	Two bright stars make the eyes: some see an owl, others see E.T.
+@caldwell:c14	Perseus Double Cluster
+@caldwell:c14#	Two star clusters side by side, visible to the naked eye far from city lights.
+@caldwell:c15	Blinking Planetary
+@caldwell:c15#	Look at it, then beside it: it vanishes and returns, as if it were blinking.
+@caldwell:c16#	A star cluster scattered across Lacerta, small but charming.
+@caldwell:c17#	A small satellite galaxy of Andromeda that no longer makes stars.
+@caldwell:c18#	A dwarf neighbor of Andromeda that still makes a few stars.
+@caldwell:c19	Cocoon Nebula
+@caldwell:c19#	A nest of pink gas at the end of a long dark trail, where stars are hatching.
+@caldwell:c20	North America Nebula
+@caldwell:c20#	Its shape recalls the North American continent, Gulf of Mexico included.
+@caldwell:c21#	An irregular galaxy that makes stars at full speed, like a bonfire.
+@caldwell:c22	Blue Snowball Nebula
+@caldwell:c22#	In a small telescope, it looks like a bluish snowball.
+@caldwell:c23#	Seen exactly edge-on, it looks like our Milky Way viewed from outside.
+@caldwell:c24	Perseus A
+@caldwell:c24#	A giant galaxy whose black hole makes the gas vibrate: the deepest note known in the Universe.
+@caldwell:c25	Intergalactic Wanderer
+@caldwell:c25#	A star cluster so distant that it was thought to be fleeing our galaxy.
+@caldwell:c26#	A galaxy as thin as a blade, seen exactly edge-on.
+@caldwell:c27	Crescent Nebula
+@caldwell:c27#	A giant star blew out this crescent-shaped shell of gas.
+@caldwell:c28#	An old star cluster so spread out that it looks best through binoculars.
+@caldwell:c29#	A large spiral galaxy with a very bright core, in Canes Venatici.
+@caldwell:c30#	It is sometimes nicknamed the twin of our Milky Way.
+@caldwell:c31	Flaming Star Nebula
+@caldwell:c31#	A star thrown out of Orion is crossing this cloud and making it blaze.
+@caldwell:c32	Whale Galaxy
+@caldwell:c32#	A side-on galaxy shaped like a whale, followed by its calf, NGC 4627.
+@caldwell:c33	Eastern Veil Nebula
+@caldwell:c33#	The lacy remains of a star that exploded about 10,000 years ago.
+@caldwell:c34	Western Veil Nebula
+@caldwell:c34#	Nicknamed the Witch's Broom, this lace of gas brushes past a bright star.
+@caldwell:c35#	The biggest galaxy of the Coma Cluster, with a giant black hole in its heart.
+@caldwell:c36#	A spiral with ragged arms, dotted with pink clouds.
+@caldwell:c37#	A discreet star cluster in Vulpecula.
+@caldwell:c38	Needle Galaxy
+@caldwell:c38#	One of the thinnest galaxies in the sky: a needle of light seen edge-on.
+@caldwell:c39	Eskimo Nebula
+@caldwell:c39#	Seen from Earth, it looks like a face framed by a fur hood.
+@caldwell:c40#	A quiet spiral galaxy in the constellation Leo.
+@caldwell:c41#	The star cluster nearest to Earth: it draws the head of Taurus.
+@caldwell:c42#	A globular cluster lost far out in the halo of our galaxy.
+@caldwell:c43	Little Sombrero
+@caldwell:c43#	Seen edge-on, it looks like a small Sombrero Galaxy.
+@caldwell:c44#	A spiral galaxy crossed by a long bar of stars, like a stretched S.
+@caldwell:c45#	A galaxy with a ring of newborn stars all around its core.
+@caldwell:c46	Hubble's Variable Nebula
+@caldwell:c46#	It changes shape within weeks: shadows pass in front of the star that lights it.
+@caldwell:c47#	A tight globular cluster in little Delphinus.
+@caldwell:c48#	A galaxy with a smooth core, surrounded by thin, broken arms.
+@caldwell:c49	Rosette Nebula
+@caldwell:c49#	A huge rose of red gas, with brand-new stars in its heart.
+@caldwell:c50	Rosette Cluster
+@caldwell:c50#	The bright stars that light up the Rosette Nebula.
+@caldwell:c51#	A dwarf galaxy so clean and calm that it is used as a ruler to measure distances.
+@caldwell:c52#	A large elliptical galaxy, round and luminous, in Virgo.
+@caldwell:c53	Spindle Galaxy
+@caldwell:c53#	A side-on galaxy, tapered like a spindle.
+@caldwell:c54#	An old, well-filled star cluster in Monoceros.
+@caldwell:c55	Saturn Nebula
+@caldwell:c55#	With its two handles of gas, it looks like the planet Saturn in a small telescope.
+@caldwell:c56	Skull Nebula
+@caldwell:c56#	Its dark patches form a skull. Perfect for Halloween.
+@caldwell:c57	Barnard's Galaxy
+@caldwell:c57#	A neighboring dwarf galaxy, with pink nebulae like bubbles.
+@caldwell:c58	Caroline's Cluster
+@caldwell:c58#	A star cluster discovered by Caroline Herschel, William's sister.
+@caldwell:c59	Ghost of Jupiter
+@caldwell:c59#	In a small telescope, it is the size of Jupiter, as a bluish ghost.
+@caldwell:c60	Antennae (NGC 4038)
+@caldwell:c60#	Two galaxies in mid-collision, leaving two long antennae of stars behind them.
+@caldwell:c61	Antennae (NGC 4039)
+@caldwell:c61#	The other half of the Antennae crash: billions of stars are born from the accident.
+@caldwell:c62#	A spiral galaxy with a big hole empty of stars on one side.
+@caldwell:c63	Helix Nebula
+@caldwell:c63#	Nicknamed the Eye of God, it is one of the planetary nebulae nearest to us.
+@caldwell:c64	Tau Canis Majoris Cluster
+@caldwell:c64#	A very young cluster gathered around a bright star, Tau Canis Majoris.
+@caldwell:c65	Sculptor Galaxy
+@caldwell:c65#	A dusty galaxy making stars at top speed, visible with binoculars.
+@caldwell:c66#	A globular cluster so distant that it may come from another galaxy.
+@caldwell:c67#	A barred galaxy with a ring of fire around its black hole.
+@caldwell:c68#	A fan-shaped nebula that changes brightness with its star, R Coronae Australis.
+@caldwell:c69	Butterfly Nebula
+@caldwell:c69#	Two wings of scorching gas around one of the hottest stars known.
+@caldwell:c70#	A neighboring spiral galaxy seen almost face-on, like a fainter Milky Way.
+@caldwell:c71#	A very rich cluster of over 300 stars, in Puppis.
+@caldwell:c72#	A galaxy seen almost edge-on, among the nearest to us.
+@caldwell:c73#	A very tight globular cluster, known for its bursts of X-rays.
+@caldwell:c74	Southern Ring Nebula
+@caldwell:c74#	A shell of gas blown off by a double star. The Webb telescope saw amazing details in it.
+@caldwell:c75#	A large star cluster in the tail of Scorpius.
+@caldwell:c76#	A cluster of bright young blue stars in the heart of Scorpius.
+@caldwell:c77#	A galaxy barred with dust, spitting giant jets from its black hole.
+@caldwell:c78#	A bright globular cluster in Corona Australis.
+@caldwell:c79#	A globular cluster that orbits our galaxy backwards.
+@caldwell:c80	Omega Centauri
+@caldwell:c80#	The largest star cluster in the Milky Way: about 10 million stars.
+@caldwell:c81#	An old globular cluster in Ara.
+@caldwell:c82#	A young star cluster that lights up the nebula next door.
+@caldwell:c83#	A side-on spiral galaxy that hides an active black hole beneath its dust.
+@caldwell:c84#	A globular cluster right next to a bright star of Centaurus.
+@caldwell:c85#	A star cluster visible to the naked eye in the southern sky.
+@caldwell:c86#	One of the two globular clusters nearest to us.
+@caldwell:c87#	A distant globular cluster in Horologium.
+@caldwell:c88#	A star cluster on the border between Circinus and Lupus.
+@caldwell:c89#	A star cluster gathered around a pulsing star, S Normae.
+@caldwell:c90#	A small, round, blue planetary nebula in Carina.
+@caldwell:c91	Wishing Well Cluster
+@caldwell:c91#	Its stars twinkle like coins tossed to the bottom of a well.
+@caldwell:c92	Carina Nebula
+@caldwell:c92#	A huge star nursery, four times larger than the Orion Nebula.
+@caldwell:c93#	One of the brightest globular clusters in the sky, in Pavo.
+@caldwell:c94	Jewel Box
+@caldwell:c94#	Blue stars and a red one, like gems in a case.
+@caldwell:c95#	A star cluster visible with binoculars, in Triangulum Australe.
+@caldwell:c96	Southern Beehive
+@caldwell:c96#	A bright cluster visible to the naked eye, nicknamed the Southern Beehive.
+@caldwell:c97	Pearl Cluster
+@caldwell:c97#	A star cluster that shines like a string of pearls.
+@caldwell:c98#	A small cluster sitting on the edge of the Coalsack.
+@caldwell:c99	Coalsack
+@caldwell:c99#	A black patch in the Milky Way: dust that blocks the light of the stars.
+@caldwell:c100	Running Chicken Nebula
+@caldwell:c100#	Some see a chicken in full flight. Its stars are all young.
+@caldwell:c101#	A large spiral galaxy that closely resembles our Milky Way.
+@caldwell:c102	Southern Pleiades
+@caldwell:c102#	A bright cluster visible to the naked eye, the southern cousin of the Pleiades.
+@caldwell:c103	Tarantula Nebula
+@caldwell:c103#	The largest star nursery in our neighborhood, in the Large Magellanic Cloud.
+@caldwell:c104#	A globular cluster sitting right in front of the Small Magellanic Cloud.
+@caldwell:c105#	A globular cluster veiled by dust, in Musca.
+@caldwell:c106	47 Tucanae
+@caldwell:c106#	The second brightest globular cluster in the sky, visible to the naked eye.
+@caldwell:c107#	A distant globular cluster in Apus.
+@caldwell:c108#	A faint globular cluster hidden behind a band of dust.
+@caldwell:c109#	The southernmost planetary nebula in the catalog, in Chamaeleon.
+@ngc:281	Pac-Man Nebula
+@ngc:281#	A wide-open mouth of pink gas: like a Pac-Man ready to eat the stars.
+@ngc:290#	A jewel box of blue stars in the Small Magellanic Cloud.
+@ngc:292	Small Magellanic Cloud
+@ngc:292#	A small neighboring galaxy, visible to the naked eye from the southern hemisphere.
+@ngc:346#	The brightest cradle of stars in the Small Magellanic Cloud.
+@ngc:404	Mirach's Ghost
+@ngc:404#	Right beside the star Mirach, it vanishes in its light: Mirach's Ghost.
+@ngc:520#	Two galaxies in mid-collision, mixed into a single twisted cloud.
+@ngc:602#	Young stars in a nest of gas, on the edge of the Small Magellanic Cloud.
+@ngc:604#	A star-forming region so large that we can see it in another galaxy.
+@ngc:1232#	A huge face-on spiral galaxy, with a small companion moving closer.
+@ngc:1277#	A fossil galaxy: its stars have hardly changed for billions of years.
+@ngc:1300#	The perfect barred spiral galaxy: a bar of stars and two great arms.
+@ngc:1313#	A twisted galaxy in the middle of a burst of star births.
+@ngc:1316#	A giant galaxy that has swallowed others and emits radio waves.
+@ngc:1333#	A nest of dust where hundreds of baby stars are being born.
+@ngc:1365	Great Barred Spiral
+@ngc:1365#	The great barred spiral galaxy of Fornax, twice as wide as ours.
+@ngc:1433#	A barred galaxy with an inner ring, like an eye staring at us.
+@ngc:1491#	A wave of gas lit by a single giant star, at the edge of a dark cloud.
+@ngc:1499	California Nebula
+@ngc:1499#	It is shaped like California, but it is 100 light-years long.
+@ngc:1512#	A blue ring of brand-new stars surrounds its golden heart.
+@ngc:1514	Crystal Ball Nebula
+@ngc:1514#	A crystal ball of gas, with a double star at its center.
+@ngc:1535	Cleopatra's Eye
+@ngc:1535#	A blue eye circled by a halo: it is called Cleopatra's Eye.
+@ngc:1566	Spanish Dancer Galaxy
+@ngc:1566#	Its arms swirl like the dress of a Spanish dancer.
+@ngc:1569#	A dwarf galaxy with a fever: it makes stars at full speed.
+@ngc:1579	Northern Trifid
+@ngc:1579#	A little cousin of the Trifid, red and blue, hidden in Perseus.
+@ngc:1672#	A barred spiral galaxy, dotted with pink regions where stars are born.
+@ngc:1808#	A spiral galaxy whose core is bubbling with newborn stars.
+@ngc:1850#	A young, bright double cluster in the Large Magellanic Cloud.
+@ngc:1866#	A young, tight cluster, like a ball of diamonds in the Large Magellanic Cloud.
+@ngc:1999#	A black hole in the gas? No: a keyhole-shaped gap, empty of dust.
+@ngc:2022#	A small ring of gas lost in Orion, far from the great nebulae.
+@ngc:2023#	A blue bubble of dust, lit by a young star in Orion.
+@ngc:2024	Flame Nebula
+@ngc:2024#	Right next to the Horsehead, a fire of gas crossed by dark veins.
+@ngc:2080	Ghost Head Nebula
+@ngc:2080#	A nebula in the Large Magellanic Cloud that looks like a ghost's head.
+@ngc:2158#	A distant, tight cluster right next to the cluster M35.
+@ngc:2174	Monkey Head Nebula
+@ngc:2174#	From afar, this nebula in Orion looks like a monkey in profile.
+@ngc:2207#	Two galaxies starting to brush past each other, like two eyes in the night.
+@ngc:2264	Christmas Tree Cluster
+@ngc:2264#	A cluster shaped like a Christmas tree, with a dark cone at the top.
+@ngc:2346#	A double star blew out two wings of gas: a butterfly in Monoceros.
+@ngc:2359	Thor's Helmet
+@ngc:2359#	A furious star blew out this winged helmet worthy of a Viking god.
+@ngc:2371#	Two lobes of gas on either side of a dying star, like a peanut.
+@ngc:2440#	At its center burns one of the hottest stars ever measured.
+@ngc:2442	Fishhook Galaxy
+@ngc:2442#	An arm bent like a hook, warped by an old encounter.
+@ngc:2467#	A mix of young clusters and glowing gas, deep in Puppis.
+@ngc:2683	UFO Galaxy
+@ngc:2683#	Seen almost in profile, it looks like a flying saucer.
+@ngc:2808#	A globular cluster where three generations of stars live together.
+@ngc:2818#	A planetary nebula lost inside a star cluster, or just in front of it?
+@ngc:2841#	Arms full of little tufts of gas around a calm yellow core.
+@ngc:2899#	Two very delicate wings of red gas, sculpted by a fading star.
+@ngc:2997#	A large face-on spiral, its core circled by a necklace of clusters.
+@ngc:3077#	A small galaxy shaken by its big neighbors, M81 and M82.
+@ngc:3184#	A face-on spiral where several supernovae have already been seen.
+@ngc:3310#	It must have swallowed a small galaxy: its core forms stars at top speed.
+@ngc:3314#	Two perfectly aligned galaxies: one is seen through the other.
+@ngc:3324	Cosmic Cliffs
+@ngc:3324#	The James Webb telescope saw cliffs of gas here, several light-years high.
+@ngc:3521#	A fluffy spiral with many short arms.
+@ngc:3576	Statue of Liberty Nebula
+@ngc:3576#	A cloud of glowing gas that recalls the Statue of Liberty, torch raised.
+@ngc:3603#	One of the most massive clusters in our Galaxy, surrounded by the gas it lights up.
+@ngc:3628	Hamburger Galaxy
+@ngc:3628#	Seen edge-on, with its band of dust, it looks like a hamburger.
+@ngc:3918	Blue Planetary Nebula
+@ngc:3918#	A small blue bubble that is easily mistaken for a planet in a telescope.
+@ngc:4013#	Seen perfectly edge-on, cut in two by a line of dust.
+@ngc:4151	Eye of Sauron
+@ngc:4151#	Its core shines like an eye around a black hole devouring gas.
+@ngc:4414#	A fluffy galaxy with no clear arms, like a cotton cloud.
+@ngc:4567	Siamese Twins
+@ngc:4567#	Two galaxies stuck together: they are called the Siamese Twins.
+@ngc:4622	Backward Galaxy
+@ngc:4622#	A galaxy that seems to spin the wrong way, its arms pointing in the wrong direction.
+@ngc:4656	Hockey Stick Galaxy
+@ngc:4656#	Bent by its neighbor, it has taken the shape of a hockey stick.
+@ngc:4676	Mice Galaxies
+@ngc:4676#	Two galaxies stretching out long tails: they are called the Mice.
+@ngc:4993#	Two neutron stars collided here: we even detected their gravitational waves.
+@ngc:5189#	A dying double star drew this spiral of gas.
+@ngc:5195#	The little neighbor that the Whirlpool Galaxy is tugging by the arm.
+@ngc:5253#	A small dwarf galaxy that makes giant star clusters.
+@ngc:5315#	A dying star surrounded by hot gas, like a flower with blue petals.
+@ngc:5474#	A dwarf galaxy pulled out of shape by its big neighbor, the Pinwheel Galaxy.
+@ngc:5907	Splinter Galaxy
+@ngc:5907#	An edge-on galaxy so thin that it looks like a splinter of light.
+@ngc:6153#	A barely visible bubble of gas, hidden behind the dust of Scorpius.
+@ngc:6164#	An enormous star blew two lobes of gas around itself, like wings.
+@ngc:6188	Dragons of Ara
+@ngc:6188#	The winds of young stars are carving two dragons of gas facing each other.
+@ngc:6210	Turtle Nebula
+@ngc:6210#	A turtle of blue gas, born from the last breath of a Sun-like star.
+@ngc:6240#	Two merging galaxies, with two giant black holes at the center.
+@ngc:6334	Cat's Paw Nebula
+@ngc:6334#	Four pink clouds form the print of a giant cat, in Scorpius.
+@ngc:6357	Lobster Nebula
+@ngc:6357#	A nursery of giant stars, also nicknamed "War and Peace".
+@ngc:6369	Little Ghost Nebula
+@ngc:6369#	A little ghost of gas, almost invisible in an amateur telescope.
+@ngc:6537	Red Spider Nebula
+@ngc:6537#	A dying star has spun a red web of gas: meet the Spider.
+@ngc:6559#	A corner of the Milky Way where red gas, blue dust and darkness mix.
+@ngc:6572#	A small green pearl shining brightly in Ophiuchus.
+@ngc:6751	Glowing Eye Nebula
+@ngc:6751#	A big eye of gas that seems to watch us from the constellation Aquila.
+@ngc:6781#	A ring of red and golden gas, like a ring dropped into Aquila.
+@ngc:6791#	One of the oldest and most metal-rich open clusters in the Galaxy.
+@ngc:6814#	A beautiful face-on spiral with a very active black hole at its center.
+@ngc:6820#	Dark pillars of gas point toward the stars that are eating them away.
+@ngc:6872	Condor Galaxy
+@ngc:6872#	One of the largest spiral galaxies known, stretched like a condor in flight.
+@ngc:6886#	A small, round, distant nebula in the discreet constellation Sagitta.
+@ngc:6914#	A small cloud of blue dust lost among the great red clouds of Cygnus.
+@ngc:7008	Fetus Nebula
+@ngc:7008#	A nebula shaped like a curled-up baby, in Cygnus.
+@ngc:7026	Cheeseburger Nebula
+@ngc:7026#	A dying star spat out two jets of gas, like a cosmic cheeseburger.
+@ngc:7027#	One of the youngest planetary nebulae known: only 600 years old.
+@ngc:7129#	A bluish rose of dust, lit by a family of young stars.
+@ngc:7320	Stephan's Quintet (NGC 7320)
+@ngc:7320#	A member of Stephan's Quintet, it is actually much closer than the other four.
+@ngc:7354#	A shell of gas with jets shooting in two directions.
+@ngc:7380	Wizard Nebula
+@ngc:7380#	A wizard of gas and dust, with a pointed hat, guards a young cluster.
+@ngc:7538#	A cocoon of gas where some of the heaviest stars in the Galaxy are born.
+@ngc:7714#	A spiral galaxy warped by a passing neighbor, with a ring of stars.
+@ngc:7742	Fried Egg Galaxy
+@ngc:7742#	A ring of blue stars around a yellow core: a cosmic fried egg.
+@ngc:7789	Caroline's Rose
+@ngc:7789#	Its stars trace the petals of a rose: Caroline's Rose.
+@ngc:7793#	A fluffy spiral galaxy close by, in Sculptor.
+@ngc:7822#	Mountains of gas eroded by hot stars, in Cepheus.
+@explo:sputnik-1	Sputnik 1
+@explo:sputnik-1#	The very first artificial satellite. Its "beep-beep" went around the world in 1957.
+@explo:sputnik-2	Sputnik 2
+@explo:sputnik-2#	On board was the dog Laika, the first living being sent into orbit.
+@explo:explorer-1#	The first American satellite. It discovered Earth's radiation belts.
+@explo:vostok-1#	Yuri Gagarin made the first trip around the Earth in it, in 108 minutes.
+@explo:apollo-8#	The first humans to circle the Moon. They photographed an Earthrise.
+@explo:apollo-11#	"One small step for man..." The first steps on the Moon, in July 1969.
+@explo:apollo-13#	"Houston, we've had a problem." An explosion, but the whole crew came home alive.
+@explo:apollo-lm	Apollo Lunar Module
+@explo:apollo-lm#	It landed twelve astronauts on the Moon. Its walls were almost as thin as paper.
+@explo:lunar-rover	Apollo Lunar Rover
+@explo:lunar-rover#	An electric car on the Moon! Three of them are still up there.
+@explo:space-shuttle	Space Shuttle
+@explo:space-shuttle#	It took off like a rocket and landed like a plane.
+@explo:soyuz-spacecraft	Soyuz Spacecraft
+@explo:soyuz-spacecraft#	In service since 1967: no crewed spacecraft has flown more often.
+@explo:crew-dragon#	The first private company spacecraft to take astronauts to the ISS.
+@explo:orion	Orion Spacecraft
+@explo:orion#	The spacecraft meant to take humans around the Moon again.
+@explo:artemis-1#	In 2022, the Orion spacecraft circled the Moon with mannequins on board.
+@explo:shenzhou-5#	In 2003, Yang Liwei became the first Chinese astronaut in space.
+@explo:salyut-1	Salyut 1
+@explo:salyut-1#	The very first space station, launched in 1971.
+@explo:skylab#	The first American station. It fell back onto Australia in 1979.
+@explo:mir#	It circled the Earth for 15 years. One cosmonaut stayed there 437 days in a row.
+@explo:iss	ISS Space Station
+@explo:iss#	As big as a football field, it circles the Earth in 90 minutes.
+@explo:tiangong	Tiangong Station
+@explo:tiangong#	The Chinese space station, shaped like a T and inhabited since 2021.
+@explo:r7#	The first intercontinental missile, turned into the rocket that launched Sputnik.
+@explo:saturn-v#	The rocket of the Apollo missions, as tall as a 36-story building.
+@explo:soyuz-rocket	Soyuz Rocket
+@explo:soyuz-rocket#	The most launched rocket family in history: over 1,900 flights.
+@explo:ariane-5#	The European rocket that launched the James Webb telescope.
+@explo:ariane-6#	The new European rocket, which took over from Ariane 5 in 2024.
+@explo:falcon-9#	Its first stage comes back and lands by itself, so it can fly again.
+@explo:falcon-heavy#	On its first flight, it sent a red car into space.
+@explo:starship#	The largest rocket ever built. SpaceX wants to send it to Mars.
+@explo:sls#	NASA's giant rocket, which launched the Artemis I mission to the Moon.
+@explo:long-march-5	Long March 5
+@explo:long-march-5#	China's most powerful rocket. It launched the Zhurong rover to Mars.
+@explo:hubble	Hubble Telescope
+@explo:hubble#	Since 1990, it has sent us more beautiful images of the sky than any seen before.
+@explo:jwst	James Webb Telescope
+@explo:jwst#	Its 6.5 m golden mirror sees the light of the very first galaxies.
+@explo:spitzer	Spitzer Telescope
+@explo:spitzer#	It saw the heat of stars and planets, thanks to infrared light.
+@explo:chandra	Chandra Telescope
+@explo:chandra#	It watches the sky in X-rays: black holes and exploding stars.
+@explo:kepler	Kepler Telescope
+@explo:kepler#	It discovered over 2,600 planets around other stars.
+@explo:tess#	It watches almost the whole sky to find planets close to us.
+@explo:gaia#	It measured the position of nearly two billion stars.
+@explo:planck#	It photographed the oldest light in the Universe.
+@explo:herschel	Herschel Telescope
+@explo:herschel#	Its 3.5 m mirror was the largest in space until James Webb.
+@explo:euclid#	It is mapping the dark Universe: dark matter and dark energy.
+@explo:soho#	It has watched the Sun since 1995 and discovered thousands of comets.
+@explo:luna-2#	The first human-made object to touch the Moon, in 1959.
+@explo:luna-9#	The first craft to land softly on the Moon, in 1966.
+@explo:mariner-4#	It took the first close-up photos of Mars, in 1965.
+@explo:mariner-10#	The first probe to visit Mercury.
+@explo:venera-7#	The first craft to send signals from the ground of another planet: Venus.
+@explo:pioneer-10#	The first probe to cross the asteroid belt and visit Jupiter.
+@explo:pioneer-11#	The first probe to fly past Saturn, in 1979.
+@explo:voyager-1#	The most distant human-made object. It carries a golden record with sounds of Earth.
+@explo:voyager-2#	The only probe to have visited Uranus and Neptune.
+@explo:giotto#	It skimmed past the heart of Halley's Comet in 1986.
+@explo:galileo#	The first probe to orbit Jupiter.
+@explo:ulysses#	The first probe to fly over the poles of the Sun.
+@explo:cassini#	For 13 years it explored Saturn, then dived into it in 2017.
+@explo:messenger#	The first probe to orbit Mercury.
+@explo:new-horizons#	It traveled for 9 years to finally show us the true face of Pluto.
+@explo:rosetta#	It followed a comet for two years: a first.
+@explo:philae#	The first robot to land on a comet. It bounced twice before stopping.
+@explo:dawn#	The only probe to have orbited two worlds: Vesta, then Ceres.
+@explo:juno#	It orbits Jupiter and looks beneath its clouds.
+@explo:hayabusa2#	It brought grains of the asteroid Ryugu back to Earth.
+@explo:osiris-rex#	It brought dust from the asteroid Bennu back to Earth in 2023.
+@explo:parker#	The fastest human-made object: it skims the Sun at over 600,000 km/h.
+@explo:bepicolombo#	A European and Japanese mission on its way to Mercury.
+@explo:dart#	In 2022, it hit an asteroid on purpose to change its course. It worked!
+@explo:juice#	It is off to study Jupiter's icy moons, which may hide oceans.
+@explo:europa-clipper#	It will fly past the moon Europa to find out whether life could exist there.
+@explo:lunokhod-1#	The first remote-controlled robot to drive on another world, in 1970.
+@explo:viking-1#	The first lander to work for a long time on Mars: over six years.
+@explo:sojourner#	The first rover on Mars, in 1997. It was the size of a microwave oven.
+@explo:spirit#	Planned for 90 days, it drove on Mars for six years.
+@explo:opportunity#	Planned for 90 days, it explored Mars for nearly 15 years.
+@explo:curiosity#	A laboratory the size of a car, driving on Mars since 2012.
+@explo:insight#	It listened to earthquakes... on Mars.
+@explo:perseverance#	It collects Martian rocks that we hope to bring back to Earth one day.
+@explo:ingenuity#	The first helicopter to fly on another planet.
+@explo:zhurong#	The first Chinese rover on Mars, in 2021.
+@explo:chandrayaan-3#	In 2023, India landed near the Moon's south pole: a first.
+@astronaut:gagarin	Yuri Gagarin
+@astronaut:gagarin#	On April 12, 1961, he became the first human in space: 108 minutes around the Earth.
+@astronaut:titov	Gherman Titov
+@astronaut:titov#	The second man in orbit, he was the first to sleep in space... and to get space sick.
+@astronaut:shepard#	The first American in space, he later played golf on the Moon.
+@astronaut:glenn#	The first American in orbit in 1962, he returned to space at the age of 77.
+@astronaut:tereshkova	Valentina Tereshkova
+@astronaut:tereshkova#	In 1963, she became the first woman in space, alone on board for three days.
+@astronaut:leonov	Alexei Leonov
+@astronaut:leonov#	The first to float in the void, in 1965. His swollen suit nearly kept him from getting back in.
+@astronaut:ed-white#	The first American to walk in space. He didn't want to come back in.
+@astronaut:armstrong#	"One small step for man..." The first to walk on the Moon, in July 1969.
+@astronaut:aldrin#	The second man on the Moon, a few minutes after Neil Armstrong.
+@astronaut:collins#	While others walked on the Moon, he circled it alone, more isolated than any human before him.
+@astronaut:lovell#	Commander of Apollo 13: he brought his crew home alive after a tank exploded.
+@astronaut:borman#	Commander of Apollo 8, the first crewed flight around the Moon.
+@astronaut:anders#	He took the "Earthrise" photo from lunar orbit at Christmas 1968.
+@astronaut:conrad#	The third man on the Moon, he joked about his height as he jumped off the ladder.
+@astronaut:bean#	The fourth man on the Moon, he became a painter and slipped moon dust into his canvases.
+@astronaut:young#	He walked on the Moon, then commanded the very first space shuttle flight.
+@astronaut:duke#	The youngest to walk on the Moon, at 36. He left a photo of his family there.
+@astronaut:cernan#	The last man to have walked on the Moon, in December 1972.
+@astronaut:schmitt#	The only geologist to have walked on the Moon. He knew which rocks to pick up.
+@astronaut:savitskaya	Svetlana Savitskaya
+@astronaut:savitskaya#	The first woman to walk in space, in 1984.
+@astronaut:chretien#	The first French person in space, in 1982, aboard a Soviet station.
+@astronaut:sally-ride#	The first American woman in space, in 1983, aboard the shuttle Challenger.
+@astronaut:bluford#	The first African American in space, in 1983.
+@astronaut:merbold#	The first European Space Agency astronaut, in 1983.
+@astronaut:musgrave#	He flew on all five space shuttles and helped repair Hubble.
+@astronaut:mccandless#	In 1984, he drifted away from the shuttle with no tether at all, in a jet-powered chair.
+@astronaut:sharma#	The first Indian in space. Seen from above, he said India was "the best in the world".
+@astronaut:polyakov	Valeri Polyakov
+@astronaut:polyakov#	The all-time record: 437 days in a row in space, aboard the Mir station.
+@astronaut:krikalev	Sergei Krikalev
+@astronaut:krikalev#	He left the USSR in 1991 and came back to Earth in another country: Russia.
+@astronaut:jemison#	The first African American woman in space, in 1992. She is also a doctor and a dancer.
+@astronaut:eileen-collins#	The first woman to pilot, then to command, a space shuttle.
+@astronaut:hadfield#	He sang and played guitar on the ISS in a video seen millions of times.
+@astronaut:haignere#	The first French woman in space, in 1996. She is also a doctor.
+@astronaut:wakata#	The first Japanese person to command the International Space Station, in 2014.
+@astronaut:scott-kelly#	Almost a year on the ISS while his twin brother stayed on Earth, to compare.
+@astronaut:tito#	The first space tourist, in 2001. His ticket cost 20 million dollars.
+@astronaut:whitson#	Nearly 700 days in space in total: the record for an American.
+@astronaut:yang-liwei#	The first Chinese person in space, in 2003, aboard Shenzhou 5.
+@astronaut:wang-yaping#	She taught physics live from space to millions of students.
+@astronaut:cristoforetti#	The first European woman to command the ISS. She drank the first espresso in space there.
+@astronaut:gerst#	He spent 362 days in space and commanded the ISS in 2018.
+@astronaut:peake#	He ran the London Marathon on the ISS treadmill.
+@astronaut:pesquet#	The French astronaut who has spent the most time in space. He commanded the ISS in 2021.
+@astronaut:koch#	328 days in a row in space, and the first all-female spacewalk.
+@astronaut:hurley#	He piloted the last shuttle flight in 2011, then the first crewed flight of Crew Dragon.
+@astronaut:isaacman#	He led the first all-civilian crew, then the first private spacewalk.
+1 392 700 km	1,392,700 km
+5 500 °C	5,500 °C
+4,6 milliards d'années	4.6 billion years
+58 millions de km	58 million km
+4 879 km	4,879 km
+88 jours	88 days
+108 millions de km	108 million km
+12 104 km	12,104 km
+465 °C	465 °C
+150 millions de km	150 million km
+12 742 km	12,742 km
+1	1
+384 400 km	384,400 km
+3 474 km	3,474 km
+1969	1969
+228 millions de km	228 million km
+6 779 km	6,779 km
+2	2
+22 km	22 km
+7 h 39	7 h 39
+1877	1877
+12 km	12 km
+30 h	30 h
+414 millions de km	414 million km
+940 km	940 km
+1801	1801
+778 millions de km	778 million km
+139 820 km	139,820 km
+plus de 90	over 90
+3 643 km	3,643 km
+plus de 400	over 400
+1610	1610
+3 122 km	3,122 km
+-160 °C	-160 °C
+5 268 km	5,268 km
+4 821 km	4,821 km
+4 milliards d'années	4 billion years
+1,43 milliard de km	1.43 billion km
+116 460 km	116,460 km
+plus de 270	over 270
+396 km	396 km
+130 km	130 km
+1789	1789
+504 km	504 km
+-200 °C	-200 °C
+1 527 km	1,527 km
+1672	1672
+5 150 km	5,150 km
+1655	1655
+1 469 km	1,469 km
+1671	1671
+2,87 milliards de km	2.87 billion km
+50 724 km	50,724 km
+98°	98°
+472 km	472 km
+environ 20 km	about 20 km
+1948	1948
+1 577 km	1,577 km
+1787	1787
+4,5 milliards de km	4.5 billion km
+49 244 km	49,244 km
+jusqu'à 2 100 km/h	up to 2,100 km/h
+2 707 km	2,707 km
+-235 °C	-235 °C
+1846	1846
+5,9 milliards de km	5.9 billion km
+2 377 km	2,377 km
+1930	1930
+1 212 km	1,212 km
+19 600 km	19,600 km
+1978	1978
+6,5 milliards de km	6.5 billion km
+3 h 55	3 h 55
+2004	2004
+6,8 milliards de km	6.8 billion km
+environ 1 430 km	about 1,430 km
+2005	2005
+10 milliards de km	10 billion km
+2 326 km	2,326 km
+167 km	167 km
+11 h 57	11 h 57
+1892	1892
+270 km	270 km
+21 jours	21 days
+1848	1848
+1 062 km	1,062 km
+1 jour 21 h	1 day 21 h
+1684	1684
+1 123 km	1,123 km
+2 jours 18 h	2 days 18 h
+213 km	213 km
+550 jours	550 days
+1899	1899
+179 km	179 km
+16 h 41	16 h 41
+1966	1966
+116 km	116 km
+16 h 40	16 h 40
+28 km	28 km
+13 h 48	13 h 48
+1990	1990
+29 km	29 km
+14 h 27	14 h 27
+1980	1980
+86 km	86 km
+14 h 43	14 h 43
+81 km	81 km
+15 h 05	15 h 05
+8 km	8 km
+14 h 15	14 h 15
+36 km	36 km
+1 158 km	1,158 km
+2 jours 12 h	2 days 12 h
+1851	1851
+1 169 km	1,169 km
+4 jours 3 h	4 days 3 h
+1 523 km	1,523 km
+13 jours 11 h	13 days 11 h
+420 km	420 km
+26 h 56	26 h 56
+1989	1989
+environ 40 km	about 40 km
+25 jours	25 days
+environ 160 m	about 160 m
+11 h 23	11 h 23
+2003	2003
+525 km	525 km
+Dawn (2011)	Dawn (2011)
+1807	1807
+512 km	512 km
+1802	1802
+434 km	434 km
+1849	1849
+Galileo (1991)	Galileo (1991)
+1916	1916
+31 km	31 km
+Galileo (1993)	Galileo (1993)
+1884	1884
+53 km	53 km
+NEAR (1997)	NEAR (1997)
+1885	1885
+17 km	17 km
+NEAR (2000)	NEAR (2000)
+1898	1898
+330 m	330 m
+Hayabusa (2005)	Hayabusa (2005)
+1998	1998
+900 m	900 m
+Hayabusa2 (2018)	Hayabusa2 (2018)
+1999	1999
+490 m	490 m
+OSIRIS-REx (2018)	OSIRIS-REx (2018)
+100 km	100 km
+Rosetta (2010)	Rosetta (2010)
+1852	1852
+5 km	5 km
+Rosetta (2008)	Rosetta (2008)
+780 m	780 m
+DART (2022)	DART (2022)
+1996	1996
+720 m	720 m
+Lucy (2023)	Lucy (2023)
+4,5 km de long	4.5 km long
+Chang'e 2 (2012)	Chang'e 2 (2012)
+36 km de long	36 km long
+New Horizons (2019)	New Horizons (2019)
+2014	2014
+tous les 76 ans	every 76 years
+15 km	15 km
+2061	2061
+environ 2 400 ans	about 2,400 years
+environ 60 km	about 60 km
+1995	1995
+tous les 6,4 ans	every 6.4 years
+4 km	4 km
+Rosetta (2014)	Rosetta (2014)
+1993	1993
+21	21
+1994	1994
+tous les 5,5 ans	every 5.5 years
+6 km	6 km
+Deep Impact (2005)	Deep Impact (2005)
+tous les 6,5 ans	every 6.5 years
+2 km de long	2 km long
+EPOXI (2010)	EPOXI (2010)
+Stardust (2004)	Stardust (2004)
+tous les 6,8 ans	every 6.8 years
+8 km de long	8 km long
+Deep Space 1 (2001)	Deep Space 1 (2001)
+15 millions de km	15 million km
+570 millions de km	570 million km
+2006	2006
+environ 90 000 ans	about 90,000 years
+2020	2020
+environ 6 800 ans	about 6,800 years
+2023	2023
+2019	2019
+32 km/s	32 km/s
+Altaïr	Altair
+652 deg² (22e)	652 deg² (22nd)
+722 deg² (19e)	722 deg² (19th)
+β Arae	β Arae
+237 deg² (63e)	237 deg² (63rd)
+Zubeneschamali	Zubeneschamali
+538 deg² (29e)	538 deg² (29th)
+Diphda	Diphda
+1 231 deg² (4e)	1,231 deg² (4th)
+Hamal	Hamal
+441 deg² (39e)	441 deg² (39th)
+α Pyxidis	α Pyxidis
+221 deg² (65e)	221 deg² (65th)
+Lacaille, 1752	Lacaille, 1752
+Arcturus	Arcturus
+907 deg² (13e)	907 deg² (13th)
+α Caeli	α Caeli
+125 deg² (81e)	125 deg² (81st)
+Lacaille, 1750	Lacaille, 1750
+α Chamaeleontis	α Chamaeleontis
+132 deg² (78e)	132 deg² (78th)
+Plancius, 1597	Plancius, 1597
+Tarf	Tarf
+506 deg² (31e)	506 deg² (31st)
+Deneb Algedi	Deneb Algedi
+414 deg² (40e)	414 deg² (40th)
+Canopus	Canopus
+494 deg² (34e)	494 deg² (34th)
+Lacaille, 1763	Lacaille, 1763
+Schedar	Schedar
+598 deg² (25e)	598 deg² (25th)
+Alpha du Centaure	Alpha Centauri
+1 060 deg² (9e)	1,060 deg² (9th)
+Alderamin	Alderamin
+589 deg² (27e)	589 deg² (27th)
+β Comae Berenices	β Comae Berenices
+386 deg² (42e)	386 deg² (42nd)
+Vopel, 1536	Vopel, 1536
+Cor Caroli	Cor Caroli
+465 deg² (38e)	465 deg² (38th)
+Hevelius, 1687	Hevelius, 1687
+Capella	Capella
+657 deg² (21e)	657 deg² (21st)
+Phact	Phact
+270 deg² (54e)	270 deg² (54th)
+Plancius, 1592	Plancius, 1592
+α Circini	α Circini
+93 deg² (85e)	93 deg² (85th)
+Lacaille, 1756	Lacaille, 1756
+Gienah	Gienah
+184 deg² (70e)	184 deg² (70th)
+Labrum	Labrum
+282 deg² (53e)	282 deg² (53rd)
+Meridiana	Meridiana
+128 deg² (80e)	128 deg² (80th)
+Alphecca	Alphecca
+179 deg² (72e)	179 deg² (72nd)
+Acrux	Acrux
+68 deg² (88e)	68 deg² (88th)
+Plancius, 1598	Plancius, 1598
+Deneb	Deneb
+804 deg² (16e)	804 deg² (16th)
+Rotanev	Rotanev
+189 deg² (69e)	189 deg² (69th)
+α Doradus	α Doradus
+179 deg² (73e)	179 deg² (73rd)
+Eltanin	Eltanin
+1 083 deg² (8e)	1,083 deg² (8th)
+α Scuti	α Scuti
+109 deg² (84e)	109 deg² (84th)
+Hevelius, 1684	Hevelius, 1684
+Achernar	Achernar
+1 138 deg² (6e)	1,138 deg² (6th)
+γ Sagittae	γ Sagittae
+80 deg² (86e)	80 deg² (86th)
+Dalim	Dalim
+398 deg² (41e)	398 deg² (41st)
+Pollux	Pollux
+514 deg² (30e)	514 deg² (30th)
+β Camelopardalis	β Camelopardalis
+757 deg² (18e)	757 deg² (18th)
+Plancius, 1612	Plancius, 1612
+Sirius	Sirius
+380 deg² (43e)	380 deg² (43rd)
+Alioth	Alioth
+1 280 deg² (3e)	1,280 deg² (3rd)
+Alnair	Alnair
+366 deg² (45e)	366 deg² (45th)
+Kornephoros	Kornephoros
+1 225 deg² (5e)	1,225 deg² (5th)
+α Horologii	α Horologii
+249 deg² (58e)	249 deg² (58th)
+Alphard	Alphard
+1 303 deg² (1re)	1,303 deg² (1st)
+β Hydri	β Hydri
+243 deg² (61e)	243 deg² (61st)
+α Indi	α Indi
+294 deg² (49e)	294 deg² (49th)
+α Lacertae	α Lacertae
+201 deg² (68e)	201 deg² (68th)
+β Monocerotis	β Monocerotis
+482 deg² (35e)	482 deg² (35th)
+Arneb	Arneb
+290 deg² (51e)	290 deg² (51st)
+Régulus	Regulus
+947 deg² (12e)	947 deg² (12th)
+α Lupi	α Lupi
+334 deg² (46e)	334 deg² (46th)
+α Lyncis	α Lyncis
+545 deg² (28e)	545 deg² (28th)
+Véga	Vega
+286 deg² (52e)	286 deg² (52nd)
+α Antliae	α Antliae
+239 deg² (62e)	239 deg² (62nd)
+γ Microscopii	γ Microscopii
+210 deg² (66e)	210 deg² (66th)
+Lacaille, 1751	Lacaille, 1751
+α Muscae	α Muscae
+138 deg² (77e)	138 deg² (77th)
+ν Octantis	ν Octantis
+291 deg² (50e)	291 deg² (50th)
+α Apodis	α Apodis
+206 deg² (67e)	206 deg² (67th)
+Rasalhague	Rasalhague
+948 deg² (11e)	948 deg² (11th)
+Rigel	Rigel
+594 deg² (26e)	594 deg² (26th)
+Peacock	Peacock
+378 deg² (44e)	378 deg² (44th)
+Enif	Enif
+1 121 deg² (7e)	1,121 deg² (7th)
+α Pictoris	α Pictoris
+247 deg² (59e)	247 deg² (59th)
+Mirfak	Mirfak
+615 deg² (24e)	615 deg² (24th)
+Kitalpha	Kitalpha
+72 deg² (87e)	72 deg² (87th)
+Procyon	Procyon
+183 deg² (71e)	183 deg² (71st)
+Praecipua	Praecipua
+232 deg² (64e)	232 deg² (64th)
+Anser	Anser
+268 deg² (55e)	268 deg² (55th)
+Hevelius, 1683	Hevelius, 1683
+Étoile polaire	North Star
+256 deg² (56e)	256 deg² (56th)
+Ankaa	Ankaa
+469 deg² (37e)	469 deg² (37th)
+Fomalhaut	Fomalhaut
+245 deg² (60e)	245 deg² (60th)
+β Volantis	β Volantis
+141 deg² (76e)	141 deg² (76th)
+Alpherg	Alpherg
+889 deg² (14e)	889 deg² (14th)
+Naos	Naos
+673 deg² (20e)	673 deg² (20th)
+γ² Normae	γ² Normae
+165 deg² (74e)	165 deg² (74th)
+α Reticuli	α Reticuli
+114 deg² (82e)	114 deg² (82nd)
+Kaus Australis	Kaus Australis
+867 deg² (15e)	867 deg² (15th)
+Antarès	Antares
+497 deg² (33e)	497 deg² (33rd)
+α Sculptoris	α Sculptoris
+475 deg² (36e)	475 deg² (36th)
+Unukalhai	Unukalhai
+637 deg² (23e)	637 deg² (23rd)
+α Sextantis	α Sextantis
+314 deg² (47e)	314 deg² (47th)
+α Mensae	α Mensae
+153 deg² (75e)	153 deg² (75th)
+Lacaille, 1760	Lacaille, 1760
+Aldébaran	Aldebaran
+797 deg² (17e)	797 deg² (17th)
+α Telescopii	α Telescopii
+252 deg² (57e)	252 deg² (57th)
+α Tucanae	α Tucanae
+295 deg² (48e)	295 deg² (48th)
+β Trianguli	β Trianguli
+132 deg² (79e)	132 deg² (79th)
+Atria	Atria
+110 deg² (83e)	110 deg² (83rd)
+Sadalsuud	Sadalsuud
+980 deg² (10e)	980 deg² (10th)
+Spica	Spica
+1 294 deg² (2e)	1,294 deg² (2nd)
+Regor	Regor
+500 deg² (32e)	500 deg² (32nd)
+Éridan	Eridanus
+140 a.-l.	140 ly
+environ 10 × le Soleil	about 10 × the Sun
+Croix du Sud	Crux
+320 a.-l.	320 ly
+7 × le Soleil	7 × the Sun
+Cygne	Cygnus
+430 a.-l.	430 ly
+environ 70 × le Soleil	about 70 × the Sun
+Grande Ourse	Ursa Major
+82 a.-l.	82 ly
+1,8 × le Soleil	1.8 × the Sun
+Taureau	Taurus
+65 a.-l.	65 ly
+45 × le Soleil	45 × the Sun
+83 a.-l.	83 ly
+4 × le Soleil	4 × the Sun
+104 a.-l.	104 ly
+3,4 × le Soleil	3.4 × the Sun
+Orion	Orion
+2 000 a.-l.	2,000 ly
+42 × le Soleil	42 × the Sun
+1 200 a.-l.	1,200 ly
+20 × le Soleil	20 × the Sun
+Centaure	Centaurus
+4,4 a.-l.	4.4 ly
+1,2 × le Soleil	1.2 × the Sun
+Aigle	Aquila
+17 a.-l.	17 ly
+Scorpion	Scorpius
+550 a.-l.	550 ly
+environ 700 × le Soleil	about 700 × the Sun
+Bouvier	Boötes
+37 a.-l.	37 ly
+25 × le Soleil	25 × the Sun
+250 a.-l.	250 ly
+6 × le Soleil	6 × the Sun
+environ 550 a.-l.	about 550 ly
+environ 750 × le Soleil	about 750 × the Sun
+Carène	Carina
+310 a.-l.	310 ly
+71 × le Soleil	71 × the Sun
+Cocher	Auriga
+43 a.-l.	43 ly
+12 × le Soleil	12 × the Sun
+Gémeaux	Gemini
+51 a.-l.	51 ly
+2,4 × le Soleil	2.4 × the Sun
+environ 2 600 a.-l.	about 2,600 ly
+environ 200 × le Soleil	about 200 × the Sun
+10,5 a.-l.	10.5 ly
+0,7 × le Soleil	0.7 × the Sun
+7 500 a.-l.	7,500 ly
+environ 100 × le Soleil	about 100 × the Sun
+Ophiuchus	Ophiuchus
+6 a.-l.	6 ly
+0,2 × le Soleil	0.2 × the Sun
+1 470 a.-l.	1,470 ly
+1,6 × le Soleil	1.6 × the Sun
+Sagittaire	Sagittarius
+25 000 a.-l.	25,000 ly
+environ 300 × le Soleil	about 300 × the Sun
+Balance	Libra
+190 a.-l.	190 ly
+environ 12 milliards d'années	about 12 billion years
+Petite Ourse	Ursa Minor
+environ 40 × le Soleil	about 40 × the Sun
+Poisson austral	Piscis Austrinus
+25 a.-l.	25 ly
+Cassiopée	Cassiopeia
+10 × le Soleil	10 × the Sun
+390 a.-l.	390 ly
+9 × le Soleil	9 × the Sun
+280 a.-l.	280 ly
+8 × le Soleil	8 × the Sun
+16 × le Soleil	16 × the Sun
+Baleine	Cetus
+300 a.-l.	300 ly
+environ 330 × le Soleil	about 330 × the Sun
+34 a.-l.	34 ly
+Petit Chien	Canis Minor
+11,5 a.-l.	11.5 ly
+2 × le Soleil	2 × the Sun
+4,2 a.-l.	4.2 ly
+0,15 × le Soleil	0.15 × the Sun
+Dorade	Dorado
+160 000 a.-l.	160,000 ly
+Lion	Leo
+79 a.-l.	79 ly
+environ 3 400 a.-l.	about 3,400 ly
+environ 500 × le Soleil	about 500 × the Sun
+860 a.-l.	860 ly
+79 × le Soleil	79 × the Sun
+Poupe	Puppis
+6 500 a.-l.	6,500 ly
+Grand Chien	Canis Major
+8,6 a.-l.	8.6 ly
+1,7 × le Soleil	1.7 × the Sun
+Vierge	Virgo
+7,5 × le Soleil	7.5 × the Sun
+Dragon	Draco
+Écu de Sobieski	Scutum
+environ 5 900 a.-l.	about 5,900 ly
+environ 900 × le Soleil	about 900 × the Sun
+Licorne	Monoceros
+environ 19 000 a.-l.	about 19,000 ly
+2002	2002
+Lyre	Lyra
+2,5 × le Soleil	2.5 × the Sun
+3 900 a.-l.	3,900 ly
+environ 1 400 × le Soleil	about 1,400 × the Sun
+Flèche	Sagitta
+15 000 a.-l.	15,000 ly
+environ 30 × le Soleil	about 30 × the Sun
+environ 400 a.-l.	about 400 ly
+Messier 1	Messier 1
+6 300 a.-l.	6,300 ly
+Verseau	Aquarius
+37 200 a.-l.	37,200 ly
+Chiens de chasse	Canes Venatici
+32 600 a.-l.	32,600 ly
+7 200 a.-l.	7,200 ly
+Serpent	Serpens
+23 800 a.-l.	23,800 ly
+Messier 6	Messier 6
+1 600 a.-l.	1,600 ly
+Messier 7	Messier 7
+800 a.-l.	800 ly
+Messier 8	Messier 8
+4 100 a.-l.	4,100 ly
+25 800 a.-l.	25,800 ly
+14 300 a.-l.	14,300 ly
+Messier 11	Messier 11
+6 100 a.-l.	6,100 ly
+15 700 a.-l.	15,700 ly
+Messier 13	Messier 13
+Hercule	Hercules
+23 200 a.-l.	23,200 ly
+30 300 a.-l.	30,300 ly
+Pégase	Pegasus
+33 300 a.-l.	33,300 ly
+Messier 16	Messier 16
+5 900 a.-l.	5,900 ly
+Messier 17	Messier 17
+5 000 a.-l.	5,000 ly
+4 200 a.-l.	4,200 ly
+28 700 a.-l.	28,700 ly
+Messier 20	Messier 20
+2 700 a.-l.	2,700 ly
+10 400 a.-l.	10,400 ly
+Messier 24	Messier 24
+13 000 a.-l.	13,000 ly
+5 400 a.-l.	5,400 ly
+Messier 27	Messier 27
+Petit Renard	Vulpecula
+17 900 a.-l.	17,900 ly
+Capricorne	Capricornus
+26 400 a.-l.	26,400 ly
+Messier 31	Messier 31
+Andromède	Andromeda
+2,5 millions d'a.-l.	2.5 million ly
+2,9 millions d'a.-l.	2.9 million ly
+Messier 33	Messier 33
+Triangle	Triangulum
+Persée	Perseus
+1 400 a.-l.	1,400 ly
+2 800 a.-l.	2,800 ly
+4 500 a.-l.	4,500 ly
+820 a.-l.	820 ly
+460 a.-l.	460 ly
+2 300 a.-l.	2,300 ly
+Messier 42	Messier 42
+1 300 a.-l.	1,300 ly
+Messier 44	Messier 44
+Cancer	Cancer
+610 a.-l.	610 ly
+Messier 45	Messier 45
+440 a.-l.	440 ly
+Hydre	Hydra
+1 500 a.-l.	1,500 ly
+52 millions d'a.-l.	52 million ly
+3 100 a.-l.	3,100 ly
+Messier 51	Messier 51
+23 millions d'a.-l.	23 million ly
+4 600 a.-l.	4,600 ly
+Chevelure de Bérénice	Coma Berenices
+58 400 a.-l.	58,400 ly
+86 400 a.-l.	86,400 ly
+17 600 a.-l.	17,600 ly
+30 700 a.-l.	30,700 ly
+Messier 57	Messier 57
+62 millions d'a.-l.	62 million ly
+60 millions d'a.-l.	60 million ly
+56,7 millions d'a.-l.	56.7 million ly
+52,5 millions d'a.-l.	52.5 million ly
+22 200 a.-l.	22,200 ly
+Messier 63	Messier 63
+28,9 millions d'a.-l.	28.9 million ly
+Messier 64	Messier 64
+17 millions d'a.-l.	17 million ly
+41,3 millions d'a.-l.	41.3 million ly
+35 millions d'a.-l.	35 million ly
+33 000 a.-l.	33,000 ly
+29 300 a.-l.	29,300 ly
+55 500 a.-l.	55,500 ly
+Poissons	Pisces
+68 200 a.-l.	68,200 ly
+Messier 76	Messier 76
+2 500 a.-l.	2,500 ly
+Lièvre	Lepus
+42 100 a.-l.	42,100 ly
+28 400 a.-l.	28,400 ly
+Messier 81	Messier 81
+12 millions d'a.-l.	12 million ly
+Messier 82	Messier 82
+Messier 83	Messier 83
+15 millions d'a.-l.	15 million ly
+55 millions d'a.-l.	55 million ly
+51,7 millions d'a.-l.	51.7 million ly
+56 millions d'a.-l.	56 million ly
+53,9 millions d'a.-l.	53.9 million ly
+65 millions d'a.-l.	65 million ly
+55,9 millions d'a.-l.	55.9 million ly
+27 000 a.-l.	27,000 ly
+3 400 a.-l.	3,400 ly
+16 millions d'a.-l.	16 million ly
+33 millions d'a.-l.	33 million ly
+34,8 millions d'a.-l.	34.8 million ly
+Messier 97	Messier 97
+2 600 a.-l.	2,600 ly
+57,5 millions d'a.-l.	57.5 million ly
+45 millions d'a.-l.	45 million ly
+Messier 101	Messier 101
+27 millions d'a.-l.	27 million ly
+48 millions d'a.-l.	48 million ly
+8 500 a.-l.	8,500 ly
+Messier 104	Messier 104
+31 millions d'a.-l.	31 million ly
+26,4 millions d'a.-l.	26.4 million ly
+23,8 millions d'a.-l.	23.8 million ly
+20 600 a.-l.	20,600 ly
+85 millions d'a.-l.	85 million ly
+Caldwell 1	Caldwell 1
+Céphée	Cepheus
+5 600 a.-l.	5,600 ly
+Caldwell 2	Caldwell 2
+Caldwell 3	Caldwell 3
+13 millions d'a.-l.	13 million ly
+Caldwell 4	Caldwell 4
+Caldwell 5	Caldwell 5
+Girafe	Camelopardalis
+10 millions d'a.-l.	10 million ly
+Caldwell 6	Caldwell 6
+5 300 a.-l.	5,300 ly
+Caldwell 7	Caldwell 7
+10,5 millions d'a.-l.	10.5 million ly
+Caldwell 8	Caldwell 8
+7 900 a.-l.	7,900 ly
+Caldwell 9	Caldwell 9
+Caldwell 10	Caldwell 10
+Caldwell 11	Caldwell 11
+Caldwell 12	Caldwell 12
+22,5 millions d'a.-l.	22.5 million ly
+Caldwell 13	Caldwell 13
+Caldwell 14	Caldwell 14
+Caldwell 15	Caldwell 15
+5 100 a.-l.	5,100 ly
+Caldwell 16	Caldwell 16
+Lézard	Lacerta
+Caldwell 17	Caldwell 17
+2,2 millions d'a.-l.	2.2 million ly
+Caldwell 18	Caldwell 18
+Caldwell 19	Caldwell 19
+Caldwell 20	Caldwell 20
+1 900 a.-l.	1,900 ly
+Caldwell 21	Caldwell 21
+12,5 millions d'a.-l.	12.5 million ly
+Caldwell 22	Caldwell 22
+6 400 a.-l.	6,400 ly
+Caldwell 23	Caldwell 23
+29,7 millions d'a.-l.	29.7 million ly
+Caldwell 24	Caldwell 24
+233,5 millions d'a.-l.	233.5 million ly
+Caldwell 25	Caldwell 25
+Lynx	Lynx
+270 000 a.-l.	270,000 ly
+Caldwell 26	Caldwell 26
+14 millions d'a.-l.	14 million ly
+Caldwell 27	Caldwell 27
+Caldwell 28	Caldwell 28
+Caldwell 29	Caldwell 29
+46 millions d'a.-l.	46 million ly
+Caldwell 30	Caldwell 30
+41,7 millions d'a.-l.	41.7 million ly
+Caldwell 31	Caldwell 31
+Caldwell 32	Caldwell 32
+24 millions d'a.-l.	24 million ly
+Caldwell 33	Caldwell 33
+2 400 a.-l.	2,400 ly
+Caldwell 34	Caldwell 34
+Caldwell 35	Caldwell 35
+341,5 millions d'a.-l.	341.5 million ly
+Caldwell 36	Caldwell 36
+Caldwell 37	Caldwell 37
+Caldwell 38	Caldwell 38
+40 millions d'a.-l.	40 million ly
+Caldwell 39	Caldwell 39
+Caldwell 40	Caldwell 40
+81,4 millions d'a.-l.	81.4 million ly
+Caldwell 41	Caldwell 41
+150 a.-l.	150 ly
+Caldwell 42	Caldwell 42
+Dauphin	Delphinus
+135 000 a.-l.	135,000 ly
+Caldwell 43	Caldwell 43
+62,6 millions d'a.-l.	62.6 million ly
+Caldwell 44	Caldwell 44
+111,5 millions d'a.-l.	111.5 million ly
+Caldwell 45	Caldwell 45
+67,8 millions d'a.-l.	67.8 million ly
+Caldwell 46	Caldwell 46
+Caldwell 47	Caldwell 47
+52 200 a.-l.	52,200 ly
+Caldwell 48	Caldwell 48
+55,4 millions d'a.-l.	55.4 million ly
+Caldwell 49	Caldwell 49
+5 200 a.-l.	5,200 ly
+Caldwell 50	Caldwell 50
+9 100 a.-l.	9,100 ly
+Caldwell 51	Caldwell 51
+2,4 millions d'a.-l.	2.4 million ly
+Caldwell 52	Caldwell 52
+37,2 millions d'a.-l.	37.2 million ly
+Caldwell 53	Caldwell 53
+Sextant	Sextans
+33,7 millions d'a.-l.	33.7 million ly
+Caldwell 54	Caldwell 54
+11 300 a.-l.	11,300 ly
+Caldwell 55	Caldwell 55
+Caldwell 56	Caldwell 56
+Caldwell 57	Caldwell 57
+1,6 million d'a.-l.	1.6 million ly
+Caldwell 58	Caldwell 58
+6 200 a.-l.	6,200 ly
+Caldwell 59	Caldwell 59
+3 600 a.-l.	3,600 ly
+Caldwell 60	Caldwell 60
+Corbeau	Corvus
+71,8 millions d'a.-l.	71.8 million ly
+Caldwell 61	Caldwell 61
+67,2 millions d'a.-l.	67.2 million ly
+Caldwell 62	Caldwell 62
+11,8 millions d'a.-l.	11.8 million ly
+Caldwell 63	Caldwell 63
+660 a.-l.	660 ly
+Caldwell 64	Caldwell 64
+Caldwell 65	Caldwell 65
+Sculpteur	Sculptor
+11,6 millions d'a.-l.	11.6 million ly
+Caldwell 66	Caldwell 66
+114 200 a.-l.	114,200 ly
+Caldwell 67	Caldwell 67
+Fourneau	Fornax
+Caldwell 68	Caldwell 68
+Couronne australe	Corona Australis
+420 a.-l.	420 ly
+Caldwell 69	Caldwell 69
+Caldwell 70	Caldwell 70
+6,5 millions d'a.-l.	6.5 million ly
+Caldwell 71	Caldwell 71
+4 000 a.-l.	4,000 ly
+Caldwell 72	Caldwell 72
+Caldwell 73	Caldwell 73
+Colombe	Columba
+39 400 a.-l.	39,400 ly
+Caldwell 74	Caldwell 74
+Voiles	Vela
+Caldwell 75	Caldwell 75
+Caldwell 76	Caldwell 76
+Caldwell 77	Caldwell 77
+12,4 millions d'a.-l.	12.4 million ly
+Caldwell 78	Caldwell 78
+22 800 a.-l.	22,800 ly
+Caldwell 79	Caldwell 79
+16 000 a.-l.	16,000 ly
+Caldwell 80	Caldwell 80
+16 300 a.-l.	16,300 ly
+Caldwell 81	Caldwell 81
+Autel	Ara
+18 600 a.-l.	18,600 ly
+Caldwell 82	Caldwell 82
+3 800 a.-l.	3,800 ly
+Caldwell 83	Caldwell 83
+11,3 millions d'a.-l.	11.3 million ly
+Caldwell 84	Caldwell 84
+35 900 a.-l.	35,900 ly
+Caldwell 85	Caldwell 85
+570 a.-l.	570 ly
+Caldwell 86	Caldwell 86
+7 800 a.-l.	7,800 ly
+Caldwell 87	Caldwell 87
+Horloge	Horologium
+53 100 a.-l.	53,100 ly
+Caldwell 88	Caldwell 88
+Compas	Circinus
+Caldwell 89	Caldwell 89
+Règle	Norma
+2 900 a.-l.	2,900 ly
+Caldwell 90	Caldwell 90
+7 300 a.-l.	7,300 ly
+Caldwell 91	Caldwell 91
+Caldwell 92	Caldwell 92
+Caldwell 93	Caldwell 93
+Paon	Pavo
+Caldwell 94	Caldwell 94
+Caldwell 95	Caldwell 95
+Triangle austral	Triangulum Australe
+Caldwell 96	Caldwell 96
+1 100 a.-l.	1,100 ly
+Caldwell 97	Caldwell 97
+5 700 a.-l.	5,700 ly
+Caldwell 98	Caldwell 98
+Caldwell 99	Caldwell 99
+600 a.-l.	600 ly
+Caldwell 100	Caldwell 100
+Caldwell 101	Caldwell 101
+Caldwell 102	Caldwell 102
+540 a.-l.	540 ly
+Caldwell 103	Caldwell 103
+Caldwell 104	Caldwell 104
+Toucan	Tucana
+29 400 a.-l.	29,400 ly
+Caldwell 105	Caldwell 105
+Mouche	Musca
+21 000 a.-l.	21,000 ly
+Caldwell 106	Caldwell 106
+13 400 a.-l.	13,400 ly
+Caldwell 107	Caldwell 107
+Oiseau de paradis	Apus
+50 000 a.-l.	50,000 ly
+Caldwell 108	Caldwell 108
+19 000 a.-l.	19,000 ly
+Caldwell 109	Caldwell 109
+Caméléon	Chamaeleon
+NGC 281	NGC 281
+9 500 a.-l.	9,500 ly
+200 000 a.-l.	200,000 ly
+NGC 292	NGC 292
+192 900 a.-l.	192,900 ly
+210 000 a.-l.	210,000 ly
+NGC 404	NGC 404
+9,8 millions d'a.-l.	9.8 million ly
+123 millions d'a.-l.	123 million ly
+Hydre mâle	Hydrus
+2,7 millions d'a.-l.	2.7 million ly
+71,9 millions d'a.-l.	71.9 million ly
+220,9 millions d'a.-l.	220.9 million ly
+61,3 millions d'a.-l.	61.3 million ly
+Réticule	Reticulum
+13,7 millions d'a.-l.	13.7 million ly
+NGC 1316	NGC 1316
+56,9 millions d'a.-l.	56.9 million ly
+1 000 a.-l.	1,000 ly
+NGC 1365	NGC 1365
+50,2 millions d'a.-l.	50.2 million ly
+10 800 a.-l.	10,800 ly
+NGC 1499	NGC 1499
+42,4 millions d'a.-l.	42.4 million ly
+NGC 1514	NGC 1514
+NGC 1535	NGC 1535
+NGC 1566	NGC 1566
+21,6 millions d'a.-l.	21.6 million ly
+NGC 1579	NGC 1579
+2 100 a.-l.	2,100 ly
+59 millions d'a.-l.	59 million ly
+22,2 millions d'a.-l.	22.2 million ly
+8 200 a.-l.	8,200 ly
+NGC 2024	NGC 2024
+NGC 2080	NGC 2080
+27 600 a.-l.	27,600 ly
+NGC 2174	NGC 2174
+124,9 millions d'a.-l.	124.9 million ly
+NGC 2264	NGC 2264
+NGC 2359	NGC 2359
+12 000 a.-l.	12,000 ly
+4 400 a.-l.	4,400 ly
+NGC 2442	NGC 2442
+Poisson volant	Volans
+60,4 millions d'a.-l.	60.4 million ly
+NGC 2683	NGC 2683
+25 millions d'a.-l.	25 million ly
+31 300 a.-l.	31,300 ly
+Boussole	Pyxis
+3 300 a.-l.	3,300 ly
+Machine pneumatique	Antlia
+22,8 millions d'a.-l.	22.8 million ly
+12,8 millions d'a.-l.	12.8 million ly
+28,4 millions d'a.-l.	28.4 million ly
+55,6 millions d'a.-l.	55.6 million ly
+217,6 millions d'a.-l.	217.6 million ly
+NGC 3324	NGC 3324
+43 millions d'a.-l.	43 million ly
+NGC 3576	NGC 3576
+NGC 3628	NGC 3628
+26,1 millions d'a.-l.	26.1 million ly
+NGC 3918	NGC 3918
+4 900 a.-l.	4,900 ly
+58,7 millions d'a.-l.	58.7 million ly
+NGC 4151	NGC 4151
+12,7 millions d'a.-l.	12.7 million ly
+NGC 4567	NGC 4567
+115,8 millions d'a.-l.	115.8 million ly
+NGC 4622	NGC 4622
+197 millions d'a.-l.	197 million ly
+NGC 4656	NGC 4656
+17,9 millions d'a.-l.	17.9 million ly
+NGC 4676	NGC 4676
+331 millions d'a.-l.	331 million ly
+129,1 millions d'a.-l.	129.1 million ly
+5 500 a.-l.	5,500 ly
+7 000 a.-l.	7,000 ly
+18,3 millions d'a.-l.	18.3 million ly
+NGC 5907	NGC 5907
+42,2 millions d'a.-l.	42.2 million ly
+NGC 6188	NGC 6188
+NGC 6210	NGC 6210
+7 400 a.-l.	7,400 ly
+343,8 millions d'a.-l.	343.8 million ly
+NGC 6334	NGC 6334
+NGC 6357	NGC 6357
+NGC 6369	NGC 6369
+3 700 a.-l.	3,700 ly
+NGC 6537	NGC 6537
+3 000 a.-l.	3,000 ly
+NGC 6751	NGC 6751
+8 400 a.-l.	8,400 ly
+22 600 a.-l.	22,600 ly
+74,4 millions d'a.-l.	74.4 million ly
+6 000 a.-l.	6,000 ly
+NGC 6872	NGC 6872
+212 millions d'a.-l.	212 million ly
+14 200 a.-l.	14,200 ly
+NGC 7008	NGC 7008
+NGC 7026	NGC 7026
+7 700 a.-l.	7,700 ly
+NGC 7320	NGC 7320
+47 millions d'a.-l.	47 million ly
+NGC 7380	NGC 7380
+8 000 a.-l.	8,000 ly
+130,1 millions d'a.-l.	130.1 million ly
+NGC 7742	NGC 7742
+72 millions d'a.-l.	72 million ly
+NGC 7789	NGC 7789
+7 600 a.-l.	7,600 ly
+13,4 millions d'a.-l.	13.4 million ly
+1957	1957
+84 kg	84 kg
+508 kg	508 kg
+1958	1958
+14 kg	14 kg
+1961	1961
+4 725 kg	4,725 kg
+1968	1968
+NASA	NASA
+4 979 kg	4,979 kg
+50 t	50 t
+1970	1970
+15 t	15 t
+1971	1971
+210 kg	210 kg
+1981	1981
+1967	1967
+URSS / Russie	USSR / Russia
+SpaceX	SpaceX
+9 525 kg	9,525 kg
+33 t	33 t
+2022	2022
+18 t	18 t
+1973	1973
+76 t	76 t
+1986	1986
+130 t	130 t
+420 t	420 t
+2021	2021
+100 t	100 t
+279 t	279 t
+2 822 t	2,822 t
+777 t	777 t
+2024	2024
+2010	2010
+2018	2018
+1 421 t	1,421 t
+5 000 t	5,000 t
+2016	2016
+NASA / ESA	NASA / ESA
+11 t	11 t
+NASA / ESA / Canada	NASA / ESA / Canada
+6 161 kg	6,161 kg
+950 kg	950 kg
+5 865 kg	5,865 kg
+2009	2009
+1 052 kg	1,052 kg
+362 kg	362 kg
+2013	2013
+ESA	ESA
+2 029 kg	2,029 kg
+1 950 kg	1,950 kg
+3 400 kg	3,400 kg
+1 988 kg	1,988 kg
+ESA / NASA	ESA / NASA
+1 850 kg	1,850 kg
+1959	1959
+390 kg	390 kg
+1 584 kg	1,584 kg
+1964	1964
+261 kg	261 kg
+503 kg	503 kg
+1 180 kg	1,180 kg
+258 kg	258 kg
+259 kg	259 kg
+1977	1977
+815 kg	815 kg
+1985	1985
+960 kg	960 kg
+2 223 kg	2,223 kg
+371 kg	371 kg
+1997	1997
+NASA / ESA / Italie	NASA / ESA / Italy
+5 712 kg	5,712 kg
+1 108 kg	1,108 kg
+478 kg	478 kg
+3 000 kg	3,000 kg
+98 kg	98 kg
+2007	2007
+1 218 kg	1,218 kg
+2011	2011
+3 625 kg	3,625 kg
+609 kg	609 kg
+2 110 kg	2,110 kg
+685 kg	685 kg
+ESA / Japon	ESA / Japan
+4 043 kg	4,043 kg
+5 963 kg	5,963 kg
+6 001 kg	6,001 kg
+756 kg	756 kg
+1975	1975
+3 527 kg	3,527 kg
+12 kg	12 kg
+185 kg	185 kg
+899 kg	899 kg
+694 kg	694 kg
+1 025 kg	1,025 kg
+1,8 kg	1.8 kg
+240 kg	240 kg
+3 900 kg	3,900 kg
+1 h 48	1 h 48
+25 h 18	25 h 18
+9 jours	9 days
+1962	1962
+1963	1963
+3 jours	3 days
+1965	1965
+7 jours	7 days
+4 jours	4 days
+12 jours	12 days
+11 jours	11 days
+30 jours	30 days
+20 jours	20 days
+6 jours	6 days
+49 jours	49 days
+70 jours	70 days
+35 jours	35 days
+1972	1972
+24 jours	24 days
+13 jours	13 days
+1982	1982
+43 jours	43 days
+1983	1983
+14 jours	14 days
+29 jours	29 days
+50 jours	50 days
+53 jours	53 days
+1984	1984
+8 jours	8 days
+1988	1988
+679 jours	679 days
+803 jours	803 days
+1992	1992
+38 jours	38 days
+166 jours	166 days
+26 jours	26 days
+505 jours	505 days
+520 jours	520 days
+2001	2001
+695 jours	695 days
+21 h 22	21 h 22
+197 jours	197 days
+200 jours	200 days
+362 jours	362 days
+2015	2015
+186 jours	186 days
+396 jours	396 days
+329 jours	329 days
+92 jours	92 days

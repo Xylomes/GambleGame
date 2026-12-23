@@ -4,12 +4,23 @@ using UnityEngine.UI;
 // Petits raccourcis pour construire l'interface par code
 public static class Gui
 {
-    public static readonly Color Gold = new Color(1f, 0.70f, 0.18f);
-    public static readonly Color Purple = new Color(0.45f, 0.30f, 0.95f);
-    public static readonly Color Grey = new Color(0.32f, 0.32f, 0.42f);
+    public static readonly Color Gold = new Color(0.937f, 0.733f, 0.333f);     // action principale, sélection
+    public static readonly Color Surface = new Color(0.165f, 0.175f, 0.225f);   // boutons secondaires
+    public static readonly Color Grey = new Color(0.095f, 0.10f, 0.135f);       // boutons neutres ou inactifs
+    public static readonly Color Ivory = new Color(0.957f, 0.941f, 0.902f), Ink = new Color(0.10f, 0.07f, 0.02f);   // texte clair / texte sur fond clair
+    public static readonly Color Mute = new Color(0.70f, 0.71f, 0.75f);          // texte secondaire
 
     static Font font;
     public static Font Font { get { if (font == null) font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf"); return font; } }
+
+    // Photo coupée au carré, sans déformation (pastilles rondes)
+    public static void CropSquare(this RawImage img, Texture t)
+    {
+        img.texture = t;
+        if (t == null) return;
+        float a = t.width / (float)t.height;
+        img.uvRect = a > 1f ? new Rect((1f - 1f / a) / 2f, 0f, 1f / a, 1f) : new Rect(0f, (1f - a) / 2f, 1f, a);
+    }
 
     public static RectTransform Rect(string name, Transform parent)
     {

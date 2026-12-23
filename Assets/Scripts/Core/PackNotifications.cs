@@ -34,7 +34,7 @@ public static class PackNotifications
             Id = ChannelId,
             Name = "Boosters",
             Importance = Importance.Default,
-            Description = "Prévient quand ta réserve de boosters est pleine",
+            Description = Lang.T("Prévient quand ta réserve de boosters est pleine"),
         });
         Cancel();
         if (Enabled) AskPermission(false);
@@ -68,8 +68,8 @@ public static class PackNotifications
 #if UNITY_ANDROID && !UNITY_EDITOR
         var n = new AndroidNotification
         {
-            Title = "Tes 10 boosters sont prêts !",
-            Text = "Ta réserve est pleine : viens les ouvrir avant d'en perdre.",
+            Title = Lang.T("Tes 10 boosters sont prêts !"),
+            Text = Lang.T("Ta réserve est pleine : viens les ouvrir avant d'en perdre."),
             FireTime = DateTime.Now + wait,
         };
         AndroidNotificationCenter.SendNotificationWithExplicitID(n, ChannelId, NotificationId);

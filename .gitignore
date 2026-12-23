@@ -81,6 +81,7 @@ Tools/CardData/_download/
 # APK fabriqués pour le téléphone
 /Builds/
 Tools/Pack3D/out/
+Tools/Tower/out/
 
 # Cache du build Android (CMake/NDK) créé par Unity à chaque build : inutile dans git
 /.utmp/

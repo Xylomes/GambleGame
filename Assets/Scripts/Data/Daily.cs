@@ -29,6 +29,7 @@ public static class Daily
         d.streak = NextStreak(d.day, today, d.streak);
         d.day = today;
         d.giftTaken = false;
+        d.quizDone = 0;
         d.missions = new[]
         {
             OpenPacks,
@@ -73,13 +74,13 @@ public static class Daily
     public static string Name(int i)
     {
         int type = Save.Data.missions[i];
-        if (type == OpenPacks) return "Ouvre " + Goal(i) + " boosters";
-        if (type == WinBattles) return "Gagne " + Goal(i) + " combats";
-        if (type == GetStellar) return "Obtiens " + Goal(i) + " cartes Stellaire ou mieux";
-        return "Obtiens " + Goal(i) + " cartes : " + CardDatabase.Kinds[type - KindBase].ToLower();
+        if (type == OpenPacks) return Lang.F("Ouvre {0} boosters", Goal(i));
+        if (type == WinBattles) return Lang.F("Gagne {0} combats", Goal(i));
+        if (type == GetStellar) return Lang.F("Obtiens {0} cartes Stellaire ou mieux", Goal(i));
+        return Lang.F("Obtiens {0} cartes : {1}", Goal(i), CardDatabase.SetTitle(CardDatabase.Kinds[type - KindBase]));
     }
 
-    public static string GiftText => Save.Data.streak == StreakDays ? "1 booster rare" : "+" + GiftDustPerDay * Save.Data.streak + " poussière d'étoile";
+    public static string GiftText => Save.Data.streak == StreakDays ? Lang.T("1 booster rare") : Lang.F("+{0} poussière d'étoile", GiftDustPerDay * Save.Data.streak);
 
     // ---------- Récompenses ----------
 

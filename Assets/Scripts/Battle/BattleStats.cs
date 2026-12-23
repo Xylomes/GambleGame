@@ -39,6 +39,8 @@ public static class BattleStats
 
     public static readonly string[] RoleNames = { "Gardien", "Éclair", "Colosse", "Pouponnière", "Essaim", "Guide", "Tireur", "Pilote", "Brasier" };
 
+    public static string RoleName(Role r) => Lang.T(RoleNames[(int)r]);
+
     // Grand type (index dans CardDatabase.Kinds) → rôle
     public static Role RoleOf(CardDef c)
     {

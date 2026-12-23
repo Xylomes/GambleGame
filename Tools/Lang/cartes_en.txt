@@ -1,0 +1,664 @@
+star:sun|Sun|Every second, it turns 4 million tons of matter into light.
+planet:mercury|Mercury|You roast by day and freeze by night. No coat is made for that.
+planet:venus|Venus|Under its acid clouds, it is hotter than a pizza oven.
+planet:earth|Earth|The only known planet where someone collects planet cards.
+moon:moon|Moon|Twelve humans have walked on it. Their footprints are still there.
+planet:mars||Its red dust hides the tallest volcano in the solar system.
+moon:phobos||It gets a little closer to Mars every year. One day, it will break apart.
+moon:deimos|Deimos|So small you could cycle around it in a day.
+dwarf:ceres|Ceres|The queen of the asteroid belt wears bright patches of salt.
+planet:jupiter||Its Great Red Spot is a storm wider than Earth.
+moon:io||The most volcanic world known: its volcanoes never stop.
+moon:europa|Europa|Beneath its ice sleeps an ocean bigger than all of Earth's oceans.
+moon:ganymede|Ganymede|The largest moon in the solar system. Bigger than Mercury!
+moon:callisto||Covered in craters from top to bottom: nothing has erased its past.
+planet:saturn|Saturn|Its rings are made of billions of ice cubes dancing in circles.
+moon:mimas||A giant crater makes it look like a movie space station.
+moon:enceladus|Enceladus|Its geysers spray salty water all the way into space.
+moon:rhea|Rhea|A ball of ice and rock, as cold as a giant freezer.
+moon:titan||It rains methane on lakes of methane. Quite the atmosphere.
+moon:iapetus|Iapetus|One side white as snow, the other black as coal.
+planet:uranus||It rolls around the Sun lying on its side, like a marble.
+moon:miranda||It is home to a cliff 20 km high. Mind the step.
+moon:titania||The largest moon of Uranus is named after a fairy queen.
+planet:neptune||The fastest winds in the solar system blow here.
+moon:triton||It orbits Neptune backwards. A rebel from somewhere else.
+dwarf:pluto|Pluto|It is no longer a planet, but its icy heart is plain to see.
+moon:charon||So big next to Pluto that the two circle each other as a pair.
+dwarf:haumea|Haumea|It spins so fast that it has stretched into the shape of a rugby ball.
+dwarf:makemake|Makemake|Discovered just after Easter, it is named after a god of Easter Island.
+dwarf:eris|Eris|It is the reason Pluto lost its title of planet.
+moon:amalthea|Amalthea|Redder than anything else in the solar system, it races around Jupiter in under 12 hours.
+moon:hyperion|Hyperion|A giant sponge that tumbles at random, never keeping the same rhythm.
+moon:tethys|Tethys|Made almost entirely of ice, it is split by a canyon 2,000 km long.
+moon:dione|Dione|Its ice cliffs shine like chalk lines on a blackboard.
+moon:phoebe|Phoebe|It orbits Saturn backwards: probably a captured traveler.
+moon:janus||Every four years, it swaps orbits with its neighbor Epimetheus.
+moon:epimetheus|Epimetheus|It shares almost the same path as Janus, without ever hitting it.
+moon:pan||It looks like a ravioli and sweeps a gap clean in Saturn's rings.
+moon:atlas||A flying saucer of ice that gathers dust from the rings.
+moon:prometheus|Prometheus|As it passes, it carves fine waves into Saturn's F ring.
+moon:pandora|Pandora|With Prometheus, it guards the F ring like two shepherds with a flock.
+moon:daphnis||No bigger than a town, it raises waves over a kilometer high in the rings.
+moon:helene|Helene|It always travels ahead of Dione on the same path, and never gets caught.
+moon:ariel||The brightest of Uranus's moons, scored with long frozen canyons.
+moon:umbriel||The darkest of Uranus's large moons wears a mysterious bright ring.
+moon:oberon|Oberon|It bears the name of the king of the fairies and a mountain 11 km high.
+moon:proteus|Proteus|So dark that it was only found when the Voyager 2 probe flew by.
+moon:nix||A little potato of ice that circles Pluto and Charon.
+moon:dimorphos||In 2022, the DART probe hit it on purpose to change its path. Mission accomplished.
+asteroid:vesta||At the bottom of its largest crater stands a mountain 22 km high.
+asteroid:pallas||Its path is so tilted that no probe has gone to see it yet.
+asteroid:hygiea|Hygiea|Almost round, it could one day become the smallest dwarf planet.
+asteroid:gaspra||The very first asteroid photographed up close by a probe.
+asteroid:ida||The first asteroid found to have a moon: tiny Dactyl.
+asteroid:mathilde||Black as coal, with craters that are huge for its size.
+asteroid:eros|Eros|The first asteroid a probe ever landed on, in 2001.
+asteroid:itokawa||A peanut-shaped pile of rubble. A probe brought some grains of it home.
+asteroid:ryugu||A spinning top of black rocks. A pinch of its soil reached Earth in 2020.
+asteroid:bennu|Bennu|When the probe touched it, its surface gave way like a ball pit.
+asteroid:lutetia|Lutetia|It bears the Latin name of Paris, the city where it was discovered.
+asteroid:steins||A 5 km cut diamond, passed by Rosetta on the way to its comet.
+asteroid:didymos||Its name means "twin": it never travels without its little moon Dimorphos.
+asteroid:dinkinesh||We thought it was alone. The Lucy probe found it has a double moon.
+asteroid:toutatis||It tumbles through space like a badly thrown ball, with no fixed axis.
+asteroid:arrokoth||The most distant object ever visited: two balls stuck together like a snowman.
+comet:halley|Halley's Comet|It returns every 76 years. See you in 2061: don't be late.
+comet:hale-bopp||In 1997, it could be seen with the naked eye for 18 months: a record.
+comet:67p|Churyumov-Gerasimenko|A duck of ice and dust: the first comet nucleus a robot ever landed on.
+comet:shoemaker-levy-9||Broken into 21 pieces, it crashed into Jupiter as the whole world watched.
+comet:tempel-1||In 2005, a probe fired a projectile at it to see what was hidden inside.
+comet:hartley-2||A little bone of ice that spits jets of carbon dioxide.
+comet:wild-2||The Stardust probe flew through its coma and brought its dust back to Earth.
+comet:borrelly||A nucleus shaped like a bowling pin, one of the darkest objects in the solar system.
+comet:hyakutake||Its tail was nearly four times as long as the distance from Earth to the Sun.
+comet:mcnaught||The brightest comet in 40 years, with a fan-shaped tail in the southern sky.
+comet:neowise||In July 2020, you could admire it from your garden with the naked eye.
+comet:tsuchinshan-atlas||From the distant Oort cloud, it lit up the evening sky in October 2024.
+comet:borisov||The first comet known to come from another solar system. It is just passing through.
+constellation:aql|Aquila|The eagle of Zeus, with Altair shining like an eye.
+constellation:and|Andromeda|A princess chained to a rock, hiding the nearest large galaxy to our own.
+constellation:ara|Ara|The altar where the gods of Olympus are said to have sworn loyalty.
+constellation:lib|Libra|The scales of justice, the only object in the zodiac.
+constellation:cet|Cetus|The sea monster that was meant to devour Andromeda.
+constellation:ari|Aries|The ram with the golden fleece that Jason sought with the Argonauts.
+constellation:pyx|Pyxis|The sailors' compass, so you never lose your way in the southern sky.
+constellation:boo|Boötes|The keeper of the bears, following them around the pole since Antiquity.
+constellation:cae|Caelum|The engraver's chisel: a small, discreet constellation of the southern sky.
+constellation:cha|Chamaeleon|A little chameleon hiding right next to the south pole of the sky.
+constellation:cnc||A discreet crab that keeps the Beehive Cluster in its heart.
+constellation:cap|Capricornus|Half goat, half fish: one of the oldest figures in the sky.
+constellation:car|Carina|The keel of a legendary ship, and Canopus, the 2nd brightest star.
+constellation:cas|Cassiopeia|A giant W near the pole, visible all year in the northern sky.
+constellation:cen|Centaurus|The centaur that is home to Alpha Centauri, the nearest star system.
+constellation:cep|Cepheus|King Cepheus, husband of Cassiopeia and father of Andromeda.
+constellation:com|Coma Berenices|A queen's hair, offered to the gods and turned into stars.
+constellation:cvn|Canes Venatici|The two dogs of Boötes, hiding the Whirlpool Galaxy.
+constellation:aur|Auriga|A charioteer carrying a goat: Capella shines on his shoulder.
+constellation:col|Columba|The dove that came back to Noah's ark with an olive branch.
+constellation:cir|Circinus|The geometer's compass, one of the smallest constellations.
+constellation:crv|Corvus|Apollo's crow, punished for telling a lie.
+constellation:crt|Crater|Apollo's cup, resting on the back of the Hydra.
+constellation:cra|Corona Australis|A crown of stars laid at the feet of Sagittarius.
+constellation:crb|Corona Borealis|A half circle of stars: the crown of Princess Ariadne.
+constellation:cru|Crux|The smallest of the 88 constellations, and the most famous in the southern sky.
+constellation:cyg|Cygnus|A swan flying along the Milky Way, with Deneb at its tail.
+constellation:del|Delphinus|A little dolphin leaping out of the Milky Way.
+constellation:dor|Dorado|A golden fish that guards the Large Magellanic Cloud.
+constellation:dra|Draco|A dragon coiled around the north pole of the sky.
+constellation:sct|Scutum|A star-covered shield in honor of a king of Poland.
+constellation:eri|Eridanus|A river of stars flowing from Orion to the southern sky.
+constellation:sge|Sagitta|A little arrow, shot toward the Eagle.
+constellation:for|Fornax|A chemist's furnace: this is where Hubble took its deepest photo.
+constellation:gem|Gemini|Castor and Pollux, twin brothers shining side by side.
+constellation:cam|Camelopardalis|A huge giraffe, so faint you can barely make it out.
+constellation:cma|Canis Major|Orion's big dog, with Sirius, the brightest star of the night.
+constellation:uma|Ursa Major|Home of the Big Dipper, which points the way to the North Star.
+constellation:gru|Grus|A long-necked crane flying through the southern sky.
+constellation:her|Hercules|The hero of the twelve labors, with the finest star cluster in the north.
+constellation:hor|Horologium|A pendulum clock hanging in the southern sky.
+constellation:hya|Hydra|A long water snake: the largest of the 88 constellations.
+constellation:hyi|Hydrus|A little water snake slipping between the two Magellanic Clouds.
+constellation:ind|Indus|A native hunter, imagined by Dutch navigators.
+constellation:lac|Lacerta|A little lizard darting between the Swan and Andromeda.
+constellation:mon|Monoceros|A discreet unicorn resting on the winter Milky Way.
+constellation:lep|Lepus|A hare hiding at the feet of Orion the hunter.
+constellation:leo|Leo|A resting lion whose head draws a backwards question mark.
+constellation:lup|Lupus|A wolf that the Centaur holds on the tip of his spear.
+constellation:lyn||You need the eyes of a lynx to see this very faint constellation.
+constellation:lyr|Lyra|The lyre of Orpheus, with Vega, one of the brightest stars.
+constellation:ant|Antlia|An 18th-century air pump, lost among the southern stars.
+constellation:mic|Microscopium|A microscope, the tool that opened up the world of the tiny.
+constellation:mus|Musca|A fly just below the Southern Cross.
+constellation:oct|Octans|A sailor's instrument that contains the south pole of the sky.
+constellation:aps|Apus|The bird of paradise, from the tales of sailors exploring the South.
+constellation:oph||The snake bearer, the 13th constellation the Sun passes through.
+constellation:ori||The giant hunter, with his belt of three stars in a row.
+constellation:pav|Pavo|A peacock spreading its tail in the southern sky.
+constellation:peg|Pegasus|The winged horse, easy to spot by its great square of stars.
+constellation:pic|Pictor|The painter's easel, where a young star shines inside a disk of dust.
+constellation:per|Perseus|The hero who cut off Medusa's head and saved Andromeda.
+constellation:equ|Equuleus|The little horse, the 2nd smallest constellation in the sky.
+constellation:cmi|Canis Minor|Orion's little dog: just two stars, including bright Procyon.
+constellation:lmi|Leo Minor|The little lion, a cub sleeping near the Great Bear.
+constellation:vul|Vulpecula|A little fox that guards the Dumbbell Nebula.
+constellation:umi|Ursa Minor|The Little Bear, with the North Star at the tip of its tail.
+constellation:phe|Phoenix|The bird that rises from its ashes, in the southern sky.
+constellation:psa|Piscis Austrinus|The southern fish, drinking the water poured by Aquarius.
+constellation:vol|Volans|A flying fish leaping out of the southern seas.
+constellation:psc|Pisces|Two fish tied by a ribbon, swimming through the zodiac.
+constellation:pup|Puppis|The stern of the Argonauts' ship, on the Milky Way.
+constellation:nor|Norma|The architect's ruler and square, in the southern Milky Way.
+constellation:ret|Reticulum|A reticle, the crosshairs of an astronomer's instrument.
+constellation:sgr|Sagittarius|An archer aiming at the heart of our Galaxy.
+constellation:sco|Scorpius|A giant scorpion with a red heart: the supergiant Antares.
+constellation:scl|Sculptor|The sculptor's workshop, looking away from the Milky Way.
+constellation:ser|Serpens|The only constellation cut in two: the snake's head and its tail.
+constellation:sex|Sextans|An astronomer's sextant, between the Lion and the Hydra.
+constellation:men|Mensa|Table Mountain in South Africa: the only mountain in the sky.
+constellation:tau|Taurus|A red-eyed bull carrying the Pleiades on its shoulder.
+constellation:tel|Telescopium|A telescope in the southern sky: neatly put away, but very faint.
+constellation:tuc|Tucana|A big-billed toucan that guards the Small Magellanic Cloud.
+constellation:tri|Triangulum|Three stars in a triangle, and a neighboring spiral galaxy.
+constellation:tra|Triangulum Australe|A neat triangle of stars near the south pole.
+constellation:aqr|Aquarius|A water bearer pouring his jug over a whole corner of the sky.
+constellation:vir|Virgo|The 2nd largest constellation, full of distant galaxies.
+constellation:vel|Vela|The sails of the ship Argo, filled by the southern wind.
+star:achernar||"The river's end" spins so fast that it is much wider than it is tall.
+star:acrux||The foot of the Southern Cross shines on several flags, including Australia's and Brazil's.
+star:albireo|Albireo|Through a telescope, a golden star and a blue star side by side: a jewel of the sky.
+star:alcor||Long ago, seeing it next to Mizar was a test of good eyesight.
+star:aldebaran|Aldebaran|The red eye of Taurus. The Pioneer 10 probe is heading its way: arrival in 2 million years.
+star:alioth||The brightest star of the Big Dipper, in its handle.
+star:alkaid|Alkaid|It marks the end of the Big Dipper's handle.
+star:alnilam||In the middle of Orion's belt, it shines like hundreds of thousands of Suns.
+star:alnitak||The end of Orion's belt, right next to the Horsehead Nebula.
+star:alpha-centauri|Alpha Centauri|Our nearest neighbors: two yellow suns dancing together, and little Proxima.
+star:altair|Altair|It spins once every 9 hours, which leaves it quite flattened.
+star:antares|Antares|Its name means "rival of Mars": both have the same red color in the sky.
+star:arcturus||In 1933, its light, caught by a telescope, switched on the Chicago World's Fair.
+star:bellatrix||"The female warrior" marks the shoulder of Orion, hunter of the winter sky.
+star:betelgeuse|Betelgeuse|In place of the Sun, it would swallow Mars. One day, it will explode as a supernova.
+star:canopus||The second brightest star of the night. Space probes use it to find their way.
+star:capella||"The little goat" is really four stars: two yellow giants and two red dwarfs.
+star:castor||To the naked eye, a single star. Up close: six suns circling together.
+star:deneb||So far away and yet so bright: one of the most luminous stars visible to the naked eye.
+star:epsilon-eridani||A young star close by, circled by rings of dust and at least one planet.
+star:eta-carinae|Eta Carinae|In 1843, it erupted without dying and became one of the brightest stars in the sky.
+star:barnard|Barnard's Star|The star that moves fastest across our sky: one Moon's width in 180 years.
+star:tabby|Tabby's Star|Its light sometimes drops by 20% without warning. Some even talked of aliens!
+star:pistol-star|Pistol Star|Hidden near the center of the Milky Way, it shines like more than a million Suns.
+star:methuselah|Methuselah Star|One of the oldest stars known: it was already shining soon after the birth of the Universe.
+star:polaris|North Star|It barely moves in the sky: for centuries, it has shown travelers the way north.
+star:fomalhaut||A huge ring of dust surrounds it, like a giant eye set in space.
+star:gamma-cas||The middle of Cassiopeia's "W". It spins so fast that it loses gas from its equator.
+star:hadar||Together with Alpha Centauri, it points to the Southern Cross.
+star:mimosa||It pulses: its light changes ever so slightly every 6 hours.
+star:mintaka||Almost exactly on the sky's equator: it can be seen from everywhere on Earth.
+star:mira||"The wonderful" disappears and reappears in the sky every 11 months.
+star:mizar||The first double star found with a telescope, around 1617. In fact, it is four stars.
+star:pollux||Brighter than its twin Castor, and a giant planet circles it.
+star:procyon||Its name means "before the dog": it rises just before Sirius.
+star:proxima-centauri|Proxima Centauri|The star nearest to the Sun. Yet it is too faint to see with the naked eye.
+star:r136a1||The most massive star known, hidden in the Tarantula Nebula.
+star:regulus|Regulus|The heart of the Lion spins so fast that a little more would tear it apart.
+star:rho-cas|Rho Cassiopeiae|A very rare star: about every 50 years, it throws out as much matter as 10,000 Earths.
+star:rigel||Orion's foot shines as brightly as 100,000 Suns put together.
+star:rs-pup||It swells and shrinks every 41 days, and its flashes light up the dust around it.
+star:sirius||The brightest star of the night. It hides a small companion: a white dwarf.
+star:spica||"The ear of wheat": two blue stars that circle each other in 4 days.
+star:thuban||When the Egyptians were building the pyramids, this was the North Star.
+star:uy-scuti||For a long time the largest star known: hundreds of millions of Suns would fit inside.
+star:v838-mon||In 2002, it suddenly flared up, and its flash lit the dust all around it.
+star:vega|Vega|The first star ever photographed, in 1850. In 12,000 years, it will be the North Star.
+star:vy-cma||One of the largest stars known: a plane would take nearly 800 years to fly around it.
+star:wr124||It spews its gas into space: James Webb photographed these fireworks in 2023.
+star:zeta-oph|Zeta Ophiuchi|It races through space, pushing a wave of gas ahead of it like the bow of a ship.
+messier:m1|Crab Nebula|The remains of a star that exploded in 1054. Chinese astronomers saw it in broad daylight.
+messier:m2||A ball of 150,000 stars, among the oldest in the Galaxy.
+messier:m3||A swarm of half a million stars, all born at about the same time.
+messier:m4||One of the globular clusters nearest to us, right next to the star Antares.
+messier:m5||At 13 billion years old, it is almost as old as the Universe.
+messier:m6|Butterfly Cluster|Look closely: its stars form a butterfly with open wings.
+messier:m7|Ptolemy Cluster|Visible to the naked eye, it was noted by Ptolemy nearly 2,000 years ago.
+messier:m8|Lagoon Nebula|A star nursery so large that you can see it with the naked eye under a dark sky.
+messier:m9||Hidden behind clouds of dust, it looks fainter than it really is.
+messier:m10||A city of 100,000 stars circling the center of the Galaxy.
+messier:m11|Wild Duck Cluster|Its brightest stars form a V, like ducks in flight.
+messier:m12||It has lost many of its small stars, torn away by the Milky Way.
+messier:m13|Hercules Cluster|In 1974, we sent it a radio message. It will arrive in 25,000 years.
+messier:m14||A star flared up there in 1938, but no one noticed until 1964.
+messier:m15||Its core is so dense that it may be hiding a black hole.
+messier:m16|Eagle Nebula|Its Pillars of Creation shelter stars being born.
+messier:m17|Omega Nebula|Also called the Swan Nebula: it looks like a swimming swan.
+messier:m18||A small group of young stars, often forgotten among its famous neighbors.
+messier:m19||One of the flattest globular clusters, like a slightly squashed ball.
+messier:m20|Trifid Nebula|Three dark bands cut it into three slices, like a pie.
+messier:m21||A cluster of very young stars, born only a few million years ago.
+messier:m22||One of the brightest globular clusters in the sky. It hides two black holes.
+messier:m23||A group of about a hundred stars, easy to find with binoculars.
+messier:m24|Sagittarius Star Cloud|A window in the dust: thousands of stars from one arm of our Galaxy.
+messier:m25||A cluster bright enough to see with the naked eye, far from city lights.
+messier:m26||A small, discreet cluster in Scutum, a constellation created in honor of a king.
+messier:m27|Dumbbell Nebula|The first planetary nebula discovered: the last breath of a star.
+messier:m28||The first globular cluster where a pulsar was found: a star spinning 300 times a second.
+messier:m29||Nicknamed the "Cooling Tower" because of its shape.
+messier:m30||Over billions of years, its stars have packed together at its center.
+messier:m31|Andromeda Galaxy|The most distant object visible to the naked eye. In 4.5 billion years, it will collide with our Galaxy.
+messier:m32||A small galaxy right beside Andromeda, which probably stole its stars.
+messier:m33|Triangulum Galaxy|The third largest galaxy in our group, after Andromeda and our own.
+messier:m34||A cluster of young stars, pretty through binoculars, in Perseus.
+messier:m35||Right beside it hides another, much more distant cluster: NGC 2158.
+messier:m36||Its stars are about 25 million years old: babies on the scale of the cosmos.
+messier:m37||The richest of the three clusters in Auriga, with more than 500 stars.
+messier:m38||Its stars form a tilted cross, or the Greek letter pi.
+messier:m39||A close, spread-out cluster, superb through binoculars in Cygnus.
+messier:m40||Messier was looking for a nebula. He found... two stars. He kept it anyway.
+messier:m41||Just below Sirius, it may already have been known to Aristotle.
+messier:m42|Orion Nebula|A star nursery visible to the naked eye, in Orion's sword.
+messier:m43||A small nebula separated from the great Orion Nebula by a dark lane.
+messier:m44|Beehive Cluster|A hive of stars visible to the naked eye, known since Antiquity.
+messier:m45|Pleiades|The Seven Sisters: you can see six or seven with the naked eye, but there are over a thousand.
+messier:m46||A planetary nebula lies in front of it, but the two are unrelated.
+messier:m47||Messier got its position wrong: it was thought lost for nearly 200 years.
+messier:m48||Another cluster "lost" through one of Messier's errors, and found much later.
+messier:m49||The brightest galaxy in the Virgo Cluster.
+messier:m50||A cluster shaped like a heart, hidden in Monoceros.
+messier:m51|Whirlpool Galaxy|A perfect spiral holding hands with a small neighboring galaxy.
+messier:m52||A rich cluster in Cassiopeia, next door to the Bubble Nebula.
+messier:m53||One of the globular clusters farthest from the center of our Galaxy.
+messier:m54||It isn't ours: it comes from a small galaxy swallowed by the Milky Way.
+messier:m55||A widely spread globular cluster, easy with binoculars from the southern hemisphere.
+messier:m56||A modest cluster, wedged between two bright stars of Lyra and Cygnus.
+messier:m57|Ring Nebula|A ring of gas blown off by a dying star. It looks like a cosmic donut.
+messier:m58||One of the few barred spiral galaxies in the Virgo Cluster.
+messier:m59||A ball of billions of old stars, in the Virgo Cluster.
+messier:m60||A giant galaxy with a small spiral neighbor, NGC 4647.
+messier:m61||One of the galaxies where the most supernovae have been seen to explode.
+messier:m62||A globular cluster pulled out of shape by the nearby center of the Galaxy.
+messier:m63|Sunflower Galaxy|Its patchy arms look like the seeds of a sunflower.
+messier:m64|Black Eye Galaxy|A band of dark dust gives it a black eye.
+messier:m65||With M66 and NGC 3628, it forms the famous Leo Triplet.
+messier:m66||The largest of the Leo Triplet, slightly warped by its neighbors.
+messier:m67||One of the oldest open clusters known: about 4 billion years, like the Sun.
+messier:m68||An old cluster in Hydra with almost no metals: matter from the early Universe.
+messier:m69||A metal-rich globular cluster, very near the center of the Galaxy.
+messier:m70||It was while looking at it that Comet Hale-Bopp was discovered in 1995.
+messier:m71||Open cluster or globular cluster? It was long debated. It is globular.
+messier:m72||A faint, distant cluster, at the far end of Aquarius.
+messier:m73||Four stars that seem to keep each other company... but are really very far apart.
+messier:m74||A perfect face-on spiral, nicknamed the Phantom Galaxy because it is so faint.
+messier:m75||One of the most tightly packed globular clusters of all.
+messier:m76|Little Dumbbell|One of the faintest Messier nebulae, nicknamed the Little Dumbbell.
+messier:m77||Its core shines like a lighthouse: a giant black hole is devouring matter there.
+messier:m78||A nebula that does not shine by itself: it reflects the light of nearby stars.
+messier:m79||A globular cluster that may come from a dwarf galaxy swallowed by ours.
+messier:m80||In 1860, a star there suddenly shone as brightly as the whole cluster.
+messier:m81|Bode's Galaxy|A large spiral that is easy to see, discovered by Johann Bode in 1774.
+messier:m82|Cigar Galaxy|It makes stars about ten times faster than our Galaxy.
+messier:m83|Southern Pinwheel Galaxy|The Southern Pinwheel: six supernovae have already been seen there.
+messier:m84||A galaxy that spits two jets of matter from its center.
+messier:m85||The northernmost galaxy of the Virgo Cluster.
+messier:m86||It is racing toward us, unlike almost every other galaxy.
+messier:m87||Its giant black hole was the first ever photographed, in 2019.
+messier:m88||One of the most beautiful spirals in the Virgo Cluster.
+messier:m89||An almost perfectly round galaxy.
+messier:m90||A spiral that has lost its gas: it hardly makes any more stars.
+messier:m91||Messier's last mystery: it was only identified in 1969.
+messier:m92||Brighter than you might think, but always outshone by its neighbor M13.
+messier:m93||A cluster shaped like an arrowhead, in Puppis.
+messier:m94||A galaxy surrounded by two rings, in Canes Venatici.
+messier:m95||A barred spiral whose core is circled by a ring of newborn stars.
+messier:m96||The brightest of a small group of galaxies in Leo.
+messier:m97|Owl Nebula|Two dark patches give it big owl eyes.
+messier:m98||A spiral seen almost edge-on, racing toward us.
+messier:m99||A lopsided spiral, with one arm longer than the other.
+messier:m100||One of the largest galaxies in the Virgo Cluster, seen face-on.
+messier:m101|Pinwheel Galaxy|A huge spiral, almost twice as wide as the Milky Way.
+messier:m102||Messier himself doubted he had seen it: people still argue about what it is.
+messier:m103||A small cluster in Cassiopeia, the last one added by Messier himself.
+messier:m104|Sombrero Galaxy|With its ring of dust, it looks like a Mexican hat.
+messier:m105||An elliptical galaxy added to the list long after Messier's death.
+messier:m106||It has two extra arms, invisible to the eye, seen only in X-rays and radio.
+messier:m107||The last globular cluster in the catalog, added in 1947.
+messier:m108||An edge-on galaxy, very close to the Owl Nebula in the sky.
+messier:m109||The last galaxy on the list, with a neat straight bar at its center.
+messier:m110||Andromeda's second little neighbor, the very last addition to the catalog.
+caldwell:c1||One of the oldest star clusters in the Galaxy: nearly 7 billion years old.
+caldwell:c2|Bow Tie Nebula|A dying star blew out two wings of gas: meet the cosmic bow tie.
+caldwell:c3||A faint, steeply tilted spiral galaxy, seen almost in profile.
+caldwell:c4|Iris Nebula|A blue flower of dust, lit by a star hidden in its heart.
+caldwell:c5|Hidden Galaxy|It would be one of the brightest galaxies in the sky if our own dust did not hide it.
+caldwell:c6|Cat's Eye Nebula|Rings and bubbles of gas, like a cat's eye staring at us.
+caldwell:c7||A neighboring spiral galaxy, full of pink regions where stars are born.
+caldwell:c8||A small star cluster hidden in the dust clouds of Cassiopeia.
+caldwell:c9|Cave Nebula|A shadow sinks into this glowing cloud, like the mouth of a cave.
+caldwell:c10||A swarm of young blue stars, perfect for a small telescope.
+caldwell:c11|Bubble Nebula|A giant star blows so hard that it has inflated a bubble of gas several light-years wide.
+caldwell:c12|Fireworks Galaxy|Ten supernovae exploded there in a century: true fireworks.
+caldwell:c13|Owl Cluster|Two bright stars make the eyes: some see an owl, others see E.T.
+caldwell:c14|Perseus Double Cluster|Two star clusters side by side, visible to the naked eye far from city lights.
+caldwell:c15|Blinking Planetary|Look at it, then beside it: it vanishes and returns, as if it were blinking.
+caldwell:c16||A star cluster scattered across Lacerta, small but charming.
+caldwell:c17||A small satellite galaxy of Andromeda that no longer makes stars.
+caldwell:c18||A dwarf neighbor of Andromeda that still makes a few stars.
+caldwell:c19|Cocoon Nebula|A nest of pink gas at the end of a long dark trail, where stars are hatching.
+caldwell:c20|North America Nebula|Its shape recalls the North American continent, Gulf of Mexico included.
+caldwell:c21||An irregular galaxy that makes stars at full speed, like a bonfire.
+caldwell:c22|Blue Snowball Nebula|In a small telescope, it looks like a bluish snowball.
+caldwell:c23||Seen exactly edge-on, it looks like our Milky Way viewed from outside.
+caldwell:c24|Perseus A|A giant galaxy whose black hole makes the gas vibrate: the deepest note known in the Universe.
+caldwell:c25|Intergalactic Wanderer|A star cluster so distant that it was thought to be fleeing our galaxy.
+caldwell:c26||A galaxy as thin as a blade, seen exactly edge-on.
+caldwell:c27|Crescent Nebula|A giant star blew out this crescent-shaped shell of gas.
+caldwell:c28||An old star cluster so spread out that it looks best through binoculars.
+caldwell:c29||A large spiral galaxy with a very bright core, in Canes Venatici.
+caldwell:c30||It is sometimes nicknamed the twin of our Milky Way.
+caldwell:c31|Flaming Star Nebula|A star thrown out of Orion is crossing this cloud and making it blaze.
+caldwell:c32|Whale Galaxy|A side-on galaxy shaped like a whale, followed by its calf, NGC 4627.
+caldwell:c33|Eastern Veil Nebula|The lacy remains of a star that exploded about 10,000 years ago.
+caldwell:c34|Western Veil Nebula|Nicknamed the Witch's Broom, this lace of gas brushes past a bright star.
+caldwell:c35||The biggest galaxy of the Coma Cluster, with a giant black hole in its heart.
+caldwell:c36||A spiral with ragged arms, dotted with pink clouds.
+caldwell:c37||A discreet star cluster in Vulpecula.
+caldwell:c38|Needle Galaxy|One of the thinnest galaxies in the sky: a needle of light seen edge-on.
+caldwell:c39|Eskimo Nebula|Seen from Earth, it looks like a face framed by a fur hood.
+caldwell:c40||A quiet spiral galaxy in the constellation Leo.
+caldwell:c41||The star cluster nearest to Earth: it draws the head of Taurus.
+caldwell:c42||A globular cluster lost far out in the halo of our galaxy.
+caldwell:c43|Little Sombrero|Seen edge-on, it looks like a small Sombrero Galaxy.
+caldwell:c44||A spiral galaxy crossed by a long bar of stars, like a stretched S.
+caldwell:c45||A galaxy with a ring of newborn stars all around its core.
+caldwell:c46|Hubble's Variable Nebula|It changes shape within weeks: shadows pass in front of the star that lights it.
+caldwell:c47||A tight globular cluster in little Delphinus.
+caldwell:c48||A galaxy with a smooth core, surrounded by thin, broken arms.
+caldwell:c49|Rosette Nebula|A huge rose of red gas, with brand-new stars in its heart.
+caldwell:c50|Rosette Cluster|The bright stars that light up the Rosette Nebula.
+caldwell:c51||A dwarf galaxy so clean and calm that it is used as a ruler to measure distances.
+caldwell:c52||A large elliptical galaxy, round and luminous, in Virgo.
+caldwell:c53|Spindle Galaxy|A side-on galaxy, tapered like a spindle.
+caldwell:c54||An old, well-filled star cluster in Monoceros.
+caldwell:c55|Saturn Nebula|With its two handles of gas, it looks like the planet Saturn in a small telescope.
+caldwell:c56|Skull Nebula|Its dark patches form a skull. Perfect for Halloween.
+caldwell:c57|Barnard's Galaxy|A neighboring dwarf galaxy, with pink nebulae like bubbles.
+caldwell:c58|Caroline's Cluster|A star cluster discovered by Caroline Herschel, William's sister.
+caldwell:c59|Ghost of Jupiter|In a small telescope, it is the size of Jupiter, as a bluish ghost.
+caldwell:c60|Antennae (NGC 4038)|Two galaxies in mid-collision, leaving two long antennae of stars behind them.
+caldwell:c61|Antennae (NGC 4039)|The other half of the Antennae crash: billions of stars are born from the accident.
+caldwell:c62||A spiral galaxy with a big hole empty of stars on one side.
+caldwell:c63|Helix Nebula|Nicknamed the Eye of God, it is one of the planetary nebulae nearest to us.
+caldwell:c64|Tau Canis Majoris Cluster|A very young cluster gathered around a bright star, Tau Canis Majoris.
+caldwell:c65|Sculptor Galaxy|A dusty galaxy making stars at top speed, visible with binoculars.
+caldwell:c66||A globular cluster so distant that it may come from another galaxy.
+caldwell:c67||A barred galaxy with a ring of fire around its black hole.
+caldwell:c68||A fan-shaped nebula that changes brightness with its star, R Coronae Australis.
+caldwell:c69|Butterfly Nebula|Two wings of scorching gas around one of the hottest stars known.
+caldwell:c70||A neighboring spiral galaxy seen almost face-on, like a fainter Milky Way.
+caldwell:c71||A very rich cluster of over 300 stars, in Puppis.
+caldwell:c72||A galaxy seen almost edge-on, among the nearest to us.
+caldwell:c73||A very tight globular cluster, known for its bursts of X-rays.
+caldwell:c74|Southern Ring Nebula|A shell of gas blown off by a double star. The Webb telescope saw amazing details in it.
+caldwell:c75||A large star cluster in the tail of Scorpius.
+caldwell:c76||A cluster of bright young blue stars in the heart of Scorpius.
+caldwell:c77||A galaxy barred with dust, spitting giant jets from its black hole.
+caldwell:c78||A bright globular cluster in Corona Australis.
+caldwell:c79||A globular cluster that orbits our galaxy backwards.
+caldwell:c80|Omega Centauri|The largest star cluster in the Milky Way: about 10 million stars.
+caldwell:c81||An old globular cluster in Ara.
+caldwell:c82||A young star cluster that lights up the nebula next door.
+caldwell:c83||A side-on spiral galaxy that hides an active black hole beneath its dust.
+caldwell:c84||A globular cluster right next to a bright star of Centaurus.
+caldwell:c85||A star cluster visible to the naked eye in the southern sky.
+caldwell:c86||One of the two globular clusters nearest to us.
+caldwell:c87||A distant globular cluster in Horologium.
+caldwell:c88||A star cluster on the border between Circinus and Lupus.
+caldwell:c89||A star cluster gathered around a pulsing star, S Normae.
+caldwell:c90||A small, round, blue planetary nebula in Carina.
+caldwell:c91|Wishing Well Cluster|Its stars twinkle like coins tossed to the bottom of a well.
+caldwell:c92|Carina Nebula|A huge star nursery, four times larger than the Orion Nebula.
+caldwell:c93||One of the brightest globular clusters in the sky, in Pavo.
+caldwell:c94|Jewel Box|Blue stars and a red one, like gems in a case.
+caldwell:c95||A star cluster visible with binoculars, in Triangulum Australe.
+caldwell:c96|Southern Beehive|A bright cluster visible to the naked eye, nicknamed the Southern Beehive.
+caldwell:c97|Pearl Cluster|A star cluster that shines like a string of pearls.
+caldwell:c98||A small cluster sitting on the edge of the Coalsack.
+caldwell:c99|Coalsack|A black patch in the Milky Way: dust that blocks the light of the stars.
+caldwell:c100|Running Chicken Nebula|Some see a chicken in full flight. Its stars are all young.
+caldwell:c101||A large spiral galaxy that closely resembles our Milky Way.
+caldwell:c102|Southern Pleiades|A bright cluster visible to the naked eye, the southern cousin of the Pleiades.
+caldwell:c103|Tarantula Nebula|The largest star nursery in our neighborhood, in the Large Magellanic Cloud.
+caldwell:c104||A globular cluster sitting right in front of the Small Magellanic Cloud.
+caldwell:c105||A globular cluster veiled by dust, in Musca.
+caldwell:c106|47 Tucanae|The second brightest globular cluster in the sky, visible to the naked eye.
+caldwell:c107||A distant globular cluster in Apus.
+caldwell:c108||A faint globular cluster hidden behind a band of dust.
+caldwell:c109||The southernmost planetary nebula in the catalog, in Chamaeleon.
+ngc:281|Pac-Man Nebula|A wide-open mouth of pink gas: like a Pac-Man ready to eat the stars.
+ngc:290||A jewel box of blue stars in the Small Magellanic Cloud.
+ngc:292|Small Magellanic Cloud|A small neighboring galaxy, visible to the naked eye from the southern hemisphere.
+ngc:346||The brightest cradle of stars in the Small Magellanic Cloud.
+ngc:404|Mirach's Ghost|Right beside the star Mirach, it vanishes in its light: Mirach's Ghost.
+ngc:520||Two galaxies in mid-collision, mixed into a single twisted cloud.
+ngc:602||Young stars in a nest of gas, on the edge of the Small Magellanic Cloud.
+ngc:604||A star-forming region so large that we can see it in another galaxy.
+ngc:1232||A huge face-on spiral galaxy, with a small companion moving closer.
+ngc:1277||A fossil galaxy: its stars have hardly changed for billions of years.
+ngc:1300||The perfect barred spiral galaxy: a bar of stars and two great arms.
+ngc:1313||A twisted galaxy in the middle of a burst of star births.
+ngc:1316||A giant galaxy that has swallowed others and emits radio waves.
+ngc:1333||A nest of dust where hundreds of baby stars are being born.
+ngc:1365|Great Barred Spiral|The great barred spiral galaxy of Fornax, twice as wide as ours.
+ngc:1433||A barred galaxy with an inner ring, like an eye staring at us.
+ngc:1491||A wave of gas lit by a single giant star, at the edge of a dark cloud.
+ngc:1499|California Nebula|It is shaped like California, but it is 100 light-years long.
+ngc:1512||A blue ring of brand-new stars surrounds its golden heart.
+ngc:1514|Crystal Ball Nebula|A crystal ball of gas, with a double star at its center.
+ngc:1535|Cleopatra's Eye|A blue eye circled by a halo: it is called Cleopatra's Eye.
+ngc:1566|Spanish Dancer Galaxy|Its arms swirl like the dress of a Spanish dancer.
+ngc:1569||A dwarf galaxy with a fever: it makes stars at full speed.
+ngc:1579|Northern Trifid|A little cousin of the Trifid, red and blue, hidden in Perseus.
+ngc:1672||A barred spiral galaxy, dotted with pink regions where stars are born.
+ngc:1808||A spiral galaxy whose core is bubbling with newborn stars.
+ngc:1850||A young, bright double cluster in the Large Magellanic Cloud.
+ngc:1866||A young, tight cluster, like a ball of diamonds in the Large Magellanic Cloud.
+ngc:1999||A black hole in the gas? No: a keyhole-shaped gap, empty of dust.
+ngc:2022||A small ring of gas lost in Orion, far from the great nebulae.
+ngc:2023||A blue bubble of dust, lit by a young star in Orion.
+ngc:2024|Flame Nebula|Right next to the Horsehead, a fire of gas crossed by dark veins.
+ngc:2080|Ghost Head Nebula|A nebula in the Large Magellanic Cloud that looks like a ghost's head.
+ngc:2158||A distant, tight cluster right next to the cluster M35.
+ngc:2174|Monkey Head Nebula|From afar, this nebula in Orion looks like a monkey in profile.
+ngc:2207||Two galaxies starting to brush past each other, like two eyes in the night.
+ngc:2264|Christmas Tree Cluster|A cluster shaped like a Christmas tree, with a dark cone at the top.
+ngc:2346||A double star blew out two wings of gas: a butterfly in Monoceros.
+ngc:2359|Thor's Helmet|A furious star blew out this winged helmet worthy of a Viking god.
+ngc:2371||Two lobes of gas on either side of a dying star, like a peanut.
+ngc:2440||At its center burns one of the hottest stars ever measured.
+ngc:2442|Fishhook Galaxy|An arm bent like a hook, warped by an old encounter.
+ngc:2467||A mix of young clusters and glowing gas, deep in Puppis.
+ngc:2683|UFO Galaxy|Seen almost in profile, it looks like a flying saucer.
+ngc:2808||A globular cluster where three generations of stars live together.
+ngc:2818||A planetary nebula lost inside a star cluster, or just in front of it?
+ngc:2841||Arms full of little tufts of gas around a calm yellow core.
+ngc:2899||Two very delicate wings of red gas, sculpted by a fading star.
+ngc:2997||A large face-on spiral, its core circled by a necklace of clusters.
+ngc:3077||A small galaxy shaken by its big neighbors, M81 and M82.
+ngc:3184||A face-on spiral where several supernovae have already been seen.
+ngc:3310||It must have swallowed a small galaxy: its core forms stars at top speed.
+ngc:3314||Two perfectly aligned galaxies: one is seen through the other.
+ngc:3324|Cosmic Cliffs|The James Webb telescope saw cliffs of gas here, several light-years high.
+ngc:3521||A fluffy spiral with many short arms.
+ngc:3576|Statue of Liberty Nebula|A cloud of glowing gas that recalls the Statue of Liberty, torch raised.
+ngc:3603||One of the most massive clusters in our Galaxy, surrounded by the gas it lights up.
+ngc:3628|Hamburger Galaxy|Seen edge-on, with its band of dust, it looks like a hamburger.
+ngc:3918|Blue Planetary Nebula|A small blue bubble that is easily mistaken for a planet in a telescope.
+ngc:4013||Seen perfectly edge-on, cut in two by a line of dust.
+ngc:4151|Eye of Sauron|Its core shines like an eye around a black hole devouring gas.
+ngc:4414||A fluffy galaxy with no clear arms, like a cotton cloud.
+ngc:4567|Siamese Twins|Two galaxies stuck together: they are called the Siamese Twins.
+ngc:4622|Backward Galaxy|A galaxy that seems to spin the wrong way, its arms pointing in the wrong direction.
+ngc:4656|Hockey Stick Galaxy|Bent by its neighbor, it has taken the shape of a hockey stick.
+ngc:4676|Mice Galaxies|Two galaxies stretching out long tails: they are called the Mice.
+ngc:4993||Two neutron stars collided here: we even detected their gravitational waves.
+ngc:5189||A dying double star drew this spiral of gas.
+ngc:5195||The little neighbor that the Whirlpool Galaxy is tugging by the arm.
+ngc:5253||A small dwarf galaxy that makes giant star clusters.
+ngc:5315||A dying star surrounded by hot gas, like a flower with blue petals.
+ngc:5474||A dwarf galaxy pulled out of shape by its big neighbor, the Pinwheel Galaxy.
+ngc:5907|Splinter Galaxy|An edge-on galaxy so thin that it looks like a splinter of light.
+ngc:6153||A barely visible bubble of gas, hidden behind the dust of Scorpius.
+ngc:6164||An enormous star blew two lobes of gas around itself, like wings.
+ngc:6188|Dragons of Ara|The winds of young stars are carving two dragons of gas facing each other.
+ngc:6210|Turtle Nebula|A turtle of blue gas, born from the last breath of a Sun-like star.
+ngc:6240||Two merging galaxies, with two giant black holes at the center.
+ngc:6334|Cat's Paw Nebula|Four pink clouds form the print of a giant cat, in Scorpius.
+ngc:6357|Lobster Nebula|A nursery of giant stars, also nicknamed "War and Peace".
+ngc:6369|Little Ghost Nebula|A little ghost of gas, almost invisible in an amateur telescope.
+ngc:6537|Red Spider Nebula|A dying star has spun a red web of gas: meet the Spider.
+ngc:6559||A corner of the Milky Way where red gas, blue dust and darkness mix.
+ngc:6572||A small green pearl shining brightly in Ophiuchus.
+ngc:6751|Glowing Eye Nebula|A big eye of gas that seems to watch us from the constellation Aquila.
+ngc:6781||A ring of red and golden gas, like a ring dropped into Aquila.
+ngc:6791||One of the oldest and most metal-rich open clusters in the Galaxy.
+ngc:6814||A beautiful face-on spiral with a very active black hole at its center.
+ngc:6820||Dark pillars of gas point toward the stars that are eating them away.
+ngc:6872|Condor Galaxy|One of the largest spiral galaxies known, stretched like a condor in flight.
+ngc:6886||A small, round, distant nebula in the discreet constellation Sagitta.
+ngc:6914||A small cloud of blue dust lost among the great red clouds of Cygnus.
+ngc:7008|Fetus Nebula|A nebula shaped like a curled-up baby, in Cygnus.
+ngc:7026|Cheeseburger Nebula|A dying star spat out two jets of gas, like a cosmic cheeseburger.
+ngc:7027||One of the youngest planetary nebulae known: only 600 years old.
+ngc:7129||A bluish rose of dust, lit by a family of young stars.
+ngc:7320|Stephan's Quintet (NGC 7320)|A member of Stephan's Quintet, it is actually much closer than the other four.
+ngc:7354||A shell of gas with jets shooting in two directions.
+ngc:7380|Wizard Nebula|A wizard of gas and dust, with a pointed hat, guards a young cluster.
+ngc:7538||A cocoon of gas where some of the heaviest stars in the Galaxy are born.
+ngc:7714||A spiral galaxy warped by a passing neighbor, with a ring of stars.
+ngc:7742|Fried Egg Galaxy|A ring of blue stars around a yellow core: a cosmic fried egg.
+ngc:7789|Caroline's Rose|Its stars trace the petals of a rose: Caroline's Rose.
+ngc:7793||A fluffy spiral galaxy close by, in Sculptor.
+ngc:7822||Mountains of gas eroded by hot stars, in Cepheus.
+explo:sputnik-1|Sputnik 1|The very first artificial satellite. Its "beep-beep" went around the world in 1957.
+explo:sputnik-2|Sputnik 2|On board was the dog Laika, the first living being sent into orbit.
+explo:explorer-1||The first American satellite. It discovered Earth's radiation belts.
+explo:vostok-1||Yuri Gagarin made the first trip around the Earth in it, in 108 minutes.
+explo:apollo-8||The first humans to circle the Moon. They photographed an Earthrise.
+explo:apollo-11||"One small step for man..." The first steps on the Moon, in July 1969.
+explo:apollo-13||"Houston, we've had a problem." An explosion, but the whole crew came home alive.
+explo:apollo-lm|Apollo Lunar Module|It landed twelve astronauts on the Moon. Its walls were almost as thin as paper.
+explo:lunar-rover|Apollo Lunar Rover|An electric car on the Moon! Three of them are still up there.
+explo:space-shuttle|Space Shuttle|It took off like a rocket and landed like a plane.
+explo:soyuz-spacecraft|Soyuz Spacecraft|In service since 1967: no crewed spacecraft has flown more often.
+explo:crew-dragon||The first private company spacecraft to take astronauts to the ISS.
+explo:orion|Orion Spacecraft|The spacecraft meant to take humans around the Moon again.
+explo:artemis-1||In 2022, the Orion spacecraft circled the Moon with mannequins on board.
+explo:shenzhou-5||In 2003, Yang Liwei became the first Chinese astronaut in space.
+explo:salyut-1|Salyut 1|The very first space station, launched in 1971.
+explo:skylab||The first American station. It fell back onto Australia in 1979.
+explo:mir||It circled the Earth for 15 years. One cosmonaut stayed there 437 days in a row.
+explo:iss|ISS Space Station|As big as a football field, it circles the Earth in 90 minutes.
+explo:tiangong|Tiangong Station|The Chinese space station, shaped like a T and inhabited since 2021.
+explo:r7||The first intercontinental missile, turned into the rocket that launched Sputnik.
+explo:saturn-v||The rocket of the Apollo missions, as tall as a 36-story building.
+explo:soyuz-rocket|Soyuz Rocket|The most launched rocket family in history: over 1,900 flights.
+explo:ariane-5||The European rocket that launched the James Webb telescope.
+explo:ariane-6||The new European rocket, which took over from Ariane 5 in 2024.
+explo:falcon-9||Its first stage comes back and lands by itself, so it can fly again.
+explo:falcon-heavy||On its first flight, it sent a red car into space.
+explo:starship||The largest rocket ever built. SpaceX wants to send it to Mars.
+explo:sls||NASA's giant rocket, which launched the Artemis I mission to the Moon.
+explo:long-march-5|Long March 5|China's most powerful rocket. It launched the Zhurong rover to Mars.
+explo:hubble|Hubble Telescope|Since 1990, it has sent us more beautiful images of the sky than any seen before.
+explo:jwst|James Webb Telescope|Its 6.5 m golden mirror sees the light of the very first galaxies.
+explo:spitzer|Spitzer Telescope|It saw the heat of stars and planets, thanks to infrared light.
+explo:chandra|Chandra Telescope|It watches the sky in X-rays: black holes and exploding stars.
+explo:kepler|Kepler Telescope|It discovered over 2,600 planets around other stars.
+explo:tess||It watches almost the whole sky to find planets close to us.
+explo:gaia||It measured the position of nearly two billion stars.
+explo:planck||It photographed the oldest light in the Universe.
+explo:herschel|Herschel Telescope|Its 3.5 m mirror was the largest in space until James Webb.
+explo:euclid||It is mapping the dark Universe: dark matter and dark energy.
+explo:soho||It has watched the Sun since 1995 and discovered thousands of comets.
+explo:luna-2||The first human-made object to touch the Moon, in 1959.
+explo:luna-9||The first craft to land softly on the Moon, in 1966.
+explo:mariner-4||It took the first close-up photos of Mars, in 1965.
+explo:mariner-10||The first probe to visit Mercury.
+explo:venera-7||The first craft to send signals from the ground of another planet: Venus.
+explo:pioneer-10||The first probe to cross the asteroid belt and visit Jupiter.
+explo:pioneer-11||The first probe to fly past Saturn, in 1979.
+explo:voyager-1||The most distant human-made object. It carries a golden record with sounds of Earth.
+explo:voyager-2||The only probe to have visited Uranus and Neptune.
+explo:giotto||It skimmed past the heart of Halley's Comet in 1986.
+explo:galileo||The first probe to orbit Jupiter.
+explo:ulysses||The first probe to fly over the poles of the Sun.
+explo:cassini||For 13 years it explored Saturn, then dived into it in 2017.
+explo:messenger||The first probe to orbit Mercury.
+explo:new-horizons||It traveled for 9 years to finally show us the true face of Pluto.
+explo:rosetta||It followed a comet for two years: a first.
+explo:philae||The first robot to land on a comet. It bounced twice before stopping.
+explo:dawn||The only probe to have orbited two worlds: Vesta, then Ceres.
+explo:juno||It orbits Jupiter and looks beneath its clouds.
+explo:hayabusa2||It brought grains of the asteroid Ryugu back to Earth.
+explo:osiris-rex||It brought dust from the asteroid Bennu back to Earth in 2023.
+explo:parker||The fastest human-made object: it skims the Sun at over 600,000 km/h.
+explo:bepicolombo||A European and Japanese mission on its way to Mercury.
+explo:dart||In 2022, it hit an asteroid on purpose to change its course. It worked!
+explo:juice||It is off to study Jupiter's icy moons, which may hide oceans.
+explo:europa-clipper||It will fly past the moon Europa to find out whether life could exist there.
+explo:lunokhod-1||The first remote-controlled robot to drive on another world, in 1970.
+explo:viking-1||The first lander to work for a long time on Mars: over six years.
+explo:sojourner||The first rover on Mars, in 1997. It was the size of a microwave oven.
+explo:spirit||Planned for 90 days, it drove on Mars for six years.
+explo:opportunity||Planned for 90 days, it explored Mars for nearly 15 years.
+explo:curiosity||A laboratory the size of a car, driving on Mars since 2012.
+explo:insight||It listened to earthquakes... on Mars.
+explo:perseverance||It collects Martian rocks that we hope to bring back to Earth one day.
+explo:ingenuity||The first helicopter to fly on another planet.
+explo:zhurong||The first Chinese rover on Mars, in 2021.
+explo:chandrayaan-3||In 2023, India landed near the Moon's south pole: a first.
+astronaut:gagarin|Yuri Gagarin|On April 12, 1961, he became the first human in space: 108 minutes around the Earth.
+astronaut:titov|Gherman Titov|The second man in orbit, he was the first to sleep in space... and to get space sick.
+astronaut:shepard||The first American in space, he later played golf on the Moon.
+astronaut:glenn||The first American in orbit in 1962, he returned to space at the age of 77.
+astronaut:tereshkova|Valentina Tereshkova|In 1963, she became the first woman in space, alone on board for three days.
+astronaut:leonov|Alexei Leonov|The first to float in the void, in 1965. His swollen suit nearly kept him from getting back in.
+astronaut:ed-white||The first American to walk in space. He didn't want to come back in.
+astronaut:armstrong||"One small step for man..." The first to walk on the Moon, in July 1969.
+astronaut:aldrin||The second man on the Moon, a few minutes after Neil Armstrong.
+astronaut:collins||While others walked on the Moon, he circled it alone, more isolated than any human before him.
+astronaut:lovell||Commander of Apollo 13: he brought his crew home alive after a tank exploded.
+astronaut:borman||Commander of Apollo 8, the first crewed flight around the Moon.
+astronaut:anders||He took the "Earthrise" photo from lunar orbit at Christmas 1968.
+astronaut:conrad||The third man on the Moon, he joked about his height as he jumped off the ladder.
+astronaut:bean||The fourth man on the Moon, he became a painter and slipped moon dust into his canvases.
+astronaut:young||He walked on the Moon, then commanded the very first space shuttle flight.
+astronaut:duke||The youngest to walk on the Moon, at 36. He left a photo of his family there.
+astronaut:cernan||The last man to have walked on the Moon, in December 1972.
+astronaut:schmitt||The only geologist to have walked on the Moon. He knew which rocks to pick up.
+astronaut:savitskaya|Svetlana Savitskaya|The first woman to walk in space, in 1984.
+astronaut:chretien||The first French person in space, in 1982, aboard a Soviet station.
+astronaut:sally-ride||The first American woman in space, in 1983, aboard the shuttle Challenger.
+astronaut:bluford||The first African American in space, in 1983.
+astronaut:merbold||The first European Space Agency astronaut, in 1983.
+astronaut:musgrave||He flew on all five space shuttles and helped repair Hubble.
+astronaut:mccandless||In 1984, he drifted away from the shuttle with no tether at all, in a jet-powered chair.
+astronaut:sharma||The first Indian in space. Seen from above, he said India was "the best in the world".
+astronaut:polyakov|Valeri Polyakov|The all-time record: 437 days in a row in space, aboard the Mir station.
+astronaut:krikalev|Sergei Krikalev|He left the USSR in 1991 and came back to Earth in another country: Russia.
+astronaut:jemison||The first African American woman in space, in 1992. She is also a doctor and a dancer.
+astronaut:eileen-collins||The first woman to pilot, then to command, a space shuttle.
+astronaut:hadfield||He sang and played guitar on the ISS in a video seen millions of times.
+astronaut:haignere||The first French woman in space, in 1996. She is also a doctor.
+astronaut:wakata||The first Japanese person to command the International Space Station, in 2014.
+astronaut:scott-kelly||Almost a year on the ISS while his twin brother stayed on Earth, to compare.
+astronaut:tito||The first space tourist, in 2001. His ticket cost 20 million dollars.
+astronaut:whitson||Nearly 700 days in space in total: the record for an American.
+astronaut:yang-liwei||The first Chinese person in space, in 2003, aboard Shenzhou 5.
+astronaut:wang-yaping||She taught physics live from space to millions of students.
+astronaut:cristoforetti||The first European woman to command the ISS. She drank the first espresso in space there.
+astronaut:gerst||He spent 362 days in space and commanded the ISS in 2018.
+astronaut:peake||He ran the London Marathon on the ISS treadmill.
+astronaut:pesquet||The French astronaut who has spent the most time in space. He commanded the ISS in 2021.
+astronaut:koch||328 days in a row in space, and the first all-female spacewalk.
+astronaut:hurley||He piloted the last shuttle flight in 2011, then the first crewed flight of Crew Dragon.
+astronaut:isaacman||He led the first all-civilian crew, then the first private spacewalk.

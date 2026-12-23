@@ -1,0 +1,2505 @@
+Étoile	Stern
+Planète	Planet
+Lune de la Terre	Mond der Erde
+Lune de Mars	Mond des Mars
+Planète naine	Zwergplanet
+Lune de Jupiter	Mond des Jupiter
+Lune de Saturne	Mond des Saturn
+Lune d'Uranus	Mond des Uranus
+Lune de Neptune	Mond des Neptun
+Lune de Pluton	Mond des Pluto
+Lune d'astéroïde	Asteroidenmond
+Astéroïde	Asteroid
+Objet de Kuiper	Kuipergürtel-Objekt
+Comète	Komet
+Comète interstellaire	Interstellarer Komet
+Constellation	Sternbild
+Constellation du zodiaque	Tierkreissternbild
+Étoile bleue	Blauer Stern
+Étoile multiple	Mehrfachstern
+Étoile double colorée	Bunter Doppelstern
+Étoile blanche	Weißer Stern
+Géante orange	Oranger Riese
+Supergéante bleue	Blauer Überriese
+Étoile triple	Dreifachstern
+Supergéante rouge	Roter Überriese
+Géante bleue	Blauer Riese
+Géante blanche	Weißer Riese
+Géante jaune	Gelber Riese
+Étoile sextuple	Sechsfachstern
+Supergéante blanche	Weißer Überriese
+Naine orange	Oranger Zwerg
+Hypergéante bleue	Blauer Hyperriese
+Naine rouge	Roter Zwerg
+Étoile variable	Veränderlicher Stern
+Étoile sous-géante	Unterriese
+Supergéante jaune	Gelber Überriese
+Géante rouge	Roter Riese
+Étoile quadruple	Vierfachstern
+Étoile Wolf-Rayet	Wolf-Rayet-Stern
+Hypergéante jaune	Gelber Hyperriese
+Hypergéante rouge	Roter Hyperriese
+Reste de supernova	Supernovaüberrest
+Amas globulaire	Kugelsternhaufen
+Amas ouvert	Offener Sternhaufen
+Nuage d'étoiles	Sternwolke
+Nébuleuse planétaire	Planetarischer Nebel
+Galaxie spirale	Spiralgalaxie
+Galaxie naine	Zwerggalaxie
+Étoile double	Doppelstern
+Galaxie elliptique	Elliptische Galaxie
+Astérisme	Asterismus
+Galaxie irrégulière	Irreguläre Galaxie
+Galaxie lenticulaire	Linsenförmige Galaxie
+Galaxies en collision	Kollidierende Galaxien
+Nébuleuse obscure	Dunkelnebel
+Satellite	Satellit
+Mission habitée	Bemannte Mission
+Vaisseau habité	Bemanntes Raumschiff
+Véhicule lunaire	Mondfahrzeug
+Mission	Mission
+Station spatiale	Raumstation
+Fusée	Rakete
+Télescope spatial	Weltraumteleskop
+Observatoire solaire	Sonnenobservatorium
+Sonde spatiale	Raumsonde
+Atterrisseur	Landegerät
+Rover	Rover
+Hélicoptère	Hubschrauber
+Cosmonaute	Kosmonaut/in
+Astronaute	Astronaut/in
+Spationaute	Astronaut/in
+Touriste spatial	Weltraumtourist
+Taïkonaute	Taikonaut/in
+Astronaute privé	Privater Astronaut
+Diamètre	Durchmesser
+Surface	Oberfläche
+Âge	Alter
+Distance au Soleil	Abstand zur Sonne
+Une année	Ein Jahr
+Lunes	Monde
+Distance à la Terre	Abstand zur Erde
+Premiers pas	Erste Schritte
+Tour de Mars	Umlauf um Mars
+Découverte	Entdeckt
+Lunes connues	Bekannte Monde
+Volcans actifs	Aktive Vulkane
+Rang	Rang
+Âge de sa surface	Alter der Oberfläche
+Cratère Herschel	Krater Herschel
+Atmosphère	Atmosphäre
+Particularité	Besonderheit
+Inclinaison	Neigung
+Plus haute falaise	Höchste Klippe
+Vents	Winde
+Distance à Pluton	Abstand zu Pluto
+Une journée	Ein Tag
+Tour de Jupiter	Umlauf um Jupiter
+Tour de Saturne	Umlauf um Saturn
+Tour d'Uranus	Umlauf um Uranus
+Tour de Neptune	Umlauf um Neptun
+Tour de Pluton	Umlauf um Pluto
+Tour de Didymos	Umlauf um Didymos
+Visité par	Besucht von
+Visitée par	Besucht von
+Taille	Größe
+Noyau	Kern
+Prochain passage	Nächster Besuch
+Morceaux	Bruchstücke
+Chute sur Jupiter	Einschlag auf Jupiter
+Plus près de nous	Größte Nähe
+Queue	Schweif
+Visible en plein jour	Am Tag sichtbar
+Spectacle	Schauspiel
+Origine	Herkunft
+Vitesse	Tempo
+Étoile principale	Hauptstern
+Distance	Entfernung
+Masse	Masse
+Éruption	Ausbruch
+Catalogue	Katalog
+Lancement	Start
+Agence	Agentur
+1er vol	1. Flug
+Pays	Land
+Dans l'espace	Im All
+plus grande lune	größter Mond
+plus grande lune d'Uranus	größter Uranusmond
+plus épaisse que la nôtre	dichter als unsere
+deux couleurs	zwei Farben
+aucune sonde	keiner Sonde
+nuage d'Oort	Oortsche Wolke
+une autre étoile	anderer Stern
+Antiquité	Antike
+janvier 2007	Januar 2007
+octobre 2024	Oktober 2024
+Alphératz	Alpheratz
+15 pays	15 Länder
+URSS	UdSSR
+Russie	Russland
+États-Unis	USA
+Chine	China
+Europe (ESA)	Europa (ESA)
+Italie	Italien
+Japon	Japan
+Japon (JAXA)	Japan (JAXA)
+Inde	Indien
+Inde (ISRO)	Indien (ISRO)
+France	Frankreich
+Allemagne	Deutschland
+Canada	Kanada
+Royaume-Uni	Großbritannien
+Poussière	Staub
+Lunaire	Lunar
+Stellaire	Stellar
+Nébuleuse	Nebel
+Supernova	Supernova
+PRISMATIQUE	PRISMATISCH
+prismatique	prismatisch
+Gardien	Wächter
+Éclair	Blitz
+Colosse	Koloss
+Pouponnière	Wiege
+Essaim	Schwarm
+Guide	Lotse
+Tireur	Schütze
+Pilote	Pilot
+Brasier	Glut
+Système solaire	Sonnensystem
+Constellations	Sternbilder
+Étoiles célèbres	Berühmte Sterne
+Ciel profond	Tiefer Himmel
+Caldwell	Caldwell
+NGC	NGC
+Exploration	Raumfahrt
+Astronautes	Astronauten
+Tous les types	Alle Typen
+Planètes et lunes	Planeten und Monde
+Petits corps	Kleinkörper
+Galaxies	Galaxien
+Nébuleuses	Nebel
+Amas d'étoiles	Sternhaufen
+Engins spatiaux	Raumfahrzeuge
+Étoiles	Sterne
+Gardien du Système solaire	Wächter des Sonnensystems
+Maître des constellations	Meister der Sternbilder
+Navigateur des étoiles	Navigator der Sterne
+Explorateur du ciel profond	Entdecker des tiefen Himmels
+Chasseur du ciel austral	Jäger des Südhimmels
+Cartographe des galaxies	Kartograf der Galaxien
+Commandant de mission	Missionskommandant
+Légende de l'espace	Legende des Weltraums
+MÉTÉORE !	METEOR!
+SOIN !	HEILUNG!
+BOUCLIER !	SCHILD!
+GUIDES : + ATTAQUE	LOTSEN: + ANGRIFF
+PILOTES : ENGINS BOOSTÉS	PILOTEN: RAUMFAHRZEUGE STÄRKER
+Explosion solaire	Sonnenexplosion
+Berceau de la vie	Wiege des Lebens
+Marées	Gezeiten
+Retour	Rückkehr
+Boussole céleste	Himmelskompass
+Le Chasseur	Der Jäger
+Collision	Kollision
+Sept Sœurs	Sieben Schwestern
+Œil cosmique	Kosmisches Auge
+Renaissance	Wiedergeburt
+Galaxie voisine	Nachbargalaxie
+Pouponnière d'étoiles	Sternenwiege
+Éblouissante	Blendend
+Supernova imminente	Nahende Supernova
+Étoile du Nord	Nordstern
+Un petit pas	Ein kleiner Schritt
+Équipage	Besatzung
+Œil de l'espace	Auge im All
+Poyekhali !	Pojechali!
+Commandant de l'ISS	ISS-Kommandant
+Premier pas	Erster Schritt
+ÉTAGE {0}\nTOUR SANS FIN	ETAGE {0}\nENDLOSER TURM
+BOSS	BOSS
+NIVEAU {0}	LEVEL {0}
+MANCHE {0}	RUNDE {0}
+ESQUIVE	AUSGEWICHEN
+RETOUR !	ZURÜCK!
+SUIVANT	NÄCHSTER
+REJOUER	NOCHMAL
+VICTOIRE !	SIEG!
+DÉFAITE	NIEDERLAGE
+(1er passage ×3)	(1. Mal ×3)
++{0} booster	+{0} Booster
+Nouveau record : étage {0} !	Neuer Rekord: Etage {0}!
+Nouveau titre :\n<color=#FFD24D>« {0} »</color>	Neuer Titel:\n<color=#FFD24D>„{0}“</color>
+Nouvelle zone : {0} !	Neue Zone: {0}!
+Essaie une autre équipe, ou un autre ordre :\nle Gardien devant, la Pouponnière derrière.\nOuvre des boosters pour trouver des cartes plus fortes.	Versuch ein anderes Team oder eine andere Reihenfolge:\nWächter vorne, Wiege hinten.\nÖffne Booster, um stärkere Karten zu finden.
+{0} / {1} PV	{0} / {1} LP
+{0} PV · {1} ATQ	{0} LP · {1} ANG
+Bouclier\n<size=30>dégâts ÷ 2</size>	Schild\n<size=30>Schaden ÷ 2</size>
+Soin\n<size=30>+20 % de PV</size>	Heilung\n<size=30>+20 % LP</size>
+Météore\n<size=30>-12 % de PV</size>	Meteor\n<size=30>-12 % LP</size>
+K.O.	K.O.
+PASSER	ZUM ENDE
+CONTINUER	WEITER
+Tour sans fin	Endloser Turm
+TOUR SANS FIN	ENDLOSER TURM
+Étage {0}	Etage {0}
+Commencer l'étage 1	Etage 1 starten
+Zone {0} / {1}   ·   {2} / {3} niveaux	Zone {0} / {1}   ·   {2} / {3} Level
+Bats le boss pour gagner le titre « {0} »	Besiege den Boss für den Titel „{0}“
+Zone verrouillée\nBats le boss de « {0} »\npour l'ouvrir	Zone gesperrt\nBesiege den Boss von „{0}“,\num sie zu öffnen
+Titres	Titel
+TITRES	TITEL
+Boss de « {0} » battu	Boss von „{0}“ besiegt
+Zone « {0} » verrouillée	Zone „{0}“ gesperrt
+Bats {0} (niveau 10 de « {1} »)	Besiege {0} (Level 10 von „{1}“)
+{0} / {1} titres   ·   combats gagnés : {2}   ·   perdus : {3}	{0} / {1} Titel   ·   Kämpfe gewonnen: {2}   ·   verloren: {3}
+Boss	Boss
+Boss {0}	Boss {0}
+Niveau {0}	Level {0}
+Choisis jusqu'à 5 cartes : la 1re est devant et prend les coups.	Wähle bis zu 5 Karten: Die 1. steht vorne und steckt die Treffer ein.
+Synergies : {0}	Synergien: {0}
+Pas de synergie (mets des cartes du même type ou du même album)	Keine Synergie (nimm Karten vom selben Typ oder Album)
+Record : étage {0}	Rekord: Etage {0}
+Pas encore de record	Noch kein Rekord
+Booster rare	Seltener Booster
+{0} booster	{0} Booster
+{0} poussière	{0} Staub
+À gagner : {0}	Belohnung: {0}
+ennemis +{0} %	Gegner +{0} %
+ÉQUIPE	TEAM
+Ton équipe   <size=28><color=#B3B5BF>la carte de gauche est devant</color></size>	Dein Team   <size=28><color=#B3B5BF>die linke Karte steht vorne</color></size>
+Adversaires	Gegner
+Tes cartes	Deine Karten
+Équipe conseillée	Team-Vorschlag
+Ranger l'équipe	Team leeren
+Combattre	Kämpfen
+Tu n'as pas encore de carte :\nouvre des boosters !	Du hast noch keine Karten:\nÖffne Booster!
+Tous les albums	Alle Alben
+{0} cartes sur {1}	{0} von {1} Karten
+{0} carte sur {1}	{0} von {1} Karten
+Dans ta vitrine : {0}	In deiner Vitrine: {0}
+Réserve de boosters pleine	Booster-Vorrat voll
+Prochain booster dans {0}	Nächster Booster in {0}
+SPÉCIAL  x{0}	SPEZIAL  x{0}
+{0} : booster offert	{0}: Gratis-Booster
+Booster de l'événement déjà ouvert	Event-Booster schon geöffnet
+Il faut {0} cartes différentes pour combattre (tu en as {1})	Du brauchst {0} verschiedene Karten zum Kämpfen (du hast {1})
+Combat débloqué à {0} cartes : {1} / {0}	Kampf ab {0} Karten: {1} / {0}
+Environ 1 carte sur 2 viendra de cet album	Etwa jede 2. Karte kommt aus diesem Album
+Les cartes viennent de tous les albums	Die Karten kommen aus allen Alben
+Ouvrir un booster	Booster öffnen
+Ouvrir	Öffnen
+Boosters	Booster
+Collection	Sammlung
+Combat	Kampf
+Quiz	Quiz
+Missions	Missionen
+BOOSTER  ·  5 CARTES	BOOSTER  ·  5 KARTEN
+MISSIONS DU JOUR	TAGESMISSIONEN
+Nouvelles missions chaque jour à minuit	Neue Missionen jeden Tag um Mitternacht
+Cadeau du jour {0} / {1}	Tagesgeschenk {0} / {1}
+reviens demain pour la suite	morgen geht es weiter
++{0} poussière et {1} booster	+{0} Staub und {1} Booster
+PRIS	ABGEHOLT
+PRENDRE	ABHOLEN
+Ouvre {0} boosters	Öffne {0} Booster
+Gagne {0} combats	Gewinne {0} Kämpfe
+Obtiens {0} cartes Stellaire ou mieux	Hol dir {0} Karten: Stellar oder besser
+Obtiens {0} cartes : {1}	Hol dir {0} Karten: {1}
+1 booster rare	1 seltener Booster
++{0} poussière d'étoile	+{0} Sternenstaub
+un booster de cet album	ein Booster dieses Albums
+un booster rare	ein seltener Booster
+un booster rare et l'album maîtrisé	ein seltener Booster und das Album gemeistert
+{0} % : {1} !	{0} %: {1}!
+BOOSTER ÉVÉNEMENT\nCarte garantie : {0}	EVENT-BOOSTER\nGarantierte Karte: {0}
+BOOSTER RARE	SELTENER BOOSTER
+BOOSTER {0}	BOOSTER: {0}
+Prévient quand ta réserve de boosters est pleine	Sagt dir, wenn dein Booster-Vorrat voll ist
+Tes 10 boosters sont prêts !	Deine 10 Booster sind bereit!
+Ta réserve est pleine : viens les ouvrir avant d'en perdre.	Dein Vorrat ist voll: Öffne sie, bevor dir welche entgehen.
+Glisse ton doigt pour le déchirer	Wische, um ihn aufzureißen
+Glisse ton doigt sur le booster\npour le déchirer	Wische über den Booster,\num ihn aufzureißen
+DERNIÈRE CARTE !	LETZTE KARTE!
+CARTE {0} / {1}	KARTE {0} / {1}
+Touche la carte pour la retourner	Tippe auf die Karte, um sie umzudrehen
+Touche pour continuer	Tippe, um fortzufahren
+COLLECTION HYPER DÉBLOQUÉE !	HYPER-SAMMLUNG FREIGESCHALTET!
+NOUVELLE CARTE !	NEUE KARTE!
+Doublon  ·  +{0} poussière d'étoile	Doppelt  ·  +{0} Sternenstaub
+Nouvelle version !	Neue Version!
+BOOSTER OUVERT !	BOOSTER GEÖFFNET!
+{0} nouvelles cartes	{0} neue Karten
+{0} nouvelle carte	{0} neue Karte
+ENCORE !  (x{0})	NOCH EINER!  (x{0})
+NOUVEAU	NEU
+HYPER	HYPER
+Toutes les cartes	Alle Karten
+{0} / {1} cartes	{0} / {1} Karten
+cadeau à {0}%	Geschenk bei {0} %
+★ ALBUM MAÎTRISÉ ★	★ ALBUM GEMEISTERT ★
+★ CADEAU	★ GESCHENK
+Tout	Alle
+Mes cartes	Meine Karten
+Tri : n°	Sort.: Nr.
+Tri : rareté	Sort.: Rarität
+Tri : nom	Sort.: Name
+Tri : récent	Sort.: Neueste
+Page {0} / {1}	Seite {0} / {1}
+Chercher…	Suchen…
+Aucune carte ici pour l'instant…\nOuvre des boosters !	Hier sind noch keine Karten …\nÖffne Booster!
+n° {0} / {1}	Nr. {0} / {1}
+Créer  ·  {0} poussière	Herstellen  ·  {0} Staub
+Pas encore découverte  ·  seulement dans les boosters	Noch nicht entdeckt  ·  nur in Boostern
+Exemplaires : {0}	Exemplare: {0}
+Prismatiques : {0}	Prismatisch: {0}
+Hyper : {0}	Hyper: {0}
+★ Cadre doré ★	★ Goldrahmen ★
+Cadre doré : {0} / {1} exemplaires	Goldrahmen: {0} / {1} Exemplare
+Carte pas encore découverte	Karte noch nicht entdeckt
+Retirer de l'accueil	Von der Startseite entfernen
+Montrer sur l'accueil	Auf der Startseite zeigen
+<color=#FF6A6A>Accueil plein ({0} cartes)</color>\nRetire d'abord une carte de l'accueil	<color=#FF6A6A>Startseite voll ({0} Karten)</color>\nEntferne zuerst eine Karte
+Pas assez de poussière d'étoile !	Nicht genug Sternenstaub!
+Quiz de l'espace	Weltraum-Quiz
+Qu'est-ce qu'on voit sur cette photo ?	Was ist auf diesem Foto zu sehen?
+{0} ?	{0}?
+Encore {0} questions à +{1} poussière	Noch {0} Fragen für je +{1} Staub
+Encore {0} question à +{1} poussière	Noch {0} Frage für +{1} Staub
+Récompenses du jour finies : tu joues pour le plaisir	Belohnungen für heute aufgebraucht: Du spielst zum Spaß
+Bravo !	Richtig!
+Raté !	Daneben!
+Question suivante	Nächste Frage
+Réglages	Einstellungen
+Musique	Musik
+Effets sonores	Soundeffekte
+Notifications  <size=26><color=#B3B3D9>(10 boosters prêts)</color></size>	Mitteilungen  <size=26><color=#B3B3D9>(10 Booster bereit)</color></size>
+Cheat mode  <size=26><color=#B4B6C0>(console de debug, boosters gratuits)</color></size>	Cheat-Modus  <size=26><color=#B4B6C0>(Debug-Konsole, Gratis-Booster)</color></size>
+Langue	Sprache
+Langue : {0}	Sprache: {0}
+Sauvegarder ma partie	Spielstand sichern
+Récupérer une partie	Spielstand laden
+Crédits	Credits
+CRÉDITS	CREDITS
+Fais défiler pour tout voir	Scrolle, um alles zu sehen
+FERMER	SCHLIESSEN
+Code copié !	Code kopiert!
+Colle-le tout de suite dans un message à toi-même (WhatsApp, notes, mail...) et garde-le.\n\nIl contient tes {0} cartes d'aujourd'hui. Pense à en refaire un de temps en temps.	Füge ihn gleich in eine Nachricht an dich selbst ein (WhatsApp, Notizen, E-Mail ...) und bewahre ihn auf.\n\nEr enthält deine {0} Karten von heute. Mach ab und zu einen neuen.
+Pas de code trouvé	Kein Code gefunden
+Copie d'abord ton code en entier (il commence par SUPERNOVA1), puis reviens ici.	Kopiere zuerst deinen ganzen Code (er beginnt mit SUPERNOVA1) und komm dann zurück.
+Partie trouvée	Spielstand gefunden
+Elle contient {0} cartes et {1} poussière d'étoile.\n\nElle va remplacer ta partie actuelle ({2} cartes).	Er enthält {0} Karten und {1} Sternenstaub.\n\nEr ersetzt deinen aktuellen Spielstand ({2} Karten).
+Remplacer	Ersetzen
+Annuler	Abbrechen
+{0} photos	{0} Fotos
+auteur inconnu	Urheber unbekannt
+domaine public	gemeinfrei
+attribution	Namensnennung
+<size=44><b><color=#FFCD6E>SUPERNOVA TCG</color></b></size>\nUn jeu de collection de cartes de l'espace.\n\n<b><color=#FFCD6E>Création</color></b>\nIdée et création : Antonin Paille\nProgrammation, images et modèles 3D : avec l'aide de Claude (Anthropic)\nMoteur de jeu : Unity 6 — modèle 3D du booster : Blender\nSons : tous fabriqués par le jeu lui-même\nPolice du logo : Bahnschrift (Microsoft)\n\n<b><color=#FFCD6E>Données et photos</color></b>\nInformations des cartes : Wikidata et Wikipédia (phrases écrites pour le jeu)\nPhotos : NASA, ESA, ESO, JAXA, observatoires et astronomes amateurs, via Wikimedia Commons\nLicences : domaine public, CC0, CC BY et CC BY-SA (creativecommons.org/licenses)\nLes photos n'ont pas été modifiées, sauf recadrage et réduction de taille.\n\nCe jeu n'est ni soutenu ni approuvé par la NASA, l'ESA, l'ESO ou une autre agence spatiale.\n\n<b><color=#FFCD6E>Photos des cartes, album par album</color></b>	<size=44><b><color=#FFCD6E>SUPERNOVA TCG</color></b></size>\nEin Sammelkartenspiel über den Weltraum.\n\n<b><color=#FFCD6E>Entwicklung</color></b>\nIdee und Entwicklung: Antonin Paille\nProgrammierung, Bilder und 3D-Modelle: mit Hilfe von Claude (Anthropic)\nSpiel-Engine: Unity 6 — 3D-Modell des Boosters: Blender\nSounds: alle vom Spiel selbst erzeugt\nSchrift des Logos: Bahnschrift (Microsoft)\n\n<b><color=#FFCD6E>Daten und Fotos</color></b>\nKarteninfos: Wikidata und Wikipedia (Sätze für das Spiel geschrieben)\nFotos: NASA, ESA, ESO, JAXA, Sternwarten und Amateurastronomen, über Wikimedia Commons\nLizenzen: gemeinfrei, CC0, CC BY und CC BY-SA (creativecommons.org/licenses)\nDie Fotos wurden nur zugeschnitten und verkleinert.\n\nDieses Spiel wird weder von der NASA, der ESA, der ESO noch einer anderen Raumfahrtorganisation unterstützt oder empfohlen.\n\n<b><color=#FFCD6E>Kartenfotos, Album für Album</color></b>
+Pluie d'étoiles filantes : lève les yeux cette nuit !	Sternschnuppen: Schau heute Nacht nach oben!
+QUADRANTIDES	QUADRANTIDEN
+PLUTON	PLUTO
+18 février 1930 : découverte de Pluton	18. Februar 1930: Entdeckung des Pluto
+URANUS	URANUS
+13 mars 1781 : découverte d'Uranus	13. März 1781: Entdeckung des Uranus
+GAGARINE	GAGARIN
+12 avril 1961 : premier humain dans l'espace	12. April 1961: erster Mensch im All
+LYRIDES	LYRIDEN
+HUBBLE	HUBBLE
+24 avril 1990 : lancement du télescope Hubble	24. April 1990: Start des Hubble-Teleskops
+ÊTA AQUARIDES	ETA-AQUARIIDEN
+Étoiles filantes laissées par la comète de Halley	Sternschnuppen vom Halleyschen Kometen
+TERECHKOVA	TERESCHKOWA
+16 juin 1963 : première femme dans l'espace	16. Juni 1963: erste Frau im All
+APOLLO 11	APOLLO 11
+20 juillet 1969 : premiers pas sur la Lune	20. Juli 1969: erste Schritte auf dem Mond
+PERSÉIDES	PERSEIDEN
+VOYAGER 1	VOYAGER 1
+5 septembre 1977 : lancement de Voyager 1	5. September 1977: Start von Voyager 1
+SPOUTNIK 1	SPUTNIK 1
+4 octobre 1957 : premier satellite artificiel	4. Oktober 1957: erster künstlicher Satellit
+ORIONIDES	ORIONIDEN
+LÉONIDES	LEONIDEN
+ISS	ISS
+20 novembre 1998 : premier module de l'ISS	20. November 1998: erstes Modul der ISS
+GÉMINIDES	GEMINIDEN
+URSIDES	URSIDEN
+JAMES-WEBB	JAMES WEBB
+25 décembre 2021 : lancement du télescope James-Webb	25. Dezember 2021: Start des James-Webb-Teleskops
+Touche ici	Hier tippen
+Passer le tuto	Tutorial überspringen
+Suivant	Weiter
+C'est parti	Los geht's
+Jouer	Spielen
+Bienvenue !	Willkommen!
+Ici, tu collectionnes l'espace : plus de 600 cartes avec de vraies photos de planètes, d'étoiles, de galaxies et d'astronautes.\n\nOn te montre tout en une minute.	Hier sammelst du den Weltraum: über 600 Karten mit echten Fotos von Planeten, Sternen, Galaxien und Astronauten.\n\nWir zeigen dir alles in einer Minute.
+Un booster offert	Ein Gratis-Booster
+Un booster contient 5 cartes. Dans celui-ci, une carte rare est garantie !	Ein Booster enthält 5 Karten. In diesem ist eine seltene Karte garantiert!
+Tes 5 premières cartes	Deine ersten 5 Karten
+Chaque carte a une rareté, de la plus courante à la plus rare :\n<size=32><b><color=#B8C2DB>Poussière</color></b> < <b><color=#59CCFF>Lunaire</color></b> < <b><color=#FFCC40>Stellaire</color></b> < <b><color=#C766FF>Nébuleuse</color></b> < <b><color=#FF6B38>Supernova</color></b></size>\nPlus une carte est rare, plus elle est forte.	Jede Karte hat eine Seltenheit, von der häufigsten zur seltensten:\n<size=32><b><color=#B8C2DB>Staub</color></b> < <b><color=#59CCFF>Lunar</color></b> < <b><color=#FFCC40>Stellar</color></b> < <b><color=#C766FF>Nebel</color></b> < <b><color=#FF6B38>Supernova</color></b></size>\nJe seltener eine Karte ist, desto stärker ist sie.
+Où sont tes cartes ?	Wo sind deine Karten?
+Elles sont toutes rangées dans ta collection.	Sie liegen alle in deiner Sammlung.
+Voici tes cartes	Hier sind deine Karten
+Il y a une rangée par rareté, la plus rare en haut.\n\nTouche une carte pour la voir en grand, avec ses infos.	Es gibt eine Reihe pro Seltenheit, die seltenste ganz oben.\n\nTippe auf eine Karte, um sie groß mit ihren Infos zu sehen.
+La poussière d'étoile	Sternenstaub
+Les cartes avec un « ? » sont celles que tu n'as pas encore.\n\nQuand tu retombes sur une carte que tu as déjà, tu gagnes de la poussière d'étoile. Avec elle, tu peux créer la carte de ton choix : touche un « ? » pour voir son prix.	Karten mit einem „?“ hast du noch nicht.\n\nBekommst du eine Karte, die du schon hast, erhältst du Sternenstaub. Damit kannst du jede Karte herstellen: Tippe auf ein „?“, um den Preis zu sehen.
+Reviens chaque jour	Komm jeden Tag wieder
+Un cadeau et 3 missions t'attendent tous les jours.	Jeden Tag warten ein Geschenk und 3 Missionen auf dich.
+Ton premier cadeau	Dein erstes Geschenk
+Il grossit chaque jour où tu reviens. Les missions, elles, te donnent des boosters.	Es wird mit jedem Tag größer, an dem du wiederkommst. Missionen bringen dir Booster.
+Ton objectif	Dein Ziel
+Réunis 50 cartes différentes pour débloquer le combat.\n\nTu reçois un booster gratuit toutes les 10 minutes, avec 10 boosters en réserve au maximum.	Sammle 50 verschiedene Karten, um den Kampf freizuschalten.\n\nAlle 10 Minuten bekommst du einen Gratis-Booster, höchstens 10 im Vorrat.
+Combat débloqué !	Kampf freigeschaltet!
+Bravo, tu as 50 cartes ! Tu peux maintenant te battre avec elles.	Super, du hast 50 Karten! Jetzt kannst du mit ihnen kämpfen.
+La carte du ciel	Die Himmelskarte
+Chaque album est une zone de 10 niveaux, avec un boss à la fin.\n\nCommence par le niveau 1.	Jedes Album ist eine Zone mit 10 Leveln und einem Boss am Ende.\n\nBeginne mit Level 1.
+Ton équipe	Dein Team
+Il te faut 5 cartes. La première est devant et prend les coups.\n\nCe bouton choisit une bonne équipe pour toi.	Du brauchst 5 Karten. Die erste steht vorne und steckt die Treffer ein.\n\nDieser Knopf wählt ein gutes Team für dich.
+À l'attaque !	Zum Angriff!
+Tes cartes se battent toutes seules, mais tu as un pouvoir à utiliser une seule fois : météore, soin ou bouclier.\n\nChoisis le bon moment !	Deine Karten kämpfen von allein, aber du hast eine Kraft, die du nur einmal einsetzen kannst: Meteor, Heilung oder Schild.\n\nWähle den richtigen Moment!
+@star:sun	Sonne
+@star:sun#	Jede Sekunde verwandelt sie 4 Millionen Tonnen Materie in Licht.
+@planet:mercury	Merkur
+@planet:mercury#	Tagsüber wird man gebraten, nachts friert man ein. Dafür gibt es keine Jacke.
+@planet:venus	Venus
+@planet:venus#	Unter ihren Säurewolken ist es heißer als in einem Pizzaofen.
+@planet:earth	Erde
+@planet:earth#	Der einzige bekannte Planet, auf dem jemand Planetenkarten sammelt.
+@moon:moon	Mond
+@moon:moon#	Zwölf Menschen sind auf ihm gelaufen. Ihre Fußspuren sind noch da.
+@planet:mars#	Unter seinem roten Staub steht der höchste Vulkan des Sonnensystems.
+@moon:phobos#	Er kommt dem Mars jedes Jahr etwas näher. Eines Tages wird er zerbrechen.
+@moon:deimos	Deimos
+@moon:deimos#	So klein, dass du ihn an einem Tag mit dem Fahrrad umrunden könntest.
+@dwarf:ceres	Ceres
+@dwarf:ceres#	Die Königin des Asteroidengürtels trägt Flecken aus leuchtendem Salz.
+@planet:jupiter#	Sein Großer Roter Fleck ist ein Sturm, breiter als die Erde.
+@moon:io#	Die vulkanischste Welt, die wir kennen: Ihre Vulkane ruhen nie.
+@moon:europa	Europa
+@moon:europa#	Unter ihrem Eis schläft ein Ozean, größer als alle Meere der Erde.
+@moon:ganymede	Ganymed
+@moon:ganymede#	Der größte Mond des Sonnensystems. Größer als Merkur!
+@moon:callisto	Kallisto
+@moon:callisto#	Von oben bis unten voller Krater: Nichts hat ihre Vergangenheit ausgelöscht.
+@planet:saturn	Saturn
+@planet:saturn#	Seine Ringe sind Milliarden von Eiswürfeln, die im Kreis tanzen.
+@moon:mimas#	Ein riesiger Krater lässt ihn wie eine Raumstation aus dem Kino aussehen.
+@moon:enceladus	Enceladus
+@moon:enceladus#	Seine Geysire spritzen Salzwasser bis in den Weltraum.
+@moon:rhea	Rhea
+@moon:rhea#	Eine Kugel aus Eis und Fels, kalt wie eine riesige Gefriertruhe.
+@moon:titan#	Hier regnet es Methan auf Seen aus Methan. Ganz schön stimmungsvoll.
+@moon:iapetus	Iapetus
+@moon:iapetus#	Eine Seite weiß wie Schnee, die andere schwarz wie Kohle.
+@planet:uranus#	Er rollt auf der Seite liegend um die Sonne, wie eine Murmel.
+@moon:miranda#	Auf ihr gibt es eine 20 km hohe Klippe. Vorsicht, Stufe!
+@moon:titania#	Der größte Uranusmond trägt den Namen einer Feenkönigin.
+@planet:neptune	Neptun
+@planet:neptune#	Hier wehen die schnellsten Winde des Sonnensystems.
+@moon:triton#	Er kreist verkehrt herum um Neptun. Ein Rebell von anderswo.
+@dwarf:pluto	Pluto
+@dwarf:pluto#	Er ist kein Planet mehr, aber sein Herz aus Eis ist gut zu sehen.
+@moon:charon#	So groß neben Pluto, dass sich beide umeinander drehen.
+@dwarf:haumea	Haumea
+@dwarf:haumea#	Er dreht sich so schnell, dass er wie ein Rugbyball gestreckt ist.
+@dwarf:makemake	Makemake
+@dwarf:makemake#	Kurz nach Ostern entdeckt, trägt er den Namen eines Gottes der Osterinsel.
+@dwarf:eris	Eris
+@dwarf:eris#	Wegen ihr hat Pluto seinen Planetentitel verloren.
+@moon:amalthea	Amalthea
+@moon:amalthea#	Röter als alles andere im Sonnensystem, umrundet sie Jupiter in unter 12 Stunden.
+@moon:hyperion	Hyperion
+@moon:hyperion#	Ein Riesenschwamm, der ziellos taumelt und nie den gleichen Takt hält.
+@moon:tethys	Tethys
+@moon:tethys#	Fast ganz aus Eis und von einer 2.000 km langen Schlucht gespalten.
+@moon:dione	Dione
+@moon:dione#	Ihre Eisklippen leuchten wie Kreidestriche auf einer Tafel.
+@moon:phoebe	Phoebe
+@moon:phoebe#	Sie kreist verkehrt herum um Saturn: wohl eine eingefangene Reisende.
+@moon:janus#	Alle vier Jahre tauscht er mit seinem Nachbarn Epimetheus die Bahn.
+@moon:epimetheus	Epimetheus
+@moon:epimetheus#	Er teilt sich fast denselben Weg mit Janus, ohne je mit ihm zusammenzustoßen.
+@moon:pan#	Er sieht aus wie ein Ravioli und hält eine Lücke in Saturns Ringen frei.
+@moon:atlas#	Eine fliegende Untertasse aus Eis, die den Staub der Ringe aufsammelt.
+@moon:prometheus	Prometheus
+@moon:prometheus#	Im Vorbeiziehen zeichnet er feine Wellen in Saturns F-Ring.
+@moon:pandora	Pandora
+@moon:pandora#	Mit Prometheus hütet sie den F-Ring wie zwei Schäfer ihre Herde.
+@moon:daphnis#	Kaum größer als eine Stadt, türmt er in den Ringen über einen Kilometer hohe Wellen auf.
+@moon:helene	Helene
+@moon:helene#	Sie läuft Dione auf derselben Bahn stets voraus und wird nie eingeholt.
+@moon:ariel#	Der hellste der Uranusmonde, durchzogen von langen eisigen Schluchten.
+@moon:umbriel#	Der dunkelste der großen Uranusmonde trägt einen rätselhaften hellen Ring.
+@moon:oberon	Oberon
+@moon:oberon#	Er trägt den Namen des Feenkönigs und einen 11 km hohen Berg.
+@moon:proteus	Proteus
+@moon:proteus#	So dunkel, dass er erst beim Vorbeiflug der Sonde Voyager 2 entdeckt wurde.
+@moon:nix#	Eine kleine Eiskartoffel, die um Pluto und Charon kreist.
+@moon:dimorphos#	2022 rammte ihn die Sonde DART mit Absicht, um ihn abzulenken. Auftrag erfüllt.
+@asteroid:vesta#	Am Boden ihres größten Kraters steht ein 22 km hoher Berg.
+@asteroid:pallas#	Ihre Bahn ist so geneigt, dass noch keine Sonde sie besucht hat.
+@asteroid:hygiea	Hygiea
+@asteroid:hygiea#	Fast rund: Sie könnte eines Tages der kleinste Zwergplanet werden.
+@asteroid:gaspra#	Der erste Asteroid, den eine Sonde aus der Nähe fotografiert hat.
+@asteroid:ida#	Der erste Asteroid, bei dem ein Mond gefunden wurde: der winzige Dactyl.
+@asteroid:mathilde	Mathilde
+@asteroid:mathilde#	Schwarz wie Kohle, mit riesigen Kratern für ihre Größe.
+@asteroid:eros	Eros
+@asteroid:eros#	Der erste Asteroid, auf dem eine Sonde gelandet ist, im Jahr 2001.
+@asteroid:itokawa#	Ein Schutthaufen in Erdnussform. Eine Sonde brachte ein paar Körner mit.
+@asteroid:ryugu#	Ein Kreisel aus schwarzem Gestein. Eine Prise davon kam 2020 zur Erde.
+@asteroid:bennu	Bennu
+@asteroid:bennu#	Als die Sonde ihn berührte, gab sein Boden nach wie ein Bällebad.
+@asteroid:lutetia	Lutetia
+@asteroid:lutetia#	Sie trägt den lateinischen Namen von Paris, wo sie entdeckt wurde.
+@asteroid:steins#	Ein 5 km großer geschliffener Diamant, den Rosetta auf dem Weg zu ihrem Kometen traf.
+@asteroid:didymos#	Sein Name bedeutet „Zwilling“: Er reist nie ohne seinen kleinen Mond Dimorphos.
+@asteroid:dinkinesh#	Wir hielten ihn für allein. Die Sonde Lucy fand bei ihm einen Doppelmond.
+@asteroid:toutatis#	Er taumelt durchs All wie ein schlecht geworfener Ball, ohne feste Achse.
+@asteroid:arrokoth#	Das fernste je besuchte Objekt: zwei Kugeln, zusammengeklebt wie ein Schneemann.
+@comet:halley	Halleyscher Komet
+@comet:halley#	Er kommt alle 76 Jahre wieder. Bis 2061: Sei pünktlich!
+@comet:hale-bopp#	1997 sah man ihn 18 Monate lang mit bloßem Auge: Rekord.
+@comet:67p	Tschurjumow-Gerassimenko
+@comet:67p#	Eine Ente aus Eis und Staub: der erste Kometenkern, auf dem ein Roboter landete.
+@comet:shoemaker-levy-9#	In 21 Stücke zerbrochen, stürzte er vor den Augen der ganzen Welt auf Jupiter.
+@comet:tempel-1#	2005 schoss eine Sonde ein Projektil auf ihn, um in sein Inneres zu blicken.
+@comet:hartley-2#	Ein kleiner Eisknochen, der Strahlen aus Kohlendioxid spuckt.
+@comet:wild-2#	Die Sonde Stardust flog durch seine Koma und brachte Staub zur Erde.
+@comet:borrelly#	Ein Kern wie ein Kegel, eines der dunkelsten Objekte im Sonnensystem.
+@comet:hyakutake#	Sein Schweif war fast viermal so lang wie der Abstand von der Erde zur Sonne.
+@comet:mcnaught#	Der hellste Komet seit 40 Jahren, mit Fächerschweif am Südhimmel.
+@comet:neowise#	Im Juli 2020 konnte man ihn mit bloßem Auge vom Garten aus bewundern.
+@comet:tsuchinshan-atlas#	Aus der fernen Oortschen Wolke erhellte er im Oktober 2024 den Abendhimmel.
+@comet:borisov#	Der erste bekannte Komet aus einem anderen Sonnensystem. Er ist nur auf der Durchreise.
+@constellation:aql	Adler
+@constellation:aql#	Der Adler des Zeus, mit Altair, der wie ein Auge leuchtet.
+@constellation:and	Andromeda
+@constellation:and#	Eine an den Fels gekettete Prinzessin, bei der unsere nächste große Nachbargalaxie steht.
+@constellation:ara	Altar
+@constellation:ara#	Der Altar, an dem sich die Götter des Olymp Treue geschworen haben sollen.
+@constellation:lib	Waage
+@constellation:lib#	Die Waage der Gerechtigkeit, der einzige Gegenstand im Tierkreis.
+@constellation:cet	Walfisch
+@constellation:cet#	Das Seeungeheuer, das Andromeda verschlingen sollte.
+@constellation:ari	Widder
+@constellation:ari#	Der Widder mit dem Goldenen Vlies, das Jason mit den Argonauten suchte.
+@constellation:pyx	Kompass
+@constellation:pyx#	Der Kompass der Seeleute, um sich am Südhimmel nie zu verirren.
+@constellation:boo	Bärenhüter
+@constellation:boo#	Der Hüter der Bären, der ihnen seit der Antike um den Pol folgt.
+@constellation:cae	Grabstichel
+@constellation:cae#	Das Werkzeug des Graveurs: ein kleines, stilles Sternbild im Süden.
+@constellation:cha	Chamäleon
+@constellation:cha#	Ein kleines Chamäleon, das sich ganz nah am südlichen Himmelspol versteckt.
+@constellation:cnc	Krebs
+@constellation:cnc#	Ein unauffälliger Krebs, der in seinem Herzen die Krippe hütet.
+@constellation:cap	Steinbock
+@constellation:cap#	Halb Ziege, halb Fisch: eine der ältesten Figuren am Himmel.
+@constellation:car	Kiel des Schiffs
+@constellation:car#	Der Kiel eines sagenhaften Schiffs, mit Canopus, dem zweithellsten Stern.
+@constellation:cas	Kassiopeia
+@constellation:cas#	Ein riesiges W nahe dem Pol, im Norden das ganze Jahr zu sehen.
+@constellation:cen	Zentaur
+@constellation:cen#	Der Zentaur beherbergt Alpha Centauri, das uns nächste Sternsystem.
+@constellation:cep	Kepheus
+@constellation:cep#	König Kepheus, Gemahl der Kassiopeia und Vater der Andromeda.
+@constellation:com	Haar der Berenike
+@constellation:com#	Das Haar einer Königin, den Göttern geschenkt und in Sterne verwandelt.
+@constellation:cvn	Jagdhunde
+@constellation:cvn#	Die zwei Hunde des Bärenhüters, bei denen sich die Whirlpool-Galaxie versteckt.
+@constellation:aur	Fuhrmann
+@constellation:aur#	Ein Fuhrmann, der eine Ziege trägt: Capella leuchtet auf seiner Schulter.
+@constellation:col	Taube
+@constellation:col#	Die Taube, die mit einem Olivenzweig zu Noahs Arche zurückkam.
+@constellation:cir	Zirkel
+@constellation:cir#	Der Zirkel des Geometers, eines der kleinsten Sternbilder.
+@constellation:crv	Rabe
+@constellation:crv#	Der Rabe des Apollon, für eine Lüge bestraft.
+@constellation:crt	Becher
+@constellation:crt#	Der Becher des Apollon, auf dem Rücken der Wasserschlange.
+@constellation:cra	Südliche Krone
+@constellation:cra#	Eine Sternenkrone zu Füßen des Schützen.
+@constellation:crb	Nördliche Krone
+@constellation:crb#	Ein Halbkreis aus Sternen: die Krone der Prinzessin Ariadne.
+@constellation:cru	Kreuz des Südens
+@constellation:cru#	Das kleinste der 88 Sternbilder und das berühmteste am Südhimmel.
+@constellation:cyg	Schwan
+@constellation:cyg#	Ein Schwan, der die Milchstraße entlangfliegt, mit Deneb am Schwanz.
+@constellation:del	Delfin
+@constellation:del#	Ein kleiner Delfin, der aus der Milchstraße springt.
+@constellation:dor	Schwertfisch
+@constellation:dor#	Ein Goldfisch am Himmel, der die Große Magellansche Wolke hütet.
+@constellation:dra	Drache
+@constellation:dra#	Ein Drache, der sich um den Himmelsnordpol windet.
+@constellation:sct	Schild
+@constellation:sct#	Ein Schild voller Sterne zu Ehren eines Königs von Polen.
+@constellation:eri	Eridanus
+@constellation:eri#	Ein Fluss aus Sternen, der vom Orion bis zum Südhimmel fließt.
+@constellation:sge	Pfeil
+@constellation:sge#	Ein kleiner Pfeil, zum Adler hin abgeschossen.
+@constellation:for	Chemischer Ofen
+@constellation:for#	Ein Ofen für Chemiker: Hier machte Hubble sein tiefstes Foto.
+@constellation:gem	Zwillinge
+@constellation:gem#	Castor und Pollux, Zwillingsbrüder, die nebeneinander leuchten.
+@constellation:cam	Giraffe
+@constellation:cam#	Eine riesige Giraffe, so blass, dass man sie kaum erahnt.
+@constellation:cma	Großer Hund
+@constellation:cma#	Orions großer Hund mit Sirius, dem hellsten Stern der Nacht.
+@constellation:uma	Großer Bär
+@constellation:uma#	Hier steht der Große Wagen, der den Weg zum Polarstern zeigt.
+@constellation:gru	Kranich
+@constellation:gru#	Ein Kranich mit langem Hals, der über den Südhimmel fliegt.
+@constellation:her	Herkules
+@constellation:her#	Der Held der zwölf Aufgaben, mit dem schönsten Sternhaufen des Nordens.
+@constellation:hor	Pendeluhr
+@constellation:hor#	Eine Pendeluhr, die am Südhimmel hängt.
+@constellation:hya	Wasserschlange
+@constellation:hya#	Eine lange Wasserschlange: das größte der 88 Sternbilder.
+@constellation:hyi	Kleine Wasserschlange
+@constellation:hyi#	Eine kleine Wasserschlange zwischen den beiden Magellanschen Wolken.
+@constellation:ind	Indianer
+@constellation:ind#	Ein indigener Jäger, erdacht von niederländischen Seefahrern.
+@constellation:lac	Eidechse
+@constellation:lac#	Eine kleine Eidechse, die zwischen Schwan und Andromeda huscht.
+@constellation:mon	Einhorn
+@constellation:mon#	Ein stilles Einhorn auf der Wintermilchstraße.
+@constellation:lep	Hase
+@constellation:lep#	Ein Hase, der sich zu Füßen des Jägers Orion versteckt.
+@constellation:leo	Löwe
+@constellation:leo#	Ein liegender Löwe, dessen Kopf ein umgedrehtes Fragezeichen bildet.
+@constellation:lup	Wolf
+@constellation:lup#	Ein Wolf, den der Zentaur auf der Spitze seiner Lanze hält.
+@constellation:lyn	Luchs
+@constellation:lyn#	Man braucht Luchsaugen, um dieses sehr blasse Sternbild zu sehen.
+@constellation:lyr	Leier
+@constellation:lyr#	Die Leier des Orpheus mit Wega, einem der hellsten Sterne.
+@constellation:ant	Luftpumpe
+@constellation:ant#	Eine Luftpumpe aus dem 18. Jahrhundert, verloren zwischen südlichen Sternen.
+@constellation:mic	Mikroskop
+@constellation:mic#	Ein Mikroskop, das Werkzeug, das uns die Welt des Winzigen öffnete.
+@constellation:mus	Fliege
+@constellation:mus#	Eine Fliege direkt unter dem Kreuz des Südens.
+@constellation:oct	Oktant
+@constellation:oct#	Ein Instrument der Seeleute, in dem der südliche Himmelspol liegt.
+@constellation:aps	Paradiesvogel
+@constellation:aps#	Der Paradiesvogel aus den Berichten der Seefahrer, die den Süden erkundeten.
+@constellation:oph	Schlangenträger
+@constellation:oph#	Der Schlangenträger, das 13. Sternbild, das die Sonne durchquert.
+@constellation:ori#	Der riesige Jäger mit seinem Gürtel aus drei Sternen in einer Reihe.
+@constellation:pav	Pfau
+@constellation:pav#	Ein Pfau, der am Südhimmel sein Rad schlägt.
+@constellation:peg	Pegasus
+@constellation:peg#	Das geflügelte Pferd, leicht zu finden an seinem großen Sternenviereck.
+@constellation:pic	Maler
+@constellation:pic#	Die Staffelei des Malers, wo ein junger Stern in einer Staubscheibe leuchtet.
+@constellation:per	Perseus
+@constellation:per#	Der Held, der Medusa den Kopf abschlug und Andromeda rettete.
+@constellation:equ	Füllen
+@constellation:equ#	Das kleine Pferd, das zweitkleinste Sternbild am Himmel.
+@constellation:cmi	Kleiner Hund
+@constellation:cmi#	Orions kleiner Hund: nur zwei Sterne, darunter der helle Prokyon.
+@constellation:lmi	Kleiner Löwe
+@constellation:lmi#	Der kleine Löwe, ein Junges, das beim Großen Bären schläft.
+@constellation:vul	Fuchs
+@constellation:vul#	Ein kleiner Fuchs, der den Hantelnebel hütet.
+@constellation:umi	Kleiner Bär
+@constellation:umi#	Der kleine Bär mit dem Polarstern an der Schwanzspitze.
+@constellation:phe	Phönix
+@constellation:phe#	Der Vogel, der aus seiner Asche aufersteht, am Südhimmel.
+@constellation:psa	Südlicher Fisch
+@constellation:psa#	Der Fisch des Südens, der das Wasser des Wassermanns trinkt.
+@constellation:vol	Fliegender Fisch
+@constellation:vol#	Ein fliegender Fisch, der aus den südlichen Meeren springt.
+@constellation:psc	Fische
+@constellation:psc#	Zwei mit einem Band verbundene Fische, die durch den Tierkreis schwimmen.
+@constellation:pup	Achterdeck
+@constellation:pup#	Das Heck des Argonautenschiffs auf der Milchstraße.
+@constellation:nor	Winkelmaß
+@constellation:nor#	Lineal und Winkelmaß des Architekten in der südlichen Milchstraße.
+@constellation:ret	Netz
+@constellation:ret#	Ein Fadenkreuz, das Visier im Instrument eines Astronomen.
+@constellation:sgr	Schütze
+@constellation:sgr#	Ein Bogenschütze, der auf das Herz unserer Galaxie zielt.
+@constellation:sco	Skorpion
+@constellation:sco#	Ein riesiger Skorpion mit rotem Herzen: dem Überriesen Antares.
+@constellation:scl	Bildhauer
+@constellation:scl#	Die Werkstatt des Bildhauers, abseits der Milchstraße.
+@constellation:ser	Schlange
+@constellation:ser#	Das einzige zweigeteilte Sternbild: Kopf und Schwanz der Schlange.
+@constellation:sex	Sextant
+@constellation:sex#	Der Sextant eines Astronomen, zwischen Löwe und Wasserschlange.
+@constellation:men	Tafelberg
+@constellation:men#	Der Tafelberg in Südafrika: der einzige Berg am Himmel.
+@constellation:tau	Stier
+@constellation:tau#	Ein Stier mit rotem Auge, der die Plejaden auf der Schulter trägt.
+@constellation:tel	Teleskop
+@constellation:tel#	Ein Teleskop am Südhimmel: gut aufgeräumt, aber sehr blass.
+@constellation:tuc	Tukan
+@constellation:tuc#	Ein Tukan mit riesigem Schnabel, der die Kleine Magellansche Wolke hütet.
+@constellation:tri	Dreieck
+@constellation:tri#	Drei Sterne im Dreieck und eine benachbarte Spiralgalaxie.
+@constellation:tra	Südliches Dreieck
+@constellation:tra#	Ein klares Dreieck aus Sternen nahe dem Südpol.
+@constellation:aqr	Wassermann
+@constellation:aqr#	Ein Wasserträger, der seinen Krug über eine ganze Himmelsecke gießt.
+@constellation:vir	Jungfrau
+@constellation:vir#	Das zweitgrößte Sternbild, voller ferner Galaxien.
+@constellation:vel	Segel des Schiffs
+@constellation:vel#	Die Segel des Schiffs Argo, vom Südwind gebläht.
+@star:achernar#	„Das Ende des Flusses“ dreht sich so schnell, dass er viel breiter als hoch ist.
+@star:acrux#	Der Fuß des Kreuzes des Südens leuchtet auf mehreren Flaggen, etwa von Australien und Brasilien.
+@star:albireo	Albireo
+@star:albireo#	Im Teleskop stehen ein goldener und ein blauer Stern nebeneinander: ein Juwel am Himmel.
+@star:alcor	Alkor
+@star:alcor#	Früher war es ein Test für gute Augen, ihn neben Mizar zu sehen.
+@star:aldebaran	Aldebaran
+@star:aldebaran#	Das rote Auge des Stiers. Die Sonde Pioneer 10 fliegt auf ihn zu: Ankunft in 2 Millionen Jahren.
+@star:alioth#	Der hellste Stern des Großen Wagens, in der Deichsel.
+@star:alkaid	Alkaid
+@star:alkaid#	Er markiert die Spitze der Deichsel des Großen Wagens.
+@star:alnilam#	In der Mitte des Oriongürtels leuchtet er wie Hunderttausende Sonnen.
+@star:alnitak#	Das Ende des Oriongürtels, gleich neben dem Pferdekopfnebel.
+@star:alpha-centauri	Alpha Centauri
+@star:alpha-centauri#	Unsere nächsten Nachbarn: zwei gelbe Sonnen, die zusammen tanzen, und die kleine Proxima.
+@star:altair	Altair
+@star:altair#	Er dreht sich in 9 Stunden einmal um sich selbst und ist dadurch ganz abgeplattet.
+@star:antares	Antares
+@star:antares#	Sein Name bedeutet „Rivale des Mars“: Beide haben am Himmel dieselbe rote Farbe.
+@star:arcturus	Arktur
+@star:arcturus#	1933 schaltete sein Licht, von einem Teleskop eingefangen, die Weltausstellung in Chicago ein.
+@star:bellatrix#	„Die Kriegerin“ markiert die Schulter des Orion, des Jägers am Winterhimmel.
+@star:betelgeuse	Beteigeuze
+@star:betelgeuse#	Anstelle der Sonne würde er den Mars verschlucken. Eines Tages explodiert er als Supernova.
+@star:canopus#	Der zweithellste Stern der Nacht. Raumsonden orientieren sich an ihm.
+@star:capella#	„Die kleine Ziege“ ist in Wahrheit vier Sterne: zwei gelbe Riesen und zwei rote Zwerge.
+@star:castor#	Mit bloßem Auge ein einziger Stern. Aus der Nähe: sechs Sonnen, die sich gemeinsam drehen.
+@star:deneb#	So fern und doch so hell: einer der leuchtstärksten Sterne, die man mit bloßem Auge sieht.
+@star:epsilon-eridani#	Ein junger naher Stern, umgeben von Staubringen und mindestens einem Planeten.
+@star:eta-carinae	Eta Carinae
+@star:eta-carinae#	1843 brach er aus, ohne zu sterben, und wurde einer der hellsten Sterne am Himmel.
+@star:barnard	Barnards Pfeilstern
+@star:barnard#	Der Stern, der am schnellsten über unseren Himmel zieht: eine Mondbreite in 180 Jahren.
+@star:tabby	Tabbys Stern
+@star:tabby#	Sein Licht fällt manchmal ohne Warnung um 20 %. Man sprach sogar von Außerirdischen!
+@star:pistol-star	Pistolenstern
+@star:pistol-star#	Nahe der Mitte der Milchstraße versteckt, leuchtet er wie über eine Million Sonnen.
+@star:methuselah	Methusalem-Stern
+@star:methuselah#	Einer der ältesten bekannten Sterne: Er leuchtete schon kurz nach der Geburt des Universums.
+@star:polaris	Polarstern
+@star:polaris#	Er bewegt sich kaum am Himmel: Seit Jahrhunderten zeigt er Reisenden den Norden.
+@star:fomalhaut#	Ein großer Staubring umgibt ihn, wie ein riesiges Auge im Weltraum.
+@star:gamma-cas#	Die Mitte des „W“ der Kassiopeia. Er dreht sich so schnell, dass er am Äquator Gas verliert.
+@star:hadar#	Zusammen mit Alpha Centauri zeigt er auf das Kreuz des Südens.
+@star:mimosa#	Er pulsiert: Sein Licht ändert sich alle 6 Stunden ein klein wenig.
+@star:mintaka#	Fast genau auf dem Himmelsäquator: Man sieht ihn überall auf der Erde.
+@star:mira#	„Die Wunderbare“ verschwindet und erscheint alle 11 Monate wieder am Himmel.
+@star:mizar#	Der erste Doppelstern, der mit einem Teleskop gefunden wurde, um 1617. In Wahrheit sind es vier Sterne.
+@star:pollux#	Heller als sein Zwilling Castor, und ein Riesenplanet kreist um ihn.
+@star:procyon	Prokyon
+@star:procyon#	Sein Name bedeutet „vor dem Hund“: Er geht kurz vor Sirius auf.
+@star:proxima-centauri	Proxima Centauri
+@star:proxima-centauri#	Der sonnennächste Stern. Trotzdem ist er zu schwach, um ihn mit bloßem Auge zu sehen.
+@star:r136a1#	Der massereichste bekannte Stern, versteckt im Tarantelnebel.
+@star:regulus	Regulus
+@star:regulus#	Das Herz des Löwen dreht sich so schnell, dass es fast zerreißt.
+@star:rho-cas	Rho Cassiopeiae
+@star:rho-cas#	Ein sehr seltener Stern: Etwa alle 50 Jahre schleudert er die Materie von 10.000 Erden aus.
+@star:rigel#	Der Fuß des Orion leuchtet so hell wie 100.000 Sonnen zusammen.
+@star:rs-pup#	Er bläht sich alle 41 Tage auf und schrumpft wieder, und seine Blitze erhellen den Staub ringsum.
+@star:sirius#	Der hellste Stern der Nacht. Er verbirgt einen kleinen Begleiter: einen Weißen Zwerg.
+@star:spica	Spika
+@star:spica#	„Die Kornähre“: zwei blaue Sterne, die sich in 4 Tagen umkreisen.
+@star:thuban#	Als die Ägypter die Pyramiden bauten, war er der Polarstern.
+@star:uy-scuti#	Lange der größte bekannte Stern: Hunderte Millionen Sonnen würden hineinpassen.
+@star:v838-mon#	2002 flammte er plötzlich auf, und sein Blitz erhellte den Staub um ihn herum.
+@star:vega	Wega
+@star:vega#	Der erste fotografierte Stern, 1850. In 12.000 Jahren wird er der Polarstern sein.
+@star:vy-cma#	Einer der größten bekannten Sterne: Ein Flugzeug bräuchte fast 800 Jahre für eine Umrundung.
+@star:wr124#	Er spuckt sein Gas ins All: James Webb fotografierte dieses Feuerwerk 2023.
+@star:zeta-oph	Zeta Ophiuchi
+@star:zeta-oph#	Er rast dahin und schiebt eine Gaswelle vor sich her wie der Bug eines Schiffs.
+@messier:m1	Krebsnebel
+@messier:m1#	Der Rest eines Sterns, der 1054 explodierte. Chinesische Astronomen sahen ihn am helllichten Tag.
+@messier:m2#	Eine Kugel aus 150.000 Sternen, die zu den ältesten der Galaxie gehören.
+@messier:m3#	Ein Schwarm aus einer halben Million Sternen, alle fast gleichzeitig entstanden.
+@messier:m4#	Einer der uns nächsten Kugelsternhaufen, gleich neben dem Stern Antares.
+@messier:m5#	Mit 13 Milliarden Jahren ist er fast so alt wie das Universum.
+@messier:m6	Schmetterlingshaufen
+@messier:m6#	Schau genau hin: Seine Sterne bilden einen Schmetterling mit offenen Flügeln.
+@messier:m7	Ptolemäus-Haufen
+@messier:m7#	Mit bloßem Auge sichtbar: Schon Ptolemäus notierte ihn vor fast 2.000 Jahren.
+@messier:m8	Lagunennebel
+@messier:m8#	Eine so große Sternenwiege, dass man sie bei dunklem Himmel mit bloßem Auge sieht.
+@messier:m9#	Hinter Staubwolken versteckt, wirkt er schwächer, als er wirklich ist.
+@messier:m10#	Eine Stadt aus 100.000 Sternen, die um die Mitte der Galaxie kreist.
+@messier:m11	Wildentenhaufen
+@messier:m11#	Seine hellsten Sterne bilden ein V, wie Enten im Flug.
+@messier:m12#	Er hat viele seiner kleinen Sterne verloren, die Milchstraße hat sie ihm entrissen.
+@messier:m13	Herkuleshaufen
+@messier:m13#	1974 schickten wir ihm eine Funkbotschaft. Sie kommt in 25.000 Jahren an.
+@messier:m14#	1938 flammte dort ein Stern auf, doch niemand bemerkte es bis 1964.
+@messier:m15#	Sein Kern ist so dicht, dass er vielleicht ein Schwarzes Loch verbirgt.
+@messier:m16	Adlernebel
+@messier:m16#	In seinen Säulen der Schöpfung werden gerade Sterne geboren.
+@messier:m17	Omeganebel
+@messier:m17#	Auch Schwanennebel genannt: Er sieht aus wie ein schwimmender Schwan.
+@messier:m18#	Eine kleine Gruppe junger Sterne, zwischen berühmten Nachbarn oft vergessen.
+@messier:m19#	Einer der flachsten Kugelsternhaufen, wie ein leicht gedrückter Ball.
+@messier:m20	Trifidnebel
+@messier:m20#	Drei dunkle Bänder teilen ihn wie eine Torte in drei Stücke.
+@messier:m21#	Ein Haufen sehr junger Sterne, erst vor wenigen Millionen Jahren entstanden.
+@messier:m22#	Einer der hellsten Kugelsternhaufen am Himmel. Er verbirgt zwei Schwarze Löcher.
+@messier:m23#	Eine Gruppe von etwa hundert Sternen, mit dem Fernglas leicht zu finden.
+@messier:m24	Sagittarius-Wolke
+@messier:m24#	Ein Fenster im Staub: Tausende Sterne aus einem Arm unserer Galaxie.
+@messier:m25#	Ein Haufen, hell genug fürs bloße Auge, weitab der Städte.
+@messier:m26#	Ein kleiner, stiller Haufen im Schild, einem Sternbild zu Ehren eines Königs.
+@messier:m27	Hantelnebel
+@messier:m27#	Der erste entdeckte Planetarische Nebel: der letzte Atemzug eines Sterns.
+@messier:m28#	Der erste Kugelsternhaufen mit einem Pulsar: ein Stern, der sich 300-mal pro Sekunde dreht.
+@messier:m29#	Wegen seiner Form wird er „Kühlturm“ genannt.
+@messier:m30#	Im Lauf der Jahrmilliarden haben sich seine Sterne in der Mitte zusammengedrängt.
+@messier:m31	Andromedagalaxie
+@messier:m31#	Das fernste mit bloßem Auge sichtbare Objekt. In 4,5 Milliarden Jahren stößt sie mit unserer Galaxie zusammen.
+@messier:m32#	Eine kleine Galaxie direkt bei Andromeda, die ihr wohl Sterne gestohlen hat.
+@messier:m33	Dreiecksgalaxie
+@messier:m33#	Die drittgrößte Galaxie unserer Gruppe, nach Andromeda und unserer eigenen.
+@messier:m34#	Ein Haufen junger Sterne im Perseus, hübsch im Fernglas.
+@messier:m35#	Ganz in der Nähe versteckt sich ein viel fernerer Haufen: NGC 2158.
+@messier:m36#	Seine Sterne sind etwa 25 Millionen Jahre alt: kosmische Babys.
+@messier:m37#	Der reichste der drei Haufen im Fuhrmann, mit über 500 Sternen.
+@messier:m38#	Seine Sterne bilden ein schräges Kreuz oder den griechischen Buchstaben Pi.
+@messier:m39#	Ein naher, lockerer Haufen im Schwan, herrlich im Fernglas.
+@messier:m40#	Messier suchte einen Nebel. Er fand ... zwei Sterne. Er behielt sie trotzdem.
+@messier:m41#	Direkt unter Sirius: Vielleicht kannte ihn schon Aristoteles.
+@messier:m42	Orionnebel
+@messier:m42#	Eine Sternenwiege, mit bloßem Auge sichtbar, im Schwert des Orion.
+@messier:m43#	Ein kleiner Nebel, durch ein dunkles Band vom großen Orionnebel getrennt.
+@messier:m44	Krippe
+@messier:m44#	Ein Bienenstock aus Sternen, mit bloßem Auge sichtbar und seit der Antike bekannt.
+@messier:m45	Plejaden
+@messier:m45#	Die Sieben Schwestern: Mit bloßem Auge sieht man sechs oder sieben, doch es sind über tausend.
+@messier:m46#	Davor liegt ein Planetarischer Nebel, doch die beiden haben nichts miteinander zu tun.
+@messier:m47#	Messier irrte sich bei der Position: Fast 200 Jahre lang galt er als verschollen.
+@messier:m48#	Noch ein Haufen, der durch einen Fehler Messiers „verloren“ ging und viel später gefunden wurde.
+@messier:m49#	Die hellste Galaxie im Virgo-Haufen.
+@messier:m50#	Ein herzförmiger Haufen, versteckt im Einhorn.
+@messier:m51	Whirlpool-Galaxie
+@messier:m51#	Eine perfekte Spirale, die einer kleinen Nachbargalaxie die Hand reicht.
+@messier:m52#	Ein reicher Haufen in der Kassiopeia, gleich neben dem Blasennebel.
+@messier:m53#	Einer der Kugelsternhaufen, die am weitesten vom Zentrum unserer Galaxie entfernt sind.
+@messier:m54#	Er gehört nicht zu uns: Er stammt aus einer kleinen Galaxie, die die Milchstraße verschluckt hat.
+@messier:m55#	Ein weit ausgebreiteter Kugelsternhaufen, auf der Südhalbkugel leicht im Fernglas zu sehen.
+@messier:m56#	Ein bescheidener Haufen zwischen zwei hellen Sternen von Leier und Schwan.
+@messier:m57	Ringnebel
+@messier:m57#	Ein Gasring, von einem sterbenden Stern ausgeblasen. Er sieht aus wie ein kosmischer Donut.
+@messier:m58#	Eine der wenigen Balkenspiralgalaxien im Virgo-Haufen.
+@messier:m59#	Eine Kugel aus Milliarden alter Sterne im Virgo-Haufen.
+@messier:m60#	Eine Riesengalaxie mit einer kleinen Spirale als Nachbarin, NGC 4647.
+@messier:m61#	Eine der Galaxien, in denen man die meisten Supernovae gesehen hat.
+@messier:m62#	Ein Kugelsternhaufen, vom nahen Zentrum der Galaxie verformt.
+@messier:m63	Sonnenblumengalaxie
+@messier:m63#	Ihre fleckigen Arme sehen aus wie die Kerne einer Sonnenblume.
+@messier:m64	Blaues-Auge-Galaxie
+@messier:m64#	Ein Band aus dunklem Staub verpasst ihr ein blaues Auge.
+@messier:m65#	Mit M66 und NGC 3628 bildet sie das berühmte Leo-Triplett.
+@messier:m66#	Die größte im Leo-Triplett, von ihren Nachbarinnen leicht verformt.
+@messier:m67#	Einer der ältesten offenen Haufen: etwa 4 Milliarden Jahre, wie die Sonne.
+@messier:m68#	Ein alter Haufen in der Wasserschlange, fast ohne Metalle: Materie aus der Frühzeit des Universums.
+@messier:m69#	Ein metallreicher Kugelsternhaufen, ganz nah am Zentrum der Galaxie.
+@messier:m70#	Beim Blick auf ihn wurde 1995 der Komet Hale-Bopp entdeckt.
+@messier:m71#	Offener Haufen oder Kugelsternhaufen? Lange wurde gestritten. Es ist ein Kugelsternhaufen.
+@messier:m72#	Ein schwacher, ferner Haufen am Rand des Wassermanns.
+@messier:m73#	Vier Sterne, die wie Freunde wirken ... aber in Wahrheit weit voneinander entfernt sind.
+@messier:m74#	Eine perfekte Spirale von vorn, wegen ihrer Blässe „Phantomgalaxie“ genannt.
+@messier:m75#	Einer der dichtesten Kugelsternhaufen überhaupt.
+@messier:m76	Kleiner Hantelnebel
+@messier:m76#	Einer der schwächsten Messier-Nebel, Kleiner Hantelnebel genannt.
+@messier:m77#	Ihr Herz strahlt wie ein Leuchtturm: Ein riesiges Schwarzes Loch verschlingt dort Materie.
+@messier:m78#	Ein Nebel, der nicht selbst leuchtet: Er spiegelt das Licht naher Sterne.
+@messier:m79#	Ein Kugelsternhaufen, der vielleicht aus einer von uns verschluckten Zwerggalaxie stammt.
+@messier:m80#	1860 leuchtete dort ein Stern plötzlich so hell wie der ganze Haufen.
+@messier:m81	Bodes Galaxie
+@messier:m81#	Eine große, leicht sichtbare Spirale, 1774 von Johann Bode entdeckt.
+@messier:m82	Zigarrengalaxie
+@messier:m82#	Sie bildet etwa zehnmal schneller Sterne als unsere Galaxie.
+@messier:m83	Südl. Feuerradgalaxie
+@messier:m83#	Das Südliche Feuerrad: Sechs Supernovae hat man dort schon gesehen.
+@messier:m84#	Eine Galaxie, die aus ihrer Mitte zwei Materiestrahlen spuckt.
+@messier:m85#	Die nördlichste Galaxie des Virgo-Haufens.
+@messier:m86#	Sie rast auf uns zu, anders als fast alle anderen Galaxien.
+@messier:m87#	Ihr riesiges Schwarzes Loch wurde 2019 als erstes überhaupt fotografiert.
+@messier:m88#	Eine der schönsten Spiralen im Virgo-Haufen.
+@messier:m89#	Eine fast vollkommen runde Galaxie.
+@messier:m90#	Eine Spirale, die ihr Gas verloren hat: Sie bildet kaum noch Sterne.
+@messier:m91#	Messiers letztes Rätsel: Erst 1969 wurde sie identifiziert.
+@messier:m92#	Heller, als man denkt, doch immer im Schatten seines Nachbarn M13.
+@messier:m93#	Ein Haufen in Form einer Pfeilspitze, im Achterdeck.
+@messier:m94#	Eine Galaxie mit zwei Ringen, in den Jagdhunden.
+@messier:m95#	Eine Balkenspirale, deren Herz von einem Ring junger Sterne umgeben ist.
+@messier:m96#	Die hellste einer kleinen Galaxiengruppe im Löwen.
+@messier:m97	Eulennebel
+@messier:m97#	Zwei dunkle Flecken geben ihm große Eulenaugen.
+@messier:m98#	Eine fast von der Kante gesehene Spirale, die auf uns zurast.
+@messier:m99#	Eine schiefe Spirale, bei der ein Arm länger ist als der andere.
+@messier:m100#	Eine der größten Galaxien im Virgo-Haufen, von vorn gesehen.
+@messier:m101	Feuerradgalaxie
+@messier:m101#	Eine riesige Spirale, fast doppelt so breit wie die Milchstraße.
+@messier:m102#	Messier selbst zweifelte an seiner Sichtung: Bis heute wird gestritten, was es ist.
+@messier:m103#	Ein kleiner Haufen in der Kassiopeia, der letzte, den Messier selbst eintrug.
+@messier:m104	Sombrerogalaxie
+@messier:m104#	Mit ihrem Staubring sieht sie aus wie ein mexikanischer Hut.
+@messier:m105#	Eine elliptische Galaxie, lange nach Messiers Tod in die Liste aufgenommen.
+@messier:m106#	Sie hat zwei zusätzliche Arme, die man nur im Röntgen- und Radiolicht sieht.
+@messier:m107#	Der letzte Kugelsternhaufen im Katalog, 1947 hinzugefügt.
+@messier:m108#	Eine Galaxie von der Kante, am Himmel ganz nah beim Eulennebel.
+@messier:m109#	Die letzte Galaxie der Liste, mit einem schön geraden Balken in der Mitte.
+@messier:m110#	Andromedas zweite kleine Nachbarin, der allerletzte Eintrag im Katalog.
+@caldwell:c1#	Einer der ältesten Sternhaufen der Galaxie: fast 7 Milliarden Jahre alt.
+@caldwell:c2	Fliegennebel
+@caldwell:c2#	Ein sterbender Stern blies zwei Gasflügel aus: die kosmische Fliege zum Anzug.
+@caldwell:c3#	Eine schwache, stark geneigte Spiralgalaxie, fast im Profil zu sehen.
+@caldwell:c4	Irisnebel
+@caldwell:c4#	Eine blaue Staubblume, von einem Stern in ihrem Herzen beleuchtet.
+@caldwell:c5	Verborgene Galaxie
+@caldwell:c5#	Sie wäre eine der hellsten Galaxien am Himmel, würde unser eigener Staub sie nicht verdecken.
+@caldwell:c6	Katzenaugennebel
+@caldwell:c6#	Ringe und Blasen aus Gas, wie ein Katzenauge, das uns anstarrt.
+@caldwell:c7#	Eine benachbarte Spiralgalaxie voller rosa Zonen, in denen Sterne entstehen.
+@caldwell:c8#	Ein kleiner Sternhaufen, versteckt in den Staubwolken der Kassiopeia.
+@caldwell:c9	Höhlennebel
+@caldwell:c9#	Ein Schatten dringt in diese leuchtende Wolke ein, wie der Eingang einer Höhle.
+@caldwell:c10#	Ein Schwarm junger blauer Sterne, perfekt für ein kleines Teleskop.
+@caldwell:c11	Blasennebel
+@caldwell:c11#	Ein Riesenstern bläst so stark, dass er eine mehrere Lichtjahre große Gasblase aufgepustet hat.
+@caldwell:c12	Feuerwerksgalaxie
+@caldwell:c12#	Zehn Supernovae in einem Jahrhundert: ein echtes Feuerwerk.
+@caldwell:c13	Eulenhaufen
+@caldwell:c13#	Zwei helle Sterne sind die Augen: Manche sehen eine Eule, andere E.T.
+@caldwell:c14	Doppelhaufen im Perseus
+@caldwell:c14#	Zwei Sternhaufen nebeneinander, weitab der Städte mit bloßem Auge sichtbar.
+@caldwell:c15	Blinkender Nebel
+@caldwell:c15#	Schau ihn an, dann daneben: Er verschwindet und kommt wieder, als würde er blinzeln.
+@caldwell:c16#	Ein in der Eidechse verstreuter Sternhaufen, klein, aber reizend.
+@caldwell:c17#	Eine kleine Begleitgalaxie von Andromeda, die keine Sterne mehr bildet.
+@caldwell:c18#	Eine kleine Nachbarin von Andromeda, die noch ein paar Sterne bildet.
+@caldwell:c19	Kokonnebel
+@caldwell:c19#	Ein Nest aus rosa Gas am Ende einer langen dunklen Spur, in dem Sterne schlüpfen.
+@caldwell:c20	Nordamerikanebel
+@caldwell:c20#	Seine Form erinnert an Nordamerika, samt Golf von Mexiko.
+@caldwell:c21#	Eine irreguläre Galaxie, die mit Volldampf Sterne bildet, wie ein Freudenfeuer.
+@caldwell:c22	Blauer Schneeballnebel
+@caldwell:c22#	In einem kleinen Teleskop sieht er aus wie ein bläulicher Schneeball.
+@caldwell:c23#	Genau von der Kante gesehen, ähnelt sie unserer Milchstraße von außen.
+@caldwell:c24	Perseus A
+@caldwell:c24#	Eine Riesengalaxie, deren Schwarzes Loch das Gas schwingen lässt: der tiefste bekannte Ton im Universum.
+@caldwell:c25	Intergalaktischer Wanderer
+@caldwell:c25#	Ein so ferner Sternhaufen, dass man glaubte, er fliehe aus unserer Galaxie.
+@caldwell:c26#	Eine Galaxie, dünn wie eine Klinge, genau von der Kante gesehen.
+@caldwell:c27	Sichelnebel
+@caldwell:c27#	Ein Riesenstern blies diese Gashülle in Form einer Mondsichel aus.
+@caldwell:c28#	Ein alter Sternhaufen, so locker, dass man ihn am besten im Fernglas sieht.
+@caldwell:c29#	Eine große Spiralgalaxie mit sehr hellem Herzen, in den Jagdhunden.
+@caldwell:c30#	Manchmal nennt man sie den Zwilling unserer Milchstraße.
+@caldwell:c31	Flammensternnebel
+@caldwell:c31#	Ein aus dem Orion geschleuderter Stern durchquert diese Wolke und lässt sie lodern.
+@caldwell:c32	Walgalaxie
+@caldwell:c32#	Eine Galaxie von der Seite, geformt wie ein Wal, gefolgt von ihrem Kalb, NGC 4627.
+@caldwell:c33	Östlicher Schleiernebel
+@caldwell:c33#	Die spitzenfeinen Überreste eines Sterns, der vor rund 10.000 Jahren explodierte.
+@caldwell:c34	Westlicher Schleiernebel
+@caldwell:c34#	Hexenbesen genannt: Diese Gasspitze streift einen hellen Stern.
+@caldwell:c35#	Die größte Galaxie im Coma-Haufen, mit einem riesigen Schwarzen Loch im Herzen.
+@caldwell:c36#	Eine Spirale mit zerfransten Armen, übersät mit rosa Wolken.
+@caldwell:c37#	Ein unauffälliger Sternhaufen im Fuchs.
+@caldwell:c38	Nadelgalaxie
+@caldwell:c38#	Eine der dünnsten Galaxien am Himmel: eine Lichtnadel, von der Kante gesehen.
+@caldwell:c39	Eskimonebel
+@caldwell:c39#	Von der Erde aus wirkt er wie ein Gesicht in einer Pelzkapuze.
+@caldwell:c40#	Eine ruhige Spiralgalaxie im Sternbild Löwe.
+@caldwell:c41	Hyaden
+@caldwell:c41#	Der erdnächste Sternhaufen: Er bildet den Kopf des Stiers.
+@caldwell:c42#	Ein Kugelsternhaufen, weit draußen im Halo unserer Galaxie verloren.
+@caldwell:c43	Kleiner Sombrero
+@caldwell:c43#	Von der Kante gesehen, sieht sie aus wie eine kleine Sombrerogalaxie.
+@caldwell:c44#	Eine Spiralgalaxie mit einem langen Sternenbalken, wie ein gestrecktes S.
+@caldwell:c45#	Eine Galaxie mit einem Ring junger Sterne rund um ihr Herz.
+@caldwell:c46	Hubbles Variabler Nebel
+@caldwell:c46#	Er ändert in Wochen seine Form: Schatten ziehen vor seinem Stern vorbei.
+@caldwell:c47#	Ein dichter Kugelsternhaufen im kleinen Delfin.
+@caldwell:c48#	Eine Galaxie mit glattem Herzen, umgeben von feinen, zerstückelten Armen.
+@caldwell:c49	Rosettennebel
+@caldwell:c49#	Eine riesige Rose aus rotem Gas mit ganz jungen Sternen im Herzen.
+@caldwell:c50	Rosettenhaufen
+@caldwell:c50#	Die hellen Sterne, die den Rosettennebel zum Leuchten bringen.
+@caldwell:c51#	Eine so saubere und ruhige Zwerggalaxie, dass sie als Lineal für Entfernungen dient.
+@caldwell:c52#	Eine große elliptische Galaxie, rund und hell, in der Jungfrau.
+@caldwell:c53	Spindelgalaxie
+@caldwell:c53#	Eine Galaxie von der Seite, spitz wie eine Spindel.
+@caldwell:c54#	Ein alter, gut gefüllter Sternhaufen im Einhorn.
+@caldwell:c55	Saturnnebel
+@caldwell:c55#	Mit seinen zwei Gashenkeln sieht er im kleinen Teleskop aus wie der Planet Saturn.
+@caldwell:c56	Totenkopfnebel
+@caldwell:c56#	Seine dunklen Flecken bilden einen Totenkopf. Perfekt für Halloween.
+@caldwell:c57	Barnards Galaxie
+@caldwell:c57#	Eine benachbarte Zwerggalaxie mit rosa Nebeln wie Seifenblasen.
+@caldwell:c58	Carolines Haufen
+@caldwell:c58#	Ein Sternhaufen, entdeckt von Caroline Herschel, der Schwester von William.
+@caldwell:c59	Jupiters Geist
+@caldwell:c59#	Im kleinen Teleskop so groß wie Jupiter, aber als bläulicher Geist.
+@caldwell:c60	Antennen (NGC 4038)
+@caldwell:c60#	Zwei Galaxien mitten im Zusammenstoß, die zwei lange Sternantennen hinter sich lassen.
+@caldwell:c61	Antennen (NGC 4039)
+@caldwell:c61#	Die andere Hälfte des Antennen-Crashs: Aus dem Unfall entstehen Milliarden Sterne.
+@caldwell:c62#	Eine Spiralgalaxie mit einem großen sternenleeren Loch auf einer Seite.
+@caldwell:c63	Helixnebel
+@caldwell:c63#	Auge Gottes genannt, ist er einer der uns nächsten Planetarischen Nebel.
+@caldwell:c64	Tau-Canis-Majoris-Haufen
+@caldwell:c64#	Ein ganz junger Haufen rund um einen hellen Stern, Tau Canis Majoris.
+@caldwell:c65	Sculptor-Galaxie
+@caldwell:c65#	Eine staubige Galaxie, die in Windeseile Sterne bildet, im Fernglas sichtbar.
+@caldwell:c66#	Ein so ferner Kugelsternhaufen, dass er vielleicht aus einer anderen Galaxie stammt.
+@caldwell:c67#	Eine Balkengalaxie mit einem Feuerring um ihr Schwarzes Loch.
+@caldwell:c68#	Ein fächerförmiger Nebel, dessen Helligkeit mit seinem Stern R Coronae Australis wechselt.
+@caldwell:c69	Schmetterlingsnebel
+@caldwell:c69#	Zwei Flügel aus glühendem Gas um einen der heißesten bekannten Sterne.
+@caldwell:c70#	Eine benachbarte Spiralgalaxie fast von vorn, wie eine blassere Milchstraße.
+@caldwell:c71#	Ein sehr reicher Haufen mit über 300 Sternen im Achterdeck.
+@caldwell:c72#	Eine Galaxie, fast von der Kante gesehen, eine der uns nächsten.
+@caldwell:c73#	Ein sehr dichter Kugelsternhaufen, bekannt für seine Röntgenblitze.
+@caldwell:c74	Südlicher Ringnebel
+@caldwell:c74#	Eine Gashülle, von einem Doppelstern ausgeblasen. Das Webb-Teleskop sah darin unglaubliche Details.
+@caldwell:c75#	Ein großer Sternhaufen im Schwanz des Skorpions.
+@caldwell:c76#	Ein Haufen junger, sehr heller blauer Sterne im Herzen des Skorpions.
+@caldwell:c77#	Eine Galaxie mit Staubband, die riesige Strahlen aus ihrem Schwarzen Loch spuckt.
+@caldwell:c78#	Ein heller Kugelsternhaufen in der Südlichen Krone.
+@caldwell:c79#	Ein Kugelsternhaufen, der verkehrt herum um unsere Galaxie kreist.
+@caldwell:c80	Omega Centauri
+@caldwell:c80#	Der größte Sternhaufen der Milchstraße: etwa 10 Millionen Sterne.
+@caldwell:c81#	Ein alter Kugelsternhaufen im Altar.
+@caldwell:c82#	Ein junger Sternhaufen, der den Nebel nebenan erhellt.
+@caldwell:c83#	Eine Spiralgalaxie von der Seite, die unter ihrem Staub ein aktives Schwarzes Loch verbirgt.
+@caldwell:c84#	Ein Kugelsternhaufen gleich neben einem hellen Stern des Zentauren.
+@caldwell:c85#	Ein Sternhaufen am Südhimmel, mit bloßem Auge sichtbar.
+@caldwell:c86#	Einer der beiden uns nächsten Kugelsternhaufen.
+@caldwell:c87#	Ein ferner Kugelsternhaufen in der Pendeluhr.
+@caldwell:c88#	Ein Sternhaufen an der Grenze zwischen Zirkel und Wolf.
+@caldwell:c89#	Ein Sternhaufen rund um einen pulsierenden Stern, S Normae.
+@caldwell:c90#	Ein kleiner, runder, blauer Planetarischer Nebel im Kiel des Schiffs.
+@caldwell:c91	Wunschbrunnen-Haufen
+@caldwell:c91#	Seine Sterne funkeln wie Münzen auf dem Grund eines Brunnens.
+@caldwell:c92	Carinanebel
+@caldwell:c92#	Eine riesige Sternenwiege, viermal größer als der Orionnebel.
+@caldwell:c93#	Einer der hellsten Kugelsternhaufen am Himmel, im Pfau.
+@caldwell:c94	Schmuckkästchen
+@caldwell:c94#	Blaue Sterne und ein roter, wie Edelsteine in einer Schatulle.
+@caldwell:c95#	Ein mit dem Fernglas sichtbarer Sternhaufen im Südlichen Dreieck.
+@caldwell:c96	Südliche Krippe
+@caldwell:c96#	Ein heller Haufen, mit bloßem Auge sichtbar, die Krippe des Südens.
+@caldwell:c97	Perlenhaufen
+@caldwell:c97#	Ein Sternhaufen, der wie eine Perlenkette glänzt.
+@caldwell:c98#	Ein kleiner Haufen am Rand des Kohlensacks.
+@caldwell:c99	Kohlensack
+@caldwell:c99#	Ein schwarzer Fleck in der Milchstraße: Staub, der das Licht der Sterne verdeckt.
+@caldwell:c100	Laufendes-Huhn-Nebel
+@caldwell:c100#	Manche sehen darin ein rennendes Huhn. Seine Sterne sind ganz jung.
+@caldwell:c101#	Eine große Spiralgalaxie, die unserer Milchstraße sehr ähnelt.
+@caldwell:c102	Südliche Plejaden
+@caldwell:c102#	Ein heller Haufen, mit bloßem Auge sichtbar, der südliche Vetter der Plejaden.
+@caldwell:c103	Tarantelnebel
+@caldwell:c103#	Die größte Sternenwiege unserer Nachbarschaft, in der Großen Magellanschen Wolke.
+@caldwell:c104#	Ein Kugelsternhaufen direkt vor der Kleinen Magellanschen Wolke.
+@caldwell:c105#	Ein von Staub verschleierter Kugelsternhaufen in der Fliege.
+@caldwell:c106	47 Tucanae
+@caldwell:c106#	Der zweithellste Kugelsternhaufen am Himmel, mit bloßem Auge sichtbar.
+@caldwell:c107#	Ein ferner Kugelsternhaufen im Paradiesvogel.
+@caldwell:c108#	Ein blasser Kugelsternhaufen, versteckt hinter einem Staubband.
+@caldwell:c109#	Der südlichste Planetarische Nebel im Katalog, im Chamäleon.
+@ngc:281	Pac-Man-Nebel
+@ngc:281#	Ein weit offener Mund aus rosa Gas: wie Pac-Man, bereit, die Sterne zu fressen.
+@ngc:290#	Ein Schmuckkästchen blauer Sterne in der Kleinen Magellanschen Wolke.
+@ngc:292	Kleine Magellansche Wolke
+@ngc:292#	Eine kleine Nachbargalaxie, auf der Südhalbkugel mit bloßem Auge sichtbar.
+@ngc:346#	Die hellste Sternenwiege der Kleinen Magellanschen Wolke.
+@ngc:404	Mirachs Geist
+@ngc:404#	Dicht beim Stern Mirach verschwindet sie in dessen Licht: Mirachs Geist.
+@ngc:520#	Zwei Galaxien mitten im Zusammenstoß, vermischt zu einer verdrehten Wolke.
+@ngc:602#	Junge Sterne in einem Gasnest am Rand der Kleinen Magellanschen Wolke.
+@ngc:604#	Eine so große Sternentstehungsregion, dass wir sie in einer anderen Galaxie sehen.
+@ngc:1232#	Eine riesige Spiralgalaxie von vorn, der sich eine kleine Begleiterin nähert.
+@ngc:1277#	Eine fossile Galaxie: Ihre Sterne haben sich seit Milliarden Jahren kaum verändert.
+@ngc:1300#	Die perfekte Balkenspirale: ein Sternenbalken und zwei große Arme.
+@ngc:1313#	Eine verdrehte Galaxie mitten in einem Schub neuer Sterne.
+@ngc:1316#	Eine Riesengalaxie, die andere verschluckt hat und Radiowellen aussendet.
+@ngc:1333#	Ein Staubnest, in dem Hunderte Babysterne entstehen.
+@ngc:1365	Große Balkenspirale
+@ngc:1365#	Die große Balkenspiralgalaxie im Chemischen Ofen, doppelt so breit wie unsere.
+@ngc:1433#	Eine Balkengalaxie mit innerem Ring, wie ein Auge, das uns anstarrt.
+@ngc:1491#	Eine Gaswelle, von einem einzigen Riesenstern beleuchtet, am Rand einer dunklen Wolke.
+@ngc:1499	Kaliforniennebel
+@ngc:1499#	Er hat die Form Kaliforniens, ist aber 100 Lichtjahre lang.
+@ngc:1512#	Ein blauer Ring ganz junger Sterne umgibt ihr goldenes Herz.
+@ngc:1514	Kristallkugelnebel
+@ngc:1514#	Eine Kristallkugel aus Gas mit einem Doppelstern in der Mitte.
+@ngc:1535	Auge der Kleopatra
+@ngc:1535#	Ein blaues Auge mit einem Lichthof: Man nennt es das Auge der Kleopatra.
+@ngc:1566	Spanische Tänzerin
+@ngc:1566#	Ihre Arme wirbeln wie das Kleid einer spanischen Tänzerin.
+@ngc:1569#	Eine Zwerggalaxie mit Fieber: Sie bildet mit Volldampf Sterne.
+@ngc:1579	Nördlicher Trifid
+@ngc:1579#	Ein kleiner Vetter des Trifidnebels, rot und blau, versteckt im Perseus.
+@ngc:1672#	Eine Balkenspiralgalaxie, übersät mit rosa Zonen, in denen Sterne entstehen.
+@ngc:1808#	Eine Spiralgalaxie, in deren Herzen es vor neuen Sternen brodelt.
+@ngc:1850#	Ein junger, heller Doppelhaufen in der Großen Magellanschen Wolke.
+@ngc:1866#	Ein junger, dichter Haufen, wie eine Kugel aus Diamanten in der Großen Magellanschen Wolke.
+@ngc:1999#	Ein Schwarzes Loch im Gas? Nein: eine staubfreie Lücke in Form eines Schlüssellochs.
+@ngc:2022#	Ein kleiner Gasring, verloren im Orion, fern der großen Nebel.
+@ngc:2023#	Eine blaue Staubblase, von einem jungen Stern im Orion beleuchtet.
+@ngc:2024	Flammennebel
+@ngc:2024#	Gleich neben dem Pferdekopf: ein Gasfeuer, durchzogen von dunklen Adern.
+@ngc:2080	Geisterkopfnebel
+@ngc:2080#	Ein Nebel der Großen Magellanschen Wolke, der wie ein Geisterkopf aussieht.
+@ngc:2158#	Ein ferner, dichter Haufen direkt neben dem Haufen M35.
+@ngc:2174	Affenkopfnebel
+@ngc:2174#	Von Weitem sieht dieser Nebel im Orion aus wie ein Affe im Profil.
+@ngc:2207#	Zwei Galaxien, die sich zu streifen beginnen, wie zwei Augen in der Nacht.
+@ngc:2264	Weihnachtsbaumhaufen
+@ngc:2264#	Ein Haufen in Form eines Weihnachtsbaums mit einem dunklen Kegel an der Spitze.
+@ngc:2346#	Ein Doppelstern blies zwei Gasflügel aus: ein Schmetterling im Einhorn.
+@ngc:2359	Thors Helm
+@ngc:2359#	Ein wütender Stern blies diesen Flügelhelm aus, eines Wikingergottes würdig.
+@ngc:2371#	Zwei Gasblasen beiderseits eines sterbenden Sterns, wie eine Erdnuss.
+@ngc:2440#	In seiner Mitte brennt einer der heißesten je gemessenen Sterne.
+@ngc:2442	Angelhakengalaxie
+@ngc:2442#	Ein Arm, krumm wie ein Haken, von einer alten Begegnung verformt.
+@ngc:2467#	Eine Mischung aus jungen Haufen und leuchtendem Gas, tief im Achterdeck.
+@ngc:2683	UFO-Galaxie
+@ngc:2683#	Fast im Profil gesehen, sieht sie aus wie eine fliegende Untertasse.
+@ngc:2808#	Ein Kugelsternhaufen, in dem drei Generationen von Sternen zusammenleben.
+@ngc:2818#	Ein Planetarischer Nebel in einem Sternhaufen, oder steht er nur davor?
+@ngc:2841#	Arme voller kleiner Gasbüschel um ein ruhiges gelbes Herz.
+@ngc:2899#	Zwei hauchzarte Flügel aus rotem Gas, geformt von einem verlöschenden Stern.
+@ngc:2997#	Eine große Spirale von vorn, das Herz von einer Kette aus Sternhaufen umgeben.
+@ngc:3077#	Eine kleine Galaxie, durchgeschüttelt von ihren großen Nachbarn M81 und M82.
+@ngc:3184#	Eine Spirale von vorn, in der schon mehrere Supernovae gesehen wurden.
+@ngc:3310#	Sie hat wohl eine kleine Galaxie verschluckt: Ihr Herz bildet in Windeseile Sterne.
+@ngc:3314#	Zwei perfekt ausgerichtete Galaxien: Man sieht die eine durch die andere.
+@ngc:3324	Kosmische Klippen
+@ngc:3324#	Das James-Webb-Teleskop sah hier Gasklippen, die mehrere Lichtjahre hoch sind.
+@ngc:3521#	Eine flauschige Spirale mit vielen kurzen Armen.
+@ngc:3576	Freiheitsstatuen-Nebel
+@ngc:3576#	Eine leuchtende Gaswolke, die an die Freiheitsstatue mit erhobener Fackel erinnert.
+@ngc:3603#	Einer der massereichsten Haufen unserer Galaxie, umgeben vom Gas, das er erhellt.
+@ngc:3628	Hamburger-Galaxie
+@ngc:3628#	Von der Kante gesehen, sieht sie mit ihrem Staubband aus wie ein Hamburger.
+@ngc:3918	Blauer Planetennebel
+@ngc:3918#	Eine kleine blaue Blase, die man im Teleskop leicht für einen Planeten hält.
+@ngc:4013#	Genau von der Kante gesehen, von einer Staublinie zweigeteilt.
+@ngc:4151	Saurons Auge
+@ngc:4151#	Ihr Herz leuchtet wie ein Auge um ein Schwarzes Loch, das Gas verschlingt.
+@ngc:4414#	Eine flauschige Galaxie ohne klare Arme, wie eine Wattewolke.
+@ngc:4567	Siamesische Zwillinge
+@ngc:4567#	Zwei aneinanderklebende Galaxien: Man nennt sie die Siamesischen Zwillinge.
+@ngc:4622	Rückwärtsgalaxie
+@ngc:4622#	Eine Galaxie, die sich verkehrt zu drehen scheint, mit Armen in die falsche Richtung.
+@ngc:4656	Hockeyschläger-Galaxie
+@ngc:4656#	Von ihrer Nachbarin verbogen, hat sie die Form eines Hockeyschlägers.
+@ngc:4676	Mäusegalaxien
+@ngc:4676#	Zwei Galaxien mit langen Schwänzen: Man nennt sie die Mäuse.
+@ngc:4993#	Zwei Neutronensterne stießen hier zusammen: Man hat sogar ihre Gravitationswellen gemessen.
+@ngc:5189#	Ein sterbender Doppelstern zeichnete diese Gasspirale.
+@ngc:5195#	Die kleine Nachbarin, an deren Arm die Whirlpool-Galaxie zieht.
+@ngc:5253#	Eine kleine Zwerggalaxie, die riesige Sternhaufen hervorbringt.
+@ngc:5315#	Ein sterbender Stern in heißem Gas, wie eine Blume mit blauen Blütenblättern.
+@ngc:5474#	Eine Zwerggalaxie, verformt von ihrer großen Nachbarin, der Feuerradgalaxie.
+@ngc:5907	Splittergalaxie
+@ngc:5907#	Eine Galaxie von der Kante, so dünn, dass sie wie ein Lichtsplitter wirkt.
+@ngc:6153#	Eine kaum sichtbare Gasblase, versteckt hinter dem Staub des Skorpions.
+@ngc:6164#	Ein gewaltiger Stern blies zwei Gasblasen um sich, wie Flügel.
+@ngc:6188	Drachen im Altar
+@ngc:6188#	Der Wind junger Sterne formt zwei Gasdrachen, die sich gegenüberstehen.
+@ngc:6210	Schildkrötennebel
+@ngc:6210#	Eine Schildkröte aus blauem Gas, entstanden aus dem letzten Atemzug eines Sterns wie der Sonne.
+@ngc:6240#	Zwei verschmelzende Galaxien mit zwei riesigen Schwarzen Löchern in der Mitte.
+@ngc:6334	Katzenpfotennebel
+@ngc:6334#	Vier rosa Wolken bilden den Abdruck einer Riesenkatze im Skorpion.
+@ngc:6357	Hummernebel
+@ngc:6357#	Eine Wiege riesiger Sterne, auch „Krieg und Frieden“ genannt.
+@ngc:6369	Kleiner Geist
+@ngc:6369#	Ein kleiner Gasgeist, im Amateurteleskop fast unsichtbar.
+@ngc:6537	Roter Spinnennebel
+@ngc:6537#	Ein sterbender Stern spann ein rotes Netz aus Gas: Das ist die Spinne.
+@ngc:6559#	Ein Winkel der Milchstraße, in dem sich rotes Gas, blauer Staub und Dunkelheit mischen.
+@ngc:6572#	Eine kleine, sehr helle grüne Perle im Schlangenträger.
+@ngc:6751	Leuchtendes-Auge-Nebel
+@ngc:6751#	Ein großes Gasauge, das uns vom Sternbild Adler aus zu beobachten scheint.
+@ngc:6781#	Ein Ring aus rotem und goldenem Gas, wie ein in den Adler gefallener Fingerring.
+@ngc:6791#	Einer der ältesten und metallreichsten offenen Haufen der Galaxie.
+@ngc:6814#	Eine schöne Spirale von vorn, mit einem sehr aktiven Schwarzen Loch in der Mitte.
+@ngc:6820#	Dunkle Gassäulen zeigen auf die Sterne, die sie auffressen.
+@ngc:6872	Kondorgalaxie
+@ngc:6872#	Eine der größten bekannten Spiralgalaxien, gestreckt wie ein fliegender Kondor.
+@ngc:6886#	Ein kleiner, runder, ferner Nebel im stillen Sternbild Pfeil.
+@ngc:6914#	Eine kleine blaue Staubwolke, verloren zwischen den großen roten Wolken des Schwans.
+@ngc:7008	Fötusnebel
+@ngc:7008#	Ein Nebel in Form eines zusammengerollten Babys im Schwan.
+@ngc:7026	Cheeseburger-Nebel
+@ngc:7026#	Ein sterbender Stern spuckte zwei Gasstrahlen aus, wie ein kosmischer Cheeseburger.
+@ngc:7027#	Einer der jüngsten bekannten Planetarischen Nebel: erst 600 Jahre alt.
+@ngc:7129#	Eine bläuliche Staubrose, beleuchtet von einer Familie junger Sterne.
+@ngc:7320	Stephans Quintett (NGC 7320)
+@ngc:7320#	Ein Mitglied von Stephans Quintett, in Wahrheit viel näher als die vier anderen.
+@ngc:7354#	Eine Gashülle mit Strahlen in zwei Richtungen.
+@ngc:7380	Zauberernebel
+@ngc:7380#	Ein Zauberer aus Gas und Staub mit spitzem Hut wacht über einen jungen Haufen.
+@ngc:7538#	Ein Gaskokon, in dem einige der schwersten Sterne der Galaxie entstehen.
+@ngc:7714#	Eine Spiralgalaxie, verformt durch den Vorbeiflug einer Nachbarin, mit einem Sternenring.
+@ngc:7742	Spiegelei-Galaxie
+@ngc:7742#	Ein Ring blauer Sterne um ein gelbes Herz: ein kosmisches Spiegelei.
+@ngc:7789	Carolines Rose
+@ngc:7789#	Seine Sterne zeichnen die Blütenblätter einer Rose: Carolines Rose.
+@ngc:7793#	Eine flauschige Spiralgalaxie ganz in der Nähe, im Bildhauer.
+@ngc:7822#	Gasberge im Kepheus, von heißen Sternen abgetragen.
+@explo:sputnik-1	Sputnik 1
+@explo:sputnik-1#	Der allererste künstliche Satellit. Sein „Piep-piep“ ging 1957 um die Welt.
+@explo:sputnik-2	Sputnik 2
+@explo:sputnik-2#	An Bord war die Hündin Laika, das erste Lebewesen in der Umlaufbahn.
+@explo:explorer-1#	Der erste amerikanische Satellit. Er entdeckte die Strahlungsgürtel der Erde.
+@explo:vostok-1	Wostok 1
+@explo:vostok-1#	Juri Gagarin umrundete darin als Erster die Erde, in 108 Minuten.
+@explo:apollo-8#	Die ersten Menschen, die den Mond umrundeten. Sie fotografierten einen Erdaufgang.
+@explo:apollo-11#	„Ein kleiner Schritt für einen Menschen ...“ Die ersten Schritte auf dem Mond, im Juli 1969.
+@explo:apollo-13#	„Houston, wir hatten ein Problem.“ Eine Explosion, aber alle kamen lebend zurück.
+@explo:apollo-lm	Apollo-Mondlandefähre
+@explo:apollo-lm#	Sie brachte zwölf Astronauten auf den Mond. Ihre Wände waren fast so dünn wie Papier.
+@explo:lunar-rover	Apollo-Mondauto
+@explo:lunar-rover#	Ein Elektroauto auf dem Mond! Drei davon stehen noch dort.
+@explo:space-shuttle	Space Shuttle
+@explo:space-shuttle#	Es startete wie eine Rakete und landete wie ein Flugzeug.
+@explo:soyuz-spacecraft	Sojus-Raumschiff
+@explo:soyuz-spacecraft#	Seit 1967 im Dienst: Kein bemanntes Raumschiff ist öfter geflogen.
+@explo:crew-dragon#	Das erste Raumschiff einer Privatfirma, das Astronauten zur ISS brachte.
+@explo:orion	Orion-Raumschiff
+@explo:orion#	Das Raumschiff, das wieder Menschen um den Mond bringen soll.
+@explo:artemis-1#	2022 umrundete das Raumschiff Orion den Mond mit Puppen an Bord.
+@explo:shenzhou-5#	2003 war Yang Liwei der erste chinesische Astronaut im All.
+@explo:salyut-1	Saljut 1
+@explo:salyut-1#	Die allererste Raumstation, gestartet 1971.
+@explo:skylab#	Die erste amerikanische Station. 1979 stürzte sie auf Australien.
+@explo:mir#	Sie umkreiste 15 Jahre lang die Erde. Ein Kosmonaut blieb 437 Tage am Stück dort.
+@explo:iss	Raumstation ISS
+@explo:iss#	Groß wie ein Fußballfeld, umrundet sie die Erde in 90 Minuten.
+@explo:tiangong	Raumstation Tiangong
+@explo:tiangong#	Die chinesische Raumstation in T-Form, seit 2021 bewohnt.
+@explo:r7	R-7 Semjorka
+@explo:r7#	Die erste Interkontinentalrakete wurde zur Rakete, die Sputnik startete.
+@explo:saturn-v#	Die Rakete der Apollo-Missionen, hoch wie ein Haus mit 36 Stockwerken.
+@explo:soyuz-rocket	Sojus-Rakete
+@explo:soyuz-rocket#	Die am häufigsten gestartete Raketenfamilie der Geschichte: über 1.900 Flüge.
+@explo:ariane-5#	Die europäische Rakete, die das James-Webb-Teleskop startete.
+@explo:ariane-6#	Die neue europäische Rakete, die 2024 die Ariane 5 ablöste.
+@explo:falcon-9#	Ihre erste Stufe landet ganz allein wieder, um erneut zu fliegen.
+@explo:falcon-heavy#	Bei ihrem Erstflug schickte sie ein rotes Auto ins All.
+@explo:starship#	Die größte je gebaute Rakete. SpaceX will sie zum Mars schicken.
+@explo:sls#	Die Riesenrakete der NASA, die die Mission Artemis I zum Mond startete.
+@explo:long-march-5	Langer Marsch 5
+@explo:long-march-5#	Chinas stärkste Rakete. Sie schickte den Rover Zhurong zum Mars.
+@explo:hubble	Hubble-Teleskop
+@explo:hubble#	Seit 1990 schickt es uns die schönsten Himmelsbilder, die man bis dahin gesehen hatte.
+@explo:jwst	James-Webb-Teleskop
+@explo:jwst#	Sein goldener 6,5-m-Spiegel sieht das Licht der allerersten Galaxien.
+@explo:spitzer	Spitzer-Teleskop
+@explo:spitzer#	Es sah dank Infrarotlicht die Wärme von Sternen und Planeten.
+@explo:chandra	Chandra-Teleskop
+@explo:chandra#	Es beobachtet den Himmel im Röntgenlicht: Schwarze Löcher und explodierende Sterne.
+@explo:kepler	Kepler-Teleskop
+@explo:kepler#	Es entdeckte über 2.600 Planeten bei anderen Sternen.
+@explo:tess#	Es überwacht fast den ganzen Himmel, um Planeten in unserer Nähe zu finden.
+@explo:gaia#	Es hat die Position von fast zwei Milliarden Sternen vermessen.
+@explo:planck#	Es fotografierte das älteste Licht des Universums.
+@explo:herschel	Herschel-Teleskop
+@explo:herschel#	Sein 3,5-m-Spiegel war bis James Webb der größte im All.
+@explo:euclid#	Es kartiert das dunkle Universum: Dunkle Materie und Dunkle Energie.
+@explo:soho#	Es überwacht seit 1995 die Sonne und hat Tausende Kometen entdeckt.
+@explo:luna-2#	Das erste von Menschen gebaute Objekt, das den Mond berührte, 1959.
+@explo:luna-9#	Das erste Gerät, das weich auf dem Mond landete, 1966.
+@explo:mariner-4#	Sie machte 1965 die ersten Nahaufnahmen des Mars.
+@explo:mariner-10#	Die erste Sonde, die Merkur besuchte.
+@explo:venera-7#	Das erste Gerät, das vom Boden eines anderen Planeten sendete: der Venus.
+@explo:pioneer-10#	Die erste Sonde, die den Asteroidengürtel durchquerte und Jupiter besuchte.
+@explo:pioneer-11#	Die erste Sonde, die an Saturn vorbeiflog, 1979.
+@explo:voyager-1#	Das fernste von Menschen gebaute Objekt. Es trägt eine goldene Platte mit Klängen der Erde.
+@explo:voyager-2#	Die einzige Sonde, die Uranus und Neptun besucht hat.
+@explo:giotto#	Sie flog 1986 dicht am Herzen des Halleyschen Kometen vorbei.
+@explo:galileo#	Die erste Sonde in einer Umlaufbahn um Jupiter.
+@explo:ulysses#	Die erste Sonde, die über die Pole der Sonne flog.
+@explo:cassini#	13 Jahre erforschte sie Saturn, dann tauchte sie 2017 in ihn ein.
+@explo:messenger#	Die erste Sonde in einer Umlaufbahn um Merkur.
+@explo:new-horizons#	Sie reiste 9 Jahre, um uns endlich Plutos wahres Gesicht zu zeigen.
+@explo:rosetta#	Sie begleitete zwei Jahre lang einen Kometen: eine Premiere.
+@explo:philae#	Der erste Roboter auf einem Kometen. Er prallte zweimal ab, bevor er liegen blieb.
+@explo:dawn#	Die einzige Sonde, die zwei Welten umkreiste: erst Vesta, dann Ceres.
+@explo:juno#	Sie kreist um Jupiter und blickt unter seine Wolken.
+@explo:hayabusa2#	Sie brachte Körner des Asteroiden Ryugu zur Erde.
+@explo:osiris-rex#	Sie brachte 2023 Staub des Asteroiden Bennu zur Erde.
+@explo:parker#	Das schnellste von Menschen gebaute Objekt: Es streift die Sonne mit über 600.000 km/h.
+@explo:bepicolombo#	Eine europäisch-japanische Mission auf dem Weg zum Merkur.
+@explo:dart#	2022 rammte sie mit Absicht einen Asteroiden, um ihn abzulenken. Es hat geklappt!
+@explo:juice#	Sie fliegt zu Jupiters Eismonden, unter denen vielleicht Ozeane liegen.
+@explo:europa-clipper#	Sie wird am Mond Europa vorbeifliegen, um zu klären, ob dort Leben möglich wäre.
+@explo:lunokhod-1	Lunochod 1
+@explo:lunokhod-1#	Der erste ferngesteuerte Roboter, der auf einer anderen Welt fuhr, 1970.
+@explo:viking-1#	Das erste Landegerät, das lange auf dem Mars arbeitete: über sechs Jahre.
+@explo:sojourner#	Der erste Rover auf dem Mars, 1997. Er war so groß wie eine Mikrowelle.
+@explo:spirit#	Für 90 Tage geplant, fuhr er sechs Jahre lang über den Mars.
+@explo:opportunity#	Für 90 Tage geplant, erkundete er den Mars fast 15 Jahre lang.
+@explo:curiosity#	Ein Labor so groß wie ein Auto, das seit 2012 über den Mars fährt.
+@explo:insight#	Er lauschte den Erdbeben ... auf dem Mars.
+@explo:perseverance#	Er sammelt Marsgestein, das wir eines Tages zur Erde holen wollen.
+@explo:ingenuity#	Der erste Hubschrauber, der auf einem anderen Planeten flog.
+@explo:zhurong#	Der erste chinesische Rover auf dem Mars, 2021.
+@explo:chandrayaan-3#	2023 landete Indien nahe dem Südpol des Mondes: eine Premiere.
+@astronaut:gagarin	Juri Gagarin
+@astronaut:gagarin#	Am 12. April 1961 war er der erste Mensch im All: 108 Minuten um die Erde.
+@astronaut:titov	German Titow
+@astronaut:titov#	Als zweiter Mensch in der Umlaufbahn schlief er als Erster im All ... und wurde als Erster raumkrank.
+@astronaut:shepard#	Der erste Amerikaner im All, später spielte er auf dem Mond Golf.
+@astronaut:glenn#	1962 der erste Amerikaner in der Umlaufbahn, mit 77 Jahren flog er noch einmal ins All.
+@astronaut:tereshkova	Walentina Tereschkowa
+@astronaut:tereshkova#	1963 war sie die erste Frau im All, drei Tage lang allein an Bord.
+@astronaut:leonov	Alexei Leonow
+@astronaut:leonov#	1965 schwebte er als Erster im freien All. Sein aufgeblähter Anzug hinderte ihn fast an der Rückkehr.
+@astronaut:ed-white#	Der erste Amerikaner, der ins freie All ausstieg. Er wollte nicht wieder hinein.
+@astronaut:armstrong#	„Ein kleiner Schritt für einen Menschen ...“ Der Erste auf dem Mond, im Juli 1969.
+@astronaut:aldrin#	Der zweite Mensch auf dem Mond, wenige Minuten nach Neil Armstrong.
+@astronaut:collins#	Während die anderen über den Mond liefen, umkreiste er ihn allein, einsamer als jeder Mensch zuvor.
+@astronaut:lovell#	Kommandant von Apollo 13: Nach der Explosion eines Tanks brachte er seine Crew lebend zurück.
+@astronaut:borman#	Kommandant von Apollo 8, dem ersten bemannten Flug um den Mond.
+@astronaut:anders#	Er machte an Weihnachten 1968 aus der Mondumlaufbahn das Foto „Erdaufgang“.
+@astronaut:conrad#	Der dritte Mensch auf dem Mond scherzte beim Sprung von der Leiter über seine Größe.
+@astronaut:bean#	Der vierte Mensch auf dem Mond wurde Maler und mischte Mondstaub in seine Bilder.
+@astronaut:young#	Er lief auf dem Mond und kommandierte dann den allerersten Flug des Space Shuttles.
+@astronaut:duke#	Mit 36 der Jüngste auf dem Mond. Er ließ dort ein Foto seiner Familie zurück.
+@astronaut:cernan#	Der letzte Mensch, der auf dem Mond lief, im Dezember 1972.
+@astronaut:schmitt#	Der einzige Geologe, der auf dem Mond lief. Er wusste, welche Steine er sammeln musste.
+@astronaut:savitskaya	Swetlana Sawizkaja
+@astronaut:savitskaya#	Die erste Frau, die ins freie All ausstieg, 1984.
+@astronaut:chretien#	Der erste Franzose im All, 1982 an Bord einer sowjetischen Station.
+@astronaut:sally-ride#	Die erste Amerikanerin im All, 1983 an Bord der Raumfähre Challenger.
+@astronaut:bluford#	Der erste Afroamerikaner im All, 1983.
+@astronaut:merbold#	Der erste Astronaut der Europäischen Weltraumorganisation, 1983.
+@astronaut:musgrave#	Er flog mit allen fünf Raumfähren und half, Hubble zu reparieren.
+@astronaut:mccandless#	1984 entfernte er sich ohne jedes Seil vom Shuttle, in einem Sessel mit Düsenantrieb.
+@astronaut:sharma#	Der erste Inder im All. Von oben, sagte er, sei Indien „das schönste Land der Welt“.
+@astronaut:polyakov	Waleri Poljakow
+@astronaut:polyakov#	Der absolute Rekord: 437 Tage am Stück im All, an Bord der Station Mir.
+@astronaut:krikalev	Sergei Krikaljow
+@astronaut:krikalev#	1991 startete er in der UdSSR und kehrte in ein anderes Land zurück: Russland.
+@astronaut:jemison#	Die erste Afroamerikanerin im All, 1992. Sie ist auch Ärztin und Tänzerin.
+@astronaut:eileen-collins#	Die erste Frau, die ein Space Shuttle flog und später kommandierte.
+@astronaut:hadfield#	Er sang und spielte Gitarre auf der ISS, in einem millionenfach gesehenen Video.
+@astronaut:haignere#	Die erste Französin im All, 1996. Sie ist auch Ärztin.
+@astronaut:wakata#	2014 der erste Japaner als Kommandant der Internationalen Raumstation.
+@astronaut:scott-kelly#	Fast ein Jahr auf der ISS, während sein Zwillingsbruder zum Vergleich auf der Erde blieb.
+@astronaut:tito#	Der erste Weltraumtourist, 2001. Sein Ticket kostete 20 Millionen Dollar.
+@astronaut:whitson#	Insgesamt fast 700 Tage im All: der amerikanische Rekord.
+@astronaut:yang-liwei#	Der erste Chinese im All, 2003 an Bord von Shenzhou 5.
+@astronaut:wang-yaping#	Sie gab Millionen Schülern live aus dem All Physikunterricht.
+@astronaut:cristoforetti#	Die erste Europäerin als Kommandantin der ISS. Dort trank sie den ersten Espresso im All.
+@astronaut:gerst#	Er verbrachte 362 Tage im All und kommandierte 2018 die ISS.
+@astronaut:peake#	Er lief den London-Marathon auf dem Laufband der ISS.
+@astronaut:pesquet#	Kein Franzose war länger im All. 2021 kommandierte er die ISS.
+@astronaut:koch#	328 Tage am Stück im All und der erste Außeneinsatz nur mit Frauen.
+@astronaut:hurley#	Er steuerte 2011 den letzten Shuttle-Flug und dann den ersten bemannten Flug von Crew Dragon.
+@astronaut:isaacman#	Er leitete die erste rein zivile Crew und dann den ersten privaten Weltraumausstieg.
+1 392 700 km	1.392.700 km
+5 500 °C	5.500 °C
+4,6 milliards d'années	4,6 Mrd. Jahre
+58 millions de km	58 Mio. km
+4 879 km	4.879 km
+88 jours	88 Tage
+108 millions de km	108 Mio. km
+12 104 km	12.104 km
+465 °C	465 °C
+150 millions de km	150 Mio. km
+12 742 km	12.742 km
+1	1
+384 400 km	384.400 km
+3 474 km	3.474 km
+1969	1969
+228 millions de km	228 Mio. km
+6 779 km	6.779 km
+2	2
+22 km	22 km
+7 h 39	7 h 39
+1877	1877
+12 km	12 km
+30 h	30 h
+414 millions de km	414 Mio. km
+940 km	940 km
+1801	1801
+778 millions de km	778 Mio. km
+139 820 km	139.820 km
+plus de 90	über 90
+3 643 km	3.643 km
+plus de 400	über 400
+1610	1610
+3 122 km	3.122 km
+-160 °C	-160 °C
+5 268 km	5.268 km
+4 821 km	4.821 km
+4 milliards d'années	4 Mrd. Jahre
+1,43 milliard de km	1,43 Mrd. km
+116 460 km	116.460 km
+plus de 270	über 270
+396 km	396 km
+130 km	130 km
+1789	1789
+504 km	504 km
+-200 °C	-200 °C
+1 527 km	1.527 km
+1672	1672
+5 150 km	5.150 km
+1655	1655
+1 469 km	1.469 km
+1671	1671
+2,87 milliards de km	2,87 Mrd. km
+50 724 km	50.724 km
+98°	98°
+472 km	472 km
+environ 20 km	etwa 20 km
+1948	1948
+1 577 km	1.577 km
+1787	1787
+4,5 milliards de km	4,5 Mrd. km
+49 244 km	49.244 km
+jusqu'à 2 100 km/h	bis zu 2.100 km/h
+2 707 km	2.707 km
+-235 °C	-235 °C
+1846	1846
+5,9 milliards de km	5,9 Mrd. km
+2 377 km	2.377 km
+1930	1930
+1 212 km	1.212 km
+19 600 km	19.600 km
+1978	1978
+6,5 milliards de km	6,5 Mrd. km
+3 h 55	3 h 55
+2004	2004
+6,8 milliards de km	6,8 Mrd. km
+environ 1 430 km	etwa 1.430 km
+2005	2005
+10 milliards de km	10 Mrd. km
+2 326 km	2.326 km
+167 km	167 km
+11 h 57	11 h 57
+1892	1892
+270 km	270 km
+21 jours	21 Tage
+1848	1848
+1 062 km	1.062 km
+1 jour 21 h	1 Tag 21 h
+1684	1684
+1 123 km	1.123 km
+2 jours 18 h	2 Tage 18 h
+213 km	213 km
+550 jours	550 Tage
+1899	1899
+179 km	179 km
+16 h 41	16 h 41
+1966	1966
+116 km	116 km
+16 h 40	16 h 40
+28 km	28 km
+13 h 48	13 h 48
+1990	1990
+29 km	29 km
+14 h 27	14 h 27
+1980	1980
+86 km	86 km
+14 h 43	14 h 43
+81 km	81 km
+15 h 05	15 h 05
+8 km	8 km
+14 h 15	14 h 15
+36 km	36 km
+1 158 km	1.158 km
+2 jours 12 h	2 Tage 12 h
+1851	1851
+1 169 km	1.169 km
+4 jours 3 h	4 Tage 3 h
+1 523 km	1.523 km
+13 jours 11 h	13 Tage 11 h
+420 km	420 km
+26 h 56	26 h 56
+1989	1989
+environ 40 km	etwa 40 km
+25 jours	25 Tage
+environ 160 m	etwa 160 m
+11 h 23	11 h 23
+2003	2003
+525 km	525 km
+Dawn (2011)	Dawn (2011)
+1807	1807
+512 km	512 km
+1802	1802
+434 km	434 km
+1849	1849
+Galileo (1991)	Galileo (1991)
+1916	1916
+31 km	31 km
+Galileo (1993)	Galileo (1993)
+1884	1884
+53 km	53 km
+NEAR (1997)	NEAR (1997)
+1885	1885
+17 km	17 km
+NEAR (2000)	NEAR (2000)
+1898	1898
+330 m	330 m
+Hayabusa (2005)	Hayabusa (2005)
+1998	1998
+900 m	900 m
+Hayabusa2 (2018)	Hayabusa2 (2018)
+1999	1999
+490 m	490 m
+OSIRIS-REx (2018)	OSIRIS-REx (2018)
+100 km	100 km
+Rosetta (2010)	Rosetta (2010)
+1852	1852
+5 km	5 km
+Rosetta (2008)	Rosetta (2008)
+780 m	780 m
+DART (2022)	DART (2022)
+1996	1996
+720 m	720 m
+Lucy (2023)	Lucy (2023)
+4,5 km de long	4,5 km lang
+Chang'e 2 (2012)	Chang'e 2 (2012)
+36 km de long	36 km lang
+New Horizons (2019)	New Horizons (2019)
+2014	2014
+tous les 76 ans	alle 76 Jahre
+15 km	15 km
+2061	2061
+environ 2 400 ans	etwa 2.400 Jahre
+environ 60 km	etwa 60 km
+1995	1995
+tous les 6,4 ans	alle 6,4 Jahre
+4 km	4 km
+Rosetta (2014)	Rosetta (2014)
+1993	1993
+21	21
+1994	1994
+tous les 5,5 ans	alle 5,5 Jahre
+6 km	6 km
+Deep Impact (2005)	Deep Impact (2005)
+tous les 6,5 ans	alle 6,5 Jahre
+2 km de long	2 km lang
+EPOXI (2010)	EPOXI (2010)
+Stardust (2004)	Stardust (2004)
+tous les 6,8 ans	alle 6,8 Jahre
+8 km de long	8 km lang
+Deep Space 1 (2001)	Deep Space 1 (2001)
+15 millions de km	15 Mio. km
+570 millions de km	570 Mio. km
+2006	2006
+environ 90 000 ans	etwa 90.000 Jahre
+2020	2020
+environ 6 800 ans	etwa 6.800 Jahre
+2023	2023
+2019	2019
+32 km/s	32 km/s
+Altaïr	Altair
+652 deg² (22e)	652 deg² (22.)
+722 deg² (19e)	722 deg² (19.)
+β Arae	β Arae
+237 deg² (63e)	237 deg² (63.)
+Zubeneschamali	Zubeneschamali
+538 deg² (29e)	538 deg² (29.)
+Diphda	Diphda
+1 231 deg² (4e)	1.231 deg² (4.)
+Hamal	Hamal
+441 deg² (39e)	441 deg² (39.)
+α Pyxidis	α Pyxidis
+221 deg² (65e)	221 deg² (65.)
+Lacaille, 1752	Lacaille, 1752
+Arcturus	Arktur
+907 deg² (13e)	907 deg² (13.)
+α Caeli	α Caeli
+125 deg² (81e)	125 deg² (81.)
+Lacaille, 1750	Lacaille, 1750
+α Chamaeleontis	α Chamaeleontis
+132 deg² (78e)	132 deg² (78.)
+Plancius, 1597	Plancius, 1597
+Tarf	Tarf
+506 deg² (31e)	506 deg² (31.)
+Deneb Algedi	Deneb Algedi
+414 deg² (40e)	414 deg² (40.)
+Canopus	Canopus
+494 deg² (34e)	494 deg² (34.)
+Lacaille, 1763	Lacaille, 1763
+Schedar	Schedar
+598 deg² (25e)	598 deg² (25.)
+Alpha du Centaure	Alpha Centauri
+1 060 deg² (9e)	1.060 deg² (9.)
+Alderamin	Alderamin
+589 deg² (27e)	589 deg² (27.)
+β Comae Berenices	β Comae Berenices
+386 deg² (42e)	386 deg² (42.)
+Vopel, 1536	Vopel, 1536
+Cor Caroli	Cor Caroli
+465 deg² (38e)	465 deg² (38.)
+Hevelius, 1687	Hevelius, 1687
+Capella	Capella
+657 deg² (21e)	657 deg² (21.)
+Phact	Phact
+270 deg² (54e)	270 deg² (54.)
+Plancius, 1592	Plancius, 1592
+α Circini	α Circini
+93 deg² (85e)	93 deg² (85.)
+Lacaille, 1756	Lacaille, 1756
+Gienah	Gienah
+184 deg² (70e)	184 deg² (70.)
+Labrum	Labrum
+282 deg² (53e)	282 deg² (53.)
+Meridiana	Meridiana
+128 deg² (80e)	128 deg² (80.)
+Alphecca	Alphecca
+179 deg² (72e)	179 deg² (72.)
+Acrux	Acrux
+68 deg² (88e)	68 deg² (88.)
+Plancius, 1598	Plancius, 1598
+Deneb	Deneb
+804 deg² (16e)	804 deg² (16.)
+Rotanev	Rotanev
+189 deg² (69e)	189 deg² (69.)
+α Doradus	α Doradus
+179 deg² (73e)	179 deg² (73.)
+Eltanin	Eltanin
+1 083 deg² (8e)	1.083 deg² (8.)
+α Scuti	α Scuti
+109 deg² (84e)	109 deg² (84.)
+Hevelius, 1684	Hevelius, 1684
+Achernar	Achernar
+1 138 deg² (6e)	1.138 deg² (6.)
+γ Sagittae	γ Sagittae
+80 deg² (86e)	80 deg² (86.)
+Dalim	Dalim
+398 deg² (41e)	398 deg² (41.)
+Pollux	Pollux
+514 deg² (30e)	514 deg² (30.)
+β Camelopardalis	β Camelopardalis
+757 deg² (18e)	757 deg² (18.)
+Plancius, 1612	Plancius, 1612
+Sirius	Sirius
+380 deg² (43e)	380 deg² (43.)
+Alioth	Alioth
+1 280 deg² (3e)	1.280 deg² (3.)
+Alnair	Alnair
+366 deg² (45e)	366 deg² (45.)
+Kornephoros	Kornephoros
+1 225 deg² (5e)	1.225 deg² (5.)
+α Horologii	α Horologii
+249 deg² (58e)	249 deg² (58.)
+Alphard	Alphard
+1 303 deg² (1re)	1.303 deg² (1.)
+β Hydri	β Hydri
+243 deg² (61e)	243 deg² (61.)
+α Indi	α Indi
+294 deg² (49e)	294 deg² (49.)
+α Lacertae	α Lacertae
+201 deg² (68e)	201 deg² (68.)
+β Monocerotis	β Monocerotis
+482 deg² (35e)	482 deg² (35.)
+Arneb	Arneb
+290 deg² (51e)	290 deg² (51.)
+Régulus	Regulus
+947 deg² (12e)	947 deg² (12.)
+α Lupi	α Lupi
+334 deg² (46e)	334 deg² (46.)
+α Lyncis	α Lyncis
+545 deg² (28e)	545 deg² (28.)
+Véga	Wega
+286 deg² (52e)	286 deg² (52.)
+α Antliae	α Antliae
+239 deg² (62e)	239 deg² (62.)
+γ Microscopii	γ Microscopii
+210 deg² (66e)	210 deg² (66.)
+Lacaille, 1751	Lacaille, 1751
+α Muscae	α Muscae
+138 deg² (77e)	138 deg² (77.)
+ν Octantis	ν Octantis
+291 deg² (50e)	291 deg² (50.)
+α Apodis	α Apodis
+206 deg² (67e)	206 deg² (67.)
+Rasalhague	Rasalhague
+948 deg² (11e)	948 deg² (11.)
+Rigel	Rigel
+594 deg² (26e)	594 deg² (26.)
+Peacock	Peacock
+378 deg² (44e)	378 deg² (44.)
+Enif	Enif
+1 121 deg² (7e)	1.121 deg² (7.)
+α Pictoris	α Pictoris
+247 deg² (59e)	247 deg² (59.)
+Mirfak	Mirfak
+615 deg² (24e)	615 deg² (24.)
+Kitalpha	Kitalpha
+72 deg² (87e)	72 deg² (87.)
+Procyon	Prokyon
+183 deg² (71e)	183 deg² (71.)
+Praecipua	Praecipua
+232 deg² (64e)	232 deg² (64.)
+Anser	Anser
+268 deg² (55e)	268 deg² (55.)
+Hevelius, 1683	Hevelius, 1683
+Étoile polaire	Polarstern
+256 deg² (56e)	256 deg² (56.)
+Ankaa	Ankaa
+469 deg² (37e)	469 deg² (37.)
+Fomalhaut	Fomalhaut
+245 deg² (60e)	245 deg² (60.)
+β Volantis	β Volantis
+141 deg² (76e)	141 deg² (76.)
+Alpherg	Alpherg
+889 deg² (14e)	889 deg² (14.)
+Naos	Naos
+673 deg² (20e)	673 deg² (20.)
+γ² Normae	γ² Normae
+165 deg² (74e)	165 deg² (74.)
+α Reticuli	α Reticuli
+114 deg² (82e)	114 deg² (82.)
+Kaus Australis	Kaus Australis
+867 deg² (15e)	867 deg² (15.)
+Antarès	Antares
+497 deg² (33e)	497 deg² (33.)
+α Sculptoris	α Sculptoris
+475 deg² (36e)	475 deg² (36.)
+Unukalhai	Unukalhai
+637 deg² (23e)	637 deg² (23.)
+α Sextantis	α Sextantis
+314 deg² (47e)	314 deg² (47.)
+α Mensae	α Mensae
+153 deg² (75e)	153 deg² (75.)
+Lacaille, 1760	Lacaille, 1760
+Aldébaran	Aldebaran
+797 deg² (17e)	797 deg² (17.)
+α Telescopii	α Telescopii
+252 deg² (57e)	252 deg² (57.)
+α Tucanae	α Tucanae
+295 deg² (48e)	295 deg² (48.)
+β Trianguli	β Trianguli
+132 deg² (79e)	132 deg² (79.)
+Atria	Atria
+110 deg² (83e)	110 deg² (83.)
+Sadalsuud	Sadalsuud
+980 deg² (10e)	980 deg² (10.)
+Spica	Spika
+1 294 deg² (2e)	1.294 deg² (2.)
+Regor	Regor
+500 deg² (32e)	500 deg² (32.)
+Éridan	Eridanus
+140 a.-l.	140 Lj.
+environ 10 × le Soleil	etwa 10 × Sonne
+Croix du Sud	Kreuz des Südens
+320 a.-l.	320 Lj.
+7 × le Soleil	7 × Sonne
+Cygne	Schwan
+430 a.-l.	430 Lj.
+environ 70 × le Soleil	etwa 70 × Sonne
+Grande Ourse	Großer Bär
+82 a.-l.	82 Lj.
+1,8 × le Soleil	1,8 × Sonne
+Taureau	Stier
+65 a.-l.	65 Lj.
+45 × le Soleil	45 × Sonne
+83 a.-l.	83 Lj.
+4 × le Soleil	4 × Sonne
+104 a.-l.	104 Lj.
+3,4 × le Soleil	3,4 × Sonne
+Orion	Orion
+2 000 a.-l.	2.000 Lj.
+42 × le Soleil	42 × Sonne
+1 200 a.-l.	1.200 Lj.
+20 × le Soleil	20 × Sonne
+Centaure	Zentaur
+4,4 a.-l.	4,4 Lj.
+1,2 × le Soleil	1,2 × Sonne
+Aigle	Adler
+17 a.-l.	17 Lj.
+Scorpion	Skorpion
+550 a.-l.	550 Lj.
+environ 700 × le Soleil	etwa 700 × Sonne
+Bouvier	Bärenhüter
+37 a.-l.	37 Lj.
+25 × le Soleil	25 × Sonne
+250 a.-l.	250 Lj.
+6 × le Soleil	6 × Sonne
+environ 550 a.-l.	etwa 550 Lj.
+environ 750 × le Soleil	etwa 750 × Sonne
+Carène	Kiel des Schiffs
+310 a.-l.	310 Lj.
+71 × le Soleil	71 × Sonne
+Cocher	Fuhrmann
+43 a.-l.	43 Lj.
+12 × le Soleil	12 × Sonne
+Gémeaux	Zwillinge
+51 a.-l.	51 Lj.
+2,4 × le Soleil	2,4 × Sonne
+environ 2 600 a.-l.	etwa 2.600 Lj.
+environ 200 × le Soleil	etwa 200 × Sonne
+10,5 a.-l.	10,5 Lj.
+0,7 × le Soleil	0,7 × Sonne
+7 500 a.-l.	7.500 Lj.
+environ 100 × le Soleil	etwa 100 × Sonne
+Ophiuchus	Schlangenträger
+6 a.-l.	6 Lj.
+0,2 × le Soleil	0,2 × Sonne
+1 470 a.-l.	1.470 Lj.
+1,6 × le Soleil	1,6 × Sonne
+Sagittaire	Schütze
+25 000 a.-l.	25.000 Lj.
+environ 300 × le Soleil	etwa 300 × Sonne
+Balance	Waage
+190 a.-l.	190 Lj.
+environ 12 milliards d'années	etwa 12 Mrd. Jahre
+Petite Ourse	Kleiner Bär
+environ 40 × le Soleil	etwa 40 × Sonne
+Poisson austral	Südlicher Fisch
+25 a.-l.	25 Lj.
+Cassiopée	Kassiopeia
+10 × le Soleil	10 × Sonne
+390 a.-l.	390 Lj.
+9 × le Soleil	9 × Sonne
+280 a.-l.	280 Lj.
+8 × le Soleil	8 × Sonne
+16 × le Soleil	16 × Sonne
+Baleine	Walfisch
+300 a.-l.	300 Lj.
+environ 330 × le Soleil	etwa 330 × Sonne
+34 a.-l.	34 Lj.
+Petit Chien	Kleiner Hund
+11,5 a.-l.	11,5 Lj.
+2 × le Soleil	2 × Sonne
+4,2 a.-l.	4,2 Lj.
+0,15 × le Soleil	0,15 × Sonne
+Dorade	Schwertfisch
+160 000 a.-l.	160.000 Lj.
+Lion	Löwe
+79 a.-l.	79 Lj.
+environ 3 400 a.-l.	etwa 3.400 Lj.
+environ 500 × le Soleil	etwa 500 × Sonne
+860 a.-l.	860 Lj.
+79 × le Soleil	79 × Sonne
+Poupe	Achterdeck
+6 500 a.-l.	6.500 Lj.
+Grand Chien	Großer Hund
+8,6 a.-l.	8,6 Lj.
+1,7 × le Soleil	1,7 × Sonne
+Vierge	Jungfrau
+7,5 × le Soleil	7,5 × Sonne
+Dragon	Drache
+Écu de Sobieski	Schild
+environ 5 900 a.-l.	etwa 5.900 Lj.
+environ 900 × le Soleil	etwa 900 × Sonne
+Licorne	Einhorn
+environ 19 000 a.-l.	etwa 19.000 Lj.
+2002	2002
+Lyre	Leier
+2,5 × le Soleil	2,5 × Sonne
+3 900 a.-l.	3.900 Lj.
+environ 1 400 × le Soleil	etwa 1.400 × Sonne
+Flèche	Pfeil
+15 000 a.-l.	15.000 Lj.
+environ 30 × le Soleil	etwa 30 × Sonne
+environ 400 a.-l.	etwa 400 Lj.
+Messier 1	Messier 1
+6 300 a.-l.	6.300 Lj.
+Verseau	Wassermann
+37 200 a.-l.	37.200 Lj.
+Chiens de chasse	Jagdhunde
+32 600 a.-l.	32.600 Lj.
+7 200 a.-l.	7.200 Lj.
+Serpent	Schlange
+23 800 a.-l.	23.800 Lj.
+Messier 6	Messier 6
+1 600 a.-l.	1.600 Lj.
+Messier 7	Messier 7
+800 a.-l.	800 Lj.
+Messier 8	Messier 8
+4 100 a.-l.	4.100 Lj.
+25 800 a.-l.	25.800 Lj.
+14 300 a.-l.	14.300 Lj.
+Messier 11	Messier 11
+6 100 a.-l.	6.100 Lj.
+15 700 a.-l.	15.700 Lj.
+Messier 13	Messier 13
+Hercule	Herkules
+23 200 a.-l.	23.200 Lj.
+30 300 a.-l.	30.300 Lj.
+Pégase	Pegasus
+33 300 a.-l.	33.300 Lj.
+Messier 16	Messier 16
+5 900 a.-l.	5.900 Lj.
+Messier 17	Messier 17
+5 000 a.-l.	5.000 Lj.
+4 200 a.-l.	4.200 Lj.
+28 700 a.-l.	28.700 Lj.
+Messier 20	Messier 20
+2 700 a.-l.	2.700 Lj.
+10 400 a.-l.	10.400 Lj.
+Messier 24	Messier 24
+13 000 a.-l.	13.000 Lj.
+5 400 a.-l.	5.400 Lj.
+Messier 27	Messier 27
+Petit Renard	Fuchs
+17 900 a.-l.	17.900 Lj.
+Capricorne	Steinbock
+26 400 a.-l.	26.400 Lj.
+Messier 31	Messier 31
+Andromède	Andromeda
+2,5 millions d'a.-l.	2,5 Mio. Lj.
+2,9 millions d'a.-l.	2,9 Mio. Lj.
+Messier 33	Messier 33
+Triangle	Dreieck
+Persée	Perseus
+1 400 a.-l.	1.400 Lj.
+2 800 a.-l.	2.800 Lj.
+4 500 a.-l.	4.500 Lj.
+820 a.-l.	820 Lj.
+460 a.-l.	460 Lj.
+2 300 a.-l.	2.300 Lj.
+Messier 42	Messier 42
+1 300 a.-l.	1.300 Lj.
+Messier 44	Messier 44
+Cancer	Krebs
+610 a.-l.	610 Lj.
+Messier 45	Messier 45
+440 a.-l.	440 Lj.
+Hydre	Wasserschlange
+1 500 a.-l.	1.500 Lj.
+52 millions d'a.-l.	52 Mio. Lj.
+3 100 a.-l.	3.100 Lj.
+Messier 51	Messier 51
+23 millions d'a.-l.	23 Mio. Lj.
+4 600 a.-l.	4.600 Lj.
+Chevelure de Bérénice	Haar der Berenike
+58 400 a.-l.	58.400 Lj.
+86 400 a.-l.	86.400 Lj.
+17 600 a.-l.	17.600 Lj.
+30 700 a.-l.	30.700 Lj.
+Messier 57	Messier 57
+62 millions d'a.-l.	62 Mio. Lj.
+60 millions d'a.-l.	60 Mio. Lj.
+56,7 millions d'a.-l.	56,7 Mio. Lj.
+52,5 millions d'a.-l.	52,5 Mio. Lj.
+22 200 a.-l.	22.200 Lj.
+Messier 63	Messier 63
+28,9 millions d'a.-l.	28,9 Mio. Lj.
+Messier 64	Messier 64
+17 millions d'a.-l.	17 Mio. Lj.
+41,3 millions d'a.-l.	41,3 Mio. Lj.
+35 millions d'a.-l.	35 Mio. Lj.
+33 000 a.-l.	33.000 Lj.
+29 300 a.-l.	29.300 Lj.
+55 500 a.-l.	55.500 Lj.
+Poissons	Fische
+68 200 a.-l.	68.200 Lj.
+Messier 76	Messier 76
+2 500 a.-l.	2.500 Lj.
+Lièvre	Hase
+42 100 a.-l.	42.100 Lj.
+28 400 a.-l.	28.400 Lj.
+Messier 81	Messier 81
+12 millions d'a.-l.	12 Mio. Lj.
+Messier 82	Messier 82
+Messier 83	Messier 83
+15 millions d'a.-l.	15 Mio. Lj.
+55 millions d'a.-l.	55 Mio. Lj.
+51,7 millions d'a.-l.	51,7 Mio. Lj.
+56 millions d'a.-l.	56 Mio. Lj.
+53,9 millions d'a.-l.	53,9 Mio. Lj.
+65 millions d'a.-l.	65 Mio. Lj.
+55,9 millions d'a.-l.	55,9 Mio. Lj.
+27 000 a.-l.	27.000 Lj.
+3 400 a.-l.	3.400 Lj.
+16 millions d'a.-l.	16 Mio. Lj.
+33 millions d'a.-l.	33 Mio. Lj.
+34,8 millions d'a.-l.	34,8 Mio. Lj.
+Messier 97	Messier 97
+2 600 a.-l.	2.600 Lj.
+57,5 millions d'a.-l.	57,5 Mio. Lj.
+45 millions d'a.-l.	45 Mio. Lj.
+Messier 101	Messier 101
+27 millions d'a.-l.	27 Mio. Lj.
+48 millions d'a.-l.	48 Mio. Lj.
+8 500 a.-l.	8.500 Lj.
+Messier 104	Messier 104
+31 millions d'a.-l.	31 Mio. Lj.
+26,4 millions d'a.-l.	26,4 Mio. Lj.
+23,8 millions d'a.-l.	23,8 Mio. Lj.
+20 600 a.-l.	20.600 Lj.
+85 millions d'a.-l.	85 Mio. Lj.
+Caldwell 1	Caldwell 1
+Céphée	Kepheus
+5 600 a.-l.	5.600 Lj.
+Caldwell 2	Caldwell 2
+Caldwell 3	Caldwell 3
+13 millions d'a.-l.	13 Mio. Lj.
+Caldwell 4	Caldwell 4
+Caldwell 5	Caldwell 5
+Girafe	Giraffe
+10 millions d'a.-l.	10 Mio. Lj.
+Caldwell 6	Caldwell 6
+5 300 a.-l.	5.300 Lj.
+Caldwell 7	Caldwell 7
+10,5 millions d'a.-l.	10,5 Mio. Lj.
+Caldwell 8	Caldwell 8
+7 900 a.-l.	7.900 Lj.
+Caldwell 9	Caldwell 9
+Caldwell 10	Caldwell 10
+Caldwell 11	Caldwell 11
+Caldwell 12	Caldwell 12
+22,5 millions d'a.-l.	22,5 Mio. Lj.
+Caldwell 13	Caldwell 13
+Caldwell 14	Caldwell 14
+Caldwell 15	Caldwell 15
+5 100 a.-l.	5.100 Lj.
+Caldwell 16	Caldwell 16
+Lézard	Eidechse
+Caldwell 17	Caldwell 17
+2,2 millions d'a.-l.	2,2 Mio. Lj.
+Caldwell 18	Caldwell 18
+Caldwell 19	Caldwell 19
+Caldwell 20	Caldwell 20
+1 900 a.-l.	1.900 Lj.
+Caldwell 21	Caldwell 21
+12,5 millions d'a.-l.	12,5 Mio. Lj.
+Caldwell 22	Caldwell 22
+6 400 a.-l.	6.400 Lj.
+Caldwell 23	Caldwell 23
+29,7 millions d'a.-l.	29,7 Mio. Lj.
+Caldwell 24	Caldwell 24
+233,5 millions d'a.-l.	233,5 Mio. Lj.
+Caldwell 25	Caldwell 25
+Lynx	Luchs
+270 000 a.-l.	270.000 Lj.
+Caldwell 26	Caldwell 26
+14 millions d'a.-l.	14 Mio. Lj.
+Caldwell 27	Caldwell 27
+Caldwell 28	Caldwell 28
+Caldwell 29	Caldwell 29
+46 millions d'a.-l.	46 Mio. Lj.
+Caldwell 30	Caldwell 30
+41,7 millions d'a.-l.	41,7 Mio. Lj.
+Caldwell 31	Caldwell 31
+Caldwell 32	Caldwell 32
+24 millions d'a.-l.	24 Mio. Lj.
+Caldwell 33	Caldwell 33
+2 400 a.-l.	2.400 Lj.
+Caldwell 34	Caldwell 34
+Caldwell 35	Caldwell 35
+341,5 millions d'a.-l.	341,5 Mio. Lj.
+Caldwell 36	Caldwell 36
+Caldwell 37	Caldwell 37
+Caldwell 38	Caldwell 38
+40 millions d'a.-l.	40 Mio. Lj.
+Caldwell 39	Caldwell 39
+Caldwell 40	Caldwell 40
+81,4 millions d'a.-l.	81,4 Mio. Lj.
+Caldwell 41	Caldwell 41
+150 a.-l.	150 Lj.
+Caldwell 42	Caldwell 42
+Dauphin	Delfin
+135 000 a.-l.	135.000 Lj.
+Caldwell 43	Caldwell 43
+62,6 millions d'a.-l.	62,6 Mio. Lj.
+Caldwell 44	Caldwell 44
+111,5 millions d'a.-l.	111,5 Mio. Lj.
+Caldwell 45	Caldwell 45
+67,8 millions d'a.-l.	67,8 Mio. Lj.
+Caldwell 46	Caldwell 46
+Caldwell 47	Caldwell 47
+52 200 a.-l.	52.200 Lj.
+Caldwell 48	Caldwell 48
+55,4 millions d'a.-l.	55,4 Mio. Lj.
+Caldwell 49	Caldwell 49
+5 200 a.-l.	5.200 Lj.
+Caldwell 50	Caldwell 50
+9 100 a.-l.	9.100 Lj.
+Caldwell 51	Caldwell 51
+2,4 millions d'a.-l.	2,4 Mio. Lj.
+Caldwell 52	Caldwell 52
+37,2 millions d'a.-l.	37,2 Mio. Lj.
+Caldwell 53	Caldwell 53
+Sextant	Sextant
+33,7 millions d'a.-l.	33,7 Mio. Lj.
+Caldwell 54	Caldwell 54
+11 300 a.-l.	11.300 Lj.
+Caldwell 55	Caldwell 55
+Caldwell 56	Caldwell 56
+Caldwell 57	Caldwell 57
+1,6 million d'a.-l.	1,6 Mio. Lj.
+Caldwell 58	Caldwell 58
+6 200 a.-l.	6.200 Lj.
+Caldwell 59	Caldwell 59
+3 600 a.-l.	3.600 Lj.
+Caldwell 60	Caldwell 60
+Corbeau	Rabe
+71,8 millions d'a.-l.	71,8 Mio. Lj.
+Caldwell 61	Caldwell 61
+67,2 millions d'a.-l.	67,2 Mio. Lj.
+Caldwell 62	Caldwell 62
+11,8 millions d'a.-l.	11,8 Mio. Lj.
+Caldwell 63	Caldwell 63
+660 a.-l.	660 Lj.
+Caldwell 64	Caldwell 64
+Caldwell 65	Caldwell 65
+Sculpteur	Bildhauer
+11,6 millions d'a.-l.	11,6 Mio. Lj.
+Caldwell 66	Caldwell 66
+114 200 a.-l.	114.200 Lj.
+Caldwell 67	Caldwell 67
+Fourneau	Chemischer Ofen
+Caldwell 68	Caldwell 68
+Couronne australe	Südliche Krone
+420 a.-l.	420 Lj.
+Caldwell 69	Caldwell 69
+Caldwell 70	Caldwell 70
+6,5 millions d'a.-l.	6,5 Mio. Lj.
+Caldwell 71	Caldwell 71
+4 000 a.-l.	4.000 Lj.
+Caldwell 72	Caldwell 72
+Caldwell 73	Caldwell 73
+Colombe	Taube
+39 400 a.-l.	39.400 Lj.
+Caldwell 74	Caldwell 74
+Voiles	Segel des Schiffs
+Caldwell 75	Caldwell 75
+Caldwell 76	Caldwell 76
+Caldwell 77	Caldwell 77
+12,4 millions d'a.-l.	12,4 Mio. Lj.
+Caldwell 78	Caldwell 78
+22 800 a.-l.	22.800 Lj.
+Caldwell 79	Caldwell 79
+16 000 a.-l.	16.000 Lj.
+Caldwell 80	Caldwell 80
+16 300 a.-l.	16.300 Lj.
+Caldwell 81	Caldwell 81
+Autel	Altar
+18 600 a.-l.	18.600 Lj.
+Caldwell 82	Caldwell 82
+3 800 a.-l.	3.800 Lj.
+Caldwell 83	Caldwell 83
+11,3 millions d'a.-l.	11,3 Mio. Lj.
+Caldwell 84	Caldwell 84
+35 900 a.-l.	35.900 Lj.
+Caldwell 85	Caldwell 85
+570 a.-l.	570 Lj.
+Caldwell 86	Caldwell 86
+7 800 a.-l.	7.800 Lj.
+Caldwell 87	Caldwell 87
+Horloge	Pendeluhr
+53 100 a.-l.	53.100 Lj.
+Caldwell 88	Caldwell 88
+Compas	Zirkel
+Caldwell 89	Caldwell 89
+Règle	Winkelmaß
+2 900 a.-l.	2.900 Lj.
+Caldwell 90	Caldwell 90
+7 300 a.-l.	7.300 Lj.
+Caldwell 91	Caldwell 91
+Caldwell 92	Caldwell 92
+Caldwell 93	Caldwell 93
+Paon	Pfau
+Caldwell 94	Caldwell 94
+Caldwell 95	Caldwell 95
+Triangle austral	Südliches Dreieck
+Caldwell 96	Caldwell 96
+1 100 a.-l.	1.100 Lj.
+Caldwell 97	Caldwell 97
+5 700 a.-l.	5.700 Lj.
+Caldwell 98	Caldwell 98
+Caldwell 99	Caldwell 99
+600 a.-l.	600 Lj.
+Caldwell 100	Caldwell 100
+Caldwell 101	Caldwell 101
+Caldwell 102	Caldwell 102
+540 a.-l.	540 Lj.
+Caldwell 103	Caldwell 103
+Caldwell 104	Caldwell 104
+Toucan	Tukan
+29 400 a.-l.	29.400 Lj.
+Caldwell 105	Caldwell 105
+Mouche	Fliege
+21 000 a.-l.	21.000 Lj.
+Caldwell 106	Caldwell 106
+13 400 a.-l.	13.400 Lj.
+Caldwell 107	Caldwell 107
+Oiseau de paradis	Paradiesvogel
+50 000 a.-l.	50.000 Lj.
+Caldwell 108	Caldwell 108
+19 000 a.-l.	19.000 Lj.
+Caldwell 109	Caldwell 109
+Caméléon	Chamäleon
+NGC 281	NGC 281
+9 500 a.-l.	9.500 Lj.
+200 000 a.-l.	200.000 Lj.
+NGC 292	NGC 292
+192 900 a.-l.	192.900 Lj.
+210 000 a.-l.	210.000 Lj.
+NGC 404	NGC 404
+9,8 millions d'a.-l.	9,8 Mio. Lj.
+123 millions d'a.-l.	123 Mio. Lj.
+Hydre mâle	Kleine Wasserschlange
+2,7 millions d'a.-l.	2,7 Mio. Lj.
+71,9 millions d'a.-l.	71,9 Mio. Lj.
+220,9 millions d'a.-l.	220,9 Mio. Lj.
+61,3 millions d'a.-l.	61,3 Mio. Lj.
+Réticule	Netz
+13,7 millions d'a.-l.	13,7 Mio. Lj.
+NGC 1316	NGC 1316
+56,9 millions d'a.-l.	56,9 Mio. Lj.
+1 000 a.-l.	1.000 Lj.
+NGC 1365	NGC 1365
+50,2 millions d'a.-l.	50,2 Mio. Lj.
+10 800 a.-l.	10.800 Lj.
+NGC 1499	NGC 1499
+42,4 millions d'a.-l.	42,4 Mio. Lj.
+NGC 1514	NGC 1514
+NGC 1535	NGC 1535
+NGC 1566	NGC 1566
+21,6 millions d'a.-l.	21,6 Mio. Lj.
+NGC 1579	NGC 1579
+2 100 a.-l.	2.100 Lj.
+59 millions d'a.-l.	59 Mio. Lj.
+22,2 millions d'a.-l.	22,2 Mio. Lj.
+8 200 a.-l.	8.200 Lj.
+NGC 2024	NGC 2024
+NGC 2080	NGC 2080
+27 600 a.-l.	27.600 Lj.
+NGC 2174	NGC 2174
+124,9 millions d'a.-l.	124,9 Mio. Lj.
+NGC 2264	NGC 2264
+NGC 2359	NGC 2359
+12 000 a.-l.	12.000 Lj.
+4 400 a.-l.	4.400 Lj.
+NGC 2442	NGC 2442
+Poisson volant	Fliegender Fisch
+60,4 millions d'a.-l.	60,4 Mio. Lj.
+NGC 2683	NGC 2683
+25 millions d'a.-l.	25 Mio. Lj.
+31 300 a.-l.	31.300 Lj.
+Boussole	Kompass
+3 300 a.-l.	3.300 Lj.
+Machine pneumatique	Luftpumpe
+22,8 millions d'a.-l.	22,8 Mio. Lj.
+12,8 millions d'a.-l.	12,8 Mio. Lj.
+28,4 millions d'a.-l.	28,4 Mio. Lj.
+55,6 millions d'a.-l.	55,6 Mio. Lj.
+217,6 millions d'a.-l.	217,6 Mio. Lj.
+NGC 3324	NGC 3324
+43 millions d'a.-l.	43 Mio. Lj.
+NGC 3576	NGC 3576
+NGC 3628	NGC 3628
+26,1 millions d'a.-l.	26,1 Mio. Lj.
+NGC 3918	NGC 3918
+4 900 a.-l.	4.900 Lj.
+58,7 millions d'a.-l.	58,7 Mio. Lj.
+NGC 4151	NGC 4151
+12,7 millions d'a.-l.	12,7 Mio. Lj.
+NGC 4567	NGC 4567
+115,8 millions d'a.-l.	115,8 Mio. Lj.
+NGC 4622	NGC 4622
+197 millions d'a.-l.	197 Mio. Lj.
+NGC 4656	NGC 4656
+17,9 millions d'a.-l.	17,9 Mio. Lj.
+NGC 4676	NGC 4676
+331 millions d'a.-l.	331 Mio. Lj.
+129,1 millions d'a.-l.	129,1 Mio. Lj.
+5 500 a.-l.	5.500 Lj.
+7 000 a.-l.	7.000 Lj.
+18,3 millions d'a.-l.	18,3 Mio. Lj.
+NGC 5907	NGC 5907
+42,2 millions d'a.-l.	42,2 Mio. Lj.
+NGC 6188	NGC 6188
+NGC 6210	NGC 6210
+7 400 a.-l.	7.400 Lj.
+343,8 millions d'a.-l.	343,8 Mio. Lj.
+NGC 6334	NGC 6334
+NGC 6357	NGC 6357
+NGC 6369	NGC 6369
+3 700 a.-l.	3.700 Lj.
+NGC 6537	NGC 6537
+3 000 a.-l.	3.000 Lj.
+NGC 6751	NGC 6751
+8 400 a.-l.	8.400 Lj.
+22 600 a.-l.	22.600 Lj.
+74,4 millions d'a.-l.	74,4 Mio. Lj.
+6 000 a.-l.	6.000 Lj.
+NGC 6872	NGC 6872
+212 millions d'a.-l.	212 Mio. Lj.
+14 200 a.-l.	14.200 Lj.
+NGC 7008	NGC 7008
+NGC 7026	NGC 7026
+7 700 a.-l.	7.700 Lj.
+NGC 7320	NGC 7320
+47 millions d'a.-l.	47 Mio. Lj.
+NGC 7380	NGC 7380
+8 000 a.-l.	8.000 Lj.
+130,1 millions d'a.-l.	130,1 Mio. Lj.
+NGC 7742	NGC 7742
+72 millions d'a.-l.	72 Mio. Lj.
+NGC 7789	NGC 7789
+7 600 a.-l.	7.600 Lj.
+13,4 millions d'a.-l.	13,4 Mio. Lj.
+1957	1957
+84 kg	84 kg
+508 kg	508 kg
+1958	1958
+14 kg	14 kg
+1961	1961
+4 725 kg	4.725 kg
+1968	1968
+NASA	NASA
+4 979 kg	4.979 kg
+50 t	50 t
+1970	1970
+15 t	15 t
+1971	1971
+210 kg	210 kg
+1981	1981
+1967	1967
+URSS / Russie	UdSSR / Russland
+SpaceX	SpaceX
+9 525 kg	9.525 kg
+33 t	33 t
+2022	2022
+18 t	18 t
+1973	1973
+76 t	76 t
+1986	1986
+130 t	130 t
+420 t	420 t
+2021	2021
+100 t	100 t
+279 t	279 t
+2 822 t	2.822 t
+777 t	777 t
+2024	2024
+2010	2010
+2018	2018
+1 421 t	1.421 t
+5 000 t	5.000 t
+2016	2016
+NASA / ESA	NASA / ESA
+11 t	11 t
+NASA / ESA / Canada	NASA / ESA / Kanada
+6 161 kg	6.161 kg
+950 kg	950 kg
+5 865 kg	5.865 kg
+2009	2009
+1 052 kg	1.052 kg
+362 kg	362 kg
+2013	2013
+ESA	ESA
+2 029 kg	2.029 kg
+1 950 kg	1.950 kg
+3 400 kg	3.400 kg
+1 988 kg	1.988 kg
+ESA / NASA	ESA / NASA
+1 850 kg	1.850 kg
+1959	1959
+390 kg	390 kg
+1 584 kg	1.584 kg
+1964	1964
+261 kg	261 kg
+503 kg	503 kg
+1 180 kg	1.180 kg
+258 kg	258 kg
+259 kg	259 kg
+1977	1977
+815 kg	815 kg
+1985	1985
+960 kg	960 kg
+2 223 kg	2.223 kg
+371 kg	371 kg
+1997	1997
+NASA / ESA / Italie	NASA / ESA / Italien
+5 712 kg	5.712 kg
+1 108 kg	1.108 kg
+478 kg	478 kg
+3 000 kg	3.000 kg
+98 kg	98 kg
+2007	2007
+1 218 kg	1.218 kg
+2011	2011
+3 625 kg	3.625 kg
+609 kg	609 kg
+2 110 kg	2.110 kg
+685 kg	685 kg
+ESA / Japon	ESA / Japan
+4 043 kg	4.043 kg
+5 963 kg	5.963 kg
+6 001 kg	6.001 kg
+756 kg	756 kg
+1975	1975
+3 527 kg	3.527 kg
+12 kg	12 kg
+185 kg	185 kg
+899 kg	899 kg
+694 kg	694 kg
+1 025 kg	1.025 kg
+1,8 kg	1,8 kg
+240 kg	240 kg
+3 900 kg	3.900 kg
+1 h 48	1 h 48
+25 h 18	25 h 18
+9 jours	9 Tage
+1962	1962
+1963	1963
+3 jours	3 Tage
+1965	1965
+7 jours	7 Tage
+4 jours	4 Tage
+12 jours	12 Tage
+11 jours	11 Tage
+30 jours	30 Tage
+20 jours	20 Tage
+6 jours	6 Tage
+49 jours	49 Tage
+70 jours	70 Tage
+35 jours	35 Tage
+1972	1972
+24 jours	24 Tage
+13 jours	13 Tage
+1982	1982
+43 jours	43 Tage
+1983	1983
+14 jours	14 Tage
+29 jours	29 Tage
+50 jours	50 Tage
+53 jours	53 Tage
+1984	1984
+8 jours	8 Tage
+1988	1988
+679 jours	679 Tage
+803 jours	803 Tage
+1992	1992
+38 jours	38 Tage
+166 jours	166 Tage
+26 jours	26 Tage
+505 jours	505 Tage
+520 jours	520 Tage
+2001	2001
+695 jours	695 Tage
+21 h 22	21 h 22
+197 jours	197 Tage
+200 jours	200 Tage
+362 jours	362 Tage
+2015	2015
+186 jours	186 Tage
+396 jours	396 Tage
+329 jours	329 Tage
+92 jours	92 Tage

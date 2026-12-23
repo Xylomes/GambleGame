@@ -54,5 +54,6 @@ public class JuicyButton : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
     {
         if (bg != null) bg.color = c;
         if (lip != null) lip.color = Color.Lerp(c, Color.black, 0.45f);
+        if (label != null) label.color = c.grayscale > 0.5f ? Gui.Ink : Gui.Ivory;   // toujours lisible sur le fond
     }
 }

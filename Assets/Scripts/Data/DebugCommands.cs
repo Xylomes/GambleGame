@@ -25,7 +25,9 @@ public static class DebugCommands
         new Entry("/packs 5", "/packs <nombre>", "Ajoute des boosters à la réserve."),
         new Entry("/dust 1000", "/dust <nombre>", "Ajoute de la poussière d'étoile (un nombre négatif en enlève)."),
         new Entry("/win 1 10", "/win <zone> <niveau>", "Gagne un niveau de la carte du ciel (zone 1 à 6, niveau 1 à 10) avec ses récompenses."),
-        new Entry("/reset", "/reset oui", "Efface TOUTE la sauvegarde : cartes, poussière, boosters. Sans retour possible !"),
+        new Entry("/reset", "/reset oui", "Efface toute la partie : cartes, poussière, boosters (/annuler pour la récupérer)."),
+        new Entry("/annuler", "/annuler", "Remet la partie d'avant le dernier /reset ou la dernière récupération par code."),
+        new Entry("/tuto", "/tuto", "Relance le tuto du début, sans toucher à ta partie."),
         new Entry("/aide", "/aide", "Écrit la liste des commandes dans la console."),
     };
 
@@ -145,9 +147,17 @@ public static class DebugCommands
             }
 
             case "reset":
-                if (words.Count == 0 || !Is(words[0], "oui")) return "⚠ Efface TOUTE la sauvegarde (cartes, poussière, boosters). Pour confirmer : /reset oui";
+                if (words.Count == 0 || !Is(words[0], "oui")) return "⚠ Efface toute la partie (cartes, poussière, boosters). Pour confirmer : /reset oui";
                 Save.ResetAll();
-                return Ok("sauvegarde effacée");
+                return Ok("partie effacée (/annuler pour la récupérer)");
+
+            case "annuler":
+                return Save.Undo() ? Ok("partie d'avant remise : " + Save.UniqueOwned + " cartes") : Error("aucune partie à remettre");
+
+            case "tuto":
+                d.tutorial = 0;
+                Save.Write();
+                return Ok("le tuto recommence sur l'accueil");
 
             default:
                 return Error("commande inconnue « /" + cmd + " » (tape /aide)");

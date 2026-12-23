@@ -14,8 +14,11 @@ public class GameManager : MonoBehaviour
     public GameScreen[] screens;
     [Tooltip("L'écran affiché au lancement")]
     public GameScreen firstScreen;
+    [Tooltip("La barre de menu du bas")]
+    public NavBar nav;
 
     GameScreen current;
+    public GameScreen Current => current;
 
     void Awake()
     {
@@ -40,7 +43,7 @@ public class GameManager : MonoBehaviour
     // Jeu en arrière-plan : programme la notification « 10 boosters prêts » ; retour : l'annule
     void OnApplicationPause(bool paused) => PackNotifications.OnPause(paused);
 
-    // Change d'écran avec un fondu
+    // Change d'écran (animation « Voyage » : on avance dans l'espace, on recule en revenant à l'accueil)
     public void Show<T>() where T : GameScreen
     {
         foreach (var s in screens) if (s is T) { Show(s); return; }
@@ -50,9 +53,11 @@ public class GameManager : MonoBehaviour
     public void Show(GameScreen next)
     {
         if (next == null) return;
-        if (current != null && current != next) current.Exit();
+        bool back = next == firstScreen;
+        if (current != null && current != next) { current.Exit(back); Starfield.Warp(back ? -1f : 1f); }
         current = next;
-        next.Enter();
+        next.Enter(back);
+        nav.OnScreen(next);
     }
 
     // Génère en avance les illustrations des 30 cartes de base (les autres sont générées à la demande)
@@ -78,22 +83,23 @@ public abstract class GameScreen : MonoBehaviour
     // Remet l'écran dans son état de départ, à chaque fois qu'il s'affiche
     protected abstract void OnShow();
 
-    public void Enter()
+    // back = on recule : l'écran arrive de devant au lieu d'arriver du fond
+    public void Enter(bool back)
     {
         gameObject.SetActive(true);
         transform.SetAsLastSibling();
         cg.blocksRaycasts = true;
         OnShow();
         cg.alpha = 0f;
-        rt.localScale = Vector3.one * 1.06f;
-        Tween.Fade(cg, 1f, 0.3f);
-        Tween.Scale(rt, 1f, 0.45f, Ease.OutCubic);
+        rt.localScale = Vector3.one * (back ? 1.5f : 0.6f);
+        Tween.Fade(cg, 1f, 0.3f, null, 0.1f);
+        Tween.Scale(rt, 1f, 0.55f, Ease.OutCubic);
     }
 
-    public void Exit()
+    public void Exit(bool back)
     {
         cg.blocksRaycasts = false;
-        Tween.Scale(rt, 0.94f, 0.2f);
-        Tween.Fade(cg, 0f, 0.2f, null, 0f, () => gameObject.SetActive(false));
+        Tween.Scale(rt, back ? 0.6f : 1.8f, 0.3f, Ease.InQuad);
+        Tween.Fade(cg, 0f, 0.25f, null, 0f, () => gameObject.SetActive(false));
     }
 }
