@@ -28,6 +28,8 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
     [SerializeField] JuicyButton ownedBtn;
     [Tooltip("Bouton qui change d'album : grand album (toutes les cartes), puis un album par set")]
     [SerializeField] JuicyButton setBtn;
+    [Tooltip("Bouton CADEAU (On Pressed → TakeReward) : visible seulement si un palier d'album attend (AlbumRewards)")]
+    [SerializeField] JuicyButton rewardBtn;
     [Tooltip("Champ de recherche par nom : son On Value Changed appelle SetSearch")]
     [SerializeField] InputField searchField;
     [Tooltip("Bouton qui change de type (On Pressed → NextKind) : tous, planètes et lunes, galaxies...")]
@@ -97,6 +99,26 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
     }
     public void NextSort() { sort = (sort + 1) % SortNames.Length; pageIndex = 0; RefreshAll(true); }
     public void SetSearch(string s) { s = s.Trim(); if (s == search) return; search = s; pageIndex = 0; RefreshAll(false); }
+    // Cadeau d'album : dans le grand album, va d'abord à l'album qui a un cadeau ; sinon donne le cadeau
+    public void TakeReward()
+    {
+        if (setIndex < 0)
+        {
+            int pending = AlbumRewards.FirstPending;
+            if (pending < 0) return;
+            setIndex = pending - 1;
+            NextSet();
+            return;
+        }
+        string text = AlbumRewards.Claim(CardDatabase.Sets[setIndex]);
+        if (text == null) return;
+        RefreshAll(false);
+        progressText.text = text;   // reste jusqu'au prochain changement de l'écran
+        progressText.color = Gui.Gold;
+        Tween.Punch(progressText.rectTransform, 0.2f, 0.4f);
+        Juice.Burst(progressText.rectTransform.position, Gui.Gold, 40, 1000f, 0.9f, 34f, -600f);
+        Sfx.Ding();
+    }
     public void ToggleOwnedOnly() { ownedOnly = !ownedOnly; pageIndex = 0; RefreshAll(true); }
     public void Back() => GameManager.I.Show<HomeScreen>();
     public void PreviousPage() => GoTo(pageIndex - 1, -1);
@@ -168,6 +190,13 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
         }
         setBtn.label.text = setIndex < 0 ? "TOUTES LES CARTES" : CardDatabase.Sets[setIndex];
         progressText.text = owned + " / " + total + " cartes   ·   " + (100f * owned / total).ToString("0.0") + "%";
+        progressText.color = new Color(0.85f, 0.85f, 1f);
+        if (setIndex >= 0)
+        {
+            int reached = AlbumRewards.Reached(owned, total);
+            progressText.text += reached < AlbumRewards.Tiers.Length ? "   ·   cadeau à " + AlbumRewards.Tiers[reached] + "%" : "   ·   ★ ALBUM MAÎTRISÉ ★";
+        }
+        rewardBtn.gameObject.SetActive(setIndex < 0 ? AlbumRewards.FirstPending >= 0 : AlbumRewards.Pending(CardDatabase.Sets[setIndex]));
         dustText.text = d.dust.ToString();
         float from = animate ? 0f : barFill.sizeDelta.x, to = BarWidth * owned / total;
         Tween.Run(barFill, Tween.ChOther, 0.9f, Ease.OutCubic, k => barFill.sizeDelta = new Vector2(Mathf.Lerp(from, to, k), 0f), null, animate ? 0.2f : 0f);

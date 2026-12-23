@@ -16,8 +16,9 @@ Canvas             (Screen Space - Camera, 1080×1920)
  │   ├─ Background (Starfield : dégradé, 3 nuages, étoiles)
  │   ├─ Card3DDisplay (désactivé : image qui affiche la carte 3D, accrochée sur une carte Supernova quand il le faut)
  │   └─ SafeArea / Screens
- │        ├─ HomeScreen        (titre, booster flottant, OUVRIR, COLLECTION, COMBAT, RÉGLAGES, BOOSTERS SPÉCIAUX, bouton +5 temporaire)
- │        ├─ CollectionScreen  (album, progression, filtres par rareté, recherche + TYPE + TRI, grille 3×3 paginée, flèches, MES CARTES, RETOUR)
+ │        ├─ HomeScreen        (titre, booster flottant, OUVRIR, COLLECTION, COMBAT, RÉGLAGES, BOOSTERS SPÉCIAUX, ALBUM favori, MISSIONS, bouton +5 temporaire)
+ │        │    └─ MissionsPanel (cadeau du jour + 3 missions)
+ │        ├─ CollectionScreen  (album, progression, filtres par rareté, recherche + TYPE + TRI, grille 3×3 paginée, flèches, MES CARTES, RETOUR, CADEAU d'album)
  │        │    └─ CardDetail   (vue d'une carte en grand + bouton CRÉER)
  │        ├─ OpeningScreen     (EpicFX (révélation épique : Glow, RaysA/B, Clouds), Stage où apparaissent le booster et les cartes, Counter (CARTE n / 5 + 5 points), textes, ENCORE / CONTINUER)
  │        ├─ SettingsScreen    (volumes, cases NOTIFICATIONS et CHEAT MODE, console de debug, fenêtres COMMANDES et CRÉDITS, RETOUR / CRÉDITS)
@@ -45,4 +46,5 @@ Canvas             (Screen Space - Camera, 1080×1920)
   - **Carte du ciel** (`SkyMap`) : une zone par album (ordre des albums), 10 niveaux, le 10e = boss. `LevelUnlocked`, `ZoneUnlocked`, `Cleared`. `Win(zone, niveau)` enregistre et donne les récompenses (`BattleReward`) : poussière (10 + 2 × difficulté, ×3 au 1er passage) ; 1er passage des niveaux 3, 6, 9 : un booster ; 1er passage du boss : titre (`SkyMap.Title`) + booster de l'album + booster rare. `Lose()` compte les défaites.
   - **Sauvegarde** : `SaveData.zones` (progression par nom d'album), `titles`, `specialPacks` (boosters spéciaux en réserve), `battlesWon/Lost`. Les anciennes sauvegardes se chargent (listes vides).
   - **Boosters spéciaux** (`Booster`) : `Open(album, rare)` ; `OpenSpecial(i)` ouvre le n° i de la réserve ; textes `"album:<SET>"` / `"rare"` (`SpecialAlbum`, `SpecialRare`, `SpecialName`).
+- **Objectifs** : `AlbumRewards` (cadeaux à 25 / 50 / 75 / 100 % d'un album, `SaveData.albumTiers`) ; `Daily` (missions du jour et série de 7 jours ; `Daily.Check` prépare la journée, `OnPackOpened` et `OnBattleWon` font avancer, appelés par `Booster.Open` et `SkyMap.Win`) ; album favori `SaveData.boosterSet` (`Booster.FavoriteChance`).
 - **Sauvegarde** : `Save.cs` (PlayerPrefs, clé `cielprofond_save_v2`). Enregistre `keys[]` + `counts[]` + `prismCounts[]` + `hyperCounts[]` + `gotAt[]` (date du dernier exemplaire obtenu, pour le tri RÉCENT de la collection, `Save.MarkGot`) ; au chargement, les nombres sont remis dans l'ordre des cartes grâce aux clés (ajouter des cartes ne décale rien). Pendant la partie on utilise `counts[card.id]`. L'ancienne sauvegarde `v1` (cartes inventées) est ignorée.

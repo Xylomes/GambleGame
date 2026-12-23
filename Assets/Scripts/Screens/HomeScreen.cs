@@ -14,10 +14,13 @@ public class HomeScreen : GameScreen
     [SerializeField] float packScale = 0.9f;
     [SerializeField] JuicyButton specialBtn;
     [SerializeField] JuicyButton combatBtn;
+    [SerializeField] JuicyButton albumBtn;      // album favori des boosters (On Pressed → NextBoosterSet)
+    [SerializeField] JuicyButton missionsBtn;   // ouvre MissionsPanel
+    [SerializeField] MissionsPanel missionsPanel;
     [SerializeField] GameObject[] cheatButtons;   // +5 et +SPÉCIAUX : visibles seulement en cheat mode (Réglages)    // verrouillé tant qu'on n'a pas SkyMap.CardsToUnlock cartes différentes   // boosters spéciaux gagnés en combat (caché s'il n'y en a pas)
 
     int lastPacks = -1;
-    int lastSeconds, lastDust, lastOwned, lastSpecial;   // textes réécrits seulement quand la valeur change (pas de texte neuf à chaque image)
+    int lastSeconds, lastDust, lastOwned, lastSpecial, lastWaiting;   // textes réécrits seulement quand la valeur change (pas de texte neuf à chaque image)
     bool busy;
     float messageUntil;   // un message remplace le minuteur jusqu'à ce moment
 
@@ -25,7 +28,10 @@ public class HomeScreen : GameScreen
     {
         busy = false;
         lastPacks = -1;
-        lastSeconds = lastDust = lastOwned = lastSpecial = int.MinValue;
+        lastSeconds = lastDust = lastOwned = lastSpecial = lastWaiting = int.MinValue;
+        missionsPanel.Close();
+        Daily.Check();
+        RefreshAlbum();
         pack.rt.localScale = Vector3.one * packScale;
         packBtn.baseScale = packScale;
         foreach (var b in cheatButtons) b.SetActive(SettingsScreen.CheatMode);
@@ -35,6 +41,7 @@ public class HomeScreen : GameScreen
     void Update()
     {
         Save.UpdatePackTimer();
+        Daily.Check();   // minuit peut passer pendant que l'accueil est affiché
         Refresh();
         title.rectTransform.localScale = Vector3.one * (1f + Mathf.Sin(Time.time * 2f) * 0.015f);
     }
@@ -71,11 +78,18 @@ public class HomeScreen : GameScreen
             specialBtn.gameObject.SetActive(lastSpecial > 0);
             if (lastSpecial > 0) specialBtn.label.text = "BOOSTERS SPÉCIAUX  x" + lastSpecial;
         }
+        int waiting = Daily.Waiting;
+        if (waiting != lastWaiting)
+        {
+            lastWaiting = waiting;
+            missionsBtn.label.text = waiting > 0 ? "MISSIONS  (" + waiting + ")" : "MISSIONS";
+            missionsBtn.SetColor(waiting > 0 ? Gui.Gold : Gui.Purple);
+        }
         int owned = Save.UniqueOwned;
         if (owned != lastOwned)
         {
             lastOwned = owned;
-            collBtn.label.text = "COLLECTION  " + owned + "/" + CardDatabase.Count;
+            collBtn.label.text = "COLLECTION  " + owned + "/" + CardDatabase.Count + (AlbumRewards.FirstPending >= 0 ? "  ★" : "");   // ★ = un cadeau d'album attend
             bool open = owned >= SkyMap.CardsToUnlock;
             combatBtn.label.text = open ? "COMBAT" : "COMBAT   " + owned + "/" + SkyMap.CardsToUnlock + " cartes";
             combatBtn.SetColor(open ? new Color(0.85f, 0.25f, 0.35f) : Gui.Grey);
@@ -129,13 +143,37 @@ public class HomeScreen : GameScreen
         {
             // Pas encore assez de cartes : le bouton frétille et le minuteur dit pourquoi
             combatBtn.Wiggle();
-            timerText.text = "Il faut " + SkyMap.CardsToUnlock + " cartes différentes pour combattre (tu en as " + Save.UniqueOwned + ")";
-            messageUntil = Time.time + 3f;    // le minuteur revient après 3 s
-            lastSeconds = int.MinValue;
-            Tween.Punch(timerText.rectTransform, 0.2f, 0.4f);
+            ShowMessage("Il faut " + SkyMap.CardsToUnlock + " cartes différentes pour combattre (tu en as " + Save.UniqueOwned + ")");
             return;
         }
         GameManager.I.Show<SkyMapScreen>();
+    }
+
+    // Passe à l'album favori suivant (tous, puis chaque album)
+    public void NextBoosterSet()
+    {
+        var sets = CardDatabase.Sets;
+        int i = sets.IndexOf(Save.Data.boosterSet) + 1;   // « tous » = -1
+        Save.Data.boosterSet = i < sets.Count ? sets[i] : "";
+        Save.Write();
+        RefreshAlbum();
+        ShowMessage(i < sets.Count ? "Environ 1 carte sur 2 viendra de cet album" : "Les cartes viennent de tous les albums");
+    }
+
+    void RefreshAlbum()
+    {
+        bool chosen = CardDatabase.Sets.Contains(Save.Data.boosterSet);
+        albumBtn.label.text = "ALBUM : " + (chosen ? Save.Data.boosterSet : "TOUS");
+        albumBtn.SetColor(chosen ? Gui.Purple : Gui.Grey);
+    }
+
+    // Message à la place du minuteur, pendant 3 s
+    void ShowMessage(string text)
+    {
+        timerText.text = text;
+        messageUntil = Time.time + 3f;
+        lastSeconds = int.MinValue;
+        Tween.Punch(timerText.rectTransform, 0.2f, 0.4f);
     }
 
     public void ShowCollection() => GameManager.I.Show<CollectionScreen>();

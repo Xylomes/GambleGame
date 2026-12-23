@@ -32,6 +32,13 @@ public class SaveData
     public List<string> specialPacks = new List<string>();    // boosters spéciaux en réserve (Booster.SpecialAlbum / SpecialRare)
     public int battlesWon, battlesLost;
     public List<string> team = new List<string>();            // dernière équipe de combat (clés des cartes, la 1re devant)
+    // Cadeaux d'album, album favori et missions du jour (ajoutés le 23/12/2026)
+    public List<ZoneProgress> albumTiers = new List<ZoneProgress>();   // cleared = paliers récupérés (AlbumRewards)
+    public string boosterSet = "";          // album favori des boosters normaux ("" = tous)
+    public int day, streak;                 // dernier jour joué, jour de la série (1 à 7) : voir Daily
+    public bool giftTaken;
+    public int[] missions = new int[0], missionProgress = new int[0];
+    public bool[] missionTaken = new bool[0];
 }
 
 // Sauvegarde locale (PlayerPrefs) + recharge des boosters gratuits
@@ -52,6 +59,7 @@ public static class Save
         if (data.zones == null) data.zones = new List<ZoneProgress>();
         if (data.titles == null) data.titles = new List<string>();
         if (data.specialPacks == null) data.specialPacks = new List<string>();
+        if (data.albumTiers == null) data.albumTiers = new List<ZoneProgress>();
 
         // Remet les exemplaires dans l'ordre actuel des cartes, grâce aux clés
         int n = CardDatabase.Count;

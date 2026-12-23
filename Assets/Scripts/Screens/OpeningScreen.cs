@@ -97,7 +97,7 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
         else
         {
             SetHint("Glisse ton doigt sur le booster\npour le déchirer");
-            pulls = Booster.Open();
+            pulls = Booster.Open(Save.Data.boosterSet, false, Booster.FavoriteChance);
         }
         pendingSpecial = -1;
         state = State.Tear;

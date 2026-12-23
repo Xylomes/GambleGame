@@ -217,3 +217,15 @@ Pendant l'ouverture d'un booster, afficher combien de cartes il reste à retourn
   - la pile du booster qui diminue visiblement (cartes empilées derrière celle qu'on regarde).
 - Bonus possible : la dernière carte annoncée (« Dernière carte ! »), pour faire monter le suspense.
 - À faire dans la scène (objet dans `OpeningScreen`, mis à jour par `OpeningScreen` à chaque carte), pas par code.
+
+### 9. Cadeaux quand on complète un album — ✅ (23/12/2026)
+Proposée par Claude, validée par l'utilisateur. Paliers à 25 / 50 / 75 / 100 %. Laissé de côté : dos de carte exclusifs.
+
+### 10. Choisir l'album de ses boosters — ✅ (23/12/2026)
+Album favori sur l'accueil : environ 1 carte sur 2 en vient.
+
+### 11. Missions du jour et série de connexion — ✅ (23/12/2026)
+3 missions par jour + cadeau sur 7 jours.
+
+### 12. Autres idées proposées le 23/12/2026 — 💡
+Étoiles pour les doubles (cadre seulement, car « pas de niveaux de cartes » est décidé), une action à déclencher pendant le combat, tour sans fin, quiz avec les photos, événements liés au vrai ciel (Perséides, Apollo 11), vitrine de 5 cartes sur l'accueil.

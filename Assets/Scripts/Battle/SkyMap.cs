@@ -96,6 +96,7 @@ public static class SkyMap
         d.packs += r.packs;   // peut dépasser la réserve de 10 : ce sont des cadeaux
         d.specialPacks.AddRange(r.specialPacks);
         d.battlesWon++;
+        Daily.OnBattleWon();
         Save.Write();
         return r;
     }

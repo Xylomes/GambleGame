@@ -40,8 +40,12 @@ public static class Booster
         return s == SpecialRare ? Open(null, true) : Open(s.StartsWith(AlbumPrefix) ? s.Substring(AlbumPrefix.Length) : null, false);
     }
 
-    // onlySet : seulement les cartes de cet album (null = toutes) ; rare : la dernière carte est au moins Nébuleuse
-    public static List<Pull> Open(string onlySet = null, bool rare = false)
+    // Album favori (choisi sur l'accueil) : chance que chaque carte d'un booster normal vienne de cet album
+    public const float FavoriteChance = 0.5f;
+
+    // onlySet : seulement les cartes de cet album (null ou "" = toutes) ; rare : la dernière carte est au moins Nébuleuse ;
+    // setChance : chance que chaque carte vienne de onlySet
+    public static List<Pull> Open(string onlySet = null, bool rare = false, float setChance = 1f)
     {
         var d = Save.Data;
 
@@ -69,7 +73,7 @@ public static class Booster
         {
             var r = rarities[i];
             var pool = CardDatabase.OfRarity(r);
-            if (onlySet != null)
+            if (onlySet != null && Random.value <= setChance)
             {
                 var inSet = pool.FindAll(c => c.set == onlySet);
                 if (inSet.Count > 0) pool = inSet;   // album sans carte de cette rareté : on prend dans toutes
@@ -93,6 +97,7 @@ public static class Booster
         }
 
         d.packsOpened++;
+        Daily.OnPackOpened(pulls);
         Save.Write();
         return pulls;
     }

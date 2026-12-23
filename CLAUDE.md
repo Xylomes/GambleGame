@@ -4,14 +4,22 @@
 > **Tiens-les à jour** : après chaque travail important, ajoute une ligne dans `Docs/Journal.md`, mets à jour `Docs/AFaire.md`, et change le statut des idées concernées dans `Docs/Idees.md`. Si l'organisation du jeu change, mets à jour `Docs/Architecture.md`.
 > L'utilisateur parle français : réponds en français, simplement.
 
+## Au début de chaque session : Graphify d'abord
+Demande de l'utilisateur (23/12/2026) : pour comprendre le code, **interroger Graphify en premier** (dépôt `Xylomes/GambleGame`), et ne pas lire tous les Docs au lancement.
+- Poser une question ciblée sur la tâche (`query_graph`, `graphify_callers`, `graphify_file_neighbors`), pas tout le graphe. Rien à interroger si la demande ne touche pas au code.
+- Graphify lit la version **sur GitHub** : comparer son `commitSha` avec `git rev-parse HEAD` et `git status` ; pour les fichiers changés depuis, lire ceux du PC.
+- Il rate des liens (`Save`, `Tween`) et ne voit pas la scène Unity : vérifier avec une recherche dans le code avant de changer un fichier très utilisé. Ignorer ses résultats venant de `Backups/`.
+- Il ne contient pas les Docs : lire celui qui concerne la tâche (tableau ci-dessous) **avant** de modifier quelque chose.
+- S'il ne répond pas (connexion à refaire avec `/mcp`), le dire et lire `Docs/Architecture.md` à la place.
+
 ## Les fichiers du mémo
-| Fichier | Contenu | Chargé automatiquement |
+| Fichier | Contenu | Quand le lire |
 |---|---|---|
-| `Docs/Architecture.md` | Hierarchy de la scène Main, comment marche chaque partie du jeu | oui |
-| `Docs/Performances.md` | règles pour que le jeu reste fluide | oui |
-| `Docs/AFaire.md` | ce qui reste à faire, points ouverts | oui |
-| `Docs/Journal.md` | tout ce qui a été fait, jour par jour (détails, tests, pièges rencontrés) | non : le lire avant de toucher à une partie déjà travaillée |
-| `Docs/Idees.md` | boîte à idées (statuts, décisions prises avec l'utilisateur, plan des cartes réelles) | non : le lire quand on parle d'une idée ou d'ajouter des cartes |
+| `Docs/Architecture.md` | Hierarchy de la scène Main, comment marche chaque partie du jeu | avant de toucher à la scène, à un prefab ou à une partie du jeu |
+| `Docs/Performances.md` | règles pour que le jeu reste fluide | avant de toucher à l'affichage, aux animations, aux photos ou à un `Update` |
+| `Docs/AFaire.md` | ce qui reste à faire, points ouverts | quand on demande quoi faire ensuite, et à la fin d'un travail |
+| `Docs/Journal.md` | tout ce qui a été fait, jour par jour (détails, tests, pièges rencontrés) | avant de toucher à une partie déjà travaillée |
+| `Docs/Idees.md` | boîte à idées (statuts, décisions prises avec l'utilisateur, plan des cartes réelles) | quand on parle d'une idée ou d'ajouter des cartes |
 
 ## Le projet
 - Jeu mobile (portrait 1080×1920) de **collection de cartes sur le thème de l'espace** : on ouvre des boosters de 5 cartes, on collectionne, on fabrique les cartes manquantes avec de la « poussière d'étoile ».
@@ -39,7 +47,3 @@ Seules les choses variables ou aléatoires sont créées au lancement : étoiles
 - Ne plus changer `productName` sans recopier la sauvegarde (dans l'éditeur, les PlayerPrefs sont rangées sous ce nom). Ne jamais changer la clé de sauvegarde `cielprofond_save_v2` ni l'identifiant Android.
 - Photos Wikimedia : télécharger dans `Tools/CardData/_download/` puis déplacer (Unity se ferme s'il importe une photo à moitié écrite) ; demander 1280 px (taille standard, sinon blocage 429) ; méthode complète dans `Docs/AFaire.md`.
 - Tester en mode Play : copier la sauvegarde de l'utilisateur avant (`Temp/SaveBackup/`) et la remettre après.
-
-@Docs/Architecture.md
-@Docs/Performances.md
-@Docs/AFaire.md
