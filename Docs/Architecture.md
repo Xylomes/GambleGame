@@ -86,17 +86,23 @@ Version du jeu sans cheat mode, avec Conquête et son tuto à la place de l'anci
 - Nouveautés réservées aux amis : case `friendOnly` d'une entrée de « Releases » (`NewsPanel`). Pour relancer le tuto du combat chez eux : augmenter `Tutorial.Version` (`Renumber` remet les tutos finis à `ConquestStep`).
 - Même identifiant Android que le jeu normal : l'une remplace l'autre sur un téléphone, en gardant la partie.
 
+## Statistiques (`Stats`, Unity Analytics)
+Liste des événements et règles : `Docs/Statistiques.md`.
+- `Stats.Log("nom", ("parametre", valeur))` ne fait rien sans l'accord du joueur. Le choix est gardé par Unity (`EndUserConsent`), pas dans la sauvegarde.
+- Fenêtre `SafeArea/Statistiques` (`StatsPanel`) : s'ouvre au lancement tant que le joueur n'a pas répondu, au-dessus de « Quoi de neuf ? » ; le tuto l'attend. La case `StatsToggle` des Réglages la rouvre pour dire oui ; la décocher arrête tout et efface les données chez Unity.
+
 ## APK publique (`VERSION_PUBLIQUE`)
 Le jeu à publier (demande de l'utilisateur, 24/12/2026) : `SkyMap.PublicBuild`. **Le jeu normal garde tout** : une APK normale contient toujours les astronautes, la triche et l'ancien combat.
 - **Fabriquer** : menu « Supernova TCG > Fabriquer l'APK publique », ou `PublicBuild.Build(chemin)` depuis `EditorApplication.update`. Rangée dans `APK/Publique/`.
 - **Identifiant** : `com.xylomes.supernovatcg`, mis pendant la fabrication puis remis (`PublicId`). Ne plus le changer après la première publication.
-- **Internet** : `PublicBuild.OnPostGenerateGradleAndroidProject` retire la permission INTERNET de toutes les APK, sauf de développement. Les crédits et la page de confidentialité le promettent : si un jour le jeu utilise internet, changer les deux.
+- **Internet** : permission ajoutée par Unity, utilisée seulement par les statistiques (`Stats`), avec l'accord du joueur. Si le jeu envoie un jour autre chose, changer les crédits, la page de confidentialité et la fiche.
 - **Astronautes** : `CardDatabase` saute l'album (`CardDatabase.Astronauts`) ; pendant la fabrication, `PublicBuild` met les 46 photos de côté (`Assets/AstronautesDeCote`), les remet ensuite, et retire le sachet de la scène de l'APK. Si Unity se ferme au milieu : relancer la fabrication, ou remettre les photos dans `Resources/Cards/Photos`.
 - **Combat** : `SkyMap.NewCombat` (ami ou publique) = Conquête dès 10 cartes, avec son tuto. Mars n'y aime que les engins.
 - **Sauvegarde** : les cartes inconnues d'une version sont gardées à la fin des tableaux (`Save.Load`). Passer par la version publique ne fait donc pas perdre ses astronautes.
 
 ## Version Windows
-Faite une première fois le 24/12/2026 (demande de l'utilisateur), copiée dans `Build Windows` sur son bureau. Pas dans git.
+Rangée sur le bureau de l'utilisateur, dans `Build Windows/<version>` (sa demande, 24/12/2026) : `1.16` normale, `1.21` publique. Pas dans git.
+- **Version publique** : `PublicBuild.Build(chemin, BuildTarget.StandaloneWindows64)`, avec les mêmes réglages de fenêtre avant et après.
 - **Fabriquer** : `BuildPipeline.BuildPlayer` avec `BuildTarget.StandaloneWindows64` et `BuildOptions.CompressWithLz4HC` (0,7 Go au lieu de 1,1). Avant : `fullScreenMode` Windowed, 540×960, `defaultIsNativeResolution` faux, `resizableWindow` vrai (jeu en hauteur) ; remettre les valeurs après.
 - **Après** : revenir sur Android avec `EditorUserBuildSettings.SwitchActiveBuildTarget`, lancé depuis `EditorApplication.update` (`delayCall` ne part pas si Unity est en arrière-plan), et remettre `InputSystem_Actions` dans Preloaded Assets (la fabrication le vide).
 - Ne pas copier le dossier `…_ButDontShipItWithYourGame`. La partie est à part de celle du téléphone et de l'éditeur ; pas de notifications ni de vibrations.

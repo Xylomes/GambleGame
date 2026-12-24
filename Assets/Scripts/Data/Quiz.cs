@@ -78,6 +78,7 @@ public static class Quiz
         bool win = good && d.quizGood == GoodToWin;
         if (win) d.packs++;   // peut dépasser la réserve de 10 : c'est un cadeau
         Save.Write();
+        if (win) Stats.Log("recompense", ("type", "quiz"));
         return win;
     }
 }

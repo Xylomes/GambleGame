@@ -21,6 +21,7 @@ Demande de l'utilisateur (23/12/2026) : pour comprendre le code, **interroger Gr
 | `Docs/Journal.md` | tout ce qui a été fait, jour par jour (détails, tests, pièges rencontrés) | avant de toucher à une partie déjà travaillée |
 | `Docs/Idees.md` | boîte à idées (statuts, décisions prises avec l'utilisateur, plan des cartes réelles) | quand on parle d'une idée ou d'ajouter des cartes |
 | `Docs/Sortie.md` | droits des photos, sons et polices, et tout ce qu'il faut pour publier le jeu | avant de publier, d'ajouter une photo ou un son, ou de toucher aux crédits |
+| `Docs/Statistiques.md` | les événements envoyés à Unity Analytics, l'accord du joueur | avant d'ajouter ou de changer une statistique |
 | `Docs/Retours.md` | retours des testeurs (utilisateur, amis), avec la version de l'APK testée et leur statut | quand on reçoit un retour ou qu'on en corrige un |
 
 ## Le projet

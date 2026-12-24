@@ -60,6 +60,7 @@ public static class SkyEvents
         Save.Data.eventTaken = Id(e);
         Save.Data.specialPacks.Insert(0, Booster.SpecialEvent(e.card));
         Save.Write();
+        Stats.Log("recompense", ("type", "evenement"));
         return true;
     }
 }

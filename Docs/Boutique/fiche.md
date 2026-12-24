@@ -35,8 +35,8 @@ ET AUSSI
 • Un quiz sur l'espace et des missions
 • 6 langues : français, anglais, espagnol, allemand, italien, portugais
 
-SANS PUBLICITÉ, SANS ACHAT, SANS INTERNET
-Le jeu fonctionne hors connexion, ne demande pas de compte et n'envoie aucune donnée. Tous les boosters se gagnent en jouant.
+SANS PUBLICITÉ, SANS ACHAT
+Le jeu fonctionne hors connexion et ne demande pas de compte. Il envoie des statistiques seulement si tu es d'accord. Tous les boosters se gagnent en jouant.
 
 Les auteurs et les licences des images sont dans Réglages > Crédits. Ce jeu n'est ni soutenu ni approuvé par la NASA, l'ESA, l'ESO ou une autre agence spatiale.
 
@@ -72,8 +72,8 @@ AND MORE
 • A space quiz and missions
 • 6 languages: English, French, Spanish, German, Italian, Portuguese
 
-NO ADS, NO PURCHASES, NO INTERNET
-The game works offline, needs no account and sends no data. Every pack is earned by playing.
+NO ADS, NO PURCHASES
+The game works offline and needs no account. It sends statistics only if you agree. Every pack is earned by playing.
 
 Image authors and licenses are listed in Settings > Credits. This game is not supported or endorsed by NASA, ESA, ESO or any other space agency.
 
@@ -83,7 +83,7 @@ Image authors and licenses are listed in Settings > Credits. This game is not su
 
 - **Catégorie** : Jeux > Cartes. **Prix** : gratuit (un jeu publié gratuit ne peut plus devenir payant).
 - **Annonces** : non. **Achats intégrés** : non.
-- **Sécurité des données** : aucune donnée collectée, aucune donnée partagée. La partie reste sur le téléphone, et l'APK n'a pas la permission INTERNET.
+- **Sécurité des données** : des données sont collectées (Unity Analytics), chiffrées pendant l'envoi, et le joueur peut les faire effacer. Suivre les [réponses proposées par Unity](https://docs.unity.com/en-us/analytics/privacy-and-consent/google-data-safety), type par type (position approximative, identifiants, diagnostics, interactions dans l'appli). Collecte facultative : le joueur peut refuser.
 - **Accès à l'appli** : tout est accessible sans compte.
 - **Public visé** : proposer 13 ans et plus. Cocher les moins de 13 ans ajoute les règles « Familles » de Google.
 - **Classification du contenu** : combats de cartes sans violence ni personnages. Les boosters donnent des cartes au hasard mais ne s'achètent pas : le dire si la question est posée.

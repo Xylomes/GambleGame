@@ -264,6 +264,7 @@ public static class Save
         Data.counts[c.id]++;
         MarkGot(c.id);
         Write();
+        Stats.Log("carte_fabriquee", ("rarete", c.rarity.ToString()));
         return true;
     }
 }

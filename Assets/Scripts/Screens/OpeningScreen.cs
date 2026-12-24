@@ -86,18 +86,21 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IInitializePotent
         pack.rt.localScale = Vector3.one * 0.3f;
         Tween.Scale(pack.rt, 1.1f, 0.5f, Ease.OutBack);
 
-        if (pendingSpecial >= 0 && pendingSpecial < Save.Data.specialPacks.Count)
+        bool special = pendingSpecial >= 0 && pendingSpecial < Save.Data.specialPacks.Count;
+        string album = special ? Booster.SpecialSet(Save.Data.specialPacks[pendingSpecial]) : Save.Data.boosterSet;
+        Pack3DStudio.I.SetAlbum(album);
+        if (special)
         {
-            Pack3DStudio.I.SetAlbum(Booster.SpecialSet(Save.Data.specialPacks[pendingSpecial]));
             SetHint(Booster.SpecialName(Save.Data.specialPacks[pendingSpecial]) + "\n" + Lang.T("Tranche-le d'un geste"));
             pulls = Booster.OpenSpecial(pendingSpecial);
         }
         else
         {
-            Pack3DStudio.I.SetAlbum(Save.Data.boosterSet);
             SetHint(Lang.T("Tranche le booster\nd'un geste"));
             pulls = Booster.Open(Save.Data.boosterSet, Save.Data.packsOpened == 0, Booster.FavoriteChance);   // le tout premier contient une carte rare
         }
+        Stats.Log("booster_ouvert", ("album", string.IsNullOrEmpty(album) ? "tous" : album), ("special", special), ("total", Save.Data.packsOpened));
+        if (!special && Save.Data.packs == 0) Stats.Log("reserve_vide", ("total", Save.Data.packsOpened));
         pendingSpecial = -1;
         state = State.Tear;
     }

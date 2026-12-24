@@ -40,9 +40,12 @@ public class ConquestScreen : GameScreen
     bool busy, fast;
     public bool Busy => busy;
 
+    static string StatZone => InTower ? "tour" : SkyMap.ZoneSet(zone);
+
     protected override void OnShow()
     {
         StopAllCoroutines();
+        Stats.Log("combat_debut", ("zone", StatZone), ("niveau", level));
         var rng = new System.Random();
         var mine = deck ?? Conquest.RandomDeck(BattleBots.OwnedCards(), rng);
         game = new Conquest(mine, ConquestFoes.Deck(zone, level), rng.Next(),
@@ -266,6 +269,7 @@ public class ConquestScreen : GameScreen
     void ShowResult()
     {
         int r = game.Result(), mine = game.PlacesWon(0), foe = game.PlacesWon(1);
+        Stats.Log("combat_fin", ("zone", StatZone), ("niveau", level), ("resultat", r > 0 ? "gagne" : r < 0 ? "perdu" : "egalite"));
         resultTitle.text = Lang.T(r > 0 ? "VICTOIRE !" : r < 0 ? "DÉFAITE" : "ÉGALITÉ");
         resultTitle.color = r > 0 ? Gui.Gold : r < 0 ? new Color(1f, 0.48f, 0.38f) : Gui.Ivory;
         resultText.text = Lang.F("Lieux gagnés : toi {0}, adversaire {1}", mine, foe) + (mine == foe && r != 0 ? "\n" + Lang.T("Égalité : c'est le total des points qui décide.") : "");
@@ -304,5 +308,9 @@ public class ConquestScreen : GameScreen
     public void CloseHelp() => helpPanel.gameObject.SetActive(false);
 
     public void Replay() => OnShow();
-    public void Back() => GameManager.I.Show<DeckScreen>();
+    public void Back()
+    {
+        if (!game.over) Stats.Log("combat_abandon", ("zone", StatZone), ("niveau", level), ("tour", game.turn));
+        GameManager.I.Show<DeckScreen>();
+    }
 }

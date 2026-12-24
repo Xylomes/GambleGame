@@ -16,6 +16,10 @@ public class SettingsScreen : GameScreen
     [Header("Notification quand les 10 boosters sont prêts (PackNotifications)")]
     [SerializeField] Toggle notifToggle;
 
+    [Header("Statistiques (Stats) : cocher ouvre la fenêtre qui demande l'accord")]
+    [SerializeField] Toggle statsToggle;
+    [SerializeField] StatsPanel statsPanel;
+
     [Header("Cheat mode : boutons de triche sur l'accueil")]
     [SerializeField] Toggle cheatToggle;
 
@@ -81,10 +85,12 @@ public class SettingsScreen : GameScreen
         sfxSlider.SetValueWithoutNotify(Sfx.Volume);
         UpdateValues();
         cheatToggle.SetIsOnWithoutNotify(CheatMode);
-        if (noCheat)   // pas de case « Cheat mode » : les notifications se mettent au milieu du cadre
+        statsToggle.SetIsOnWithoutNotify(Stats.On);
+        if (noCheat)   // pas de case « Cheat mode » : les deux autres se mettent au milieu du cadre
         {
             cheatToggle.gameObject.SetActive(false);
             ((RectTransform)notifToggle.transform).anchoredPosition = new Vector2(0f, -735f);
+            ((RectTransform)statsToggle.transform).anchoredPosition = new Vector2(0f, -829f);
         }
         ShowConsole(CheatMode);
         notifToggle.SetIsOnWithoutNotify(PackNotifications.Enabled);
@@ -118,6 +124,13 @@ public class SettingsScreen : GameScreen
 
     void ShowConsole(bool on) { foreach (var o in consoleObjects) o.SetActive(on); }
 
+    public void SetStats(bool on)
+    {
+        Sfx.Click();
+        if (on) statsPanel.Open(() => statsToggle.SetIsOnWithoutNotify(Stats.On));
+        else Stats.Set(false);
+    }
+
     public void SetNotifications(bool on) { PackNotifications.Enabled = on; Sfx.Click(); }
 
     public void SetSfxVolume(float v)
@@ -147,7 +160,11 @@ public class SettingsScreen : GameScreen
     public void PickLanguage(int i)
     {
         if (Lang.Codes[i] == Lang.Code) HideLanguages();
-        else Lang.Set(Lang.Codes[i]);
+        else
+        {
+            Stats.Log("reglage", ("reglage", "langue"), ("valeur", Lang.Codes[i]));
+            Lang.Set(Lang.Codes[i]);
+        }
     }
 
     // ---------- Couleurs ----------
@@ -171,7 +188,11 @@ public class SettingsScreen : GameScreen
     public void PickColor(int i)
     {
         if (i == Palette.Current) HideColors();
-        else Palette.Set(i);
+        else
+        {
+            Stats.Log("reglage", ("reglage", "couleur"), ("valeur", Palette.Names[i]));
+            Palette.Set(i);
+        }
     }
 
     // ---------- Ma partie ----------
