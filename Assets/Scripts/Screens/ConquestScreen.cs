@@ -238,7 +238,8 @@ public class ConquestScreen : GameScreen
         string news = eventNow && game.rule == ConquestRule.Nova ? "Le lieu du milieu explose !"
             : eventNow && game.rule == ConquestRule.Collision ? "Les cartes du haut et du bas échangent leur place !"
             : game.rule == ConquestRule.Night && game.turn < Conquest.Places ? "Un nouveau lieu apparaît !"
-            : game.rule == ConquestRule.Fog && game.turn == Conquest.Turns - 1 ? "Le brouillard se lève : voici les cartes du boss !" : null;
+            : game.rule == ConquestRule.Fog && game.turn == Conquest.Turns - 1 ? "Le brouillard se lève : voici les cartes du boss !"
+            : game.rule == ConquestRule.Storm && game.turn == Conquest.Turns - 1 ? "La tempête solaire frappe : les bonus des lieux s'éteignent !" : null;
         game.EndTurn();
         if (news != null) yield return Announce(news);
         if (game.over)

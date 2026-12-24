@@ -1,0 +1,802 @@
+[
+ {
+  "key": "sky:total-solar-eclipse",
+  "name": "Éclipse totale de Soleil",
+  "family": "Éclipse",
+  "rarity": "Supernova",
+  "photoInfo": [
+   {
+    "file": "File:Eclipse-totale-2026-couronne-Luc-Viatour.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Lviatour",
+    "credit": "",
+    "width": 8216,
+    "height": 6077
+   }
+  ]
+ },
+ {
+  "key": "sky:aurora",
+  "name": "Aurore polaire",
+  "family": "Lueur du ciel",
+  "rarity": "Supernova",
+  "photoInfo": [
+   {
+    "file": "File:Aurora_borealis_over_Eielson_Air_Force_Base,_Alaska.jpg",
+    "license": "Public domain",
+    "artist": "United States Air Force photo by Senior Airman Joshua Strang",
+    "credit": "",
+    "width": 3008,
+    "height": 1960
+   }
+  ]
+ },
+ {
+  "key": "sky:milky-way",
+  "name": "Voie lactée",
+  "family": "Ciel étoilé",
+  "rarity": "Supernova",
+  "photoInfo": [
+   {
+    "file": "File:ESO-VLT-Laser-phot-33a-07.jpg",
+    "license": "CC BY 4.0",
+    "artist": "ESO/Y. Beletsky",
+    "credit": "",
+    "width": 3888,
+    "height": 2583
+   }
+  ]
+ },
+ {
+  "key": "sky:annular-eclipse",
+  "name": "Éclipse annulaire",
+  "family": "Éclipse",
+  "rarity": "Nébuleuse",
+  "photoInfo": [
+   {
+    "file": "File:Mexican Hat, Utah.jpg",
+    "license": "CC0",
+    "artist": "Ajt2543",
+    "credit": "",
+    "width": 1025,
+    "height": 1025
+   }
+  ]
+ },
+ {
+  "key": "sky:blood-moon",
+  "name": "Lune de sang",
+  "family": "Éclipse",
+  "rarity": "Nébuleuse",
+  "photoInfo": [
+   {
+    "file": "File:Lunar_eclipse_04-15-2014_by_R_Jay_GaBany.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Robert Jay GaBany",
+    "credit": "",
+    "width": 2028,
+    "height": 2028
+   }
+  ]
+ },
+ {
+  "key": "sky:diamond-ring",
+  "name": "Anneau de diamant",
+  "family": "Éclipse",
+  "rarity": "Nébuleuse",
+  "photoInfo": [
+   {
+    "file": "File:Diamond ring of a total solar eclipse.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Ababamov",
+    "credit": "",
+    "width": 2108,
+    "height": 1405
+   }
+  ]
+ },
+ {
+  "key": "sky:gigantic-jet",
+  "name": "Jet géant",
+  "family": "Orage",
+  "rarity": "Nébuleuse",
+  "photoInfo": [
+   {
+    "file": "File:Gigantic jet NOIRLab.jpg",
+    "license": "CC BY 4.0",
+    "artist": "International Gemini Observatory/NOIRLab/NSF/AURA/A. Smith",
+    "credit": "",
+    "width": 3888,
+    "height": 2592
+   }
+  ]
+ },
+ {
+  "key": "sky:steve",
+  "name": "STEVE",
+  "family": "Lueur du ciel",
+  "rarity": "Stellaire",
+  "photoInfo": [
+   {
+    "file": "File:Optical_Steve.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Elfiehall",
+    "credit": "",
+    "width": 1067,
+    "height": 1600
+   }
+  ]
+ },
+ {
+  "key": "sky:noctilucent-clouds",
+  "name": "Nuages noctulescents",
+  "family": "Nuage",
+  "rarity": "Stellaire",
+  "photoInfo": [
+   {
+    "file": "File:Noctilucent-clouds-msu-6817.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Matthias Süßen",
+    "credit": "",
+    "width": 5985,
+    "height": 3990
+   }
+  ]
+ },
+ {
+  "key": "sky:nacreous-clouds",
+  "name": "Nuages nacrés",
+  "family": "Nuage",
+  "rarity": "Stellaire",
+  "photoInfo": [
+   {
+    "file": "File:Nacreous_clouds_Antarctica.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Alan Light from Charlotte, USA. At Commons:  Alan R Light (talk · contribs)",
+    "credit": "",
+    "width": 3648,
+    "height": 2736
+   }
+  ]
+ },
+ {
+  "key": "sky:volcanic-lightning",
+  "name": "Orage volcanique",
+  "family": "Orage",
+  "rarity": "Stellaire",
+  "photoInfo": [
+   {
+    "file": "File:Taal Lightning Strike During Eruption (retouched).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Original image: Etrhamjr (talk · contribs), Retouching: Hike395 (talk · contribs)",
+    "credit": "",
+    "width": 1079,
+    "height": 2042
+   }
+  ]
+ },
+ {
+  "key": "sky:transit-venus",
+  "name": "Transit de Vénus",
+  "family": "Rencontre céleste",
+  "rarity": "Stellaire",
+  "photoInfo": [
+   {
+    "file": "File:NASA's_SDO_Satellite_Captures_First_Image_of_2012_Venus_Transit_(Full_Disc).jpg",
+    "license": "CC BY 2.0",
+    "artist": "NASA/SDO, HMI",
+    "credit": "",
+    "width": 2048,
+    "height": 2048
+   }
+  ]
+ },
+ {
+  "key": "sky:great-conjunction-2020",
+  "name": "Grande Conjonction 2020",
+  "family": "Rencontre céleste",
+  "rarity": "Stellaire",
+  "photoInfo": [
+   {
+    "file": "File:TheGreatConjunction2020.png",
+    "license": "CC BY-SA 4.0",
+    "artist": "KSPFanatic102",
+    "credit": "",
+    "width": 2400,
+    "height": 3400
+   }
+  ]
+ },
+ {
+  "key": "sky:perseids",
+  "name": "Perséides",
+  "family": "Étoiles filantes",
+  "rarity": "Stellaire",
+  "photoInfo": [
+   {
+    "file": "File:Perseid_Meteor_Shower_at_Mojave_National_Preserve_(51374983157)_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "artist": "Jim Vajda from Oxford, Ohio, USA",
+    "credit": "",
+    "width": 6048,
+    "height": 4178
+   }
+  ]
+ },
+ {
+  "key": "sky:supermoon",
+  "name": "Superlune",
+  "family": "Clair de lune",
+  "rarity": "Lunaire",
+  "photoInfo": [
+   {
+    "file": "File:Supermoon beckons in the new year.jpg",
+    "license": "CC BY 4.0",
+    "artist": "G.Hüdepohl (atacamaphoto.com)/ESO",
+    "credit": "",
+    "width": 6016,
+    "height": 4016
+   }
+  ]
+ },
+ {
+  "key": "sky:zodiacal-light",
+  "name": "Lumière zodiacale",
+  "family": "Lueur du ciel",
+  "rarity": "Lunaire",
+  "photoInfo": [
+   {
+    "file": "File:Zodiacal Light Seen from Paranal.jpg",
+    "license": "CC BY 4.0",
+    "artist": "ESO/Y.Beletsky",
+    "credit": "",
+    "width": 2000,
+    "height": 3573
+   }
+  ]
+ },
+ {
+  "key": "sky:sprite",
+  "name": "Sylphe rouge",
+  "family": "Orage",
+  "rarity": "Lunaire",
+  "photoInfo": [
+   {
+    "file": "File:Sprite_over_Southeast_Asia_from_ISS.jpg",
+    "license": "Public domain",
+    "artist": "Matthew Dominick",
+    "credit": "",
+    "width": 8256,
+    "height": 5504
+   }
+  ]
+ },
+ {
+  "key": "sky:green-flash",
+  "name": "Rayon vert",
+  "family": "Lumière",
+  "rarity": "Lunaire",
+  "photoInfo": [
+   {
+    "file": "File:Development_of_Green_Flash.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Brocken Inaglory",
+    "credit": "",
+    "width": 2948,
+    "height": 1784
+   }
+  ]
+ },
+ {
+  "key": "sky:moonbow",
+  "name": "Arc-en-ciel lunaire",
+  "family": "Arc",
+  "rarity": "Lunaire",
+  "photoInfo": [
+   {
+    "file": "File:Moonbow,_Kula,_Hawaii..jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Arne-kaiser",
+    "credit": "",
+    "width": 3959,
+    "height": 2632
+   }
+  ]
+ },
+ {
+  "key": "sky:brocken-spectre",
+  "name": "Spectre de Brocken",
+  "family": "Lumière",
+  "rarity": "Lunaire",
+  "photoInfo": [
+   {
+    "file": "File:Solar glory and Spectre of the Brocken from GGB on 07-05-2011.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Brocken Inaglory",
+    "credit": "",
+    "width": 1477,
+    "height": 1128
+   }
+  ]
+ },
+ {
+  "key": "sky:light-pillars",
+  "name": "Piliers de lumière",
+  "family": "Halo",
+  "rarity": "Lunaire",
+  "photoInfo": [
+   {
+    "file": "File:Light_Pillars_and_Diamond_Dust_in_London_Ontario_Canada.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Ray Majoran",
+    "credit": "",
+    "width": 2200,
+    "height": 1467
+   }
+  ]
+ },
+ {
+  "key": "sky:fireball",
+  "name": "Bolide",
+  "family": "Étoiles filantes",
+  "rarity": "Lunaire",
+  "photoInfo": [
+   {
+    "file": "File:Cosmic Fireball Falling Over ALMA.jpg",
+    "license": "CC BY 4.0",
+    "artist": "ESO/C. Malin",
+    "credit": "",
+    "width": 5472,
+    "height": 3648
+   }
+  ]
+ },
+ {
+  "key": "sky:leonids",
+  "name": "Léonides",
+  "family": "Étoiles filantes",
+  "rarity": "Lunaire",
+  "photoInfo": [
+   {
+    "file": "File:Leonid_Meteor.jpg",
+    "license": "CC BY 3.0",
+    "artist": "Navicore",
+    "credit": "",
+    "width": 2988,
+    "height": 3054
+   }
+  ]
+ },
+ {
+  "key": "sky:transit-mercury",
+  "name": "Transit de Mercure",
+  "family": "Rencontre céleste",
+  "rarity": "Lunaire",
+  "photoInfo": [
+   {
+    "file": "File:Transit_Of_Mercury,_May_9th,_2016.png",
+    "license": "CC BY-SA 4.0",
+    "artist": "Elijah Mathews",
+    "credit": "",
+    "width": 2990,
+    "height": 2990
+   }
+  ]
+ },
+ {
+  "key": "sky:iss-transit",
+  "name": "L'ISS devant le Soleil",
+  "family": "Rencontre céleste",
+  "rarity": "Lunaire",
+  "photoInfo": [
+   {
+    "file": "File:ISS Solar Transit (NHQ202104230051).jpg",
+    "license": "Public domain",
+    "artist": "NASA Headquarters / NASA/Bill Ingalls",
+    "credit": "",
+    "width": 1149,
+    "height": 1154
+   }
+  ]
+ },
+ {
+  "key": "sky:analemma",
+  "name": "Analemme",
+  "family": "Ciel étoilé",
+  "rarity": "Lunaire",
+  "photoInfo": [
+   {
+    "file": "File:Analemma_fishburn.tif",
+    "license": "CC BY-SA 3.0",
+    "artist": "Jfishburn",
+    "credit": "",
+    "width": 2362,
+    "height": 2979
+   }
+  ]
+ },
+ {
+  "key": "sky:solar-halo",
+  "name": "Halo solaire",
+  "family": "Halo",
+  "rarity": "Poussière",
+  "photoInfo": [
+   {
+    "file": "File:Halo-Großkrotzenburg-2020.09.06.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Patrick Looß",
+    "credit": "",
+    "width": 4608,
+    "height": 3456
+   }
+  ]
+ },
+ {
+  "key": "sky:sun-dog",
+  "name": "Faux soleil",
+  "family": "Halo",
+  "rarity": "Poussière",
+  "photoInfo": [
+   {
+    "file": "File:Fargo_Sundogs_2_18_09.jpg",
+    "license": "Public domain",
+    "artist": "Gopherboy6956",
+    "credit": "",
+    "width": 3072,
+    "height": 2304
+   }
+  ]
+ },
+ {
+  "key": "sky:parhelic-circle",
+  "name": "Cercle parhélique",
+  "family": "Halo",
+  "rarity": "Poussière",
+  "photoInfo": [
+   {
+    "file": "File:Halo and sun dog - NOAA.jpg",
+    "license": "Public domain",
+    "artist": "Commander John Bortniak, NOAA Corps",
+    "credit": "",
+    "width": 1788,
+    "height": 1176
+   }
+  ]
+ },
+ {
+  "key": "sky:circumzenithal-arc",
+  "name": "Arc circumzénithal",
+  "family": "Halo",
+  "rarity": "Poussière",
+  "photoInfo": [
+   {
+    "file": "File:Solar_halos_with_foreground,_Salem,_MA,_Oct_27,_2012.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Joseph Thiebes",
+    "credit": "",
+    "width": 1536,
+    "height": 2048
+   }
+  ]
+ },
+ {
+  "key": "sky:circumhorizontal-arc",
+  "name": "Arc-en-ciel de feu",
+  "family": "Halo",
+  "rarity": "Poussière",
+  "photoInfo": [
+   {
+    "file": "File:Circumhorizontal_arc_(Fire_Rainbow)_in_the_Nepal_Himalayas.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Фтещт Нфтлщмнш",
+    "credit": "",
+    "width": 1300,
+    "height": 650
+   }
+  ]
+ },
+ {
+  "key": "sky:tangent-arc",
+  "name": "Arc tangent",
+  "family": "Halo",
+  "rarity": "Poussière",
+  "photoInfo": [
+   {
+    "file": "File:Tangent arc over San Francisco Bay.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Jackanape2",
+    "credit": "",
+    "width": 4487,
+    "height": 3037
+   }
+  ]
+ },
+ {
+  "key": "sky:sun-pillar",
+  "name": "Pilier solaire",
+  "family": "Halo",
+  "rarity": "Poussière",
+  "photoInfo": [
+   {
+    "file": "File:Bretagne Finistere Plouhinec 05002.jpg",
+    "license": "Public domain",
+    "artist": "S.Möller",
+    "credit": "",
+    "width": 2304,
+    "height": 1728
+   }
+  ]
+ },
+ {
+  "key": "sky:double-rainbow",
+  "name": "Double arc-en-ciel",
+  "family": "Arc",
+  "rarity": "Poussière",
+  "photoInfo": [
+   {
+    "file": "File:Double-alaskan-rainbow.jpg",
+    "license": "CC BY-SA 2.5",
+    "artist": "Eric Rolph at English Wikipedia",
+    "credit": "",
+    "width": 1919,
+    "height": 1008
+   }
+  ]
+ },
+ {
+  "key": "sky:fogbow",
+  "name": "Arc blanc",
+  "family": "Arc",
+  "rarity": "Poussière",
+  "photoInfo": [
+   {
+    "file": "File:Fog_bow_over_a_field.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Juris Seņņikovs",
+    "credit": "",
+    "width": 5184,
+    "height": 3456
+   }
+  ]
+ },
+ {
+  "key": "sky:glory",
+  "name": "Gloire",
+  "family": "Lumière",
+  "rarity": "Poussière",
+  "photoInfo": [
+   {
+    "file": "File:IMG 7474 solar glory.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Brocken Inaglory",
+    "credit": "",
+    "width": 3456,
+    "height": 2304
+   }
+  ]
+ },
+ {
+  "key": "sky:lunar-corona",
+  "name": "Couronne lunaire",
+  "family": "Lumière",
+  "rarity": "Poussière",
+  "photoInfo": [
+   {
+    "file": "File:Lunar_Halo_.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Darrybuffin",
+    "credit": "",
+    "width": 2448,
+    "height": 2448
+   }
+  ]
+ },
+ {
+  "key": "sky:iridescent-clouds",
+  "name": "Nuages irisés",
+  "family": "Nuage",
+  "rarity": "Poussière",
+  "photoInfo": [
+   {
+    "file": "File:Highly_iridising_altocumulus.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "C messier",
+    "credit": "",
+    "width": 2592,
+    "height": 1944
+   }
+  ]
+ },
+ {
+  "key": "sky:lenticular-cloud",
+  "name": "Nuage lenticulaire",
+  "family": "Nuage",
+  "rarity": "Poussière",
+  "photoInfo": [
+   {
+    "file": "File:Lenticular Cloud over Harold's Cross Dublin Ireland 30-6-15.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Omnisource5",
+    "credit": "",
+    "width": 3978,
+    "height": 2746
+   }
+  ]
+ },
+ {
+  "key": "sky:mammatus",
+  "name": "Mammatus",
+  "family": "Nuage",
+  "rarity": "Poussière",
+  "photoInfo": [
+   {
+    "file": "File:Mammatus clouds in the Nepal Himalayas.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Anton Yankovyi",
+    "credit": "",
+    "width": 1300,
+    "height": 866
+   }
+  ]
+ },
+ {
+  "key": "sky:crepuscular-rays",
+  "name": "Rayons crépusculaires",
+  "family": "Lumière",
+  "rarity": "Poussière",
+  "photoInfo": [
+   {
+    "file": "File:Sun_over_Lake_Hawea,_New_Zealand.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Michal Klajban",
+    "credit": "",
+    "width": 7784,
+    "height": 3236
+   }
+  ]
+ },
+ {
+  "key": "sky:anticrepuscular-rays",
+  "name": "Rayons anticrépusculaires",
+  "family": "Lumière",
+  "rarity": "Poussière",
+  "photoInfo": [
+   {
+    "file": "File:Anticrepuscular Rays.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Wojtow",
+    "credit": "",
+    "width": 3968,
+    "height": 2976
+   }
+  ]
+ },
+ {
+  "key": "sky:belt-of-venus",
+  "name": "Ceinture de Vénus",
+  "family": "Lueur du ciel",
+  "rarity": "Poussière",
+  "photoInfo": [
+   {
+    "file": "File:Strong pink Belt of Venus over Brastad 1.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "W.carter",
+    "credit": "",
+    "width": 4080,
+    "height": 2986
+   }
+  ]
+ },
+ {
+  "key": "sky:alpenglow",
+  "name": "Alpenglow",
+  "family": "Lueur du ciel",
+  "rarity": "Poussière",
+  "photoInfo": [
+   {
+    "file": "File:Alpenglühen 5236.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Afrank99",
+    "credit": "",
+    "width": 3118,
+    "height": 1592
+   }
+  ]
+ },
+ {
+  "key": "sky:airglow",
+  "name": "Lueur nocturne",
+  "family": "Lueur du ciel",
+  "rarity": "Poussière",
+  "photoInfo": [
+   {
+    "file": "File:Airglow_in_Auvergne_(France)_on_13th_of_August_2015.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Clame Reporter",
+    "credit": "",
+    "width": 3872,
+    "height": 2513
+   }
+  ]
+ },
+ {
+  "key": "sky:lightning",
+  "name": "Éclair",
+  "family": "Orage",
+  "rarity": "Poussière",
+  "photoInfo": [
+   {
+    "file": "File:Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Maxime Raynal from France",
+    "credit": "",
+    "width": 5681,
+    "height": 3196
+   }
+  ]
+ },
+ {
+  "key": "sky:earthshine",
+  "name": "Lumière cendrée",
+  "family": "Clair de lune",
+  "rarity": "Poussière",
+  "photoInfo": [
+   {
+    "file": "File:Aschgraues.Mondlicht.P1162513.jpg",
+    "license": "CC0",
+    "artist": "Bautsch",
+    "credit": "",
+    "width": 1800,
+    "height": 1800
+   }
+  ]
+ },
+ {
+  "key": "sky:full-moon",
+  "name": "Pleine Lune",
+  "family": "Clair de lune",
+  "rarity": "Poussière",
+  "photoInfo": [
+   {
+    "file": "File:FullMoon2020.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Achituv",
+    "credit": "",
+    "width": 2716,
+    "height": 2716
+   }
+  ]
+ },
+ {
+  "key": "sky:star-trails",
+  "name": "Filé d'étoiles",
+  "family": "Ciel étoilé",
+  "rarity": "Poussière",
+  "photoInfo": [
+   {
+    "file": "File:All_In_A_Spin_Star_trail.jpg",
+    "license": "CC BY 4.0",
+    "artist": "A. Duro/ESO",
+    "credit": "",
+    "width": 5616,
+    "height": 3744
+   }
+  ]
+ },
+ {
+  "key": "sky:meteor",
+  "name": "Étoile filante",
+  "family": "Étoiles filantes",
+  "rarity": "Poussière",
+  "photoInfo": [
+   {
+    "file": "File:Meteor, 8.5.2016.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Michael Eberth",
+    "credit": "",
+    "width": 3019,
+    "height": 2013
+   }
+  ]
+ }
+]

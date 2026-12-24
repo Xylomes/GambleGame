@@ -828,8 +828,86 @@ for o in sorted(scat, key=lambda o: fold(STARS[o["key"][5:]][0])):   # rangées 
         "source": cr["source"] if cr else "",
     })
 
+# ---------- Set « MERVEILLES DU CIEL » : 50 phénomènes choisis à la main (catalog_sky.json : nom, famille, rareté, photo) ----------
+# Photos : download_photos.py sky (crédits dans credits_sky.json).
+# clé -> (cause, moment, 3e info, phrase). « Moment » : 4 valeurs seulement, pour que les questions du quiz restent claires.
+SKY_SET = "MERVEILLES DU CIEL"
+J, N, C, JN = "Le jour", "La nuit", "Au crépuscule", "Jour et nuit"
+ICE, DROPS, ELEC, MOONSUN, DUST = "Cristaux de glace", "Gouttes d'eau", "Électricité", "Lune devant le Soleil", "Poussières de comète"
+SKY = {
+ "total-solar-eclipse": (MOONSUN, J, ("Durée", "jusqu'à 7 min"), "En plein jour, la Lune cache le Soleil : il fait nuit quelques minutes et sa couronne apparaît."),
+ "aurora": ("Vent solaire", N, ("Altitude", "100 – 300 km"), "Des particules venues du Soleil font briller l'air près des pôles, comme un rideau de lumière."),
+ "milky-way": ("Notre galaxie", N, ("Diamètre", "environ 100 000 a.-l."), "Cette bande laiteuse, c'est notre galaxie vue de l'intérieur : des milliards d'étoiles."),
+ "annular-eclipse": (MOONSUN, J, ("Durée", "jusqu'à 12 min"), "La Lune est trop loin pour cacher tout le Soleil : il reste un anneau de feu."),
+ "blood-moon": ("Ombre de la Terre", N, ("Durée", "jusqu'à 1 h 47"), "La lumière rouge de tous les couchers de soleil de la Terre teinte la Lune."),
+ "diamond-ring": (MOONSUN, J, ("Durée", "quelques secondes"), "Le dernier rayon de Soleil passe entre les montagnes de la Lune, juste avant la nuit."),
+ "gigantic-jet": (ELEC, N, ("Altitude", "jusqu'à 90 km"), "Un éclair à l'envers : il part du haut de l'orage et monte jusqu'au bord de l'espace."),
+ "steve": ("Gaz très chaud", N, ("Température", "3 000 °C"), "Un ruban mauve repéré par des chasseurs d'aurores. Son nom vient d'un dessin animé !"),
+ "noctilucent-clouds": (ICE, C, ("Altitude", "environ 80 km"), "Les nuages les plus hauts du monde brillent en été, longtemps après le coucher du soleil."),
+ "nacreous-clouds": (ICE, C, ("Altitude", "15 – 25 km"), "Des nuages de glace aux couleurs de coquillage, qui se forment en hiver près des pôles."),
+ "volcanic-lightning": ("Cendres qui se frottent", JN, ("Température", "30 000 °C"), "Les cendres du volcan se frottent et créent des éclairs. Ici, le Taal, aux Philippines."),
+ "transit-venus": ("Vénus devant le Soleil", J, ("Prochaine fois", "2117"), "Le petit rond noir, c'est Vénus. Son dernier passage devant le Soleil date de 2012."),
+ "great-conjunction-2020": ("Planètes alignées", C, ("Prochaine fois", "2040"), "Le 21 décembre 2020, Jupiter et Saturne se frôlaient. Du jamais vu depuis 1623."),
+ "perseids": (DUST, N, ("Mois", "Août"), "Chaque été, les poussières d'une comète : jusqu'à 100 étoiles filantes par heure."),
+ "supermoon": ("Lune au plus près", N, ("Distance", "environ 357 000 km"), "Quand la pleine Lune passe au plus près de la Terre, elle paraît un peu plus grande."),
+ "zodiacal-light": ("Poussière entre les planètes", C, ("Où", "Loin des villes"), "Un grand cône de lumière pâle : le Soleil éclaire la poussière qui flotte entre les planètes."),
+ "sprite": (ELEC, N, ("Altitude", "50 – 90 km"), "Un éclair rouge géant, bien au-dessus des orages. Il dure moins d'un dixième de seconde."),
+ "green-flash": ("Air qui dévie la lumière", C, ("Durée", "1 – 2 s"), "Juste quand le Soleil disparaît, son dernier bord peut devenir vert."),
+ "moonbow": (DROPS, N, ("Angle", "42°"), "Un arc-en-ciel fait par la Lune. Il est si pâle que l'œil le voit presque blanc."),
+ "brocken-spectre": (DROPS, J, ("Où", "Montagne"), "Ton ombre géante sur le brouillard, entourée de couleurs. Elle a fait peur à bien des randonneurs."),
+ "light-pillars": (ICE, N, ("Forme", "Colonne"), "Les lumières de la ville se reflètent sur des cristaux qui flottent dans l'air glacé."),
+ "fireball": ("Roche venue de l'espace", N, ("Vitesse", "jusqu'à 72 km/s"), "Une étoile filante plus brillante que Vénus. Les plus grosses laissent tomber des météorites."),
+ "leonids": (DUST, N, ("Mois", "Novembre"), "En novembre 1833, il en tombait des dizaines de milliers par heure !"),
+ "transit-mercury": ("Mercure devant le Soleil", J, ("Prochaine fois", "2032"), "Le minuscule point noir, c'est Mercure. Cela arrive 13 ou 14 fois par siècle."),
+ "iss-transit": ("Station devant le Soleil", J, ("Durée", "environ 1 s"), "La Station spatiale file devant le Soleil à 28 000 km/h. Pas le temps de cligner des yeux !"),
+ "analemma": ("Terre penchée", J, ("Durée", "365 jours"), "Le Soleil photographié à la même heure pendant un an : il dessine un 8 dans le ciel."),
+ "solar-halo": (ICE, J, ("Angle", "22°"), "Des cristaux de glace, dans des nuages très hauts, dessinent un cercle autour du Soleil."),
+ "sun-dog": (ICE, J, ("Angle", "22°"), "Deux taches brillantes de chaque côté du Soleil. On les appelle aussi parhélies."),
+ "parhelic-circle": (ICE, J, ("Forme", "Cercle"), "Un grand cercle blanc qui peut faire le tour du ciel, à la hauteur du Soleil."),
+ "circumzenithal-arc": (ICE, J, ("Forme", "Arc"), "Un sourire de couleurs au-dessus de ta tête. Il n'apparaît que si le Soleil est assez bas."),
+ "circumhorizontal-arc": (ICE, J, ("Forme", "Bande"), "Ni feu ni pluie : des cristaux de glace, et un Soleil très haut dans le ciel."),
+ "tangent-arc": (ICE, J, ("Forme", "Arc"), "Il se pose sur le haut du halo solaire, et change de forme quand le Soleil monte."),
+ "sun-pillar": (ICE, C, ("Forme", "Colonne"), "Une colonne de lumière au-dessus du Soleil couchant, reflétée par des cristaux de glace."),
+ "double-rainbow": (DROPS, J, ("Angle", "42° / 51°"), "Regarde bien : dans le deuxième arc, les couleurs sont à l'envers !"),
+ "fogbow": (DROPS, J, ("Forme", "Arc"), "Un arc-en-ciel presque blanc : les gouttes du brouillard sont trop petites."),
+ "glory": (DROPS, J, ("Où", "Depuis un avion"), "Cherche l'ombre de ton avion sur les nuages : elle est parfois entourée d'anneaux de couleur."),
+ "lunar-corona": (DROPS, N, ("Forme", "Disque"), "Des anneaux colorés tout contre la Lune, quand un nuage très fin passe devant elle."),
+ "iridescent-clouds": (DROPS, J, ("Forme", "Taches"), "Des gouttes minuscules leur donnent des couleurs de bulle de savon."),
+ "lenticular-cloud": ("Vent et montagnes", J, ("Forme", "Soucoupe"), "Avec sa forme de soucoupe, on l'a souvent pris pour un ovni."),
+ "mammatus": ("Air froid qui descend", J, ("Forme", "Poches"), "Des poches qui pendent sous les nuages, souvent près d'un gros orage."),
+ "crepuscular-rays": ("Ombre des nuages", C, ("Forme", "Rayons"), "Ces rayons sont presque parallèles : c'est la perspective qui les écarte, comme une route."),
+ "anticrepuscular-rays": ("Ombre des nuages", C, ("Forme", "Rayons"), "Ces rayons semblent se rejoindre à l'opposé du Soleil : il faut lui tourner le dos pour les voir."),
+ "belt-of-venus": ("Ombre de la Terre", C, ("Forme", "Bande"), "Une bande rose face au Soleil couchant. Le bleu en dessous est l'ombre de la Terre."),
+ "alpenglow": ("Soleil très bas", C, ("Où", "Montagne"), "Au lever ou au coucher du soleil, les sommets s'allument en rose et en rouge."),
+ "airglow": ("Air qui brille", N, ("Altitude", "environ 90 km"), "Même sans Lune ni lampes, la nuit n'est jamais toute noire : l'air brille un peu tout seul."),
+ "lightning": (ELEC, JN, ("Température", "30 000 °C"), "Un éclair est cinq fois plus chaud que la surface du Soleil."),
+ "earthshine": ("Reflet de la Terre", C, ("Forme", "Croissant"), "La partie sombre de la Lune est éclairée par la Terre. Léonard de Vinci l'avait compris."),
+ "full-moon": ("Soleil en face", N, ("Cycle", "29,5 jours"), "Le Soleil éclaire toute la face que nous voyons, toutes les 4 semaines environ."),
+ "star-trails": ("Terre qui tourne", N, ("Durée", "plusieurs heures"), "Une très longue photo : la Terre tourne, et les étoiles deviennent des cercles."),
+ "meteor": ("Poussières de l'espace", N, ("Vitesse", "jusqu'à 72 km/s"), "Une poussière qui brûle dans l'air, souvent pas plus grosse qu'un grain de sable."),
+}
+skycat = load("catalog_sky.json")
+skycredits = {c["key"]: c for c in load("credits_sky.json", [])}
+assert sorted(SKY) == sorted(o["key"][4:] for o in skycat), "SKY et catalog_sky.json n'ont pas les mêmes cartes"
+for o in sorted(skycat, key=lambda o: fold(o["name"])):   # rangées par nom français
+    key = o["key"]
+    assert key not in keys, "clé en double : " + key
+    keys.add(key)
+    cause, moment, third, flavor = SKY[key[4:]]
+    cr = photo_credit(skycredits, key)
+    cards.append({
+        "key": key, "set": SKY_SET, "name": o["name"], "family": o["family"], "rarity": o["rarity"], "visual": "Star",
+        "c1": "8FE3D0", "c2": "2A3A7A", "size": 0.6, "flavor": flavor,
+        "stats": [{"label": l, "value": v} for l, v in [("Cause", cause), ("Moment", moment), third]],
+        "photo": os.path.splitext(cr["photo"])[0] if cr else "",
+        "credit": clean(cr["artist"])[:200] if cr else "",
+        "license": cr["license"] if cr else "",
+        "source": cr["source"] if cr else "",
+    })
+
 # Ordre des albums (et des cartes dans le grand album) : du plus proche au plus lointain, puis l'exploration.
-SET_ORDER = [SET, CONST_SET, STAR_SET, MESSIER_SET, CALDWELL_SET, NGC_SET, EXPLO_SET, ASTRO_SET]
+# Un nouvel album va à la fin : les zones de combat suivent cet ordre et leur difficulté est réglée une par une.
+SET_ORDER = [SET, CONST_SET, STAR_SET, MESSIER_SET, CALDWELL_SET, NGC_SET, EXPLO_SET, ASTRO_SET, SKY_SET]
 cards.sort(key=lambda c: SET_ORDER.index(c["set"]))   # tri stable : l'ordre dans chaque set ne change pas
 
 # Auteur ou licence absents de l'API de Commons : lus à la main sur la page de la photo (24/12/2026)

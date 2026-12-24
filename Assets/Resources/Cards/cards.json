@@ -19952,6 +19952,1556 @@
    "license": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Jared%20Isaacman%20%28cropped%29.jpg",
    "ratio": 0.7338
+  },
+  {
+   "key": "sky:alpenglow",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Alpenglow",
+   "family": "Lueur du ciel",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Au lever ou au coucher du soleil, les sommets s'allument en rose et en rouge.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Soleil très bas"
+    },
+    {
+     "label": "Moment",
+     "value": "Au crépuscule"
+    },
+    {
+     "label": "Où",
+     "value": "Montagne"
+    }
+   ],
+   "photo": "sky_alpenglow",
+   "credit": "Afrank99",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Alpengl%C3%BChen%205236.jpg",
+   "ratio": 1.9572
+  },
+  {
+   "key": "sky:analemma",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Analemme",
+   "family": "Ciel étoilé",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Le Soleil photographié à la même heure pendant un an : il dessine un 8 dans le ciel.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Terre penchée"
+    },
+    {
+     "label": "Moment",
+     "value": "Le jour"
+    },
+    {
+     "label": "Durée",
+     "value": "365 jours"
+    }
+   ],
+   "photo": "sky_analemma",
+   "credit": "Jfishburn",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Analemma_fishburn.tif",
+   "ratio": 0.7931
+  },
+  {
+   "key": "sky:diamond-ring",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Anneau de diamant",
+   "family": "Éclipse",
+   "rarity": "Nébuleuse",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Le dernier rayon de Soleil passe entre les montagnes de la Lune, juste avant la nuit.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Lune devant le Soleil"
+    },
+    {
+     "label": "Moment",
+     "value": "Le jour"
+    },
+    {
+     "label": "Durée",
+     "value": "quelques secondes"
+    }
+   ],
+   "photo": "sky_diamond-ring",
+   "credit": "Ababamov",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Diamond%20ring%20of%20a%20total%20solar%20eclipse.jpg",
+   "ratio": 1.5006
+  },
+  {
+   "key": "sky:fogbow",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Arc blanc",
+   "family": "Arc",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Un arc-en-ciel presque blanc : les gouttes du brouillard sont trop petites.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Gouttes d'eau"
+    },
+    {
+     "label": "Moment",
+     "value": "Le jour"
+    },
+    {
+     "label": "Forme",
+     "value": "Arc"
+    }
+   ],
+   "photo": "sky_fogbow",
+   "credit": "Juris Seņņikovs",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fog_bow_over_a_field.jpg",
+   "ratio": 1.5006
+  },
+  {
+   "key": "sky:circumzenithal-arc",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Arc circumzénithal",
+   "family": "Halo",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Un sourire de couleurs au-dessus de ta tête. Il n'apparaît que si le Soleil est assez bas.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Cristaux de glace"
+    },
+    {
+     "label": "Moment",
+     "value": "Le jour"
+    },
+    {
+     "label": "Forme",
+     "value": "Arc"
+    }
+   ],
+   "photo": "sky_circumzenithal-arc",
+   "credit": "Joseph Thiebes",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Solar_halos_with_foreground%2C_Salem%2C_MA%2C_Oct_27%2C_2012.JPG",
+   "ratio": 0.7499
+  },
+  {
+   "key": "sky:tangent-arc",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Arc tangent",
+   "family": "Halo",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Il se pose sur le haut du halo solaire, et change de forme quand le Soleil monte.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Cristaux de glace"
+    },
+    {
+     "label": "Moment",
+     "value": "Le jour"
+    },
+    {
+     "label": "Forme",
+     "value": "Arc"
+    }
+   ],
+   "photo": "sky_tangent-arc",
+   "credit": "Jackanape2",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tangent%20arc%20over%20San%20Francisco%20Bay.jpg",
+   "ratio": 1.4781
+  },
+  {
+   "key": "sky:circumhorizontal-arc",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Arc-en-ciel de feu",
+   "family": "Halo",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Ni feu ni pluie : des cristaux de glace, et un Soleil très haut dans le ciel.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Cristaux de glace"
+    },
+    {
+     "label": "Moment",
+     "value": "Le jour"
+    },
+    {
+     "label": "Forme",
+     "value": "Bande"
+    }
+   ],
+   "photo": "sky_circumhorizontal-arc",
+   "credit": "Фтещт Нфтлщмнш",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Circumhorizontal_arc_%28Fire_Rainbow%29_in_the_Nepal_Himalayas.jpg",
+   "ratio": 2.0
+  },
+  {
+   "key": "sky:moonbow",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Arc-en-ciel lunaire",
+   "family": "Arc",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Un arc-en-ciel fait par la Lune. Il est si pâle que l'œil le voit presque blanc.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Gouttes d'eau"
+    },
+    {
+     "label": "Moment",
+     "value": "La nuit"
+    },
+    {
+     "label": "Angle",
+     "value": "42°"
+    }
+   ],
+   "photo": "sky_moonbow",
+   "credit": "Arne-kaiser",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Moonbow%2C_Kula%2C_Hawaii..jpg",
+   "ratio": 1.5041
+  },
+  {
+   "key": "sky:aurora",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Aurore polaire",
+   "family": "Lueur du ciel",
+   "rarity": "Supernova",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Des particules venues du Soleil font briller l'air près des pôles, comme un rideau de lumière.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Vent solaire"
+    },
+    {
+     "label": "Moment",
+     "value": "La nuit"
+    },
+    {
+     "label": "Altitude",
+     "value": "100 – 300 km"
+    }
+   ],
+   "photo": "sky_aurora",
+   "credit": "United States Air Force photo by Senior Airman Joshua Strang",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_Eielson_Air_Force_Base%2C_Alaska.jpg",
+   "ratio": 1.5348
+  },
+  {
+   "key": "sky:fireball",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Bolide",
+   "family": "Étoiles filantes",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Une étoile filante plus brillante que Vénus. Les plus grosses laissent tomber des météorites.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Roche venue de l'espace"
+    },
+    {
+     "label": "Moment",
+     "value": "La nuit"
+    },
+    {
+     "label": "Vitesse",
+     "value": "jusqu'à 72 km/s"
+    }
+   ],
+   "photo": "sky_fireball",
+   "credit": "ESO/C. Malin",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cosmic%20Fireball%20Falling%20Over%20ALMA.jpg",
+   "ratio": 1.5006
+  },
+  {
+   "key": "sky:belt-of-venus",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Ceinture de Vénus",
+   "family": "Lueur du ciel",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Une bande rose face au Soleil couchant. Le bleu en dessous est l'ombre de la Terre.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Ombre de la Terre"
+    },
+    {
+     "label": "Moment",
+     "value": "Au crépuscule"
+    },
+    {
+     "label": "Forme",
+     "value": "Bande"
+    }
+   ],
+   "photo": "sky_belt-of-venus",
+   "credit": "W.carter",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Strong%20pink%20Belt%20of%20Venus%20over%20Brastad%201.jpg",
+   "ratio": 1.3661
+  },
+  {
+   "key": "sky:parhelic-circle",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Cercle parhélique",
+   "family": "Halo",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Un grand cercle blanc qui peut faire le tour du ciel, à la hauteur du Soleil.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Cristaux de glace"
+    },
+    {
+     "label": "Moment",
+     "value": "Le jour"
+    },
+    {
+     "label": "Forme",
+     "value": "Cercle"
+    }
+   ],
+   "photo": "sky_parhelic-circle",
+   "credit": "Commander John Bortniak, NOAA Corps",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Halo%20and%20sun%20dog%20-%20NOAA.jpg",
+   "ratio": 1.5202
+  },
+  {
+   "key": "sky:lunar-corona",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Couronne lunaire",
+   "family": "Lumière",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Des anneaux colorés tout contre la Lune, quand un nuage très fin passe devant elle.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Gouttes d'eau"
+    },
+    {
+     "label": "Moment",
+     "value": "La nuit"
+    },
+    {
+     "label": "Forme",
+     "value": "Disque"
+    }
+   ],
+   "photo": "sky_lunar-corona",
+   "credit": "Darrybuffin",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lunar_Halo_.jpg",
+   "ratio": 1.0
+  },
+  {
+   "key": "sky:double-rainbow",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Double arc-en-ciel",
+   "family": "Arc",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Regarde bien : dans le deuxième arc, les couleurs sont à l'envers !",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Gouttes d'eau"
+    },
+    {
+     "label": "Moment",
+     "value": "Le jour"
+    },
+    {
+     "label": "Angle",
+     "value": "42° / 51°"
+    }
+   ],
+   "photo": "sky_double-rainbow",
+   "credit": "Eric Rolph at English Wikipedia",
+   "license": "CC BY-SA 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Double-alaskan-rainbow.jpg",
+   "ratio": 1.9048
+  },
+  {
+   "key": "sky:lightning",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Éclair",
+   "family": "Orage",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Un éclair est cinq fois plus chaud que la surface du Soleil.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Électricité"
+    },
+    {
+     "label": "Moment",
+     "value": "Jour et nuit"
+    },
+    {
+     "label": "Température",
+     "value": "30 000 °C"
+    }
+   ],
+   "photo": "sky_lightning",
+   "credit": "Maxime Raynal from France",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg",
+   "ratio": 1.7778
+  },
+  {
+   "key": "sky:annular-eclipse",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Éclipse annulaire",
+   "family": "Éclipse",
+   "rarity": "Nébuleuse",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "La Lune est trop loin pour cacher tout le Soleil : il reste un anneau de feu.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Lune devant le Soleil"
+    },
+    {
+     "label": "Moment",
+     "value": "Le jour"
+    },
+    {
+     "label": "Durée",
+     "value": "jusqu'à 12 min"
+    }
+   ],
+   "photo": "sky_annular-eclipse",
+   "credit": "Ajt2543",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mexican%20Hat%2C%20Utah.jpg",
+   "ratio": 1.0
+  },
+  {
+   "key": "sky:total-solar-eclipse",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Éclipse totale de Soleil",
+   "family": "Éclipse",
+   "rarity": "Supernova",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "En plein jour, la Lune cache le Soleil : il fait nuit quelques minutes et sa couronne apparaît.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Lune devant le Soleil"
+    },
+    {
+     "label": "Moment",
+     "value": "Le jour"
+    },
+    {
+     "label": "Durée",
+     "value": "jusqu'à 7 min"
+    }
+   ],
+   "photo": "sky_total-solar-eclipse",
+   "credit": "Lviatour",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Eclipse-totale-2026-couronne-Luc-Viatour.jpg",
+   "ratio": 1.3516
+  },
+  {
+   "key": "sky:meteor",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Étoile filante",
+   "family": "Étoiles filantes",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Une poussière qui brûle dans l'air, souvent pas plus grosse qu'un grain de sable.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Poussières de l'espace"
+    },
+    {
+     "label": "Moment",
+     "value": "La nuit"
+    },
+    {
+     "label": "Vitesse",
+     "value": "jusqu'à 72 km/s"
+    }
+   ],
+   "photo": "sky_meteor",
+   "credit": "Michael Eberth",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Meteor%2C%208.5.2016.jpg",
+   "ratio": 1.5006
+  },
+  {
+   "key": "sky:sun-dog",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Faux soleil",
+   "family": "Halo",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Deux taches brillantes de chaque côté du Soleil. On les appelle aussi parhélies.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Cristaux de glace"
+    },
+    {
+     "label": "Moment",
+     "value": "Le jour"
+    },
+    {
+     "label": "Angle",
+     "value": "22°"
+    }
+   ],
+   "photo": "sky_sun-dog",
+   "credit": "Gopherboy6956",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Fargo_Sundogs_2_18_09.jpg",
+   "ratio": 1.3333
+  },
+  {
+   "key": "sky:star-trails",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Filé d'étoiles",
+   "family": "Ciel étoilé",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Une très longue photo : la Terre tourne, et les étoiles deviennent des cercles.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Terre qui tourne"
+    },
+    {
+     "label": "Moment",
+     "value": "La nuit"
+    },
+    {
+     "label": "Durée",
+     "value": "plusieurs heures"
+    }
+   ],
+   "photo": "sky_star-trails",
+   "credit": "A. Duro/ESO",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:All_In_A_Spin_Star_trail.jpg",
+   "ratio": 1.5006
+  },
+  {
+   "key": "sky:glory",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Gloire",
+   "family": "Lumière",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Cherche l'ombre de ton avion sur les nuages : elle est parfois entourée d'anneaux de couleur.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Gouttes d'eau"
+    },
+    {
+     "label": "Moment",
+     "value": "Le jour"
+    },
+    {
+     "label": "Où",
+     "value": "Depuis un avion"
+    }
+   ],
+   "photo": "sky_glory",
+   "credit": "Brocken Inaglory",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:IMG%207474%20solar%20glory.JPG",
+   "ratio": 1.5006
+  },
+  {
+   "key": "sky:great-conjunction-2020",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Grande Conjonction 2020",
+   "family": "Rencontre céleste",
+   "rarity": "Stellaire",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Le 21 décembre 2020, Jupiter et Saturne se frôlaient. Du jamais vu depuis 1623.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Planètes alignées"
+    },
+    {
+     "label": "Moment",
+     "value": "Au crépuscule"
+    },
+    {
+     "label": "Prochaine fois",
+     "value": "2040"
+    }
+   ],
+   "photo": "sky_great-conjunction-2020",
+   "credit": "KSPFanatic102",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:TheGreatConjunction2020.png",
+   "ratio": 0.706
+  },
+  {
+   "key": "sky:solar-halo",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Halo solaire",
+   "family": "Halo",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Des cristaux de glace, dans des nuages très hauts, dessinent un cercle autour du Soleil.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Cristaux de glace"
+    },
+    {
+     "label": "Moment",
+     "value": "Le jour"
+    },
+    {
+     "label": "Angle",
+     "value": "22°"
+    }
+   ],
+   "photo": "sky_solar-halo",
+   "credit": "Patrick Looß",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Halo-Gro%C3%9Fkrotzenburg-2020.09.06.jpg",
+   "ratio": 1.3333
+  },
+  {
+   "key": "sky:gigantic-jet",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Jet géant",
+   "family": "Orage",
+   "rarity": "Nébuleuse",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Un éclair à l'envers : il part du haut de l'orage et monte jusqu'au bord de l'espace.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Électricité"
+    },
+    {
+     "label": "Moment",
+     "value": "La nuit"
+    },
+    {
+     "label": "Altitude",
+     "value": "jusqu'à 90 km"
+    }
+   ],
+   "photo": "sky_gigantic-jet",
+   "credit": "International Gemini Observatory/NOIRLab/NSF/AURA/A. Smith",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gigantic%20jet%20NOIRLab.jpg",
+   "ratio": 1.5006
+  },
+  {
+   "key": "sky:iss-transit",
+   "set": "MERVEILLES DU CIEL",
+   "name": "L'ISS devant le Soleil",
+   "family": "Rencontre céleste",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "La Station spatiale file devant le Soleil à 28 000 km/h. Pas le temps de cligner des yeux !",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Station devant le Soleil"
+    },
+    {
+     "label": "Moment",
+     "value": "Le jour"
+    },
+    {
+     "label": "Durée",
+     "value": "environ 1 s"
+    }
+   ],
+   "photo": "sky_iss-transit",
+   "credit": "NASA Headquarters / NASA/Bill Ingalls",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:ISS%20Solar%20Transit%20%28NHQ202104230051%29.jpg",
+   "ratio": 0.9959
+  },
+  {
+   "key": "sky:leonids",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Léonides",
+   "family": "Étoiles filantes",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "En novembre 1833, il en tombait des dizaines de milliers par heure !",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Poussières de comète"
+    },
+    {
+     "label": "Moment",
+     "value": "La nuit"
+    },
+    {
+     "label": "Mois",
+     "value": "Novembre"
+    }
+   ],
+   "photo": "sky_leonids",
+   "credit": "Navicore",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Leonid_Meteor.jpg",
+   "ratio": 0.9786
+  },
+  {
+   "key": "sky:airglow",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Lueur nocturne",
+   "family": "Lueur du ciel",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Même sans Lune ni lampes, la nuit n'est jamais toute noire : l'air brille un peu tout seul.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Air qui brille"
+    },
+    {
+     "label": "Moment",
+     "value": "La nuit"
+    },
+    {
+     "label": "Altitude",
+     "value": "environ 90 km"
+    }
+   ],
+   "photo": "sky_airglow",
+   "credit": "Clame Reporter",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Airglow_in_Auvergne_%28France%29_on_13th_of_August_2015.jpg",
+   "ratio": 1.5403
+  },
+  {
+   "key": "sky:earthshine",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Lumière cendrée",
+   "family": "Clair de lune",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "La partie sombre de la Lune est éclairée par la Terre. Léonard de Vinci l'avait compris.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Reflet de la Terre"
+    },
+    {
+     "label": "Moment",
+     "value": "Au crépuscule"
+    },
+    {
+     "label": "Forme",
+     "value": "Croissant"
+    }
+   ],
+   "photo": "sky_earthshine",
+   "credit": "Bautsch",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Aschgraues.Mondlicht.P1162513.jpg",
+   "ratio": 1.0
+  },
+  {
+   "key": "sky:zodiacal-light",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Lumière zodiacale",
+   "family": "Lueur du ciel",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Un grand cône de lumière pâle : le Soleil éclaire la poussière qui flotte entre les planètes.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Poussière entre les planètes"
+    },
+    {
+     "label": "Moment",
+     "value": "Au crépuscule"
+    },
+    {
+     "label": "Où",
+     "value": "Loin des villes"
+    }
+   ],
+   "photo": "sky_zodiacal-light",
+   "credit": "ESO/Y.Beletsky",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Zodiacal%20Light%20Seen%20from%20Paranal.jpg",
+   "ratio": 0.5597
+  },
+  {
+   "key": "sky:blood-moon",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Lune de sang",
+   "family": "Éclipse",
+   "rarity": "Nébuleuse",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "La lumière rouge de tous les couchers de soleil de la Terre teinte la Lune.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Ombre de la Terre"
+    },
+    {
+     "label": "Moment",
+     "value": "La nuit"
+    },
+    {
+     "label": "Durée",
+     "value": "jusqu'à 1 h 47"
+    }
+   ],
+   "photo": "sky_blood-moon",
+   "credit": "Robert Jay GaBany",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lunar_eclipse_04-15-2014_by_R_Jay_GaBany.jpg",
+   "ratio": 1.0
+  },
+  {
+   "key": "sky:mammatus",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Mammatus",
+   "family": "Nuage",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Des poches qui pendent sous les nuages, souvent près d'un gros orage.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Air froid qui descend"
+    },
+    {
+     "label": "Moment",
+     "value": "Le jour"
+    },
+    {
+     "label": "Forme",
+     "value": "Poches"
+    }
+   ],
+   "photo": "sky_mammatus",
+   "credit": "Anton Yankovyi",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mammatus%20clouds%20in%20the%20Nepal%20Himalayas.jpg",
+   "ratio": 1.5006
+  },
+  {
+   "key": "sky:lenticular-cloud",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Nuage lenticulaire",
+   "family": "Nuage",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Avec sa forme de soucoupe, on l'a souvent pris pour un ovni.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Vent et montagnes"
+    },
+    {
+     "label": "Moment",
+     "value": "Le jour"
+    },
+    {
+     "label": "Forme",
+     "value": "Soucoupe"
+    }
+   ],
+   "photo": "sky_lenticular-cloud",
+   "credit": "Omnisource5",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lenticular%20Cloud%20over%20Harold%27s%20Cross%20Dublin%20Ireland%2030-6-15.jpg",
+   "ratio": 1.448
+  },
+  {
+   "key": "sky:iridescent-clouds",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Nuages irisés",
+   "family": "Nuage",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Des gouttes minuscules leur donnent des couleurs de bulle de savon.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Gouttes d'eau"
+    },
+    {
+     "label": "Moment",
+     "value": "Le jour"
+    },
+    {
+     "label": "Forme",
+     "value": "Taches"
+    }
+   ],
+   "photo": "sky_iridescent-clouds",
+   "credit": "C messier",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Highly_iridising_altocumulus.jpg",
+   "ratio": 1.3333
+  },
+  {
+   "key": "sky:nacreous-clouds",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Nuages nacrés",
+   "family": "Nuage",
+   "rarity": "Stellaire",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Des nuages de glace aux couleurs de coquillage, qui se forment en hiver près des pôles.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Cristaux de glace"
+    },
+    {
+     "label": "Moment",
+     "value": "Au crépuscule"
+    },
+    {
+     "label": "Altitude",
+     "value": "15 – 25 km"
+    }
+   ],
+   "photo": "sky_nacreous-clouds",
+   "credit": "Alan Light from Charlotte, USA. At Commons: Alan R Light (talk · contribs)",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nacreous_clouds_Antarctica.jpg",
+   "ratio": 1.3333
+  },
+  {
+   "key": "sky:noctilucent-clouds",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Nuages noctulescents",
+   "family": "Nuage",
+   "rarity": "Stellaire",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Les nuages les plus hauts du monde brillent en été, longtemps après le coucher du soleil.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Cristaux de glace"
+    },
+    {
+     "label": "Moment",
+     "value": "Au crépuscule"
+    },
+    {
+     "label": "Altitude",
+     "value": "environ 80 km"
+    }
+   ],
+   "photo": "sky_noctilucent-clouds",
+   "credit": "Matthias Süßen",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Noctilucent-clouds-msu-6817.jpg",
+   "ratio": 1.5006
+  },
+  {
+   "key": "sky:volcanic-lightning",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Orage volcanique",
+   "family": "Orage",
+   "rarity": "Stellaire",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Les cendres du volcan se frottent et créent des éclairs. Ici, le Taal, aux Philippines.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Cendres qui se frottent"
+    },
+    {
+     "label": "Moment",
+     "value": "Jour et nuit"
+    },
+    {
+     "label": "Température",
+     "value": "30 000 °C"
+    }
+   ],
+   "photo": "sky_volcanic-lightning",
+   "credit": "Original image: Etrhamjr (talk · contribs), Retouching: Hike395 (talk · contribs)",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Taal%20Lightning%20Strike%20During%20Eruption%20%28retouched%29.jpg",
+   "ratio": 0.5283
+  },
+  {
+   "key": "sky:perseids",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Perséides",
+   "family": "Étoiles filantes",
+   "rarity": "Stellaire",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Chaque été, les poussières d'une comète : jusqu'à 100 étoiles filantes par heure.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Poussières de comète"
+    },
+    {
+     "label": "Moment",
+     "value": "La nuit"
+    },
+    {
+     "label": "Mois",
+     "value": "Août"
+    }
+   ],
+   "photo": "sky_perseids",
+   "credit": "Jim Vajda from Oxford, Ohio, USA",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Perseid_Meteor_Shower_at_Mojave_National_Preserve_%2851374983157%29_%28cropped%29.jpg",
+   "ratio": 1.448
+  },
+  {
+   "key": "sky:sun-pillar",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Pilier solaire",
+   "family": "Halo",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Une colonne de lumière au-dessus du Soleil couchant, reflétée par des cristaux de glace.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Cristaux de glace"
+    },
+    {
+     "label": "Moment",
+     "value": "Au crépuscule"
+    },
+    {
+     "label": "Forme",
+     "value": "Colonne"
+    }
+   ],
+   "photo": "sky_sun-pillar",
+   "credit": "S.Möller",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Bretagne%20Finistere%20Plouhinec%2005002.jpg",
+   "ratio": 1.3333
+  },
+  {
+   "key": "sky:light-pillars",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Piliers de lumière",
+   "family": "Halo",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Les lumières de la ville se reflètent sur des cristaux qui flottent dans l'air glacé.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Cristaux de glace"
+    },
+    {
+     "label": "Moment",
+     "value": "La nuit"
+    },
+    {
+     "label": "Forme",
+     "value": "Colonne"
+    }
+   ],
+   "photo": "sky_light-pillars",
+   "credit": "Ray Majoran",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Light_Pillars_and_Diamond_Dust_in_London_Ontario_Canada.jpg",
+   "ratio": 1.4988
+  },
+  {
+   "key": "sky:full-moon",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Pleine Lune",
+   "family": "Clair de lune",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Le Soleil éclaire toute la face que nous voyons, toutes les 4 semaines environ.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Soleil en face"
+    },
+    {
+     "label": "Moment",
+     "value": "La nuit"
+    },
+    {
+     "label": "Cycle",
+     "value": "29,5 jours"
+    }
+   ],
+   "photo": "sky_full-moon",
+   "credit": "Achituv",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:FullMoon2020.jpg",
+   "ratio": 1.0
+  },
+  {
+   "key": "sky:green-flash",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Rayon vert",
+   "family": "Lumière",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Juste quand le Soleil disparaît, son dernier bord peut devenir vert.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Air qui dévie la lumière"
+    },
+    {
+     "label": "Moment",
+     "value": "Au crépuscule"
+    },
+    {
+     "label": "Durée",
+     "value": "1 – 2 s"
+    }
+   ],
+   "photo": "sky_green-flash",
+   "credit": "Brocken Inaglory",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Development_of_Green_Flash.jpg",
+   "ratio": 1.6516
+  },
+  {
+   "key": "sky:anticrepuscular-rays",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Rayons anticrépusculaires",
+   "family": "Lumière",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Ces rayons semblent se rejoindre à l'opposé du Soleil : il faut lui tourner le dos pour les voir.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Ombre des nuages"
+    },
+    {
+     "label": "Moment",
+     "value": "Au crépuscule"
+    },
+    {
+     "label": "Forme",
+     "value": "Rayons"
+    }
+   ],
+   "photo": "sky_anticrepuscular-rays",
+   "credit": "Wojtow",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Anticrepuscular%20Rays.jpg",
+   "ratio": 1.3333
+  },
+  {
+   "key": "sky:crepuscular-rays",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Rayons crépusculaires",
+   "family": "Lumière",
+   "rarity": "Poussière",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Ces rayons sont presque parallèles : c'est la perspective qui les écarte, comme une route.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Ombre des nuages"
+    },
+    {
+     "label": "Moment",
+     "value": "Au crépuscule"
+    },
+    {
+     "label": "Forme",
+     "value": "Rayons"
+    }
+   ],
+   "photo": "sky_crepuscular-rays",
+   "credit": "Michal Klajban",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sun_over_Lake_Hawea%2C_New_Zealand.jpg",
+   "ratio": 2.406
+  },
+  {
+   "key": "sky:brocken-spectre",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Spectre de Brocken",
+   "family": "Lumière",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Ton ombre géante sur le brouillard, entourée de couleurs. Elle a fait peur à bien des randonneurs.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Gouttes d'eau"
+    },
+    {
+     "label": "Moment",
+     "value": "Le jour"
+    },
+    {
+     "label": "Où",
+     "value": "Montagne"
+    }
+   ],
+   "photo": "sky_brocken-spectre",
+   "credit": "Brocken Inaglory",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Solar%20glory%20and%20Spectre%20of%20the%20Brocken%20from%20GGB%20on%2007-05-2011.jpg",
+   "ratio": 1.3088
+  },
+  {
+   "key": "sky:steve",
+   "set": "MERVEILLES DU CIEL",
+   "name": "STEVE",
+   "family": "Lueur du ciel",
+   "rarity": "Stellaire",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Un ruban mauve repéré par des chasseurs d'aurores. Son nom vient d'un dessin animé !",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Gaz très chaud"
+    },
+    {
+     "label": "Moment",
+     "value": "La nuit"
+    },
+    {
+     "label": "Température",
+     "value": "3 000 °C"
+    }
+   ],
+   "photo": "sky_steve",
+   "credit": "Elfiehall",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Optical_Steve.jpg",
+   "ratio": 0.6667
+  },
+  {
+   "key": "sky:supermoon",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Superlune",
+   "family": "Clair de lune",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Quand la pleine Lune passe au plus près de la Terre, elle paraît un peu plus grande.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Lune au plus près"
+    },
+    {
+     "label": "Moment",
+     "value": "La nuit"
+    },
+    {
+     "label": "Distance",
+     "value": "environ 357 000 km"
+    }
+   ],
+   "photo": "sky_supermoon",
+   "credit": "G.Hüdepohl (atacamaphoto.com)/ESO",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Supermoon%20beckons%20in%20the%20new%20year.jpg",
+   "ratio": 1.4988
+  },
+  {
+   "key": "sky:sprite",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Sylphe rouge",
+   "family": "Orage",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Un éclair rouge géant, bien au-dessus des orages. Il dure moins d'un dixième de seconde.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Électricité"
+    },
+    {
+     "label": "Moment",
+     "value": "La nuit"
+    },
+    {
+     "label": "Altitude",
+     "value": "50 – 90 km"
+    }
+   ],
+   "photo": "sky_sprite",
+   "credit": "Matthew Dominick",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Sprite_over_Southeast_Asia_from_ISS.jpg",
+   "ratio": 1.5006
+  },
+  {
+   "key": "sky:transit-mercury",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Transit de Mercure",
+   "family": "Rencontre céleste",
+   "rarity": "Lunaire",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Le minuscule point noir, c'est Mercure. Cela arrive 13 ou 14 fois par siècle.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Mercure devant le Soleil"
+    },
+    {
+     "label": "Moment",
+     "value": "Le jour"
+    },
+    {
+     "label": "Prochaine fois",
+     "value": "2032"
+    }
+   ],
+   "photo": "sky_transit-mercury",
+   "credit": "Elijah Mathews",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Transit_Of_Mercury%2C_May_9th%2C_2016.png",
+   "ratio": 1.0
+  },
+  {
+   "key": "sky:transit-venus",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Transit de Vénus",
+   "family": "Rencontre céleste",
+   "rarity": "Stellaire",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Le petit rond noir, c'est Vénus. Son dernier passage devant le Soleil date de 2012.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Vénus devant le Soleil"
+    },
+    {
+     "label": "Moment",
+     "value": "Le jour"
+    },
+    {
+     "label": "Prochaine fois",
+     "value": "2117"
+    }
+   ],
+   "photo": "sky_transit-venus",
+   "credit": "NASA/SDO, HMI",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NASA%27s_SDO_Satellite_Captures_First_Image_of_2012_Venus_Transit_%28Full_Disc%29.jpg",
+   "ratio": 1.0
+  },
+  {
+   "key": "sky:milky-way",
+   "set": "MERVEILLES DU CIEL",
+   "name": "Voie lactée",
+   "family": "Ciel étoilé",
+   "rarity": "Supernova",
+   "visual": "Star",
+   "c1": "8FE3D0",
+   "c2": "2A3A7A",
+   "size": 0.6,
+   "flavor": "Cette bande laiteuse, c'est notre galaxie vue de l'intérieur : des milliards d'étoiles.",
+   "stats": [
+    {
+     "label": "Cause",
+     "value": "Notre galaxie"
+    },
+    {
+     "label": "Moment",
+     "value": "La nuit"
+    },
+    {
+     "label": "Diamètre",
+     "value": "environ 100 000 a.-l."
+    }
+   ],
+   "photo": "sky_milky-way",
+   "credit": "ESO/Y. Beletsky",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:ESO-VLT-Laser-phot-33a-07.jpg",
+   "ratio": 1.5059
   }
  ]
 }

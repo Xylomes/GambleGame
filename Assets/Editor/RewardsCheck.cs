@@ -94,7 +94,7 @@ public static class RewardsCheck
         int won = 0, lost = 0;
         for (int n = 0; n < 800; n++)
         {
-            var rule = n % 2 == 0 ? ConquestRule.None : (ConquestRule)(1 + n / 2 % 8);
+            var rule = n % 2 == 0 ? ConquestRule.None : (ConquestRule)(1 + n / 2 % (Conquest.RuleNames.Length - 1));
             var g = new Conquest(Conquest.RandomDeck(all, rng), Conquest.RandomDeck(all, rng), n, null, 0, rule);
             Is(g.hand[0].Exists(c => c.Cost <= g.energy[0]) && g.hand[1].Exists(c => c.Cost <= g.energy[1]), "conquête : rien à jouer au 1er tour");
             Is(g.hand[0][0].Cost <= g.energy[0], "conquête : la 1re carte (tuto) n'est pas jouable");

@@ -149,6 +149,76 @@ France	France
 Allemagne	Germany
 Canada	Canada
 Royaume-Uni	United Kingdom
+Lumière	Light
+Température	Temperature
+Altitude	Altitude
+Durée	Duration
+Éclipse	Eclipse
+Lueur du ciel	Sky glow
+Ciel étoilé	Starry sky
+Orage	Thunderstorm
+Nuage	Cloud
+Rencontre céleste	Celestial meeting
+Étoiles filantes	Shooting stars
+Clair de lune	Moonlight
+Halo	Halo
+Cause	Cause
+Moment	Time
+Prochaine fois	Next time
+Mois	Month
+Où	Where
+Angle	Angle
+Forme	Shape
+Cycle	Cycle
+Le jour	Daytime
+La nuit	Night
+Au crépuscule	Twilight
+Jour et nuit	Day and night
+Cristaux de glace	Ice crystals
+Gouttes d'eau	Water droplets
+Électricité	Electricity
+Lune devant le Soleil	Moon in front of the Sun
+Poussières de comète	Comet dust
+Vent solaire	Solar wind
+Notre galaxie	Our galaxy
+Ombre de la Terre	Earth's shadow
+Gaz très chaud	Very hot gas
+Cendres qui se frottent	Ash rubbing together
+Vénus devant le Soleil	Venus in front of the Sun
+Mercure devant le Soleil	Mercury in front of the Sun
+Station devant le Soleil	Station in front of the Sun
+Planètes alignées	Aligned planets
+Lune au plus près	Moon at its closest
+Poussière entre les planètes	Dust between planets
+Air qui dévie la lumière	Air bending light
+Roche venue de l'espace	Rock from space
+Terre penchée	Earth's tilt
+Vent et montagnes	Wind and mountains
+Air froid qui descend	Sinking cold air
+Ombre des nuages	Cloud shadows
+Soleil très bas	Very low Sun
+Air qui brille	Glowing air
+Reflet de la Terre	Light from Earth
+Soleil en face	Sun opposite
+Terre qui tourne	Spinning Earth
+Poussières de l'espace	Space dust
+quelques secondes	a few seconds
+plusieurs heures	several hours
+Août	August
+Novembre	November
+Loin des villes	Far from cities
+Montagne	Mountains
+Depuis un avion	From a plane
+Colonne	Column
+Cercle	Circle
+Arc	Arc
+Bande	Band
+Disque	Disc
+Taches	Patches
+Soucoupe	Saucer
+Poches	Pouches
+Rayons	Rays
+Croissant	Crescent
 Poussière	Dust
 Lunaire	Lunar
 Stellaire	Stellar
@@ -468,7 +538,6 @@ Question {0} / {1}   ·   Booster : {2} / {3} bonnes réponses	Question {0} / {1
 Booster du jour gagné ! Tu joues pour le plaisir	Today's pack is won! You're playing for fun
 Quiz du jour fini : retente ta chance demain	Today's quiz is over: try again tomorrow
 +1 booster	+1 pack
-Étoiles filantes	Shooting stars
 Cette nuit, les {0} traversent le ciel	Tonight, the {0} cross the sky
 Tranche-le !	Slice it open!
 Traverse tout le booster d'un seul geste, dans le sens que tu veux.	Swipe right across the pack in one go, in any direction.
@@ -521,7 +590,6 @@ Mars	Mars
 Amas de la Vierge	Virgo Cluster
 Nuage d'Orion	Orion Cloud
 Halo galactique	Galactic halo
-Ciel étoilé	Starry sky
 Disque de poussière	Dust disk
 Engins et astronautes	Spacecraft and astronauts
 Planètes, lunes, astéroïdes et comètes	Planets, moons, asteroids and comets
@@ -578,7 +646,6 @@ Expansion	Expansion
 Berceau	Cradle
 Groupe	Group
 Sonde	Probe
-Lumière	Light
 -1 à chaque carte adverse ici	-1 to each enemy card here
 Peut changer de lieu à chaque tour : +2 par voyage	Can change place every turn: +2 per trip
 +1 à chaque tour	+1 every turn
@@ -632,6 +699,21 @@ Non merci	No thanks
 D'accord	I agree
 Statistiques  <size=26><color=#B3B3D9>(aident à améliorer le jeu)</color></size>	Statistics  <size=26><color=#B3B3D9>(help improve the game)</color></size>
 Acceptes-tu d'envoyer des statistiques ? Elles montrent où les joueurs s'arrêtent : écrans ouverts, boosters, combats, tuto.\n\nElles passent par Unity, qui reçoit aussi ton adresse IP, ton modèle de téléphone et un numéro d'installation. Jamais ton nom ni ton code de sauvegarde.\n\nTu peux changer d'avis dans les Réglages : tes statistiques seront alors effacées.\n\nMoins de 16 ans ? Demande d'abord à un parent.	Do you agree to send statistics? They show where players stop: screens opened, packs, battles, tutorial.\n\nThey go through Unity, which also receives your IP address, your phone model and an installation number. Never your name or your save code.\n\nYou can change your mind in Settings: your statistics will then be erased.\n\nUnder 16? Ask a parent first.
+Merveilles du ciel	Sky Wonders
+Phénomènes	Phenomena
+Chasseur d'aurores	Aurora Chaser
+Éphémère	Fleeting
++4 au tour où tu la poses, puis 1 de moins à chaque tour	+4 on the turn you play it, then 1 less each turn
+Tempête solaire	Solar Storm
+Au dernier tour, les bonus des lieux s'éteignent.	On the last turn, the place bonuses go out.
+La tempête solaire frappe : les bonus des lieux s'éteignent !	The solar storm hits: the place bonuses go out!
+Nuit polaire	Polar night
+Nuit en plein jour	Night in Daytime
+Au début, - vitesse et - attaque pour toute l'équipe adverse.	At the start, - speed and - attack for the whole enemy team.
+Rideau de lumière	Curtain of Light
+Au début, + PV pour toute son équipe.	At the start, + HP for its whole team.
+Pluie d'étoiles	Rain of Stars
+Au début, + attaque pour toute son équipe.	At the start, + attack for its whole team.
 @star:sun	Sun
 @star:sun#	Every second, it turns 4 million tons of matter into light.
 @planet:mercury	Mercury
@@ -1574,6 +1656,104 @@ Acceptes-tu d'envoyer des statistiques ? Elles montrent où les joueurs s'arrêt
 @astronaut:koch#	328 days in a row in space, and the first all-female spacewalk.
 @astronaut:hurley#	He piloted the last shuttle flight in 2011, then the first crewed flight of Crew Dragon.
 @astronaut:isaacman#	He led the first all-civilian crew, then the first private spacewalk.
+@sky:alpenglow	Alpenglow
+@sky:alpenglow#	At sunrise or sunset, the peaks light up in pink and red.
+@sky:analemma	Analemma
+@sky:analemma#	The Sun photographed at the same time of day for a year: it draws an 8 in the sky.
+@sky:diamond-ring	Diamond Ring
+@sky:diamond-ring#	The last ray of Sun slips between the mountains of the Moon, just before the darkness.
+@sky:fogbow	Fogbow
+@sky:fogbow#	An almost white rainbow: fog droplets are too small to separate the colors well.
+@sky:circumzenithal-arc	Circumzenithal Arc
+@sky:circumzenithal-arc#	A smile of colors above your head. It only appears if the Sun is low enough.
+@sky:tangent-arc	Tangent Arc
+@sky:tangent-arc#	It rests on top of the solar halo and changes shape as the Sun climbs.
+@sky:circumhorizontal-arc	Fire Rainbow
+@sky:circumhorizontal-arc#	Neither fire nor rain: ice crystals, and a Sun very high in the sky.
+@sky:moonbow	Moonbow
+@sky:moonbow#	A rainbow made by the Moon. It is so pale that the eye sees it almost white.
+@sky:aurora	Aurora
+@sky:aurora#	Particles from the Sun make the air glow near the poles, like a curtain of light.
+@sky:fireball	Fireball
+@sky:fireball#	A shooting star brighter than Venus. The biggest ones drop meteorites.
+@sky:belt-of-venus	Belt of Venus
+@sky:belt-of-venus#	A pink band opposite the setting Sun. Just below, the dark blue is Earth's shadow.
+@sky:parhelic-circle	Parhelic Circle
+@sky:parhelic-circle#	A large white circle that can run all around the sky, level with the Sun.
+@sky:lunar-corona	Lunar Corona
+@sky:lunar-corona#	Colored rings hugging the Moon when a very thin cloud passes in front of it.
+@sky:double-rainbow	Double Rainbow
+@sky:double-rainbow#	Look closely: in the second bow, the colors are reversed!
+@sky:lightning	Lightning
+@sky:lightning#	A lightning bolt is five times hotter than the surface of the Sun.
+@sky:annular-eclipse	Annular Eclipse
+@sky:annular-eclipse#	The Moon is too far away to hide the whole Sun: a ring of fire remains.
+@sky:total-solar-eclipse	Total Solar Eclipse
+@sky:total-solar-eclipse#	In broad daylight, the Moon hides the Sun: night falls for a few minutes and its corona appears.
+@sky:meteor	Shooting Star
+@sky:meteor#	A speck of dust burning in the air, often no bigger than a grain of sand.
+@sky:sun-dog	Sun Dog
+@sky:sun-dog#	Two bright spots on either side of the Sun. They are also called parhelia.
+@sky:star-trails	Star Trails
+@sky:star-trails#	A very long photo: Earth turns, and the stars become circles.
+@sky:glory	Glory
+@sky:glory#	Look for your plane's shadow on the clouds: it is sometimes ringed with colors.
+@sky:great-conjunction-2020	Great Conjunction 2020
+@sky:great-conjunction-2020#	On December 21, 2020, Jupiter and Saturn almost touched. They had not looked so close since 1623.
+@sky:solar-halo	Solar Halo
+@sky:solar-halo#	Ice crystals in very high clouds draw a circle around the Sun.
+@sky:gigantic-jet	Gigantic Jet
+@sky:gigantic-jet#	Upside-down lightning: it leaves the top of the storm and climbs to the edge of space.
+@sky:iss-transit	ISS Crossing the Sun
+@sky:iss-transit#	The Space Station races past the Sun at 28,000 km/h. No time to blink!
+@sky:leonids	Leonids
+@sky:leonids#	In November 1833, tens of thousands fell every hour!
+@sky:airglow	Airglow
+@sky:airglow#	Even without the Moon or lamps, night is never fully black: the air itself glows a little.
+@sky:earthshine	Earthshine
+@sky:earthshine#	The dark part of the Moon is lit by Earth. Leonardo da Vinci had understood this.
+@sky:zodiacal-light	Zodiacal Light
+@sky:zodiacal-light#	A tall cone of pale light: the Sun lights up the dust floating between the planets.
+@sky:blood-moon	Blood Moon
+@sky:blood-moon#	The red light of every sunset on Earth tints the Moon.
+@sky:mammatus#	Pouches hanging under the clouds, often near a big thunderstorm.
+@sky:lenticular-cloud	Lenticular Cloud
+@sky:lenticular-cloud#	With its saucer shape, it has often been mistaken for a UFO.
+@sky:iridescent-clouds	Iridescent Clouds
+@sky:iridescent-clouds#	Tiny droplets, almost all the same size, give them the colors of a soap bubble.
+@sky:nacreous-clouds	Nacreous Clouds
+@sky:nacreous-clouds#	Ice clouds with the colors of a seashell, which form in winter near the poles.
+@sky:noctilucent-clouds	Noctilucent Clouds
+@sky:noctilucent-clouds#	The highest clouds in the world shine in summer, long after sunset.
+@sky:volcanic-lightning	Volcanic Lightning
+@sky:volcanic-lightning#	Volcanic ash rubs together and makes its own lightning. This is Taal, in the Philippines.
+@sky:perseids	Perseids
+@sky:perseids#	Every summer, Earth crosses the dust of comet Swift-Tuttle: up to 100 shooting stars per hour.
+@sky:sun-pillar	Sun Pillar
+@sky:sun-pillar#	A column of light above the setting Sun, reflected by ice crystals.
+@sky:light-pillars	Light Pillars
+@sky:light-pillars#	City lights reflect off crystals floating in the freezing air.
+@sky:full-moon	Full Moon
+@sky:full-moon#	The Sun lights up the whole face we see, about every 4 weeks.
+@sky:green-flash	Green Flash
+@sky:green-flash#	Just as the Sun disappears, its last edge can turn green.
+@sky:anticrepuscular-rays	Anticrepuscular Rays
+@sky:anticrepuscular-rays#	These rays seem to meet opposite the Sun: turn your back to it to see them.
+@sky:crepuscular-rays	Crepuscular Rays
+@sky:crepuscular-rays#	These rays are almost parallel: perspective spreads them apart, like a road.
+@sky:brocken-spectre	Brocken Spectre
+@sky:brocken-spectre#	Your giant shadow on the fog, ringed with colors. It has scared many a hiker.
+@sky:steve#	A purple ribbon spotted by aurora chasers. Its name comes from a cartoon!
+@sky:supermoon	Supermoon
+@sky:supermoon#	When the full Moon passes closest to Earth, it looks a little bigger.
+@sky:sprite	Red Sprite
+@sky:sprite#	A giant red flash, far above thunderstorms. It lasts less than a tenth of a second.
+@sky:transit-mercury	Transit of Mercury
+@sky:transit-mercury#	The tiny black dot is Mercury. This happens 13 or 14 times a century.
+@sky:transit-venus	Transit of Venus
+@sky:transit-venus#	The small black dot is Venus. It last crossed the Sun in 2012.
+@sky:milky-way	Milky Way
+@sky:milky-way#	This milky band is our galaxy seen from the inside: billions of stars.
 1 392 700 km	1,392,700 km
 5 500 °C	5,500 °C
 4,6 milliards d'années	4.6 billion years
@@ -2665,3 +2845,27 @@ ESA / Japon	ESA / Japan
 396 jours	396 days
 329 jours	329 days
 92 jours	92 days
+365 jours	365 days
+42°	42°
+100 – 300 km	100 – 300 km
+jusqu'à 72 km/s	up to 72 km/s
+42° / 51°	42° / 51°
+30 000 °C	30,000 °C
+jusqu'à 12 min	up to 12 min
+jusqu'à 7 min	up to 7 min
+22°	22°
+2040	2040
+jusqu'à 90 km	up to 90 km
+environ 1 s	about 1 s
+environ 90 km	about 90 km
+jusqu'à 1 h 47	up to 1 h 47
+15 – 25 km	15 – 25 km
+environ 80 km	about 80 km
+29,5 jours	29.5 days
+1 – 2 s	1 – 2 s
+3 000 °C	3,000 °C
+environ 357 000 km	about 357,000 km
+50 – 90 km	50 – 90 km
+2032	2032
+2117	2117
+environ 100 000 a.-l.	about 100,000 ly

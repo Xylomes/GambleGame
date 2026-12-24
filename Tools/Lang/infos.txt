@@ -156,3 +156,75 @@ France ‖ France ‖ Francia ‖ Frankreich ‖ Francia ‖ França
 Allemagne ‖ Germany ‖ Alemania ‖ Deutschland ‖ Germania ‖ Alemanha
 Canada ‖ Canada ‖ Canadá ‖ Kanada ‖ Canada ‖ Canadá
 Royaume-Uni ‖ United Kingdom ‖ Reino Unido ‖ Großbritannien ‖ Regno Unito ‖ Reino Unido
+
+# --- Merveilles du ciel
+Lumière ‖ Light ‖ Luz ‖ Licht ‖ Luce ‖ Luz
+Température ‖ Temperature ‖ Temperatura ‖ Temperatur ‖ Temperatura ‖ Temperatura
+Altitude ‖ Altitude ‖ Altitud ‖ Höhe ‖ Altitudine ‖ Altitude
+Durée ‖ Duration ‖ Duración ‖ Dauer ‖ Durata ‖ Duração
+Éclipse ‖ Eclipse ‖ Eclipse ‖ Finsternis ‖ Eclissi ‖ Eclipse
+Lueur du ciel ‖ Sky glow ‖ Resplandor del cielo ‖ Himmelsleuchten ‖ Bagliore del cielo ‖ Brilho do céu
+Ciel étoilé ‖ Starry sky ‖ Cielo estrellado ‖ Sternenhimmel ‖ Cielo stellato ‖ Céu estrelado
+Orage ‖ Thunderstorm ‖ Tormenta ‖ Gewitter ‖ Temporale ‖ Tempestade
+Nuage ‖ Cloud ‖ Nube ‖ Wolke ‖ Nube ‖ Nuvem
+Rencontre céleste ‖ Celestial meeting ‖ Encuentro celeste ‖ Himmelstreffen ‖ Incontro celeste ‖ Encontro celeste
+Étoiles filantes ‖ Shooting stars ‖ Estrellas fugaces ‖ Sternschnuppen ‖ Stelle cadenti ‖ Estrelas cadentes
+Clair de lune ‖ Moonlight ‖ Luz de luna ‖ Mondschein ‖ Chiaro di luna ‖ Luar
+Halo ‖ Halo ‖ Halo ‖ Halo ‖ Alone ‖ Halo
+Cause ‖ Cause ‖ Causa ‖ Ursache ‖ Causa ‖ Causa
+Moment ‖ Time ‖ Momento ‖ Zeit ‖ Momento ‖ Momento
+Prochaine fois ‖ Next time ‖ Próxima vez ‖ Nächstes Mal ‖ Prossima volta ‖ Próxima vez
+Mois ‖ Month ‖ Mes ‖ Monat ‖ Mese ‖ Mês
+Où ‖ Where ‖ Dónde ‖ Wo ‖ Dove ‖ Onde
+Angle ‖ Angle ‖ Ángulo ‖ Winkel ‖ Angolo ‖ Ângulo
+Forme ‖ Shape ‖ Forma ‖ Form ‖ Forma ‖ Forma
+Cycle ‖ Cycle ‖ Ciclo ‖ Zyklus ‖ Ciclo ‖ Ciclo
+Le jour ‖ Daytime ‖ De día ‖ Tagsüber ‖ Di giorno ‖ De dia
+La nuit ‖ Night ‖ De noche ‖ Nachts ‖ Di notte ‖ À noite
+Au crépuscule ‖ Twilight ‖ En el crepúsculo ‖ In der Dämmerung ‖ Al crepuscolo ‖ No crepúsculo
+Jour et nuit ‖ Day and night ‖ Día y noche ‖ Tag und Nacht ‖ Giorno e notte ‖ Dia e noite
+Cristaux de glace ‖ Ice crystals ‖ Cristales de hielo ‖ Eiskristalle ‖ Cristalli di ghiaccio ‖ Cristais de gelo
+Gouttes d'eau ‖ Water droplets ‖ Gotas de agua ‖ Wassertropfen ‖ Gocce d'acqua ‖ Gotas de água
+Électricité ‖ Electricity ‖ Electricidad ‖ Elektrizität ‖ Elettricità ‖ Eletricidade
+Lune devant le Soleil ‖ Moon in front of the Sun ‖ Luna ante el Sol ‖ Mond vor der Sonne ‖ Luna davanti al Sole ‖ Lua diante do Sol
+Poussières de comète ‖ Comet dust ‖ Polvo de cometa ‖ Kometenstaub ‖ Polveri di cometa ‖ Poeira de cometa
+Vent solaire ‖ Solar wind ‖ Viento solar ‖ Sonnenwind ‖ Vento solare ‖ Vento solar
+Notre galaxie ‖ Our galaxy ‖ Nuestra galaxia ‖ Unsere Galaxie ‖ La nostra galassia ‖ Nossa galáxia
+Ombre de la Terre ‖ Earth's shadow ‖ Sombra de la Tierra ‖ Erdschatten ‖ Ombra della Terra ‖ Sombra da Terra
+Gaz très chaud ‖ Very hot gas ‖ Gas muy caliente ‖ Sehr heißes Gas ‖ Gas caldissimo ‖ Gás muito quente
+Cendres qui se frottent ‖ Ash rubbing together ‖ Roce de cenizas ‖ Reibende Asche ‖ Attrito delle ceneri ‖ Atrito das cinzas
+Vénus devant le Soleil ‖ Venus in front of the Sun ‖ Venus ante el Sol ‖ Venus vor der Sonne ‖ Venere davanti al Sole ‖ Vênus diante do Sol
+Mercure devant le Soleil ‖ Mercury in front of the Sun ‖ Mercurio ante el Sol ‖ Merkur vor der Sonne ‖ Mercurio davanti al Sole ‖ Mercúrio diante do Sol
+Station devant le Soleil ‖ Station in front of the Sun ‖ Estación ante el Sol ‖ Station vor der Sonne ‖ Stazione davanti al Sole ‖ Estação diante do Sol
+Planètes alignées ‖ Aligned planets ‖ Planetas alineados ‖ Planeten in einer Linie ‖ Pianeti allineati ‖ Planetas alinhados
+Lune au plus près ‖ Moon at its closest ‖ Luna más cercana ‖ Mond in Erdnähe ‖ Luna più vicina ‖ Lua mais próxima
+Poussière entre les planètes ‖ Dust between planets ‖ Polvo entre planetas ‖ Staub zwischen Planeten ‖ Polvere tra i pianeti ‖ Poeira entre planetas
+Air qui dévie la lumière ‖ Air bending light ‖ Aire que desvía la luz ‖ Luft lenkt Licht ab ‖ Aria che devia la luce ‖ Ar que desvia a luz
+Roche venue de l'espace ‖ Rock from space ‖ Roca del espacio ‖ Gestein aus dem All ‖ Roccia dallo spazio ‖ Rocha do espaço
+Terre penchée ‖ Earth's tilt ‖ Tierra inclinada ‖ Geneigte Erde ‖ Terra inclinata ‖ Terra inclinada
+Vent et montagnes ‖ Wind and mountains ‖ Viento y montañas ‖ Wind und Berge ‖ Vento e montagne ‖ Vento e montanhas
+Air froid qui descend ‖ Sinking cold air ‖ Aire frío que baja ‖ Sinkende Kaltluft ‖ Aria fredda che scende ‖ Ar frio que desce
+Ombre des nuages ‖ Cloud shadows ‖ Sombra de las nubes ‖ Wolkenschatten ‖ Ombra delle nuvole ‖ Sombra das nuvens
+Soleil très bas ‖ Very low Sun ‖ Sol muy bajo ‖ Sehr tiefe Sonne ‖ Sole bassissimo ‖ Sol muito baixo
+Air qui brille ‖ Glowing air ‖ Aire que brilla ‖ Leuchtende Luft ‖ Aria che brilla ‖ Ar que brilha
+Reflet de la Terre ‖ Light from Earth ‖ Reflejo de la Tierra ‖ Licht der Erde ‖ Riflesso della Terra ‖ Reflexo da Terra
+Soleil en face ‖ Sun opposite ‖ Sol enfrente ‖ Sonne gegenüber ‖ Sole di fronte ‖ Sol em frente
+Terre qui tourne ‖ Spinning Earth ‖ Tierra que gira ‖ Drehende Erde ‖ Terra che gira ‖ Terra girando
+Poussières de l'espace ‖ Space dust ‖ Polvo del espacio ‖ Weltraumstaub ‖ Polveri dello spazio ‖ Poeira do espaço
+quelques secondes ‖ a few seconds ‖ unos segundos ‖ einige Sekunden ‖ pochi secondi ‖ alguns segundos
+plusieurs heures ‖ several hours ‖ varias horas ‖ mehrere Stunden ‖ diverse ore ‖ várias horas
+Août ‖ August ‖ Agosto ‖ August ‖ Agosto ‖ Agosto
+Novembre ‖ November ‖ Noviembre ‖ November ‖ Novembre ‖ Novembro
+Loin des villes ‖ Far from cities ‖ Lejos de ciudades ‖ Fern der Städte ‖ Lontano dalle città ‖ Longe das cidades
+Montagne ‖ Mountains ‖ Montaña ‖ Gebirge ‖ Montagna ‖ Montanha
+Depuis un avion ‖ From a plane ‖ Desde un avión ‖ Im Flugzeug ‖ Da un aereo ‖ De um avião
+Colonne ‖ Column ‖ Columna ‖ Säule ‖ Colonna ‖ Coluna
+Cercle ‖ Circle ‖ Círculo ‖ Kreis ‖ Cerchio ‖ Círculo
+Arc ‖ Arc ‖ Arco ‖ Bogen ‖ Arco ‖ Arco
+Bande ‖ Band ‖ Franja ‖ Band ‖ Fascia ‖ Faixa
+Disque ‖ Disc ‖ Disco ‖ Scheibe ‖ Disco ‖ Disco
+Taches ‖ Patches ‖ Manchas ‖ Flecken ‖ Macchie ‖ Manchas
+Soucoupe ‖ Saucer ‖ Platillo ‖ Untertasse ‖ Disco volante ‖ Pires
+Poches ‖ Pouches ‖ Bolsas ‖ Beutel ‖ Sacche ‖ Bolsas
+Rayons ‖ Rays ‖ Rayos ‖ Strahlen ‖ Raggi ‖ Raios
+Croissant ‖ Crescent ‖ Creciente ‖ Sichel ‖ Falce ‖ Crescente

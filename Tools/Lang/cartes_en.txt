@@ -662,3 +662,53 @@ astronaut:pesquet||The French astronaut who has spent the most time in space. He
 astronaut:koch||328 days in a row in space, and the first all-female spacewalk.
 astronaut:hurley||He piloted the last shuttle flight in 2011, then the first crewed flight of Crew Dragon.
 astronaut:isaacman||He led the first all-civilian crew, then the first private spacewalk.
+sky:total-solar-eclipse|Total Solar Eclipse|In broad daylight, the Moon hides the Sun: night falls for a few minutes and its corona appears.
+sky:aurora|Aurora|Particles from the Sun make the air glow near the poles, like a curtain of light.
+sky:milky-way|Milky Way|This milky band is our galaxy seen from the inside: billions of stars.
+sky:annular-eclipse|Annular Eclipse|The Moon is too far away to hide the whole Sun: a ring of fire remains.
+sky:blood-moon|Blood Moon|The red light of every sunset on Earth tints the Moon.
+sky:diamond-ring|Diamond Ring|The last ray of Sun slips between the mountains of the Moon, just before the darkness.
+sky:gigantic-jet|Gigantic Jet|Upside-down lightning: it leaves the top of the storm and climbs to the edge of space.
+sky:steve||A purple ribbon spotted by aurora chasers. Its name comes from a cartoon!
+sky:noctilucent-clouds|Noctilucent Clouds|The highest clouds in the world shine in summer, long after sunset.
+sky:nacreous-clouds|Nacreous Clouds|Ice clouds with the colors of a seashell, which form in winter near the poles.
+sky:volcanic-lightning|Volcanic Lightning|Volcanic ash rubs together and makes its own lightning. This is Taal, in the Philippines.
+sky:transit-venus|Transit of Venus|The small black dot is Venus. It last crossed the Sun in 2012.
+sky:great-conjunction-2020|Great Conjunction 2020|On December 21, 2020, Jupiter and Saturn almost touched. They had not looked so close since 1623.
+sky:perseids|Perseids|Every summer, Earth crosses the dust of comet Swift-Tuttle: up to 100 shooting stars per hour.
+sky:supermoon|Supermoon|When the full Moon passes closest to Earth, it looks a little bigger.
+sky:zodiacal-light|Zodiacal Light|A tall cone of pale light: the Sun lights up the dust floating between the planets.
+sky:sprite|Red Sprite|A giant red flash, far above thunderstorms. It lasts less than a tenth of a second.
+sky:green-flash|Green Flash|Just as the Sun disappears, its last edge can turn green.
+sky:moonbow|Moonbow|A rainbow made by the Moon. It is so pale that the eye sees it almost white.
+sky:brocken-spectre|Brocken Spectre|Your giant shadow on the fog, ringed with colors. It has scared many a hiker.
+sky:light-pillars|Light Pillars|City lights reflect off crystals floating in the freezing air.
+sky:fireball|Fireball|A shooting star brighter than Venus. The biggest ones drop meteorites.
+sky:leonids|Leonids|In November 1833, tens of thousands fell every hour!
+sky:transit-mercury|Transit of Mercury|The tiny black dot is Mercury. This happens 13 or 14 times a century.
+sky:iss-transit|ISS Crossing the Sun|The Space Station races past the Sun at 28,000 km/h. No time to blink!
+sky:analemma|Analemma|The Sun photographed at the same time of day for a year: it draws an 8 in the sky.
+sky:solar-halo|Solar Halo|Ice crystals in very high clouds draw a circle around the Sun.
+sky:sun-dog|Sun Dog|Two bright spots on either side of the Sun. They are also called parhelia.
+sky:parhelic-circle|Parhelic Circle|A large white circle that can run all around the sky, level with the Sun.
+sky:circumzenithal-arc|Circumzenithal Arc|A smile of colors above your head. It only appears if the Sun is low enough.
+sky:circumhorizontal-arc|Fire Rainbow|Neither fire nor rain: ice crystals, and a Sun very high in the sky.
+sky:tangent-arc|Tangent Arc|It rests on top of the solar halo and changes shape as the Sun climbs.
+sky:sun-pillar|Sun Pillar|A column of light above the setting Sun, reflected by ice crystals.
+sky:double-rainbow|Double Rainbow|Look closely: in the second bow, the colors are reversed!
+sky:fogbow|Fogbow|An almost white rainbow: fog droplets are too small to separate the colors well.
+sky:glory|Glory|Look for your plane's shadow on the clouds: it is sometimes ringed with colors.
+sky:lunar-corona|Lunar Corona|Colored rings hugging the Moon when a very thin cloud passes in front of it.
+sky:iridescent-clouds|Iridescent Clouds|Tiny droplets, almost all the same size, give them the colors of a soap bubble.
+sky:lenticular-cloud|Lenticular Cloud|With its saucer shape, it has often been mistaken for a UFO.
+sky:mammatus||Pouches hanging under the clouds, often near a big thunderstorm.
+sky:crepuscular-rays|Crepuscular Rays|These rays are almost parallel: perspective spreads them apart, like a road.
+sky:anticrepuscular-rays|Anticrepuscular Rays|These rays seem to meet opposite the Sun: turn your back to it to see them.
+sky:belt-of-venus|Belt of Venus|A pink band opposite the setting Sun. Just below, the dark blue is Earth's shadow.
+sky:alpenglow|Alpenglow|At sunrise or sunset, the peaks light up in pink and red.
+sky:airglow|Airglow|Even without the Moon or lamps, night is never fully black: the air itself glows a little.
+sky:lightning|Lightning|A lightning bolt is five times hotter than the surface of the Sun.
+sky:earthshine|Earthshine|The dark part of the Moon is lit by Earth. Leonardo da Vinci had understood this.
+sky:full-moon|Full Moon|The Sun lights up the whole face we see, about every 4 weeks.
+sky:star-trails|Star Trails|A very long photo: Earth turns, and the stars become circles.
+sky:meteor|Shooting Star|A speck of dust burning in the air, often no bigger than a grain of sand.
