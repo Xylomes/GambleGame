@@ -1,16 +1,19 @@
 using System;
 using System.IO;
+using System.Text.RegularExpressions;
 using UnityEditor;
+using UnityEditor.Android;
 using UnityEditor.Build;
 using UnityEditor.Build.Reporting;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
 // Fabrique l'APK publique : le jeu avec VERSION_PUBLIQUE (SkyMap.PublicBuild) et sans aucune photo d'astronaute dans le fichier.
-// Le projet ne change pas : les photos sont mises de côté pendant la fabrication puis remises ; une APK normale garde tout.
-public class PublicBuild : IProcessSceneWithReport
+// Le projet ne change pas : les photos sont mises de côté et l'identifiant changé pendant la fabrication, puis remis ; une APK normale garde tout.
+public class PublicBuild : IProcessSceneWithReport, IPostGenerateGradleAndroidProject
 {
     const string Photos = "Assets/Resources/Cards/Photos", Aside = "Assets/AstronautesDeCote";
+    const string PublicId = "com.xylomes.supernovatcg";   // définitif dès la première publication sur Google Play
     static bool building;
 
     [MenuItem("Supernova TCG/Fabriquer l'APK publique")]
@@ -19,11 +22,13 @@ public class PublicBuild : IProcessSceneWithReport
     public static string Build(string path)
     {
         PutBack();   // fabrication précédente interrompue
+        string id = PlayerSettings.GetApplicationIdentifier(NamedBuildTarget.Android);
         try
         {
             AssetDatabase.CreateFolder("Assets", Path.GetFileName(Aside));
             Move(Photos, Aside);
             building = true;
+            PlayerSettings.SetApplicationIdentifier(NamedBuildTarget.Android, PublicId);
             var s = BuildPipeline.BuildPlayer(new BuildPlayerOptions
             {
                 scenes = new[] { "Assets/Scenes/Main.unity" }, locationPathName = path,
@@ -35,6 +40,8 @@ public class PublicBuild : IProcessSceneWithReport
         finally
         {
             building = false;
+            PlayerSettings.SetApplicationIdentifier(NamedBuildTarget.Android, id);
+            AssetDatabase.SaveAssets();   // la fabrication a écrit l'identifiant public dans ProjectSettings
             PutBack();
         }
     }
@@ -67,6 +74,15 @@ public class PublicBuild : IProcessSceneWithReport
             foreach (var c in root.GetComponentsInChildren<Pack3DStudio>(true)) RemoveAlbum(c, "looks");
             foreach (var c in root.GetComponentsInChildren<PackCarousel>(true)) RemoveAlbum(c, "images");
         }
+    }
+
+    // Toutes les APK (sauf de développement) : pas d'accès à internet, le jeu ne s'en sert pas.
+    // La page de confidentialité et les crédits le promettent : ne pas retirer sans les changer.
+    public void OnPostGenerateGradleAndroidProject(string path)
+    {
+        if (EditorUserBuildSettings.development) return;
+        string file = path + "/src/main/AndroidManifest.xml", text = File.ReadAllText(file);
+        File.WriteAllText(file, Regex.Replace(text, "<uses-permission[^>]*android\\.permission\\.INTERNET\"[^>]*/>", ""));
     }
 
     static void RemoveAlbum(Component c, string list)

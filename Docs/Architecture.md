@@ -89,6 +89,8 @@ Version du jeu sans cheat mode, avec Conquête et son tuto à la place de l'anci
 ## APK publique (`VERSION_PUBLIQUE`)
 Le jeu à publier (demande de l'utilisateur, 24/12/2026) : `SkyMap.PublicBuild`. **Le jeu normal garde tout** : une APK normale contient toujours les astronautes, la triche et l'ancien combat.
 - **Fabriquer** : menu « Supernova TCG > Fabriquer l'APK publique », ou `PublicBuild.Build(chemin)` depuis `EditorApplication.update`. Rangée dans `APK/Publique/`.
+- **Identifiant** : `com.xylomes.supernovatcg`, mis pendant la fabrication puis remis (`PublicId`). Ne plus le changer après la première publication.
+- **Internet** : `PublicBuild.OnPostGenerateGradleAndroidProject` retire la permission INTERNET de toutes les APK, sauf de développement. Les crédits et la page de confidentialité le promettent : si un jour le jeu utilise internet, changer les deux.
 - **Astronautes** : `CardDatabase` saute l'album (`CardDatabase.Astronauts`) ; pendant la fabrication, `PublicBuild` met les 46 photos de côté (`Assets/AstronautesDeCote`), les remet ensuite, et retire le sachet de la scène de l'APK. Si Unity se ferme au milieu : relancer la fabrication, ou remettre les photos dans `Resources/Cards/Photos`.
 - **Combat** : `SkyMap.NewCombat` (ami ou publique) = Conquête dès 10 cartes, avec son tuto. Mars n'y aime que les engins.
 - **Sauvegarde** : les cartes inconnues d'une version sont gardées à la fin des tableaux (`Save.Load`). Passer par la version publique ne fait donc pas perdre ses astronautes.

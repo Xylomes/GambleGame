@@ -46,7 +46,7 @@ Seules les choses variables ou aléatoires sont créées au lancement : étoiles
 - Une classe MonoBehaviour = un fichier du même nom (sinon Unity n'accroche pas le composant).
 - `Proc.Photo` ne garde que 40 photos : un écran qui garde des cartes visibles pendant qu'il en charge beaucoup d'autres doit rappeler `Proc.KeepPhoto` pour elles (ex. `TeamScreen.BuildPage`).
 - Modifier un bouton venu du prefab `Button` dans la scène : passer par `SerializedObject` (sinon Unity remet l'ancienne valeur).
-- Ne plus changer `productName` sans recopier la sauvegarde (dans l'éditeur, les PlayerPrefs sont rangées sous ce nom). Ne jamais changer la clé de sauvegarde `cielprofond_save_v2` ni l'identifiant Android.
+- Ne plus changer `productName` sans recopier la sauvegarde (dans l'éditeur, les PlayerPrefs sont rangées sous ce nom). Ne jamais changer la clé de sauvegarde `cielprofond_save_v2` ni l'identifiant Android (la version publique a le sien, `com.xylomes.supernovatcg`, mis par `PublicBuild`).
 - Photos Wikimedia : télécharger dans `Tools/CardData/_download/` puis déplacer (Unity se ferme s'il importe une photo à moitié écrite) ; demander 1280 px (taille standard, sinon blocage 429) ; méthode complète dans `Docs/AFaire.md`.
 - Tester en mode Play : copier la sauvegarde de l'utilisateur avant (`Temp/SaveBackup/`) et la remettre après.
 - **Nouvel APK** : avant le build, passer Player Settings > Version à `1.<numéro>` (laisser `bundleVersionCode` à 1) et écrire les nouveautés en haut de la liste « Releases » de `SafeArea/News` (+ traductions dans `Tools/Lang/interface.txt`) ; sinon la fenêtre « Quoi de neuf ? » est fausse.

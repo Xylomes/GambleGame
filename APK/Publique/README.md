@@ -2,7 +2,7 @@
 
 Le jeu à publier : sans astronautes (droit à l'image) ni triche, avec le nouveau combat dès 10 cartes. La plus récente en haut.
 **Installer par-dessus l'ancienne version, sans désinstaller** : la partie est gardée, astronautes compris (ils reviennent avec une version normale).
-Même identifiant et même clé de test que les autres versions : elle les remplace sur le téléphone. Pas encore prête pour Google Play (voir `Docs/Sortie.md`).
+Même identifiant et même clé de test que les autres versions : elle les remplace sur le téléphone. Pas encore prête pour Google Play (voir `Docs/Sortie.md`). Après la 1.20, l'identifiant devient `com.xylomes.supernovatcg` : la version suivante s'installera à côté des autres (passer sa partie avec « Sauvegarder ma partie »).
 
 | Version | Fichier | Date | Taille | Ce qui est nouveau |
 |---|---|---|---|---|

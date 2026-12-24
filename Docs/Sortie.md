@@ -37,15 +37,19 @@ Autorisé dans un jeu vendu si les crédits sont complets. Les photos recadrées
 ## Fait le 24/12/2026
 - Écran Crédits : auteur, licence et fichier d'origine pour les 664 photos (`CREDIT_FIX` dans `build_cards.py` complète ce que Commons ne donne pas ; le script s'arrête si une photo n'a pas de crédit), police, musique, liens des licences, 6 langues.
 - **Version publique** : menu Unity « Supernova TCG > Fabriquer l'APK publique » (`Assets/Editor/PublicBuild.cs`, voir Architecture). Sans triche, sans astronautes (618 cartes, 7 albums), avec Conquête à la place de l'ancien combat.
+- **Identifiant public** : `com.xylomes.supernovatcg` (accord de l'utilisateur), mis par `PublicBuild` pendant la fabrication seulement ; les autres versions gardent `com.DefaultCompany.SupernovaTCG`. Les deux s'installent côte à côte : passer sa partie avec « Sauvegarder ma partie ».
+- **Internet coupé** : `PublicBuild` retire la permission INTERNET de toutes les APK (sauf de développement). Unity l'ajoutait seul, le jeu ne s'en sert pas. Essayé sur un téléphone virtuel Android 16 : lancement, booster, réglages et crédits marchent.
+- **Page de confidentialité** (français et anglais) : `Docs/Boutique/confidentialite.html`, pas encore en ligne. Phrase aussi dans les crédits du jeu, 6 langues.
+- **Fiche Google Play** : `Docs/Boutique/fiche.md` (textes français et anglais, réponses aux formulaires) et `Docs/Boutique/images/` (icône, bannière, 7 captures).
 
 ## Reste à faire
 1. Essayer l'APK publique sur téléphone (`APK/Publique/`).
-2. **Identifiant Android** : `com.DefaultCompany.SupernovaTCG` devient définitif à la première publication. En changer = une autre application pour les testeurs (passer leur partie avec « Sauvegarder ma partie »). Changer aussi `companyName` : ça déplace les PlayerPrefs de l'éditeur, copier la sauvegarde avant.
+2. **Mettre en ligne la page de confidentialité** : pas maintenant (décision de l'utilisateur, 24/12/2026), mais obligatoire avant la sortie ; adresse de contact mise (xylomes1@gmail.com, donnée par l'utilisateur) ; vérifier le nom de l'éditeur (le même que sur Google Play), publier, puis donner l'adresse à Google.
 3. **Clé de signature** : aujourd'hui clé de test. L'utilisateur crée la clé et garde le mot de passe (jamais dans git).
 4. Fabriquer un **AAB** (`buildAppBundle`, à ajouter à `PublicBuild`), `bundleVersionCode` +1 à chaque envoi, Android 16 (API 36) minimum : l'APK actuelle vise déjà 36.
-5. **Règles de confidentialité** : page web publique obligatoire + lien dans le jeu, même sans collecte. Le jeu n'a aucun code réseau, mais l'APK demande la permission INTERNET : trouver pourquoi, et vérifier ce que Unity envoie, avant d'écrire « aucune donnée ».
+5. Fabriquer une nouvelle APK publique : la 1.20 envoyée a encore l'ancien identifiant et l'accès à internet.
 6. **Compte Google Play** : 25 $, 18 ans minimum, pièce d'identité ; nom légal et adresse affichés. Compte personnel : 12 testeurs pendant 14 jours d'affilée avant la sortie.
-7. Formulaires : sécurité des données, classification du contenu, public visé, publicités. Les chances des boosters ne sont exigées que s'ils s'achètent.
+7. Formulaires : sécurité des données, classification du contenu, public visé, publicités. Les chances des boosters ne sont exigées que s'ils s'achètent. Réponses proposées dans `Docs/Boutique/fiche.md`.
 8. Relire les traductions et les textes écrits de mémoire, vérifier le nom « Supernova TCG » dans les bases de marques (INPI, EUIPO) : une recherche web rapide n'a rien trouvé d'identique.
 
 Sources Google : [niveau d'API](https://support.google.com/googleplay/android-developer/answer/11926878), [test fermé](https://support.google.com/googleplay/android-developer/answer/14151465), [confidentialité](https://support.google.com/googleplay/android-developer/answer/9859455), [identifiant](https://support.google.com/googleplay/android-developer/answer/9859152).
