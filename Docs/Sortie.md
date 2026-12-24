@@ -45,8 +45,8 @@ Autorisé dans un jeu vendu si les crédits sont complets. Les photos recadrées
 ## Reste à faire
 1. Essayer l'APK publique sur téléphone (`APK/Publique/`).
 2. **Mettre en ligne la page de confidentialité** : pas maintenant (décision de l'utilisateur, 24/12/2026), mais obligatoire avant la sortie ; adresse de contact mise (xylomes1@gmail.com, donnée par l'utilisateur) ; vérifier le nom de l'éditeur (le même que sur Google Play), publier, puis donner l'adresse à Google.
-3. **Clé de signature** : aujourd'hui clé de test. L'utilisateur crée la clé et garde le mot de passe (jamais dans git).
-4. Fabriquer un **AAB** (`buildAppBundle`, à ajouter à `PublicBuild`), `bundleVersionCode` +1 à chaque envoi, Android 16 (API 36) minimum : l'APK actuelle vise déjà 36.
+3. **Clé de signature** : l'utilisateur la crée avec le guide `Docs/Boutique/cle-de-signature.md` et garde le mot de passe (jamais dans git).
+4. **Fichier Google Play (AAB)** : menu « Supernova TCG > Fabriquer le fichier Google Play (AAB) », prêt ; à lancer par l'utilisateur une fois sa clé créée. Numéro d'envoi tiré de la version (1.21 → 1021).
 5. ~~Nouvelle APK publique avec l'identifiant définitif et les statistiques~~ : faite, 1.21 (24/12/2026).
 6. **Compte Google Play** : 25 $, 18 ans minimum, pièce d'identité ; nom légal et adresse affichés. Compte personnel : 12 testeurs pendant 14 jours d'affilée avant la sortie.
 7. Formulaires : sécurité des données, classification du contenu, public visé, publicités. Les chances des boosters ne sont exigées que s'ils s'achètent. Réponses proposées dans `Docs/Boutique/fiche.md`.

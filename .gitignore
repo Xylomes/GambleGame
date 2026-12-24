@@ -87,3 +87,7 @@ Tools/Tower/out/
 
 # Cache du build Android (CMake/NDK) créé par Unity à chaque build : inutile dans git
 /.utmp/
+
+# Clés de signature Android : jamais dans git
+*.keystore
+*.jks

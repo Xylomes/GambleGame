@@ -407,3 +407,6 @@
   - Windows : `Build Windows/1.21` sur son bureau, à côté de `1.16` (rangement demandé par lui). Vérifié : s'ouvre sans erreur, 618 cartes, fenêtre d'accord. Pas vérifié : les clics et les autres écrans.
   - Piège : la fabrication est restée bloquée plusieurs minutes sur la fenêtre de Unity « Scene(s) Have Been Modified ». Si rien n'avance (`Logs/Editor.log` ne bouge plus), regarder d'abord si une fenêtre attend une réponse.
   - Piège : prendre l'écran masque l'intérieur de WhatsApp (`msedgewebview2.exe`) et la fenêtre reste vide : demander cet accès une fois WhatsApp ouvert, puis réduire et rouvrir la fenêtre.
+- **Fichier Google Play (AAB) et guide de la clé (24/12/2026)** : menu « Supernova TCG > Fabriquer le fichier Google Play (AAB) » (`PublicBuild`), guide `Docs/Boutique/cle-de-signature.md`. L'utilisateur crée sa clé et tape le mot de passe lui-même.
+  - Vérifié avec une fausse clé, effacée depuis : fichier valide (`bundletool`), identifiant public, version 1.21, numéro 1021, bonne signature, aucune photo d'astronaute ; l'APK tirée du fichier démarre sur le téléphone virtuel. Pas vérifié : le clic sur le menu, les étapes du guide dans Unity, l'envoi à Google.
+  - La clé est décochée après chaque fabrication, et `*.keystore` / `*.jks` sont ignorés par git.

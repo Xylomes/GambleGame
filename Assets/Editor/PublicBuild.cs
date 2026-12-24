@@ -22,16 +22,43 @@ public class PublicBuild : IProcessSceneWithReport
     [MenuItem("Supernova TCG/Fabriquer l'APK publique")]
     static void FromMenu() => Debug.Log(Build("APK/Publique/SupernovaTCG_v" + PlayerSettings.bundleVersion + "_" + DateTime.Now.ToString("yyyy-MM-dd") + "_publique.apk"));
 
-    // target : Android, ou StandaloneWindows64 (réglages de la fenêtre à faire avant : Docs/Architecture.md)
+    // Le fichier à envoyer à Google Play, signé avec la clé de l'utilisateur (Docs/Boutique/cle-de-signature.md)
+    [MenuItem("Supernova TCG/Fabriquer le fichier Google Play (AAB)")]
+    static void BundleFromMenu()
+    {
+        if (!PlayerSettings.Android.useCustomKeystore || PlayerSettings.Android.keystorePass == "" || PlayerSettings.Android.keyaliasPass == "")
+        {
+            EditorUtility.DisplayDialog("Clé de signature", "Choisis d'abord ta clé et tape ses 2 mots de passe :\nProject Settings > Player > Android > Publishing Settings.\n\nLe guide est dans Docs/Boutique/cle-de-signature.md", "OK");
+            return;
+        }
+        string path = "Builds/GooglePlay/SupernovaTCG_v" + PlayerSettings.bundleVersion + ".aab", result = Build(path);
+        Debug.Log(result);
+        if (result.StartsWith("Succeeded")) EditorUtility.RevealInFinder(path);
+        else EditorUtility.DisplayDialog("Fabrication ratée", result, "OK");
+    }
+
+    // Google refuse un numéro déjà envoyé : 1.21 -> 1021, donc chaque envoi demande une nouvelle version
+    static int VersionCode()
+    {
+        var v = new Version(PlayerSettings.bundleVersion);
+        return v.Major * 1000 + v.Minor;
+    }
+
+    // path : .apk, ou .aab pour Google Play. target : Android, ou StandaloneWindows64 (réglages de la fenêtre à faire avant : Docs/Architecture.md)
     public static string Build(string path, BuildTarget target = BuildTarget.Android)
     {
         PutBack();   // fabrication précédente interrompue
         string id = PlayerSettings.GetApplicationIdentifier(NamedBuildTarget.Android);
+        int code = PlayerSettings.Android.bundleVersionCode;
+        bool bundle = path.EndsWith(".aab");
         try
         {
             AssetDatabase.CreateFolder("Assets", Path.GetFileName(Aside));
             Move(Photos, Aside);
             building = true;
+            EditorUserBuildSettings.buildAppBundle = bundle;
+            PlayerSettings.Android.useCustomKeystore = bundle;   // les APK gardent la clé de test, sinon elles ne s'installent plus par-dessus les anciennes
+            if (bundle) PlayerSettings.Android.bundleVersionCode = VersionCode();
             PlayerSettings.SetApplicationIdentifier(NamedBuildTarget.Android, PublicId);
             var s = BuildPipeline.BuildPlayer(new BuildPlayerOptions
             {
@@ -45,6 +72,9 @@ public class PublicBuild : IProcessSceneWithReport
         finally
         {
             building = false;
+            EditorUserBuildSettings.buildAppBundle = false;
+            PlayerSettings.Android.useCustomKeystore = false;
+            PlayerSettings.Android.bundleVersionCode = code;
             PlayerSettings.SetApplicationIdentifier(NamedBuildTarget.Android, id);
             AssetDatabase.SaveAssets();   // la fabrication a écrit l'identifiant public dans ProjectSettings
             PutBack();
