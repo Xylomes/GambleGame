@@ -367,3 +367,4 @@
   - Restent dorés exprès : logo, sachets, raretés, « Cadre doré » d'une carte. `Cockpit.png` coupé en deux : fond sombre + `Cockpit_trait.png` (gris, teinté par le code). Textes « rond doré » / « anneau doré » de Conquête réécrits sans la couleur, dans les 6 langues.
   - Testé en Play avec de vrais appuis : les 6 palettes, 15 écrans en Vert comète, palette gardée après relance, fenêtre dans les 6 langues. Piège : une lueur peinte dans la transparence fait des anneaux (mélange linéaire) ; la mettre dans le gris de l'image.
   - APK 1.18 : `APK/SupernovaTCG_v1.18_2026-12-24_couleurs.apk`. Pas essayée sur téléphone par Claude.
+- **Pings Discord (24/12/2026)** (demande de l'utilisateur) : `Tools/Discord/ping.py` écrit dans son salon privé `#claude-ping` quand Claude a une question, attend une autorisation, a fini ou a envoyé une APK. Messages fixes, sans contenu de la conversation. Contrôle : `python Tools/Discord/ping.py --test`.
