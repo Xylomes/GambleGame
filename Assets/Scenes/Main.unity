@@ -28783,35 +28783,35 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 0
+      value: 68
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 0
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 52
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0
+      value: -4
       objectReference: {fileID: 0}
     - target: {fileID: 7714191018043573489, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 0
+      value: 104
       objectReference: {fileID: 0}
     - target: {fileID: 7714191018043573489, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 0
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 8643207050238059531, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_Pivot.x
@@ -41163,35 +41163,35 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 0
+      value: 68
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 0
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 52
       objectReference: {fileID: 0}
     - target: {fileID: 5551748788992380754, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0
+      value: -4
       objectReference: {fileID: 0}
     - target: {fileID: 7714191018043573489, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 0
+      value: 104
       objectReference: {fileID: 0}
     - target: {fileID: 7714191018043573489, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 0
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 8643207050238059531, guid: 3669256b8d5a2424bb87a739468f1f43, type: 3}
       propertyPath: m_Pivot.x
@@ -90210,6 +90210,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewsPanel
   releases:
+  - version: 1.20
+    friendOnly: 0
+    items:
+    - title: De nouvelles photos
+      text: "24 cartes ont une nouvelle image : V\xE9ga, Ald\xE9baran, Apollo 11, la com\xE8te McNaught\u2026"
   - version: 1.19
     friendOnly: 0
     items:
@@ -93705,7 +93710,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Tutorial
   steps:
   - title: "Bienvenue\_!"
-    text: "Ici, tu collectionnes l'espace\_: plus de 600 cartes avec de vraies photos de plan\xE8tes, d'\xE9toiles, de galaxies et d'astronautes.\n\nOn te montre tout en une minute."
+    text: "Ici, tu collectionnes l'espace\_: plus de 600 cartes avec de vraies photos de plan\xE8tes, d'\xE9toiles, de galaxies et de fus\xE9es.\n\nOn te montre tout en une minute."
     screen: {fileID: 861205368}
     target: {fileID: 0}
     tap: 0
@@ -94020,7 +94025,7 @@ MonoBehaviour:
     text: 'Chaque lieu aime certaines cartes.
 
 
-      Sur Mars, les engins et les astronautes valent 3 points de plus.'
+      Sur Mars, les engins spatiaux valent 3 points de plus.'
     screen: {fileID: 155108220}
     target: {fileID: 1191962495}
     tap: 0
@@ -94042,7 +94047,7 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls: []
   - title: Son type
-    text: "La petite ic\xF4ne \xE0 gauche montre le type de la carte : \xE9toile, galaxie, astronaute\u2026\n\nChaque type a son pouvoir."
+    text: "La petite ic\xF4ne \xE0 gauche montre le type de la carte : \xE9toile, galaxie, engin spatial\u2026\n\nChaque type a son pouvoir."
     screen: {fileID: 155108220}
     target: {fileID: 1360610911}
     tap: 0
@@ -95467,7 +95472,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 1
     m_LineSpacing: 1.05
-  m_Text: "<size=44><b><color=#FFCD6E>SUPERNOVA TCG</color></b></size>\nUn jeu de collection de cartes de l'espace.\n\n<b><color=#FFCD6E>Cr\xE9ation</color></b>\nId\xE9e et cr\xE9ation : Antonin Paille\nProgrammation, images et mod\xE8les 3D : avec l'aide de Claude (Anthropic)\nMoteur de jeu : Unity 6 \u2014 mod\xE8le 3D du booster : Blender\nSons : tous fabriqu\xE9s par le jeu lui-m\xEAme\nPolice du logo : Bahnschrift (Microsoft)\n\n<b><color=#FFCD6E>Donn\xE9es et photos</color></b>\nInformations des cartes : Wikidata et Wikip\xE9dia (phrases \xE9crites pour le jeu)\nPhotos : NASA, ESA, ESO, JAXA, observatoires et astronomes amateurs, via Wikimedia Commons\nLicences : domaine public, CC0, CC BY et CC BY-SA (creativecommons.org/licenses)\nLes photos n'ont pas \xE9t\xE9 modifi\xE9es, sauf recadrage et r\xE9duction de taille.\n\nCe jeu n'est ni soutenu ni approuv\xE9 par la NASA, l'ESA, l'ESO ou une autre agence spatiale.\n\n<b><color=#FFCD6E>Photos des cartes, album par album</color></b>"
+  m_Text: "<size=44><b><color=#FFCD6E>SUPERNOVA TCG</color></b></size>\nUn jeu de collection de cartes de l'espace.\n\n<b><color=#FFCD6E>Cr\xE9ation</color></b>\nId\xE9e et cr\xE9ation : Antonin Paille\nProgrammation, images et mod\xE8les 3D : avec l'aide de Claude (Anthropic)\nMoteur de jeu : Unity 6 \u2014 mod\xE8le 3D du booster : Blender\nMusique et sons : cr\xE9\xE9s pour le jeu\nPolice du jeu : Chakra Petch (Cadson Demak), licence SIL OFL 1.1\nPolice du logo : Bahnschrift (Microsoft)\n\n<b><color=#FFCD6E>Donn\xE9es et photos</color></b>\nInformations des cartes : Wikidata et Wikip\xE9dia (phrases \xE9crites pour le jeu)\nPhotos : NASA, ESA, ESO, JAXA, observatoires et astronomes amateurs, via Wikimedia Commons\nLicences : domaine public, CC0, CC BY et CC BY-SA\nTexte des licences : creativecommons.org/licenses/by/4.0 et /by-sa/4.0 (changer le num\xE9ro pour les versions 2.0, 2.5 et 3.0)\nPhotos recadr\xE9es et r\xE9duites ; celles en CC BY-SA restent sous la m\xEAme licence.\nPhoto d'origine : commons.wikimedia.org/wiki/File: suivi du nom du fichier, \xE9crit \xE0 la fin de chaque ligne.\n\nCe jeu n'est ni soutenu ni approuv\xE9 par la NASA, l'ESA, l'ESO ou une autre agence spatiale.\n\n<b><color=#FFCD6E>Photos des cartes, album par album</color></b>"
 --- !u!222 &2048164654
 CanvasRenderer:
   m_ObjectHideFlags: 0

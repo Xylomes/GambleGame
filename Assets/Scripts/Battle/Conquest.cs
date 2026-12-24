@@ -79,7 +79,7 @@ public class Conquest
 
     public static readonly ConquestPlace[] AllPlaces =
     {
-        new ConquestPlace { name = "Mars", hint = "Engins et astronautes", photo = "planet:mars", kinds = new[] { 6, 7 } },
+        new ConquestPlace { name = "Mars", hint = SkyMap.PublicBuild ? "Engins spatiaux" : "Engins et astronautes", photo = "planet:mars", kinds = SkyMap.PublicBuild ? new[] { 6 } : new[] { 6, 7 } },
         new ConquestPlace { name = "Système solaire", hint = "Planètes, lunes, astéroïdes et comètes", photo = "planet:saturn", kinds = new[] { 1, 2 } },
         new ConquestPlace { name = "Amas de la Vierge", hint = "Galaxies", photo = "messier:m87", kinds = new[] { 3 } },
         new ConquestPlace { name = "Nuage d'Orion", hint = "Nébuleuses et étoiles", photo = "messier:m42", kinds = new[] { 4, 9 } },

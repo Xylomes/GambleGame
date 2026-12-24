@@ -19,6 +19,7 @@ public class SaveData
     // Les trois tableaux vont ensemble : keys[i] est l'identifiant stable de la carte (ex. "planet:mars").
     // Pendant la partie, counts[id] et prismCounts[id] suivent l'ordre de CardDatabase.All ;
     // au chargement, on les remet dans cet ordre grâce aux clés (ajouter des cartes ne décale donc rien).
+    // Après les cartes du jeu : celles que cette version ne connaît pas (astronautes dans la version publique), gardées telles quelles.
     public string[] keys = new string[0];
     public int[] counts = new int[0];       // exemplaires normaux de chaque carte
     public int[] prismCounts = new int[0];  // exemplaires prismatiques
@@ -80,26 +81,27 @@ public static class Save
         if (data.albumTiers == null) data.albumTiers = new List<ZoneProgress>();
 
         // Remet les exemplaires dans l'ordre actuel des cartes, grâce aux clés
-        int n = CardDatabase.Count;
+        var keys = data.keys ?? new string[0];
+        var unknown = Array.FindAll(keys, k => CardDatabase.ByKey(k) == null);
+        int n = CardDatabase.Count + unknown.Length, extra = CardDatabase.Count;
         var counts = new int[n];
         var prism = new int[n];
         var hyper = new int[n];
         var got = new long[n];
-        var keys = data.keys ?? new string[0];
         for (int i = 0; i < keys.Length; i++)
         {
             var card = CardDatabase.ByKey(keys[i]);
-            if (card == null) continue; // carte qui n'existe plus : ignorée
-            if (data.counts != null && i < data.counts.Length) counts[card.id] = data.counts[i];
-            if (data.prismCounts != null && i < data.prismCounts.Length) prism[card.id] = data.prismCounts[i];
-            if (data.hyperCounts != null && i < data.hyperCounts.Length) hyper[card.id] = data.hyperCounts[i];
-            if (data.gotAt != null && i < data.gotAt.Length) got[card.id] = data.gotAt[i];
+            int id = card != null ? card.id : extra++;
+            if (data.counts != null && i < data.counts.Length) counts[id] = data.counts[i];
+            if (data.prismCounts != null && i < data.prismCounts.Length) prism[id] = data.prismCounts[i];
+            if (data.hyperCounts != null && i < data.hyperCounts.Length) hyper[id] = data.hyperCounts[i];
+            if (data.gotAt != null && i < data.gotAt.Length) got[id] = data.gotAt[i];
         }
         data.counts = counts;
         data.prismCounts = prism;
         data.hyperCounts = hyper;
         data.gotAt = got;
-        data.keys = CurrentKeys();
+        data.keys = CurrentKeys(unknown);
         if (data.tutorialVersion < Tutorial.Version)
         {
             data.tutorial = Tutorial.Renumber(data.tutorial, data);
@@ -115,16 +117,16 @@ public static class Save
         catch (ArgumentException) { Debug.LogWarning("Sauvegarde illisible"); return null; }
     }
 
-    static string[] CurrentKeys()
+    static string[] CurrentKeys(string[] unknown)
     {
-        var k = new string[CardDatabase.Count];
-        for (int i = 0; i < k.Length; i++) k[i] = CardDatabase.All[i].key;
+        var k = new string[CardDatabase.Count + unknown.Length];
+        for (int i = 0; i < CardDatabase.Count; i++) k[i] = CardDatabase.All[i].key;
+        unknown.CopyTo(k, CardDatabase.Count);
         return k;
     }
 
     public static void Write()
     {
-        Data.keys = CurrentKeys();
         PlayerPrefs.SetString(Key, JsonUtility.ToJson(Data));
         PlayerPrefs.Save();
     }
@@ -239,7 +241,7 @@ public static class Save
     // Nombre de cartes différentes possédées en version Hyper (0 = l'album HYPER est encore secret)
     public static int UniqueHyper
     {
-        get { int k = 0; foreach (var c in Data.hyperCounts) if (c > 0) k++; return k; }
+        get { int k = 0; for (int i = 0; i < CardDatabase.Count; i++) if (OwnsHyper(i)) k++; return k; }
     }
 
     public static int UniqueOwned

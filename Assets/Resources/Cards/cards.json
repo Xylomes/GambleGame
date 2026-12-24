@@ -1020,7 +1020,7 @@
    ],
    "photo": "moon_tethys",
    "credit": "NASA/JPL-Caltech/Space Science Institute",
-   "license": "",
+   "license": "Attribution",
    "source": "https://commons.wikimedia.org/wiki/File:PIA18317-SaturnMoon-Tethys-Cassini-20150411.jpg",
    "ratio": 1.0
   },
@@ -1143,7 +1143,7 @@
     }
    ],
    "photo": "moon_epimetheus",
-   "credit": "",
+   "credit": "NASA / JPL (Cassini)",
    "license": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Epimetheus.jpg",
    "ratio": 0.9384
@@ -2321,10 +2321,10 @@
     }
    ],
    "photo": "comet_mcnaught",
-   "credit": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Canon 17-40mm f/4 L",
-   "license": "GFDL 1.2",
-   "source": "https://commons.wikimedia.org/wiki/File:Comet%20P1%20McNaught02%20-%2023-01-07.jpg",
-   "ratio": 1.4988
+   "credit": "ESO",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Comet%20McNaught%20-%20Eso0705g.jpg",
+   "ratio": 1.6
   },
   {
    "key": "comet:neowise",
@@ -5173,10 +5173,10 @@
     }
    ],
    "photo": "star_achernar",
-   "credit": "Roberto Mura",
-   "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Achernar%20DSS.png",
-   "ratio": 1.598
+   "credit": "Atlas Image courtesy of 2MASS / UMass / IPAC-Caltech / NASA / NSF ; HiPS : CDS, Strasbourg",
+   "license": "ODbL 1.0 (opendatacommons.org/licenses/odbl/1-0)",
+   "source": "https://alasky.cds.unistra.fr/2MASS/Color/",
+   "ratio": 1.6
   },
   {
    "key": "star:acrux",
@@ -5297,10 +5297,10 @@
     }
    ],
    "photo": "star_aldebaran",
-   "credit": "Roberto Mura",
-   "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Aldebaran%20DSS.png",
-   "ratio": 1.671
+   "credit": "Christoph Becker",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Aldebaran%20ISO%20500%2018Fits%20a10s%20Antila%20Triband%20SQM%2019.2%20Bortle8%20Kopie.png",
+   "ratio": 1.5
   },
   {
    "key": "star:alioth",
@@ -5328,10 +5328,10 @@
     }
    ],
    "photo": "star_alioth",
-   "credit": "Roberto Mura",
-   "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Alioth%20DSS.png",
-   "ratio": 1.7181
+   "credit": "Atlas Image courtesy of 2MASS / UMass / IPAC-Caltech / NASA / NSF ; HiPS : CDS, Strasbourg",
+   "license": "ODbL 1.0 (opendatacommons.org/licenses/odbl/1-0)",
+   "source": "https://alasky.cds.unistra.fr/2MASS/Color/",
+   "ratio": 1.6
   },
   {
    "key": "star:alkaid",
@@ -5390,10 +5390,10 @@
     }
    ],
    "photo": "star_alnilam",
-   "credit": "Roberto Mura",
-   "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Alnilam%20DSS.png",
-   "ratio": 1.641
+   "credit": "Rogelio Bernal Andreo",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Orion%20Head%20to%20Toe.jpg",
+   "ratio": 1.5
   },
   {
    "key": "star:alnitak",
@@ -5545,10 +5545,10 @@
     }
    ],
    "photo": "star_arcturus",
-   "credit": "Roberto Mura",
-   "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Arcturus%20DSS.png",
-   "ratio": 1.6516
+   "credit": "Minnastronomer",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Arcturus%20June%209%202025.png",
+   "ratio": 1.0
   },
   {
    "key": "star:bellatrix",
@@ -5576,10 +5576,10 @@
     }
    ],
    "photo": "star_bellatrix",
-   "credit": "Roberto Mura",
-   "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Bellatrix%20DSS.png",
-   "ratio": 1.5822
+   "credit": "Giuseppe Donatiello",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Betelgeuse%2C%20Meissa%20and%20Bellatrix%20%2B%20Sh2-264%20%2849585550916%29.jpg",
+   "ratio": 1.6
   },
   {
    "key": "star:betelgeuse",
@@ -5669,10 +5669,10 @@
     }
    ],
    "photo": "star_capella",
-   "credit": "Roberto Mura",
-   "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Capella%20DSS.png",
-   "ratio": 1.6754
+   "credit": "cafuego",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Comet%2021P%20and%20Capella.jpg",
+   "ratio": 1.5
   },
   {
    "key": "star:castor",
@@ -5700,10 +5700,10 @@
     }
    ],
    "photo": "star_castor",
-   "credit": "Roberto Mura",
-   "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Castor%20DSS.png",
-   "ratio": 1.6121
+   "credit": "Atlas Image courtesy of 2MASS / UMass / IPAC-Caltech / NASA / NSF ; HiPS : CDS, Strasbourg",
+   "license": "ODbL 1.0 (opendatacommons.org/licenses/odbl/1-0)",
+   "source": "https://alasky.cds.unistra.fr/2MASS/Color/",
+   "ratio": 1.6
   },
   {
    "key": "star:deneb",
@@ -5731,10 +5731,10 @@
     }
    ],
    "photo": "star_deneb",
-   "credit": "Roberto Mura",
-   "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Deneb%20DSS.png",
-   "ratio": 1.6141
+   "credit": "Giuseppe Donatiello",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%207000%20-%20IC%205070%20-%20Deneb%20%28Alpha%20Cygni%29%20-%20Flickr%20-%20gjdonatiello.jpg",
+   "ratio": 1.599
   },
   {
    "key": "star:epsilon-eridani",
@@ -6103,10 +6103,10 @@
     }
    ],
    "photo": "star_mintaka",
-   "credit": "Roberto Mura",
-   "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Mintaka%20DSS.png",
-   "ratio": 1.6368
+   "credit": "Atlas Image courtesy of 2MASS / UMass / IPAC-Caltech / NASA / NSF ; HiPS : CDS, Strasbourg",
+   "license": "ODbL 1.0 (opendatacommons.org/licenses/odbl/1-0)",
+   "source": "https://alasky.cds.unistra.fr/2MASS/Color/",
+   "ratio": 1.6
   },
   {
    "key": "star:mira",
@@ -6320,10 +6320,10 @@
     }
    ],
    "photo": "star_regulus",
-   "credit": "Roberto Mura",
-   "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Regulus%20DSS.png",
-   "ratio": 1.6474
+   "credit": "Giuseppe Donatiello",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Regulus%20and%20Leo%20I%20dwarf%20%28Giuseppe%20Donatiello%29.jpg",
+   "ratio": 0.9461
   },
   {
    "key": "star:rho-cas",
@@ -6475,10 +6475,10 @@
     }
    ],
    "photo": "star_spica",
-   "credit": "Roberto Mura",
-   "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Spica%20DSS.png",
-   "ratio": 1.6559
+   "credit": "Atlas Image courtesy of 2MASS / UMass / IPAC-Caltech / NASA / NSF ; HiPS : CDS, Strasbourg",
+   "license": "ODbL 1.0 (opendatacommons.org/licenses/odbl/1-0)",
+   "source": "https://alasky.cds.unistra.fr/2MASS/Color/",
+   "ratio": 1.6
   },
   {
    "key": "star:thuban",
@@ -6537,10 +6537,10 @@
     }
    ],
    "photo": "star_uy-scuti",
-   "credit": "ESO/Digitized Sky Survey 2",
-   "license": "CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:UY%20Scuti%20zoomed%20in%2C%20DSS2%20survey%2C%202003.png",
-   "ratio": 1.4307
+   "credit": "Atlas Image courtesy of 2MASS / UMass / IPAC-Caltech / NASA / NSF ; HiPS : CDS, Strasbourg",
+   "license": "ODbL 1.0 (opendatacommons.org/licenses/odbl/1-0)",
+   "source": "https://alasky.cds.unistra.fr/2MASS/Color/",
+   "ratio": 1.6
   },
   {
    "key": "star:v838-mon",
@@ -6599,10 +6599,10 @@
     }
    ],
    "photo": "star_vega",
-   "credit": "Roberto Mura",
-   "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Vega%20DSS.png",
-   "ratio": 1.4056
+   "credit": "NASA/JPL-Caltech/K. Su (University of Arizona)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Debris%20Disk%20Around%20Vega.jpg",
+   "ratio": 1.0
   },
   {
    "key": "star:vy-cma",
@@ -7009,7 +7009,7 @@
     }
    ],
    "photo": "messier_m11",
-   "credit": "",
+   "credit": "NASA",
    "license": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Messier11.jpg",
    "ratio": 1.3333
@@ -7268,7 +7268,7 @@
     }
    ],
    "photo": "messier_m20",
-   "credit": "",
+   "credit": "Jeff Hester (Arizona State University), Palomar",
    "license": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Trifid.nebula.arp.750pix.jpg",
    "ratio": 1.0
@@ -7604,7 +7604,7 @@
     }
    ],
    "photo": "messier_m32",
-   "credit": "",
+   "credit": "2MASS / UMass / IPAC-Caltech / NASA / NSF",
    "license": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:M32.jpg",
    "ratio": 1.0
@@ -7743,7 +7743,7 @@
     }
    ],
    "photo": "messier_m37",
-   "credit": "",
+   "credit": "Ole Nielsen",
    "license": "CC BY-SA 2.5",
    "source": "https://commons.wikimedia.org/wiki/File:M37a.jpg",
    "ratio": 1.264
@@ -7770,7 +7770,7 @@
     }
    ],
    "photo": "messier_m38",
-   "credit": "",
+   "credit": "Ole Nielsen",
    "license": "CC BY-SA 2.5",
    "source": "https://commons.wikimedia.org/wiki/File:M38a.jpg",
    "ratio": 1.3177
@@ -7851,7 +7851,7 @@
     }
    ],
    "photo": "messier_m41",
-   "credit": "Two Micron All Sky Survey (2MASS), a joint project of the University of Massachusetts and the Infrared Processing and Analysis Center/California Institute of Technology, funded by the National Aeronau",
+   "credit": "Two Micron All Sky Survey (2MASS), a joint project of the University of Massachusetts and the Infrared Processing and Analysis Center/California Institute of Technology, funded by the National Aeronautics and Space Administration and the National Science Foundation.",
    "license": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Messier%20041%202MASS.jpg",
    "ratio": 0.7472
@@ -7909,7 +7909,7 @@
     }
    ],
    "photo": "messier_m43",
-   "credit": "Rochus Hess",
+   "credit": "Rochus Hess, members.aon.at/astrofotografie",
    "license": "Attribution",
    "source": "https://commons.wikimedia.org/wiki/File:Messier-42-10.12.2004-filtered.jpeg",
    "ratio": 1.4482
@@ -8025,7 +8025,7 @@
     }
    ],
    "photo": "messier_m47",
-   "credit": "Two Micron All Sky Survey (2MASS), a joint project of the University of Massachusetts and the Infrared Processing and Analysis Center/California Institute of Technology, funded by the National Aeronau",
+   "credit": "Two Micron All Sky Survey (2MASS), a joint project of the University of Massachusetts and the Infrared Processing and Analysis Center/California Institute of Technology, funded by the National Aeronautics and Space Administration and the National Science Foundation.",
    "license": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Messier%20047%202MASS.jpg",
    "ratio": 0.993
@@ -8164,7 +8164,7 @@
     }
    ],
    "photo": "messier_m52",
-   "credit": "",
+   "credit": "2MASS / UMass / IPAC-Caltech / NASA / NSF",
    "license": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:M52atlas.jpg",
    "ratio": 0.8024
@@ -8245,7 +8245,7 @@
     }
    ],
    "photo": "messier_m55",
-   "credit": "",
+   "credit": "NASA",
    "license": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:M55.jpg",
    "ratio": 1.0096
@@ -8411,7 +8411,7 @@
     }
    ],
    "photo": "messier_m61",
-   "credit": "No machine-readable author provided. Med assumed (based on copyright claims).",
+   "credit": "Médéric Boquien, NASA / JPL-Caltech (Spitzer)",
    "license": "CC BY 2.5",
    "source": "https://commons.wikimedia.org/wiki/File:M61%203.6%205.8%208.0%20microns%20spitzer.png",
    "ratio": 1.0649
@@ -8766,7 +8766,7 @@
     }
    ],
    "photo": "messier_m74",
-   "credit": "No machine-readable author provided. Med assumed (based on copyright claims).",
+   "credit": "Médéric Boquien, NASA / JPL-Caltech (Spitzer)",
    "license": "CC BY 2.5",
    "source": "https://commons.wikimedia.org/wiki/File:M74%203.6%205.8%208.0%20microns%20spitzer.png",
    "ratio": 1.046
@@ -9519,7 +9519,7 @@
     }
    ],
    "photo": "messier_m101",
-   "credit": "Credit: Image: European Space Agency & NASA Acknowledgements: Project Investigators for the original Hubble data: K.D. Kuntz (GSFC), F. Bresolin (University of Hawaii), J. Trauger (JPL), J. Mould (NOA",
+   "credit": "Credit: Image: European Space Agency & NASA Acknowledgements: Project Investigators for the original Hubble data: K.D. Kuntz (GSFC), F. Bresolin (University of Hawaii), J. Trauger (JPL), J. Mould (NOAO), and Y.-H. Chu (University of Illinois, Urbana) Image processing: Davide De Martin (ESA/Hubble) CFHT image: Canada-France-Hawaii Telescope/J.-C. Cuillandre/Coelum NOAO image: George Jacoby, Bruce Bohannan, Mark Hanna/NOAO/AURA/NSF",
    "license": "CC BY 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:M101%20hires%20STScI-PRC2006-10a.jpg",
    "ratio": 1.2787
@@ -10014,10 +10014,10 @@
     }
    ],
    "photo": "caldwell_c8",
-   "credit": "Donald Pelletier",
+   "credit": "PanSTARRS & Melina Thévenot",
    "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:NGC%200559%20DSS.jpg",
-   "ratio": 1.3181
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%20559%20PanSTARRS.jpg",
+   "ratio": 1.0
   },
   {
    "key": "caldwell:c9",
@@ -10138,7 +10138,7 @@
     }
    ],
    "photo": "caldwell_c12",
-   "credit": "Credit: Simon Driver (St. Andrews).",
+   "credit": "Isaac Newton Group of Telescopes, La Palma / Simon Driver (St. Andrews)",
    "license": "Attribution",
    "source": "https://commons.wikimedia.org/wiki/File:FireworksGalaxis-Ngc6946.jpg",
    "ratio": 0.7416
@@ -10231,7 +10231,7 @@
     }
    ],
    "photo": "caldwell_c15",
-   "credit": "Bruce Balick (University of Washington), Jason Alexander (University of Washington), Arsen Hajian (U.S. Naval Observatory), Yervant Terzian (Cornell University), Mario Perinotto (University of Florenc",
+   "credit": "Bruce Balick (University of Washington), Jason Alexander (University of Washington), Arsen Hajian (U.S. Naval Observatory), Yervant Terzian (Cornell University), Mario Perinotto (University of Florence, Italy), Patrizio Patriarchi (Arcetri Observatory, Italy) and NASA",
    "license": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:NGC%206826HSTFull.jpg",
    "ratio": 1.0
@@ -10913,10 +10913,10 @@
     }
    ],
    "photo": "caldwell_c37",
-   "credit": "Roberto Mura",
-   "license": "CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:NGC%206885%20large.png",
-   "ratio": 1.2318
+   "credit": "Atlas Image courtesy of 2MASS / UMass / IPAC-Caltech / NASA / NSF ; HiPS : CDS, Strasbourg",
+   "license": "ODbL 1.0 (opendatacommons.org/licenses/odbl/1-0)",
+   "source": "https://alasky.cds.unistra.fr/2MASS/Color/",
+   "ratio": 1.6
   },
   {
    "key": "caldwell:c38",
@@ -11378,7 +11378,7 @@
     }
    ],
    "photo": "caldwell_c52",
-   "credit": "Own work",
+   "credit": "Fabian RRRR, NASA / ESA Hubble Legacy Archive",
    "license": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:NGC%204697%20HST%2010003%20R850%20B475.png",
    "ratio": 1.6
@@ -12060,7 +12060,7 @@
     }
    ],
    "photo": "caldwell_c74",
-   "credit": "Image: National Aeronautics and Space Administration (a U.S. federal government agency; https://www.nasa.gov/) European space agency (https://www.esa.int/), Canadian Space Agency (https://www.asc-csa.",
+   "credit": "Image: National Aeronautics and Space Administration (a U.S. federal government agency; https://www.nasa.gov/) European space agency (https://www.esa.int/), Canadian Space Agency (https://www.asc-csa.gc.ca/eng/) Space Telescope Science Institute (https://www.stsci.edu/, science operations center for the Hubble Space Telescope)",
    "license": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Southern%20Ring%20Nebula%20by%20Webb%20Telescope%20%282022%29.jpg",
    "ratio": 1.0738
@@ -12370,7 +12370,7 @@
     }
    ],
    "photo": "caldwell_c84",
-   "credit": "Own work",
+   "credit": "Fabian RRRR, NASA / ESA Hubble Legacy Archive",
    "license": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:NGC%205286%20hlsp%20acsggct%20hst%20acs-wfc%20R606%20hst%2013297%20B336.png",
    "ratio": 1.0
@@ -12494,10 +12494,10 @@
     }
    ],
    "photo": "caldwell_c88",
-   "credit": "Roberto Mura",
-   "license": "CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:NGC%205823.png",
-   "ratio": 1.2376
+   "credit": "Legacy Surveys / D. Lang (Perimeter Institute) & Meli thev",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NGC%205823%20DECaPS%20DR2.jpg",
+   "ratio": 1.0
   },
   {
    "key": "caldwell:c89",
@@ -12804,10 +12804,10 @@
     }
    ],
    "photo": "caldwell_c98",
-   "credit": "Roberto Mura",
-   "license": "CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:NGC%204609%20large.png",
-   "ratio": 1.2011
+   "credit": "Atlas Image courtesy of 2MASS / UMass / IPAC-Caltech / NASA / NSF ; HiPS : CDS, Strasbourg",
+   "license": "ODbL 1.0 (opendatacommons.org/licenses/odbl/1-0)",
+   "source": "https://alasky.cds.unistra.fr/2MASS/Color/",
+   "ratio": 1.6
   },
   {
    "key": "caldwell:c99",
@@ -13234,10 +13234,10 @@
     }
    ],
    "photo": "ngc_292",
-   "credit": "Akira Fujii",
-   "license": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Globular%20cluster%2047%20Tucanae%20and%20the%20Small%20Magellanic%20Cloud%20%28ground-based%20image%29%20%28heic0616e%29.jpg",
-   "ratio": 1.0
+   "credit": "ESO/VISTA VMC",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:VISTA%E2%80%99s%20view%20of%20the%20Small%20Magellanic%20Cloud.jpg",
+   "ratio": 1.1297
   },
   {
    "key": "ngc:346",
@@ -13713,7 +13713,7 @@
     }
    ],
    "photo": "ngc_1514",
-   "credit": "International Gemini Observatory/NOIRLab/NSF/AURA Image Processing: J. Miller & M. Rodriguez (International Gemini Observatory/NSF NOIRLab), T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), D",
+   "credit": "International Gemini Observatory/NOIRLab/NSF/AURA Image Processing: J. Miller & M. Rodriguez (International Gemini Observatory/NSF NOIRLab), T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), D. de Martin & M. Zamani (NSF NOIRLab)",
    "license": "CC BY 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:NGC%201514-%20The%20Crystal%20Ball%20Nebula%20%28noirlab2613a%29.jpg",
    "ratio": 1.3035
@@ -13995,7 +13995,7 @@
     }
    ],
    "photo": "ngc_2022",
-   "credit": "",
+   "credit": "NASA / ESA Hubble",
    "license": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:NGC2022.jpg",
    "ratio": 0.924
@@ -14675,7 +14675,7 @@
     }
    ],
    "photo": "ngc_3324",
-   "credit": "Image: National Aeronautics and Space Administration (a U.S. federal government agency; https://www.nasa.gov/) European space agency (https://www.esa.int/), Canadian Space Agency (https://www.asc-csa.",
+   "credit": "Image: National Aeronautics and Space Administration (a U.S. federal government agency; https://www.nasa.gov/) European space agency (https://www.esa.int/), Canadian Space Agency (https://www.asc-csa.gc.ca/eng/) Space Telescope Science Institute (https://www.stsci.edu/, science operations center for the Hubble Space Telescope)",
    "license": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Cosmic%20Cliffs%20in%20the%20Carina%20Nebula%20-%20left.png",
    "ratio": 0.8631
@@ -15031,7 +15031,7 @@
     }
    ],
    "photo": "ngc_4676",
-   "credit": "NASA, H. Ford (JHU), G. Illingworth (UCSC/LO), M.Clampin (STScI), G. Hartig (STScI), the ACS Science Team, and ESA. . The ACS Science Team: H. Ford, G. Illingworth, M. Clampin, G. Hartig, T. Allen, K.",
+   "credit": "NASA, H. Ford (JHU), G. Illingworth (UCSC/LO), M.Clampin (STScI), G. Hartig (STScI), the ACS Science Team, and ESA. . The ACS Science Team: H. Ford, G. Illingworth, M. Clampin, G. Hartig, T. Allen, K. Anderson, F. Bartko, N. Benitez, J. Blakeslee, R. Bouwens, T. Broadhurst, R. Brown, C. Burrows, D. Campbell, E. Cheng, N. Cross, P. Feldman, M. Franx, D. Golimowski, C. Gronwall, R. Kimble, J. Krist, M. Lesser, D. Magee, A. Martel, W. J. McCann, G. Meurer, G. Miley, M. Postman, P. Rosati, M. Sirianni, W. Sparks, P. Sullivan, H. Tran, Z. Tsvetanov, R. White, and R. Woodruff.",
    "license": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:The%20Mice-NGC%204676%20%28ACS%20Full%20Field%20Image%29%20%28heic0206h%29.jpg",
    "ratio": 1.0398
@@ -16028,7 +16028,7 @@
     }
    ],
    "photo": "ngc_7714",
-   "credit": "Own work",
+   "credit": "Fabian RRRR, NASA / ESA Hubble Legacy Archive",
    "license": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Ngc7714-hst-R814G555B380.jpg",
    "ratio": 1.5006
@@ -16175,7 +16175,7 @@
     }
    ],
    "photo": "explo_sputnik-1",
-   "credit": "",
+   "credit": "HPH (Wikimedia Commons)",
    "license": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Sputnik.jpg",
    "ratio": 1.3278
@@ -16299,10 +16299,10 @@
     }
    ],
    "photo": "explo_apollo-8",
-   "credit": "NASA",
+   "credit": "NASA/Bill Anders",
    "license": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Apollo%208%20Crewmembers%20-%20GPN-2000-001125.jpg",
-   "ratio": 0.7862
+   "source": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg",
+   "ratio": 1.0
   },
   {
    "key": "explo:apollo-11",
@@ -16330,10 +16330,10 @@
     }
    ],
    "photo": "explo_apollo-11",
-   "credit": "NASA",
+   "credit": "NASA; restored by Michel Vuijlsteke",
    "license": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Apollo%2011%20Crew.jpg",
-   "ratio": 1.2724
+   "source": "https://commons.wikimedia.org/wiki/File:Apollo%2011%20Launch2.jpg",
+   "ratio": 0.8
   },
   {
    "key": "explo:apollo-13",
@@ -16361,10 +16361,10 @@
     }
    ],
    "photo": "explo_apollo-13",
-   "credit": "NASA",
-   "license": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Apollo%2013%20Prime%20Crew.jpg",
-   "ratio": 1.1874
+   "credit": "NASA / Kevin M. Gill",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Apollo%2013%20-%20Damaged%20Service%20Module%20%2846943243961%29.jpg",
+   "ratio": 1.25
   },
   {
    "key": "explo:apollo-lm",
@@ -16593,10 +16593,10 @@
     }
    ],
    "photo": "explo_shenzhou-5",
-   "credit": "中国新闻社",
-   "license": "CC BY 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Shenzhou%205%20in%20space%20Yang%20Liwei.png",
-   "ratio": 1.7778
+   "credit": "Shujianyang",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Shenzhou-5%20return%20capsule%20at%20NMC.jpg",
+   "ratio": 0.75
   },
   {
    "key": "explo:salyut-1",
@@ -17751,7 +17751,7 @@
     }
    ],
    "photo": "explo_ulysses",
-   "credit": "",
+   "credit": "NASA / JPL",
    "license": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Ulysses%20spacecraft.jpg",
    "ratio": 1.238
@@ -17937,7 +17937,7 @@
     }
    ],
    "photo": "explo_dawn",
-   "credit": "",
+   "credit": "NASA / JPL",
    "license": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Dawn%20Flight%20Configuration%202.jpg",
    "ratio": 1.3075
@@ -18430,7 +18430,7 @@
    ],
    "photo": "explo_perseverance",
    "credit": "NASA/JPL-Caltech",
-   "license": "",
+   "license": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:PIA23499-Mars2020Rover-FirstTestDrive-20191217a.jpg",
    "ratio": 1.5006
   },

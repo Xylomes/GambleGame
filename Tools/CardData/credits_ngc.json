@@ -24,13 +24,13 @@
  {
   "key": "ngc:292",
   "photo": "ngc_292.jpg",
-  "file": "Globular cluster 47 Tucanae and the Small Magellanic Cloud (ground-based image) (heic0616e).jpg",
-  "license": "Public domain",
-  "artist": "Akira Fujii",
-  "credit": "Globular cluster 47 Tucanae and the Small Magellanic Cloud (ground-based image)",
-  "source": "https://commons.wikimedia.org/wiki/File:Globular%20cluster%2047%20Tucanae%20and%20the%20Small%20Magellanic%20Cloud%20%28ground-based%20image%29%20%28heic0616e%29.jpg",
-  "w": 2948,
-  "h": 2948
+  "file": "VISTA’s view of the Small Magellanic Cloud.jpg",
+  "license": "CC BY 4.0",
+  "artist": "ESO/VISTA VMC",
+  "credit": "https://www.eso.org/public/images/eso1714a/",
+  "source": "https://commons.wikimedia.org/wiki/File:VISTA%E2%80%99s%20view%20of%20the%20Small%20Magellanic%20Cloud.jpg",
+  "w": 1280,
+  "h": 1133
  },
  {
   "key": "ngc:346",

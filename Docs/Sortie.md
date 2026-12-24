@@ -1,0 +1,51 @@
+# Sortie publique
+
+Audit du 24/12/2026 (remplace la décision du 10/12/2026 « le jeu ne sera pas publié »). Ce n'est pas un avis juridique.
+
+## Droits : bilan
+| Élément | État |
+|---|---|
+| Sons (33) et musique | ✅ fabriqués par nos scripts (`Tools/Sons/make.py`, `Tools/Music/make_music.py`) |
+| Police Chakra Petch | ✅ SIL OFL 1.1 (`Assets/Art/UI/ChakraPetch-OFL.txt`), citée dans les crédits |
+| Bahnschrift (logo, sachets) | ✅ dans des images seulement : Microsoft permet les logos ; ne jamais mettre le fichier de police dans le jeu |
+| Icônes, drapeaux, tour, booster, effets | ✅ dessinés par nos scripts ou dans Blender |
+| Photos des sachets, de l'icône, des fonds | ✅ domaine public ou CC BY, sauf le fond Constellations (CC BY-SA) ; le sachet Astronautes (McCandless) est absent de la version publique |
+| 664 photos de cartes | ✅ aucune licence « non commercial » ou « sans modification » ; 24 remplacées le 24/12/2026 |
+
+Licences relues une par une sur Wikimedia Commons (API) le 24/12/2026.
+
+### Photos remplacées (24, le 24/12/2026)
+- **Pourquoi** : 15 venaient du relevé DSS ([usage commercial interdit sans autorisation](https://gsss.stsci.edu/zzzoldwebsite/dss/data_use.html), même si Wikimedia les dit libres), 3 du logiciel Stellarium, 1 était en GFDL 1.2 (McNaught), 1 d'origine douteuse (`ngc:292`), et 4 montraient le visage d'astronautes (`apollo-8`, `apollo-11`, `apollo-13`, `shenzhou-5`).
+- **16 viennent de Wikimedia Commons** : domaine public, CC0, CC BY ou CC BY-SA. Vérifier la description, pas seulement la licence : certaines photos « CC0 » reprennent le DSS.
+- **8 viennent du relevé 2MASS** (service hips2fits du CDS, `CDS/P/2MASS/color`) : `achernar`, `alioth`, `castor`, `mintaka`, `spica`, `uy-scuti`, `c37`, `c98`. Images du CDS sous licence ODbL 1.0 (usage commercial permis, source à citer) ; la galerie 2MASS se dit dans le domaine public, mais ses pages ne parlent pas d'usage commercial.
+- Les images DSS publiées par l'ESO, l'ESA ou NOIRLab eux-mêmes en CC BY (Bételgeuse, Acrux…) sont gardées.
+
+### Sources peu sûres, dans la version normale seulement
+`astronaut:gagarin` (photo TASS), `astronaut:titov` (auteur inconnu), `astronaut:savitskaya` (origine soviétique, mise en ligne par un tiers).
+
+### Astronautes : retirés de la version publique
+Décision de l'utilisateur (24/12/2026) : pas d'astronautes dans la version publique, **mais on les garde dans le jeu normal**. Raison :
+Une photo libre ne donne pas le droit à l'image de la personne.
+- **28 vivants** : tereshkova, aldrin, duke, schmitt, savitskaya, chretien, bluford, merbold, musgrave, sharma, krikalev, jemison, eileen-collins, hadfield, haignere, wakata, scott-kelly, tito, whitson, yang-liwei, wang-yaping, cristoforetti, gerst, peake, pesquet, koch, hurley, isaacman. En France il faut leur accord, même célèbres.
+- **18 décédés** : moins risqué en France, mais la NASA rappelle que les héritiers peuvent garder des droits.
+- **NASA** (https://www.nasa.gov/nasa-brand-center/images-and-media/) : nom et image des employés actuels interdits sur un produit commercial ; ne pas laisser croire à un soutien de la NASA ; logo interdit sans accord (il apparaît sur des combinaisons et des engins : ne pas le mettre dans l'icône ni les images de la boutique).
+- Il reste des noms dans des phrases (Gagarine sur Vostok 1, Yang Liwei sur Shenzhou 5) : des faits historiques, sans photo. Les fiches des 46 astronautes restent en texte dans `cards.json` à l'intérieur de l'APK publique, jamais affichées.
+
+### CC BY-SA (215 cartes, dont les 88 constellations)
+Autorisé dans un jeu vendu si les crédits sont complets. Les photos recadrées restent sous leur licence. Le reste du jeu n'est normalement pas concerné, mais Creative Commons n'a pas de règle claire pour les jeux.
+
+## Fait le 24/12/2026
+- Écran Crédits : auteur, licence et fichier d'origine pour les 664 photos (`CREDIT_FIX` dans `build_cards.py` complète ce que Commons ne donne pas ; le script s'arrête si une photo n'a pas de crédit), police, musique, liens des licences, 6 langues.
+- **Version publique** : menu Unity « Supernova TCG > Fabriquer l'APK publique » (`Assets/Editor/PublicBuild.cs`, voir Architecture). Sans triche, sans astronautes (618 cartes, 7 albums), avec Conquête à la place de l'ancien combat.
+
+## Reste à faire
+1. Essayer l'APK publique sur téléphone (`APK/Publique/`).
+2. **Identifiant Android** : `com.DefaultCompany.SupernovaTCG` devient définitif à la première publication. En changer = une autre application pour les testeurs (passer leur partie avec « Sauvegarder ma partie »). Changer aussi `companyName` : ça déplace les PlayerPrefs de l'éditeur, copier la sauvegarde avant.
+3. **Clé de signature** : aujourd'hui clé de test. L'utilisateur crée la clé et garde le mot de passe (jamais dans git).
+4. Fabriquer un **AAB** (`buildAppBundle`, à ajouter à `PublicBuild`), `bundleVersionCode` +1 à chaque envoi, Android 16 (API 36) minimum : l'APK actuelle vise déjà 36.
+5. **Règles de confidentialité** : page web publique obligatoire + lien dans le jeu, même sans collecte. Le jeu n'a aucun code réseau, mais l'APK demande la permission INTERNET : trouver pourquoi, et vérifier ce que Unity envoie, avant d'écrire « aucune donnée ».
+6. **Compte Google Play** : 25 $, 18 ans minimum, pièce d'identité ; nom légal et adresse affichés. Compte personnel : 12 testeurs pendant 14 jours d'affilée avant la sortie.
+7. Formulaires : sécurité des données, classification du contenu, public visé, publicités. Les chances des boosters ne sont exigées que s'ils s'achètent.
+8. Relire les traductions et les textes écrits de mémoire, vérifier le nom « Supernova TCG » dans les bases de marques (INPI, EUIPO) : une recherche web rapide n'a rien trouvé d'identique.
+
+Sources Google : [niveau d'API](https://support.google.com/googleplay/android-developer/answer/11926878), [test fermé](https://support.google.com/googleplay/android-developer/answer/14151465), [confidentialité](https://support.google.com/googleplay/android-developer/answer/9859455), [identifiant](https://support.google.com/googleplay/android-developer/answer/9859152).

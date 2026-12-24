@@ -25,12 +25,20 @@ public static class SkyMap
 #else
     public static readonly bool FriendBuild = false;
 #endif
-    public static int CardsToUnlock => FriendBuild ? Conquest.DeckSize : 50;   // cartes différentes à posséder pour pouvoir jouer au combat (demande de l'utilisateur)
+    // Version publique (24/12/2026, voir Docs/Sortie.md) : pas de cheat mode, pas d'astronautes (droit à l'image), et Conquête à la place de l'ancien combat.
+    // VERSION_PUBLIQUE est ajouté seulement par Assets/Editor/PublicBuild.cs : le jeu normal ne change pas.
+#if VERSION_PUBLIQUE
+    public static readonly bool PublicBuild = true;
+#else
+    public static readonly bool PublicBuild = false;
+#endif
+    public static bool NewCombat => FriendBuild || PublicBuild;
+    public static int CardsToUnlock => NewCombat ? Conquest.DeckSize : 50;   // cartes différentes à posséder pour pouvoir jouer au combat (demande de l'utilisateur)
     public static bool InProgress => false;   // true = combats fermés (« Work in progress ») ; rouverts le 23/12/2026 en attendant la refonte
-    public static bool Unlocked => !InProgress && !FriendBuild && Save.UniqueOwned >= CardsToUnlock;
+    public static bool Unlocked => !InProgress && !NewCombat && Save.UniqueOwned >= CardsToUnlock;
     // Essai de refonte « Conquête », caché : en cheat mode, la commande /combat <mot de passe> met ce combat à la place de l'ancien (et inversement)
     const string ConquestPref = "conquest_on";
-    public static bool ConquestOpen => (FriendBuild || SettingsScreen.CheatMode && PlayerPrefs.GetInt(ConquestPref, 0) == 1) && Save.UniqueOwned >= Conquest.DeckSize;
+    public static bool ConquestOpen => (NewCombat || SettingsScreen.CheatMode && PlayerPrefs.GetInt(ConquestPref, 0) == 1) && Save.UniqueOwned >= Conquest.DeckSize;
     public static bool ToggleConquest() { bool on = PlayerPrefs.GetInt(ConquestPref, 0) == 0; PlayerPrefs.SetInt(ConquestPref, on ? 1 : 0); PlayerPrefs.Save(); return on; }
     static readonly int[] PackLevels = { 3, 6, 9 };   // 1er passage : un booster normal
 

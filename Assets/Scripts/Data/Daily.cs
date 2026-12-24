@@ -38,12 +38,20 @@ public static class Daily
         d.missions = new[]
         {
             OpenPacks,
-            SkyMap.Unlocked && UnityEngine.Random.value < 0.7f ? WinBattles : GetStellar,
-            KindBase + UnityEngine.Random.Range(1, CardDatabase.Kinds.Length),
+            (SkyMap.Unlocked || SkyMap.ConquestOpen) && UnityEngine.Random.value < 0.7f ? WinBattles : GetStellar,
+            KindBase + RandomKind(),
         };
         d.missionProgress = new int[MissionCount];
         d.missionTaken = new bool[MissionCount];
         Save.Write();
+    }
+
+    // Un type de carte qui existe dans cette version du jeu (pas d'astronautes dans la version publique)
+    static int RandomKind()
+    {
+        int k;
+        do k = UnityEngine.Random.Range(1, CardDatabase.Kinds.Length); while (!CardDatabase.All.Exists(c => c.kind == k));
+        return k;
     }
 
     // ---------- Progression (l'appelant enregistre la sauvegarde) ----------

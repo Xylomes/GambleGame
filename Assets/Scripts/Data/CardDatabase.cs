@@ -44,6 +44,7 @@ public class CardDef
 public static class CardDatabase
 {
     public const string GameName = "SUPERNOVA TCG";
+    public const string Astronauts = "ASTRONAUTES";      // album absent de la version publique
     public const string JsonPath = "Cards/cards";          // dans Resources
     public const string PhotoFolder = "Cards/Photos/";     // dans Resources
 
@@ -70,7 +71,8 @@ public static class CardDatabase
         {
             var file = JsonUtility.FromJson<JsonFile>(asset.text);
             // Chaque carte peut avoir son set ; sinon elle prend le set général du fichier
-            foreach (var j in file.cards) AddFromJson(j, string.IsNullOrEmpty(j.set) ? (file.set ?? GameName) : j.set);
+            foreach (var j in file.cards)
+                if (!SkyMap.PublicBuild || j.set != Astronauts) AddFromJson(j, string.IsNullOrEmpty(j.set) ? (file.set ?? GameName) : j.set);
         }
 
         Translate();

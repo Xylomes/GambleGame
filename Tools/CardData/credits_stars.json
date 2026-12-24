@@ -35,13 +35,13 @@
  {
   "key": "star:vega",
   "photo": "star_vega.png",
-  "file": "Vega DSS.png",
-  "license": "CC BY-SA 4.0",
-  "artist": "Roberto Mura",
-  "credit": "Own work",
-  "source": "https://commons.wikimedia.org/wiki/File:Vega%20DSS.png",
-  "w": 1240,
-  "h": 882
+  "file": "Debris Disk Around Vega.jpg",
+  "license": "Public domain",
+  "artist": "NASA/JPL-Caltech/K. Su (University of Arizona)",
+  "credit": "http://www.spitzer.caltech.edu/images/1359-ssc2005-01a-Tiny-Particles-So-Far-Away",
+  "source": "https://commons.wikimedia.org/wiki/File:Debris%20Disk%20Around%20Vega.jpg",
+  "w": 586,
+  "h": 586
  },
  {
   "key": "star:rigel",
@@ -90,24 +90,24 @@
  {
   "key": "star:aldebaran",
   "photo": "star_aldebaran.png",
-  "file": "Aldebaran DSS.png",
-  "license": "CC BY-SA 4.0",
-  "artist": "Roberto Mura",
-  "credit": "Own work",
-  "source": "https://commons.wikimedia.org/wiki/File:Aldebaran%20DSS.png",
-  "w": 1540,
-  "h": 921
+  "file": "Aldebaran ISO 500 18Fits a10s Antila Triband SQM 19.2 Bortle8 Kopie.png",
+  "license": "CC0",
+  "artist": "Christoph Becker",
+  "credit": "Origin Mark II",
+  "source": "https://commons.wikimedia.org/wiki/File:Aldebaran%20ISO%20500%2018Fits%20a10s%20Antila%20Triband%20SQM%2019.2%20Bortle8%20Kopie.png",
+  "w": 1200,
+  "h": 800
  },
  {
   "key": "star:arcturus",
   "photo": "star_arcturus.png",
-  "file": "Arcturus DSS.png",
-  "license": "CC BY-SA 4.0",
-  "artist": "Roberto Mura",
+  "file": "Arcturus June 9 2025.png",
+  "license": "CC BY 4.0",
+  "artist": "Minnastronomer",
   "credit": "Own work",
-  "source": "https://commons.wikimedia.org/wiki/File:Arcturus%20DSS.png",
-  "w": 1427,
-  "h": 864
+  "source": "https://commons.wikimedia.org/wiki/File:Arcturus%20June%209%202025.png",
+  "w": 654,
+  "h": 654
  },
  {
   "key": "star:canopus",
@@ -134,13 +134,13 @@
  {
   "key": "star:deneb",
   "photo": "star_deneb.png",
-  "file": "Deneb DSS.png",
-  "license": "CC BY-SA 4.0",
-  "artist": "Roberto Mura",
-  "credit": "Own work",
-  "source": "https://commons.wikimedia.org/wiki/File:Deneb%20DSS.png",
-  "w": 1490,
-  "h": 923
+  "file": "NGC 7000 - IC 5070 - Deneb (Alpha Cygni) - Flickr - gjdonatiello.jpg",
+  "license": "CC0",
+  "artist": "Giuseppe Donatiello",
+  "credit": "NGC 7000 - IC 5070 - Deneb (Alpha Cygni)",
+  "source": "https://commons.wikimedia.org/wiki/File:NGC%207000%20-%20IC%205070%20-%20Deneb%20%28Alpha%20Cygni%29%20-%20Flickr%20-%20gjdonatiello.jpg",
+  "w": 1244,
+  "h": 778
  },
  {
   "key": "star:eta-carinae",
@@ -156,13 +156,13 @@
  {
   "key": "star:capella",
   "photo": "star_capella.png",
-  "file": "Capella DSS.png",
-  "license": "CC BY-SA 4.0",
-  "artist": "Roberto Mura",
-  "credit": "Own work",
-  "source": "https://commons.wikimedia.org/wiki/File:Capella%20DSS.png",
-  "w": 1509,
-  "h": 901
+  "file": "Comet 21P and Capella.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "cafuego",
+  "credit": "https://www.flickr.com/photos/cafuego/43830498944/",
+  "source": "https://commons.wikimedia.org/wiki/File:Comet%2021P%20and%20Capella.jpg",
+  "w": 900,
+  "h": 600
  },
  {
   "key": "star:procyon",
@@ -178,24 +178,24 @@
  {
   "key": "star:spica",
   "photo": "star_spica.png",
-  "file": "Spica DSS.png",
-  "license": "CC BY-SA 4.0",
-  "artist": "Roberto Mura",
-  "credit": "Own work",
-  "source": "https://commons.wikimedia.org/wiki/File:Spica%20DSS.png",
-  "w": 1532,
-  "h": 925
+  "file": "2MASS color (HiPS)",
+  "license": "ODbL 1.0 (opendatacommons.org/licenses/odbl/1-0)",
+  "artist": "Atlas Image courtesy of 2MASS / UMass / IPAC-Caltech / NASA / NSF ; HiPS : CDS, Strasbourg",
+  "credit": "hips2fits, CDS/P/2MASS/color",
+  "source": "https://alasky.cds.unistra.fr/2MASS/Color/",
+  "w": 1200,
+  "h": 750
  },
  {
   "key": "star:regulus",
   "photo": "star_regulus.png",
-  "file": "Regulus DSS.png",
-  "license": "CC BY-SA 4.0",
-  "artist": "Roberto Mura",
-  "credit": "Own work",
-  "source": "https://commons.wikimedia.org/wiki/File:Regulus%20DSS.png",
-  "w": 1523,
-  "h": 925
+  "file": "Regulus and Leo I dwarf (Giuseppe Donatiello).jpg",
+  "license": "CC0",
+  "artist": "Giuseppe Donatiello",
+  "credit": "https://www.flickr.com/photos/133259498@N05/51000710813/",
+  "source": "https://commons.wikimedia.org/wiki/File:Regulus%20and%20Leo%20I%20dwarf%20%28Giuseppe%20Donatiello%29.jpg",
+  "w": 1211,
+  "h": 1280
  },
  {
   "key": "star:pollux",
@@ -211,13 +211,13 @@
  {
   "key": "star:castor",
   "photo": "star_castor.png",
-  "file": "Castor DSS.png",
-  "license": "CC BY-SA 4.0",
-  "artist": "Roberto Mura",
-  "credit": "Own work",
-  "source": "https://commons.wikimedia.org/wiki/File:Castor%20DSS.png",
-  "w": 1479,
-  "h": 918
+  "file": "2MASS color (HiPS)",
+  "license": "ODbL 1.0 (opendatacommons.org/licenses/odbl/1-0)",
+  "artist": "Atlas Image courtesy of 2MASS / UMass / IPAC-Caltech / NASA / NSF ; HiPS : CDS, Strasbourg",
+  "credit": "hips2fits, CDS/P/2MASS/color",
+  "source": "https://alasky.cds.unistra.fr/2MASS/Color/",
+  "w": 1200,
+  "h": 750
  },
  {
   "key": "star:fomalhaut",
@@ -288,24 +288,24 @@
  {
   "key": "star:achernar",
   "photo": "star_achernar.png",
-  "file": "Achernar DSS.png",
-  "license": "CC BY-SA 4.0",
-  "artist": "Roberto Mura",
-  "credit": "Own work",
-  "source": "https://commons.wikimedia.org/wiki/File:Achernar%20DSS.png",
-  "w": 1455,
-  "h": 910
+  "file": "2MASS color (HiPS)",
+  "license": "ODbL 1.0 (opendatacommons.org/licenses/odbl/1-0)",
+  "artist": "Atlas Image courtesy of 2MASS / UMass / IPAC-Caltech / NASA / NSF ; HiPS : CDS, Strasbourg",
+  "credit": "hips2fits, CDS/P/2MASS/color",
+  "source": "https://alasky.cds.unistra.fr/2MASS/Color/",
+  "w": 1200,
+  "h": 750
  },
  {
   "key": "star:bellatrix",
   "photo": "star_bellatrix.png",
-  "file": "Bellatrix DSS.png",
-  "license": "CC BY-SA 4.0",
-  "artist": "Roberto Mura",
-  "credit": "Own work",
-  "source": "https://commons.wikimedia.org/wiki/File:Bellatrix%20DSS.png",
-  "w": 1456,
-  "h": 920
+  "file": "Betelgeuse, Meissa and Bellatrix + Sh2-264 (49585550916).jpg",
+  "license": "CC0",
+  "artist": "Giuseppe Donatiello",
+  "credit": "https://www.flickr.com/photos/133259498@N05/49585550916/",
+  "source": "https://commons.wikimedia.org/wiki/File:Betelgeuse%2C%20Meissa%20and%20Bellatrix%20%2B%20Sh2-264%20%2849585550916%29.jpg",
+  "w": 960,
+  "h": 600
  },
  {
   "key": "star:alnitak",
@@ -321,24 +321,24 @@
  {
   "key": "star:alnilam",
   "photo": "star_alnilam.png",
-  "file": "Alnilam DSS.png",
-  "license": "CC BY-SA 4.0",
-  "artist": "Roberto Mura",
-  "credit": "Own work",
-  "source": "https://commons.wikimedia.org/wiki/File:Alnilam%20DSS.png",
-  "w": 1507,
-  "h": 918
+  "file": "Orion Head to Toe.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Rogelio Bernal Andreo",
+  "credit": "http://deepskycolors.com/astro/JPEG/RBA_Orion_HeadToToes.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Orion%20Head%20to%20Toe.jpg",
+  "w": 1200,
+  "h": 800
  },
  {
   "key": "star:mintaka",
   "photo": "star_mintaka.png",
-  "file": "Mintaka DSS.png",
-  "license": "CC BY-SA 4.0",
-  "artist": "Roberto Mura",
-  "credit": "Own work",
-  "source": "https://commons.wikimedia.org/wiki/File:Mintaka%20DSS.png",
-  "w": 1506,
-  "h": 920
+  "file": "2MASS color (HiPS)",
+  "license": "ODbL 1.0 (opendatacommons.org/licenses/odbl/1-0)",
+  "artist": "Atlas Image courtesy of 2MASS / UMass / IPAC-Caltech / NASA / NSF ; HiPS : CDS, Strasbourg",
+  "credit": "hips2fits, CDS/P/2MASS/color",
+  "source": "https://alasky.cds.unistra.fr/2MASS/Color/",
+  "w": 1200,
+  "h": 750
  },
  {
   "key": "star:v838-mon",
@@ -387,13 +387,13 @@
  {
   "key": "star:alioth",
   "photo": "star_alioth.png",
-  "file": "Alioth DSS.png",
-  "license": "CC BY-SA 4.0",
-  "artist": "Roberto Mura",
-  "credit": "Own work",
-  "source": "https://commons.wikimedia.org/wiki/File:Alioth%20DSS.png",
-  "w": 1569,
-  "h": 913
+  "file": "2MASS color (HiPS)",
+  "license": "ODbL 1.0 (opendatacommons.org/licenses/odbl/1-0)",
+  "artist": "Atlas Image courtesy of 2MASS / UMass / IPAC-Caltech / NASA / NSF ; HiPS : CDS, Strasbourg",
+  "credit": "hips2fits, CDS/P/2MASS/color",
+  "source": "https://alasky.cds.unistra.fr/2MASS/Color/",
+  "w": 1200,
+  "h": 750
  },
  {
   "key": "star:alkaid",
@@ -530,13 +530,13 @@
  {
   "key": "star:uy-scuti",
   "photo": "star_uy-scuti.png",
-  "file": "UY Scuti zoomed in, DSS2 survey, 2003.png",
-  "license": "CC BY-SA 3.0",
-  "artist": "ESO/Digitized Sky Survey 2",
-  "credit": "DSS2: http://aladin.u-strasbg.fr/AladinLite/?target=V*%20UY%20Sct&fov=0.033334&survey=P%2fDSS2%2fcolor",
-  "source": "https://commons.wikimedia.org/wiki/File:UY%20Scuti%20zoomed%20in%2C%20DSS2%20survey%2C%202003.png",
-  "w": 1194,
-  "h": 834
+  "file": "2MASS color (HiPS)",
+  "license": "ODbL 1.0 (opendatacommons.org/licenses/odbl/1-0)",
+  "artist": "Atlas Image courtesy of 2MASS / UMass / IPAC-Caltech / NASA / NSF ; HiPS : CDS, Strasbourg",
+  "credit": "hips2fits, CDS/P/2MASS/color",
+  "source": "https://alasky.cds.unistra.fr/2MASS/Color/",
+  "w": 1200,
+  "h": 750
  },
  {
   "key": "star:tabby",

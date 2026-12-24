@@ -486,13 +486,13 @@
  {
   "key": "comet:mcnaught",
   "photo": "comet_mcnaught.jpg",
-  "file": "Comet P1 McNaught02 - 23-01-07.jpg",
-  "license": "GFDL 1.2",
-  "artist": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Canon 17-40mm f/4 L",
-  "credit": "Own work",
-  "source": "https://commons.wikimedia.org/wiki/File:Comet%20P1%20McNaught02%20-%2023-01-07.jpg",
-  "w": 1600,
-  "h": 1067
+  "file": "Comet McNaught - Eso0705g.jpg",
+  "license": "CC BY 4.0",
+  "artist": "ESO",
+  "credit": "https://www.eso.org/public/images/eso0705g/",
+  "source": "https://commons.wikimedia.org/wiki/File:Comet%20McNaught%20-%20Eso0705g.jpg",
+  "w": 640,
+  "h": 400
  },
  {
   "key": "comet:neowise",

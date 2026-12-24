@@ -832,6 +832,37 @@ for o in sorted(scat, key=lambda o: fold(STARS[o["key"][5:]][0])):   # rangées 
 SET_ORDER = [SET, CONST_SET, STAR_SET, MESSIER_SET, CALDWELL_SET, NGC_SET, EXPLO_SET, ASTRO_SET]
 cards.sort(key=lambda c: SET_ORDER.index(c["set"]))   # tri stable : l'ordre dans chaque set ne change pas
 
+# Auteur ou licence absents de l'API de Commons : lus à la main sur la page de la photo (24/12/2026)
+MASS2 = "2MASS / UMass / IPAC-Caltech / NASA / NSF"
+CREDIT_FIX = {
+    "moon:epimetheus": ("NASA / JPL (Cassini)", None), "moon:tethys": (None, "Attribution"),
+    "messier:m11": ("NASA", None), "messier:m20": ("Jeff Hester (Arizona State University), Palomar", None),
+    "messier:m32": (MASS2, None), "messier:m52": (MASS2, None), "messier:m55": ("NASA", None),
+    "messier:m37": ("Ole Nielsen", None), "messier:m38": ("Ole Nielsen", None),
+    "caldwell:c12": ("Isaac Newton Group of Telescopes, La Palma / Simon Driver (St. Andrews)", None),
+    "messier:m43": ("Rochus Hess, members.aon.at/astrofotografie", None),
+    "ngc:2022": ("NASA / ESA Hubble", None), "explo:sputnik-1": ("HPH (Wikimedia Commons)", None),
+    "explo:ulysses": ("NASA / JPL", None), "explo:dawn": ("NASA / JPL", None), "explo:perseverance": (None, "Public domain"),
+    # auteurs coupés à 200 lettres ou mal lus
+    "messier:m41": ("Two Micron All Sky Survey (2MASS), a joint project of the University of Massachusetts and the Infrared Processing and Analysis Center/California Institute of Technology, funded by the National Aeronautics and Space Administration and the National Science Foundation.", None),
+    "messier:m47": ("Two Micron All Sky Survey (2MASS), a joint project of the University of Massachusetts and the Infrared Processing and Analysis Center/California Institute of Technology, funded by the National Aeronautics and Space Administration and the National Science Foundation.", None),
+    "messier:m101": ("Credit: Image: European Space Agency & NASA Acknowledgements: Project Investigators for the original Hubble data: K.D. Kuntz (GSFC), F. Bresolin (University of Hawaii), J. Trauger (JPL), J. Mould (NOAO), and Y.-H. Chu (University of Illinois, Urbana) Image processing: Davide De Martin (ESA/Hubble) CFHT image: Canada-France-Hawaii Telescope/J.-C. Cuillandre/Coelum NOAO image: George Jacoby, Bruce Bohannan, Mark Hanna/NOAO/AURA/NSF", None),
+    "caldwell:c15": ("Bruce Balick (University of Washington), Jason Alexander (University of Washington), Arsen Hajian (U.S. Naval Observatory), Yervant Terzian (Cornell University), Mario Perinotto (University of Florence, Italy), Patrizio Patriarchi (Arcetri Observatory, Italy) and NASA", None),
+    "caldwell:c74": ("Image: National Aeronautics and Space Administration (a U.S. federal government agency; https://www.nasa.gov/) European space agency (https://www.esa.int/), Canadian Space Agency (https://www.asc-csa.gc.ca/eng/) Space Telescope Science Institute (https://www.stsci.edu/, science operations center for the Hubble Space Telescope)", None),
+    "ngc:1514": ("International Gemini Observatory/NOIRLab/NSF/AURA Image Processing: J. Miller & M. Rodriguez (International Gemini Observatory/NSF NOIRLab), T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), D. de Martin & M. Zamani (NSF NOIRLab)", None),
+    "ngc:3324": ("Image: National Aeronautics and Space Administration (a U.S. federal government agency; https://www.nasa.gov/) European space agency (https://www.esa.int/), Canadian Space Agency (https://www.asc-csa.gc.ca/eng/) Space Telescope Science Institute (https://www.stsci.edu/, science operations center for the Hubble Space Telescope)", None),
+    "ngc:4676": ("NASA, H. Ford (JHU), G. Illingworth (UCSC/LO), M.Clampin (STScI), G. Hartig (STScI), the ACS Science Team, and ESA. . The ACS Science Team: H. Ford, G. Illingworth, M. Clampin, G. Hartig, T. Allen, K. Anderson, F. Bartko, N. Benitez, J. Blakeslee, R. Bouwens, T. Broadhurst, R. Brown, C. Burrows, D. Campbell, E. Cheng, N. Cross, P. Feldman, M. Franx, D. Golimowski, C. Gronwall, R. Kimble, J. Krist, M. Lesser, D. Magee, A. Martel, W. J. McCann, G. Meurer, G. Miley, M. Postman, P. Rosati, M. Sirianni, W. Sparks, P. Sullivan, H. Tran, Z. Tsvetanov, R. White, and R. Woodruff.", None),
+    "caldwell:c52": ("Fabian RRRR, NASA / ESA Hubble Legacy Archive", None),
+    "caldwell:c84": ("Fabian RRRR, NASA / ESA Hubble Legacy Archive", None),
+    "ngc:7714": ("Fabian RRRR, NASA / ESA Hubble Legacy Archive", None),
+    "messier:m61": ("Médéric Boquien, NASA / JPL-Caltech (Spitzer)", None),
+    "messier:m74": ("Médéric Boquien, NASA / JPL-Caltech (Spitzer)", None),
+}
+for c in cards:
+    credit, lic = CREDIT_FIX.get(c["key"], (None, None))
+    c["credit"] = credit or c["credit"]; c["license"] = lic or c["license"]
+    assert not c["photo"] or (c["credit"] and c["license"] and c["source"]), "photo sans auteur, licence ou source : " + c["key"]
+
 # Largeur / hauteur de chaque photo : le jeu met la carte en page avant que la photo soit chargée
 from PIL import Image
 photo_files = {os.path.splitext(f)[0]: f for f in os.listdir(photos_dir) if not f.endswith(".meta")}

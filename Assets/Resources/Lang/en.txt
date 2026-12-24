@@ -392,7 +392,7 @@ Annuler	Cancel
 auteur inconnu	unknown author
 domaine public	public domain
 attribution	attribution
-<size=44><b><color=#FFCD6E>SUPERNOVA TCG</color></b></size>\nUn jeu de collection de cartes de l'espace.\n\n<b><color=#FFCD6E>Création</color></b>\nIdée et création : Antonin Paille\nProgrammation, images et modèles 3D : avec l'aide de Claude (Anthropic)\nMoteur de jeu : Unity 6 — modèle 3D du booster : Blender\nSons : tous fabriqués par le jeu lui-même\nPolice du logo : Bahnschrift (Microsoft)\n\n<b><color=#FFCD6E>Données et photos</color></b>\nInformations des cartes : Wikidata et Wikipédia (phrases écrites pour le jeu)\nPhotos : NASA, ESA, ESO, JAXA, observatoires et astronomes amateurs, via Wikimedia Commons\nLicences : domaine public, CC0, CC BY et CC BY-SA (creativecommons.org/licenses)\nLes photos n'ont pas été modifiées, sauf recadrage et réduction de taille.\n\nCe jeu n'est ni soutenu ni approuvé par la NASA, l'ESA, l'ESO ou une autre agence spatiale.\n\n<b><color=#FFCD6E>Photos des cartes, album par album</color></b>	<size=44><b><color=#FFCD6E>SUPERNOVA TCG</color></b></size>\nA space card collecting game.\n\n<b><color=#FFCD6E>Creation</color></b>\nIdea and creation: Antonin Paille\nProgramming, images and 3D models: with help from Claude (Anthropic)\nGame engine: Unity 6 — 3D pack model: Blender\nSounds: all made by the game itself\nLogo font: Bahnschrift (Microsoft)\n\n<b><color=#FFCD6E>Data and photos</color></b>\nCard information: Wikidata and Wikipedia (sentences written for the game)\nPhotos: NASA, ESA, ESO, JAXA, observatories and amateur astronomers, via Wikimedia Commons\nLicenses: public domain, CC0, CC BY and CC BY-SA (creativecommons.org/licenses)\nThe photos have not been altered, except for cropping and resizing.\n\nThis game is not supported or endorsed by NASA, ESA, ESO or any other space agency.\n\n<b><color=#FFCD6E>Card photos, album by album</color></b>
+<size=44><b><color=#FFCD6E>SUPERNOVA TCG</color></b></size>\nUn jeu de collection de cartes de l'espace.\n\n<b><color=#FFCD6E>Création</color></b>\nIdée et création : Antonin Paille\nProgrammation, images et modèles 3D : avec l'aide de Claude (Anthropic)\nMoteur de jeu : Unity 6 — modèle 3D du booster : Blender\nMusique et sons : créés pour le jeu\nPolice du jeu : Chakra Petch (Cadson Demak), licence SIL OFL 1.1\nPolice du logo : Bahnschrift (Microsoft)\n\n<b><color=#FFCD6E>Données et photos</color></b>\nInformations des cartes : Wikidata et Wikipédia (phrases écrites pour le jeu)\nPhotos : NASA, ESA, ESO, JAXA, observatoires et astronomes amateurs, via Wikimedia Commons\nLicences : domaine public, CC0, CC BY et CC BY-SA\nTexte des licences : creativecommons.org/licenses/by/4.0 et /by-sa/4.0 (changer le numéro pour les versions 2.0, 2.5 et 3.0)\nPhotos recadrées et réduites ; celles en CC BY-SA restent sous la même licence.\nPhoto d'origine : commons.wikimedia.org/wiki/File: suivi du nom du fichier, écrit à la fin de chaque ligne.\n\nCe jeu n'est ni soutenu ni approuvé par la NASA, l'ESA, l'ESO ou une autre agence spatiale.\n\n<b><color=#FFCD6E>Photos des cartes, album par album</color></b>	<size=44><b><color=#FFCD6E>SUPERNOVA TCG</color></b></size>\nA space card collecting game.\n\n<b><color=#FFCD6E>Creation</color></b>\nIdea and creation: Antonin Paille\nProgramming, images and 3D models: with help from Claude (Anthropic)\nGame engine: Unity 6 — 3D pack model: Blender\nMusic and sounds: created for the game\nGame font: Chakra Petch (Cadson Demak), SIL OFL 1.1 license\nLogo font: Bahnschrift (Microsoft)\n\n<b><color=#FFCD6E>Data and photos</color></b>\nCard information: Wikidata and Wikipedia (sentences written for the game)\nPhotos: NASA, ESA, ESO, JAXA, observatories and amateur astronomers, via Wikimedia Commons\nLicenses: public domain, CC0, CC BY and CC BY-SA\nLicense texts: creativecommons.org/licenses/by/4.0 and /by-sa/4.0 (change the number for versions 2.0, 2.5 and 3.0)\nPhotos cropped and resized; CC BY-SA photos remain under the same license.\nOriginal photo: commons.wikimedia.org/wiki/File: followed by the file name at the end of each line.\n\nThis game is not supported or endorsed by NASA, ESA, ESO or any other space agency.\n\n<b><color=#FFCD6E>Card photos, album by album</color></b>
 Quadrantides	Quadrantids
 PLUTON	PLUTO
 18 février 1930 : découverte de Pluton	February 18, 1930: Pluto is discovered
@@ -427,7 +427,7 @@ Suivant	Next
 C'est parti	Let's go
 Jouer	Play
 Bienvenue !	Welcome!
-Ici, tu collectionnes l'espace : plus de 600 cartes avec de vraies photos de planètes, d'étoiles, de galaxies et d'astronautes.\n\nOn te montre tout en une minute.	Here you collect space itself: over 600 cards with real photos of planets, stars, galaxies and astronauts.\n\nWe'll show you everything in one minute.
+Ici, tu collectionnes l'espace : plus de 600 cartes avec de vraies photos de planètes, d'étoiles, de galaxies et de fusées.\n\nOn te montre tout en une minute.	Here you collect space itself: over 600 cards with real photos of planets, stars, galaxies and rockets.\n\nWe'll show you everything in one minute.
 Un booster offert	A free pack
 Un booster contient 5 cartes. Dans celui-ci, une carte rare est garantie !	A pack holds 5 cards. This one has a guaranteed rare card!
 Tes 5 premières cartes	Your first 5 cards
@@ -541,7 +541,7 @@ Compris	Got it
 Le but	The goal
 Qui gagne un lieu ?	Who wins a place?
 Le bonus	The bonus
-Chaque lieu aime certaines cartes.\n\nSur Mars, les engins et les astronautes valent 3 points de plus.	Each place favours some cards.\n\nOn Mars, spacecraft and astronauts are worth 3 more points.
+Chaque lieu aime certaines cartes.\n\nSur Mars, les engins spatiaux valent 3 points de plus.	Each place favours some cards.\n\nOn Mars, spacecraft are worth 3 more points.
 Rond de droite : les points de la carte.\n\nRond bleu : son prix en énergie.	Right circle: the points the card gives you.\n\nBlue circle: what it costs in energy.
 Ton énergie	Your energy
 Elle sert à poser des cartes. Tu en as 2 à ce tour, puis 1 de plus à chaque tour.\n\nUne carte grisée coûte trop cher pour ce tour.	You spend it to play cards. You have 2 this turn, then 1 more each turn.\n\nA greyed-out card costs too much for this turn.
@@ -597,7 +597,7 @@ Gagne 2 lieux sur 3 en 5 tours. Un lieu va à celui qui y a le plus de points.\n
 Tes cartes vont à gauche, celles de l'adversaire à droite.\n\nGagne 2 lieux sur 3 en 5 tours !	Your cards go on the left, your opponent's on the right.\n\nWin 2 places out of 3 in 5 turns!
 Celui qui y a le plus de points à la fin.\n\nL'anneau montre qui est devant : ta couleur si c'est toi, rouge si c'est l'adversaire.	Whoever has the most points there at the end.\n\nThe ring shows who's ahead: your color if it's you, red if it's your opponent.
 Son type	Its type
-La petite icône à gauche montre le type de la carte : étoile, galaxie, astronaute…\n\nChaque type a son pouvoir.	The small icon on the left shows the card's type: star, galaxy, astronaut…\n\nEach type has its own power.
+La petite icône à gauche montre le type de la carte : étoile, galaxie, engin spatial…\n\nChaque type a son pouvoir.	The small icon on the left shows the card's type: star, galaxy, spacecraft…\n\nEach type has its own power.
 Son pouvoir	Its power
 Quand tu touches une carte, son pouvoir s'affiche ici. Ça marche aussi avec celles de l'adversaire.	When you tap a card, its power appears here. It works with your opponent's cards too.
 Le « + » montre combien de points tu vas gagner ici.	The “+” shows how many points you'll gain here.
@@ -619,6 +619,8 @@ Un nouveau style	A new look
 Nouvelle police d'écriture, nouvelle barre du bas et boutons aux coins coupés.	New font, new bottom bar and buttons with cut corners.
 Choisis tes couleurs	Choose your colors
 Dans les Réglages, touche « Couleurs » : 6 styles à essayer.	In Settings, tap “Colors”: 6 styles to try.
+De nouvelles photos	New photos
+24 cartes ont une nouvelle image : Véga, Aldébaran, Apollo 11, la comète McNaught…	24 cards have a new picture: Vega, Aldebaran, Apollo 11, Comet McNaught…
 Tranche ton booster	Slice your pack
 Coupe-le en deux d'un geste, dans le sens que tu veux.	Cut it in two with one swipe, in any direction.
 De nouveaux sons	New sounds

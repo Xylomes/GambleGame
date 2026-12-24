@@ -79,13 +79,13 @@
  {
   "key": "caldwell:c8",
   "photo": "caldwell_c8.jpg",
-  "file": "NGC 0559 DSS.jpg",
+  "file": "NGC 559 PanSTARRS.jpg",
   "license": "CC BY-SA 4.0",
-  "artist": "Donald Pelletier",
+  "artist": "PanSTARRS & Melina Thévenot",
   "credit": "Own work",
-  "source": "https://commons.wikimedia.org/wiki/File:NGC%200559%20DSS.jpg",
-  "w": 982,
-  "h": 745
+  "source": "https://commons.wikimedia.org/wiki/File:NGC%20559%20PanSTARRS.jpg",
+  "w": 1280,
+  "h": 1280
  },
  {
   "key": "caldwell:c9",
@@ -398,13 +398,13 @@
  {
   "key": "caldwell:c37",
   "photo": "caldwell_c37.png",
-  "file": "NGC 6885 large.png",
-  "license": "CC BY-SA 3.0",
-  "artist": "Roberto Mura",
-  "credit": "Own work",
-  "source": "https://commons.wikimedia.org/wiki/File:NGC%206885%20large.png",
-  "w": 861,
-  "h": 699
+  "file": "2MASS color (HiPS)",
+  "license": "ODbL 1.0 (opendatacommons.org/licenses/odbl/1-0)",
+  "artist": "Atlas Image courtesy of 2MASS / UMass / IPAC-Caltech / NASA / NSF ; HiPS : CDS, Strasbourg",
+  "credit": "hips2fits, CDS/P/2MASS/color",
+  "source": "https://alasky.cds.unistra.fr/2MASS/Color/",
+  "w": 1200,
+  "h": 750
  },
  {
   "key": "caldwell:c38",
@@ -959,13 +959,13 @@
  {
   "key": "caldwell:c88",
   "photo": "caldwell_c88.png",
-  "file": "NGC 5823.png",
-  "license": "CC BY-SA 3.0",
-  "artist": "Roberto Mura",
+  "file": "NGC 5823 DECaPS DR2.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Legacy Surveys / D. Lang (Perimeter Institute) & Meli thev",
   "credit": "Own work",
-  "source": "https://commons.wikimedia.org/wiki/File:NGC%205823.png",
-  "w": 672,
-  "h": 543
+  "source": "https://commons.wikimedia.org/wiki/File:NGC%205823%20DECaPS%20DR2.jpg",
+  "w": 1280,
+  "h": 1280
  },
  {
   "key": "caldwell:c89",
@@ -1069,13 +1069,13 @@
  {
   "key": "caldwell:c98",
   "photo": "caldwell_c98.png",
-  "file": "NGC 4609 large.png",
-  "license": "CC BY-SA 3.0",
-  "artist": "Roberto Mura",
-  "credit": "Own work",
-  "source": "https://commons.wikimedia.org/wiki/File:NGC%204609%20large.png",
-  "w": 681,
-  "h": 567
+  "file": "2MASS color (HiPS)",
+  "license": "ODbL 1.0 (opendatacommons.org/licenses/odbl/1-0)",
+  "artist": "Atlas Image courtesy of 2MASS / UMass / IPAC-Caltech / NASA / NSF ; HiPS : CDS, Strasbourg",
+  "credit": "hips2fits, CDS/P/2MASS/color",
+  "source": "https://alasky.cds.unistra.fr/2MASS/Color/",
+  "w": 1200,
+  "h": 750
  },
  {
   "key": "caldwell:c99",

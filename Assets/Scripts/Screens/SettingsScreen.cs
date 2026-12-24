@@ -19,10 +19,12 @@ public class SettingsScreen : GameScreen
     [Header("Cheat mode : boutons de triche sur l'accueil")]
     [SerializeField] Toggle cheatToggle;
 
+    static readonly bool noCheat = SkyMap.FriendBuild || SkyMap.PublicBuild;
+
     // Enregistré à part, comme les volumes (pas dans la partie)
     public static bool CheatMode
     {
-        get => !SkyMap.FriendBuild && PlayerPrefs.GetInt("cheat_mode", 0) == 1;
+        get => !noCheat && PlayerPrefs.GetInt("cheat_mode", 0) == 1;
         set { PlayerPrefs.SetInt("cheat_mode", value ? 1 : 0); PlayerPrefs.Save(); }
     }
 
@@ -79,7 +81,7 @@ public class SettingsScreen : GameScreen
         sfxSlider.SetValueWithoutNotify(Sfx.Volume);
         UpdateValues();
         cheatToggle.SetIsOnWithoutNotify(CheatMode);
-        if (SkyMap.FriendBuild)   // pas de case « Cheat mode » : les notifications se mettent au milieu du cadre
+        if (noCheat)   // pas de case « Cheat mode » : les notifications se mettent au milieu du cadre
         {
             cheatToggle.gameObject.SetActive(false);
             ((RectTransform)notifToggle.transform).anchoredPosition = new Vector2(0f, -735f);
@@ -298,6 +300,8 @@ public class SettingsScreen : GameScreen
                     sb.Append("<b>").Append(c.name).Append("</b>  ");
                     sb.Append(string.IsNullOrEmpty(c.credit) ? Lang.T("auteur inconnu") : c.credit);
                     if (!string.IsNullOrEmpty(c.license)) sb.Append("  <color=#8F8FB8>· ").Append(License(c.license)).Append("</color>");
+                    int file = c.source.IndexOf("File:");   // nom du fichier sur Wikimedia Commons : les licences CC demandent le titre et le lien
+                    if (file >= 0) sb.Append("  <color=#8F8FB8>· ").Append(System.Uri.UnescapeDataString(c.source.Substring(file + 5)).Replace('_', ' ')).Append("</color>");
                 }
                 var body = Instantiate(creditsBodyTemplate, content, false);
                 body.name = "Photos " + set + " " + (i / creditsLinesPerBlock + 1);

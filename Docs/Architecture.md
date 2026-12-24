@@ -86,6 +86,13 @@ Version du jeu sans cheat mode, avec Conquête et son tuto à la place de l'anci
 - Nouveautés réservées aux amis : case `friendOnly` d'une entrée de « Releases » (`NewsPanel`). Pour relancer le tuto du combat chez eux : augmenter `Tutorial.Version` (`Renumber` remet les tutos finis à `ConquestStep`).
 - Même identifiant Android que le jeu normal : l'une remplace l'autre sur un téléphone, en gardant la partie.
 
+## APK publique (`VERSION_PUBLIQUE`)
+Le jeu à publier (demande de l'utilisateur, 24/12/2026) : `SkyMap.PublicBuild`. **Le jeu normal garde tout** : une APK normale contient toujours les astronautes, la triche et l'ancien combat.
+- **Fabriquer** : menu « Supernova TCG > Fabriquer l'APK publique », ou `PublicBuild.Build(chemin)` depuis `EditorApplication.update`. Rangée dans `APK/Publique/`.
+- **Astronautes** : `CardDatabase` saute l'album (`CardDatabase.Astronauts`) ; pendant la fabrication, `PublicBuild` met les 46 photos de côté (`Assets/AstronautesDeCote`), les remet ensuite, et retire le sachet de la scène de l'APK. Si Unity se ferme au milieu : relancer la fabrication, ou remettre les photos dans `Resources/Cards/Photos`.
+- **Combat** : `SkyMap.NewCombat` (ami ou publique) = Conquête dès 10 cartes, avec son tuto. Mars n'y aime que les engins.
+- **Sauvegarde** : les cartes inconnues d'une version sont gardées à la fin des tableaux (`Save.Load`). Passer par la version publique ne fait donc pas perdre ses astronautes.
+
 ## Version Windows
 Faite une première fois le 24/12/2026 (demande de l'utilisateur), copiée dans `Build Windows` sur son bureau. Pas dans git.
 - **Fabriquer** : `BuildPipeline.BuildPlayer` avec `BuildTarget.StandaloneWindows64` et `BuildOptions.CompressWithLz4HC` (0,7 Go au lieu de 1,1). Avant : `fullScreenMode` Windowed, 540×960, `defaultIsNativeResolution` faux, `resizableWindow` vrai (jeu en hauteur) ; remettre les valeurs après.

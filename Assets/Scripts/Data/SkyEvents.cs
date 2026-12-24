@@ -47,7 +47,7 @@ public static class SkyEvents
     static SkyEvent New(int month, int day, int days, string name, string card, string text) =>
         new SkyEvent { month = month, day = day, days = days, name = name, card = card, text = text };
 
-    public static SkyEvent At(DateTime date) => Array.Find(All, e => e.IsOn(date));
+    public static SkyEvent At(DateTime date) => Array.Find(All, e => e.IsOn(date) && CardDatabase.ByKey(e.card) != null);   // carte absente de la version publique : pas d'événement
 
     static string Id(SkyEvent e) => DateTime.Now.Year + ":" + e.card;
 

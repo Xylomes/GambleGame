@@ -3,7 +3,7 @@
 De la plus récente à la plus ancienne. Pour installer : télécharger le fichier `.apk` sur le téléphone, puis le toucher.
 **Installer par-dessus l'ancienne version, sans désinstaller** : la partie est gardée. Avant de revenir à une version plus ancienne, garder son code (Réglages, « Sauvegarder ma partie »).
 
-Les versions données aux amis (nouveau combat, sans cheat mode) sont dans [Amis](Amis/README.md).
+Les versions données aux amis (nouveau combat, sans cheat mode) sont dans [Amis](Amis/README.md). La version à publier (sans astronautes ni triche) est dans [Publique](Publique/README.md).
 
 | Version | Fichier | Date | Taille | Ce qui est nouveau |
 |---|---|---|---|---|

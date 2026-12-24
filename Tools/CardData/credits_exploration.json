@@ -46,35 +46,35 @@
  {
   "key": "explo:apollo-8",
   "photo": "explo_apollo-8.jpg",
-  "file": "Apollo 8 Crewmembers - GPN-2000-001125.jpg",
+  "file": "NASA-Apollo8-Dec24-Earthrise.jpg",
   "license": "Public domain",
-  "artist": "NASA",
-  "credit": "https://images.nasa.gov/details/S68-50265 http://dayton.hq.nasa.gov/IMAGES/LARGE/GPN-2000-001125.jpg on the Wayback Machine at the Wayback Machine http://grin.hq.nasa.gov/ABSTRACTS/GPN-2000-001125.htm",
-  "source": "https://commons.wikimedia.org/wiki/File:Apollo%208%20Crewmembers%20-%20GPN-2000-001125.jpg",
-  "w": 6253,
-  "h": 7955
+  "artist": "NASA/Bill Anders",
+  "credit": "http://www.hq.nasa.gov/office/pao/History/alsj/a410/AS8-14-2383HR.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg",
+  "w": 1280,
+  "h": 1280
  },
  {
   "key": "explo:apollo-11",
   "photo": "explo_apollo-11.jpg",
-  "file": "Apollo 11 Crew.jpg",
+  "file": "Apollo 11 Launch2.jpg",
   "license": "Public domain",
-  "artist": "NASA",
-  "credit": "NASA Human Space Flight Gallery (image link)",
-  "source": "https://commons.wikimedia.org/wiki/File:Apollo%2011%20Crew.jpg",
-  "w": 4200,
-  "h": 3300
+  "artist": "NASA; restored by Michel Vuijlsteke",
+  "credit": "https://images.nasa.gov/details/S69-39963 http://grin.hq.nasa.gov/IMAGES/LARGE/GPN-2000-000629.jpg on the Wayback Machine at the Wayback Machine http://grin.hq.nasa.gov/ABSTRACTS/GPN-2000-000629.html ",
+  "source": "https://commons.wikimedia.org/wiki/File:Apollo%2011%20Launch2.jpg",
+  "w": 1024,
+  "h": 1280
  },
  {
   "key": "explo:apollo-13",
   "photo": "explo_apollo-13.jpg",
-  "file": "Apollo 13 Prime Crew.jpg",
-  "license": "Public domain",
-  "artist": "NASA",
-  "credit": "NASA Image and Video Library. Image number S70-36485.",
-  "source": "https://commons.wikimedia.org/wiki/File:Apollo%2013%20Prime%20Crew.jpg",
-  "w": 6462,
-  "h": 5440
+  "file": "Apollo 13 - Damaged Service Module (46943243961).jpg",
+  "license": "CC BY 2.0",
+  "artist": "NASA / Kevin M. Gill",
+  "credit": "Apollo 13 - Damaged Service Module",
+  "source": "https://commons.wikimedia.org/wiki/File:Apollo%2013%20-%20Damaged%20Service%20Module%20%2846943243961%29.jpg",
+  "w": 900,
+  "h": 720
  },
  {
   "key": "explo:apollo-lm",
@@ -156,13 +156,13 @@
  {
   "key": "explo:shenzhou-5",
   "photo": "explo_shenzhou-5.png",
-  "file": "Shenzhou 5 in space Yang Liwei.png",
-  "license": "CC BY 3.0",
-  "artist": "中国新闻社",
-  "credit": "https://www.youtube.com/watch?v=2hBOP7Wq96Q",
-  "source": "https://commons.wikimedia.org/wiki/File:Shenzhou%205%20in%20space%20Yang%20Liwei.png",
-  "w": 1280,
-  "h": 720
+  "file": "Shenzhou-5 return capsule at NMC.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Shujianyang",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:Shenzhou-5%20return%20capsule%20at%20NMC.jpg",
+  "w": 960,
+  "h": 1280
  },
  {
   "key": "explo:salyut-1",

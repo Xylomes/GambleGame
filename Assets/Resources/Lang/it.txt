@@ -392,7 +392,7 @@ Annuler	Annulla
 auteur inconnu	autore sconosciuto
 domaine public	pubblico dominio
 attribution	attribuzione
-<size=44><b><color=#FFCD6E>SUPERNOVA TCG</color></b></size>\nUn jeu de collection de cartes de l'espace.\n\n<b><color=#FFCD6E>Création</color></b>\nIdée et création : Antonin Paille\nProgrammation, images et modèles 3D : avec l'aide de Claude (Anthropic)\nMoteur de jeu : Unity 6 — modèle 3D du booster : Blender\nSons : tous fabriqués par le jeu lui-même\nPolice du logo : Bahnschrift (Microsoft)\n\n<b><color=#FFCD6E>Données et photos</color></b>\nInformations des cartes : Wikidata et Wikipédia (phrases écrites pour le jeu)\nPhotos : NASA, ESA, ESO, JAXA, observatoires et astronomes amateurs, via Wikimedia Commons\nLicences : domaine public, CC0, CC BY et CC BY-SA (creativecommons.org/licenses)\nLes photos n'ont pas été modifiées, sauf recadrage et réduction de taille.\n\nCe jeu n'est ni soutenu ni approuvé par la NASA, l'ESA, l'ESO ou une autre agence spatiale.\n\n<b><color=#FFCD6E>Photos des cartes, album par album</color></b>	<size=44><b><color=#FFCD6E>SUPERNOVA TCG</color></b></size>\nUn gioco di carte da collezione sullo spazio.\n\n<b><color=#FFCD6E>Creazione</color></b>\nIdea e creazione: Antonin Paille\nProgrammazione, immagini e modelli 3D: con l'aiuto di Claude (Anthropic)\nMotore di gioco: Unity 6 — modello 3D della bustina: Blender\nSuoni: tutti creati dal gioco stesso\nCarattere del logo: Bahnschrift (Microsoft)\n\n<b><color=#FFCD6E>Dati e foto</color></b>\nInformazioni delle carte: Wikidata e Wikipedia (frasi scritte per il gioco)\nFoto: NASA, ESA, ESO, JAXA, osservatori e astrofili, tramite Wikimedia Commons\nLicenze: pubblico dominio, CC0, CC BY e CC BY-SA (creativecommons.org/licenses)\nLe foto non sono state modificate, a parte ritaglio e riduzione.\n\nQuesto gioco non è sostenuto né approvato da NASA, ESA, ESO o altre agenzie spaziali.\n\n<b><color=#FFCD6E>Foto delle carte, album per album</color></b>
+<size=44><b><color=#FFCD6E>SUPERNOVA TCG</color></b></size>\nUn jeu de collection de cartes de l'espace.\n\n<b><color=#FFCD6E>Création</color></b>\nIdée et création : Antonin Paille\nProgrammation, images et modèles 3D : avec l'aide de Claude (Anthropic)\nMoteur de jeu : Unity 6 — modèle 3D du booster : Blender\nMusique et sons : créés pour le jeu\nPolice du jeu : Chakra Petch (Cadson Demak), licence SIL OFL 1.1\nPolice du logo : Bahnschrift (Microsoft)\n\n<b><color=#FFCD6E>Données et photos</color></b>\nInformations des cartes : Wikidata et Wikipédia (phrases écrites pour le jeu)\nPhotos : NASA, ESA, ESO, JAXA, observatoires et astronomes amateurs, via Wikimedia Commons\nLicences : domaine public, CC0, CC BY et CC BY-SA\nTexte des licences : creativecommons.org/licenses/by/4.0 et /by-sa/4.0 (changer le numéro pour les versions 2.0, 2.5 et 3.0)\nPhotos recadrées et réduites ; celles en CC BY-SA restent sous la même licence.\nPhoto d'origine : commons.wikimedia.org/wiki/File: suivi du nom du fichier, écrit à la fin de chaque ligne.\n\nCe jeu n'est ni soutenu ni approuvé par la NASA, l'ESA, l'ESO ou une autre agence spatiale.\n\n<b><color=#FFCD6E>Photos des cartes, album par album</color></b>	<size=44><b><color=#FFCD6E>SUPERNOVA TCG</color></b></size>\nUn gioco di carte da collezione sullo spazio.\n\n<b><color=#FFCD6E>Creazione</color></b>\nIdea e creazione: Antonin Paille\nProgrammazione, immagini e modelli 3D: con l'aiuto di Claude (Anthropic)\nMotore di gioco: Unity 6 — modello 3D della bustina: Blender\nMusica e suoni: creati per il gioco\nCarattere del gioco: Chakra Petch (Cadson Demak), licenza SIL OFL 1.1\nCarattere del logo: Bahnschrift (Microsoft)\n\n<b><color=#FFCD6E>Dati e foto</color></b>\nInformazioni delle carte: Wikidata e Wikipedia (frasi scritte per il gioco)\nFoto: NASA, ESA, ESO, JAXA, osservatori e astrofili, tramite Wikimedia Commons\nLicenze: pubblico dominio, CC0, CC BY e CC BY-SA\nTesti delle licenze: creativecommons.org/licenses/by/4.0 e /by-sa/4.0 (cambia il numero per le versioni 2.0, 2.5 e 3.0)\nFoto ritagliate e ridotte; quelle CC BY-SA restano sotto la stessa licenza.\nFoto originale: commons.wikimedia.org/wiki/File: seguito dal nome del file, alla fine di ogni riga.\n\nQuesto gioco non è sostenuto né approvato da NASA, ESA, ESO o altre agenzie spaziali.\n\n<b><color=#FFCD6E>Foto delle carte, album per album</color></b>
 Quadrantides	Quadrantidi
 PLUTON	PLUTONE
 18 février 1930 : découverte de Pluton	18 febbraio 1930: scoperta di Plutone
@@ -427,7 +427,7 @@ Suivant	Avanti
 C'est parti	Si parte
 Jouer	Gioca
 Bienvenue !	Ti diamo il benvenuto!
-Ici, tu collectionnes l'espace : plus de 600 cartes avec de vraies photos de planètes, d'étoiles, de galaxies et d'astronautes.\n\nOn te montre tout en une minute.	Qui collezioni lo spazio: più di 600 carte con vere foto di pianeti, stelle, galassie e astronauti.\n\nTi mostriamo tutto in un minuto.
+Ici, tu collectionnes l'espace : plus de 600 cartes avec de vraies photos de planètes, d'étoiles, de galaxies et de fusées.\n\nOn te montre tout en une minute.	Qui collezioni lo spazio: più di 600 carte con vere foto di pianeti, stelle, galassie e razzi.\n\nTi mostriamo tutto in un minuto.
 Un booster offert	Una bustina gratis
 Un booster contient 5 cartes. Dans celui-ci, une carte rare est garantie !	Una bustina contiene 5 carte. In questa una carta rara è garantita!
 Tes 5 premières cartes	Le tue prime 5 carte
@@ -541,7 +541,7 @@ Compris	Capito
 Le but	Lo scopo
 Qui gagne un lieu ?	Chi vince un luogo?
 Le bonus	Il bonus
-Chaque lieu aime certaines cartes.\n\nSur Mars, les engins et les astronautes valent 3 points de plus.	Ogni luogo favorisce alcune carte.\n\nSu Marte, i veicoli spaziali e gli astronauti valgono 3 punti in più.
+Chaque lieu aime certaines cartes.\n\nSur Mars, les engins spatiaux valent 3 points de plus.	Ogni luogo favorisce alcune carte.\n\nSu Marte, i veicoli spaziali valgono 3 punti in più.
 Rond de droite : les points de la carte.\n\nRond bleu : son prix en énergie.	Cerchio a destra: i punti che dà la carta.\n\nCerchio blu: quanto costa in energia.
 Ton énergie	La tua energia
 Elle sert à poser des cartes. Tu en as 2 à ce tour, puis 1 de plus à chaque tour.\n\nUne carte grisée coûte trop cher pour ce tour.	Serve a giocare le carte. Ne hai 2 in questo turno, poi 1 in più a ogni turno.\n\nUna carta in grigio costa troppo per questo turno.
@@ -597,7 +597,7 @@ Gagne 2 lieux sur 3 en 5 tours. Un lieu va à celui qui y a le plus de points.\n
 Tes cartes vont à gauche, celles de l'adversaire à droite.\n\nGagne 2 lieux sur 3 en 5 tours !	Le tue carte vanno a sinistra, quelle dell'avversario a destra.\n\nConquista 2 luoghi su 3 in 5 turni!
 Celui qui y a le plus de points à la fin.\n\nL'anneau montre qui est devant : ta couleur si c'est toi, rouge si c'est l'adversaire.	Chi ha più punti lì alla fine.\n\nL'anello mostra chi è in vantaggio: il tuo colore se sei tu, rosso se è l'avversario.
 Son type	Il suo tipo
-La petite icône à gauche montre le type de la carte : étoile, galaxie, astronaute…\n\nChaque type a son pouvoir.	La piccola icona a sinistra mostra il tipo della carta: stella, galassia, astronauta…\n\nOgni tipo ha il suo potere.
+La petite icône à gauche montre le type de la carte : étoile, galaxie, engin spatial…\n\nChaque type a son pouvoir.	La piccola icona a sinistra mostra il tipo della carta: stella, galassia, veicolo spaziale…\n\nOgni tipo ha il suo potere.
 Son pouvoir	Il suo potere
 Quand tu touches une carte, son pouvoir s'affiche ici. Ça marche aussi avec celles de l'adversaire.	Quando tocchi una carta, il suo potere appare qui. Funziona anche con quelle dell'avversario.
 Le « + » montre combien de points tu vas gagner ici.	Il «+» mostra quanti punti guadagnerai qui.
@@ -619,6 +619,8 @@ Un nouveau style	Un nuovo stile
 Nouvelle police d'écriture, nouvelle barre du bas et boutons aux coins coupés.	Nuovo carattere, nuova barra in basso e pulsanti con gli angoli tagliati.
 Choisis tes couleurs	Scegli i tuoi colori
 Dans les Réglages, touche « Couleurs » : 6 styles à essayer.	Nelle Impostazioni, tocca «Colori»: 6 stili da provare.
+De nouvelles photos	Nuove foto
+24 cartes ont une nouvelle image : Véga, Aldébaran, Apollo 11, la comète McNaught…	24 carte hanno una nuova immagine: Vega, Aldebaran, Apollo 11, la cometa McNaught…
 Tranche ton booster	Taglia la tua bustina
 Coupe-le en deux d'un geste, dans le sens que tu veux.	Taglia in due con un gesto, nella direzione che vuoi.
 De nouveaux sons	Nuovi suoni

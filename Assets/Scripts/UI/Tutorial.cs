@@ -35,7 +35,7 @@ public class Tutorial : MonoBehaviour
     public static int Renumber(int old, SaveData d)
     {
         int n = old == 3 ? 6 : old == 8 ? 12 : old == 9 ? CombatStep : old;
-        if (SkyMap.FriendBuild && n == Done) return ConquestStep;   // le combat a beaucoup changé
+        if (SkyMap.NewCombat && n == Done) return ConquestStep;   // le combat a beaucoup changé
         return n == CombatStep && Fought(d) ? Done : n;
     }
     static bool Fought(SaveData d) => d.battlesWon + d.battlesLost > 0;
@@ -64,7 +64,7 @@ public class Tutorial : MonoBehaviour
     void Update()
     {
         if (Save.Data.tutorial != ResumeOf(step)) { Hide(); step = Save.Data.tutorial; }   // partie effacée ou remplacée
-        if (SkyMap.FriendBuild && step >= CombatStep && step < ConquestStep) GoTo(ConquestStep);   // pas d'ancien combat dans l'APK ami
+        if (SkyMap.NewCombat && step >= CombatStep && step < ConquestStep) GoTo(ConquestStep);   // pas d'ancien combat dans les APK ami et publique
         if (step >= steps.Length) return;
         var s = steps[step];
         if (shown == step)
