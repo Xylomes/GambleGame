@@ -149,6 +149,76 @@ France	França
 Allemagne	Alemanha
 Canada	Canadá
 Royaume-Uni	Reino Unido
+Lumière	Luz
+Température	Temperatura
+Altitude	Altitude
+Durée	Duração
+Éclipse	Eclipse
+Lueur du ciel	Brilho do céu
+Ciel étoilé	Céu estrelado
+Orage	Tempestade
+Nuage	Nuvem
+Rencontre céleste	Encontro celeste
+Étoiles filantes	Estrelas cadentes
+Clair de lune	Luar
+Halo	Halo
+Cause	Causa
+Moment	Momento
+Prochaine fois	Próxima vez
+Mois	Mês
+Où	Onde
+Angle	Ângulo
+Forme	Forma
+Cycle	Ciclo
+Le jour	De dia
+La nuit	À noite
+Au crépuscule	No crepúsculo
+Jour et nuit	Dia e noite
+Cristaux de glace	Cristais de gelo
+Gouttes d'eau	Gotas de água
+Électricité	Eletricidade
+Lune devant le Soleil	Lua diante do Sol
+Poussières de comète	Poeira de cometa
+Vent solaire	Vento solar
+Notre galaxie	Nossa galáxia
+Ombre de la Terre	Sombra da Terra
+Gaz très chaud	Gás muito quente
+Cendres qui se frottent	Atrito das cinzas
+Vénus devant le Soleil	Vênus diante do Sol
+Mercure devant le Soleil	Mercúrio diante do Sol
+Station devant le Soleil	Estação diante do Sol
+Planètes alignées	Planetas alinhados
+Lune au plus près	Lua mais próxima
+Poussière entre les planètes	Poeira entre planetas
+Air qui dévie la lumière	Ar que desvia a luz
+Roche venue de l'espace	Rocha do espaço
+Terre penchée	Terra inclinada
+Vent et montagnes	Vento e montanhas
+Air froid qui descend	Ar frio que desce
+Ombre des nuages	Sombra das nuvens
+Soleil très bas	Sol muito baixo
+Air qui brille	Ar que brilha
+Reflet de la Terre	Reflexo da Terra
+Soleil en face	Sol em frente
+Terre qui tourne	Terra girando
+Poussières de l'espace	Poeira do espaço
+quelques secondes	alguns segundos
+plusieurs heures	várias horas
+Août	Agosto
+Novembre	Novembro
+Loin des villes	Longe das cidades
+Montagne	Montanha
+Depuis un avion	De um avião
+Colonne	Coluna
+Cercle	Círculo
+Arc	Arco
+Bande	Faixa
+Disque	Disco
+Taches	Manchas
+Soucoupe	Pires
+Poches	Bolsas
+Rayons	Raios
+Croissant	Crescente
 Poussière	Poeira
 Lunaire	Lunar
 Stellaire	Estelar
@@ -468,7 +538,6 @@ Question {0} / {1}   ·   Booster : {2} / {3} bonnes réponses	Pergunta {0} / {1
 Booster du jour gagné ! Tu joues pour le plaisir	Pacote do dia ganho! Agora é só por diversão
 Quiz du jour fini : retente ta chance demain	Quiz do dia encerrado: tente de novo amanhã
 +1 booster	+1 pacote
-Étoiles filantes	Estrelas cadentes
 Cette nuit, les {0} traversent le ciel	Esta noite, as {0} cruzam o céu
 Tranche-le !	Corte!
 Traverse tout le booster d'un seul geste, dans le sens que tu veux.	Atravesse o pacote inteiro com um só gesto, na direção que quiser.
@@ -521,7 +590,6 @@ Mars	Marte
 Amas de la Vierge	Aglomerado de Virgem
 Nuage d'Orion	Nuvem de Órion
 Halo galactique	Halo galáctico
-Ciel étoilé	Céu estrelado
 Disque de poussière	Disco de poeira
 Engins et astronautes	Naves e astronautas
 Planètes, lunes, astéroïdes et comètes	Planetas, luas, asteroides e cometas
@@ -578,7 +646,6 @@ Expansion	Expansão
 Berceau	Berço
 Groupe	Grupo
 Sonde	Sonda
-Lumière	Luz
 -1 à chaque carte adverse ici	-1 para cada carta adversária aqui
 Peut changer de lieu à chaque tour : +2 par voyage	Pode mudar de local a cada turno: +2 por viagem
 +1 à chaque tour	+1 a cada turno
@@ -632,6 +699,21 @@ Non merci	Não, obrigado
 D'accord	Aceito
 Statistiques  <size=26><color=#B3B3D9>(aident à améliorer le jeu)</color></size>	Estatísticas  <size=26><color=#B3B3D9>(ajudam a melhorar o jogo)</color></size>
 Acceptes-tu d'envoyer des statistiques ? Elles montrent où les joueurs s'arrêtent : écrans ouverts, boosters, combats, tuto.\n\nElles passent par Unity, qui reçoit aussi ton adresse IP, ton modèle de téléphone et un numéro d'installation. Jamais ton nom ni ton code de sauvegarde.\n\nTu peux changer d'avis dans les Réglages : tes statistiques seront alors effacées.\n\nMoins de 16 ans ? Demande d'abord à un parent.	Você aceita enviar estatísticas? Elas mostram onde os jogadores param: telas abertas, pacotes, combates, tutorial.\n\nElas passam pela Unity, que também recebe seu endereço IP, o modelo do celular e um número de instalação. Nunca seu nome nem seu código de salvamento.\n\nVocê pode mudar de ideia nas Configurações: suas estatísticas serão apagadas.\n\nMenos de 16 anos? Pergunte antes aos seus pais.
+Merveilles du ciel	Maravilhas do céu
+Phénomènes	Fenômenos
+Chasseur d'aurores	Caçador de auroras
+Éphémère	Efêmero
++4 au tour où tu la poses, puis 1 de moins à chaque tour	+4 no turno em que você a joga, depois 1 a menos por turno
+Tempête solaire	Tempestade solar
+Au dernier tour, les bonus des lieux s'éteignent.	No último turno, os bônus dos lugares se apagam.
+La tempête solaire frappe : les bonus des lieux s'éteignent !	A tempestade solar chega: os bônus dos lugares se apagam!
+Nuit polaire	Noite polar
+Nuit en plein jour	Noite em pleno dia
+Au début, - vitesse et - attaque pour toute l'équipe adverse.	No início, - velocidade e - ataque para toda a equipe adversária.
+Rideau de lumière	Cortina de luz
+Au début, + PV pour toute son équipe.	No início, + PV para toda a sua equipe.
+Pluie d'étoiles	Chuva de estrelas
+Au début, + attaque pour toute son équipe.	No início, + ataque para toda a sua equipe.
 @star:sun	Sol
 @star:sun#	A cada segundo, transforma 4 milhões de toneladas de matéria em luz.
 @planet:mercury	Mercúrio
@@ -1597,6 +1679,104 @@ Acceptes-tu d'envoyer des statistiques ? Elles montrent où les joueurs s'arrêt
 @astronaut:koch#	328 dias seguidos no espaço e a primeira caminhada espacial só de mulheres.
 @astronaut:hurley#	Pilotou o último voo do ônibus espacial em 2011, depois o primeiro voo tripulado da Crew Dragon.
 @astronaut:isaacman#	Liderou a primeira tripulação toda civil, depois a primeira caminhada espacial privada.
+@sky:alpenglow	Brilho alpino
+@sky:alpenglow#	No nascer ou no pôr do sol, os picos se acendem em rosa e vermelho.
+@sky:analemma	Analema
+@sky:analemma#	O Sol fotografado na mesma hora durante um ano: ele desenha um 8 no céu.
+@sky:diamond-ring	Anel de diamante
+@sky:diamond-ring#	O último raio de Sol passa entre as montanhas da Lua, logo antes da noite do eclipse.
+@sky:fogbow	Arco branco
+@sky:fogbow#	Um arco-íris quase branco: as gotas da neblina são pequenas demais para separar bem as cores.
+@sky:circumzenithal-arc	Arco circunzenital
+@sky:circumzenithal-arc#	Um sorriso de cores acima da sua cabeça. Só aparece se o Sol estiver baixo o bastante.
+@sky:tangent-arc	Arco tangente
+@sky:tangent-arc#	Ele se apoia no alto do halo solar e muda de forma quando o Sol sobe.
+@sky:circumhorizontal-arc	Arco-íris de fogo
+@sky:circumhorizontal-arc#	Nem fogo nem chuva: cristais de gelo e um Sol bem alto no céu.
+@sky:moonbow	Arco-íris lunar
+@sky:moonbow#	Um arco-íris feito pela Lua. É tão pálido que o olho o vê quase branco.
+@sky:aurora	Aurora polar
+@sky:aurora#	Partículas vindas do Sol fazem o ar brilhar perto dos polos, como uma cortina de luz.
+@sky:fireball	Bólido
+@sky:fireball#	Uma estrela cadente mais brilhante que Vênus. As maiores deixam cair meteoritos.
+@sky:belt-of-venus	Cinturão de Vênus
+@sky:belt-of-venus#	Uma faixa rosa em frente ao Sol poente. Logo abaixo, o azul-escuro é a sombra da Terra.
+@sky:parhelic-circle	Círculo parélico
+@sky:parhelic-circle#	Um grande círculo branco que pode dar a volta no céu, na altura do Sol.
+@sky:lunar-corona	Coroa lunar
+@sky:lunar-corona#	Anéis coloridos bem junto da Lua, quando uma nuvem muito fina passa diante dela.
+@sky:double-rainbow	Arco-íris duplo
+@sky:double-rainbow#	Olhe bem: no segundo arco, as cores estão invertidas!
+@sky:lightning	Raio
+@sky:lightning#	Um raio é cinco vezes mais quente que a superfície do Sol.
+@sky:annular-eclipse	Eclipse anular
+@sky:annular-eclipse#	A Lua está longe demais para esconder todo o Sol: sobra um anel de fogo.
+@sky:total-solar-eclipse	Eclipse total do Sol
+@sky:total-solar-eclipse#	Em pleno dia, a Lua esconde o Sol: anoitece por alguns minutos e a coroa aparece.
+@sky:meteor	Estrela cadente
+@sky:meteor#	Um grão de poeira que queima no ar, muitas vezes não maior que um grão de areia.
+@sky:sun-dog	Falso sol
+@sky:sun-dog#	Duas manchas brilhantes de cada lado do Sol. Também são chamadas de parélios.
+@sky:star-trails	Rastros de estrelas
+@sky:star-trails#	Uma foto muito longa: a Terra gira e as estrelas viram círculos.
+@sky:glory	Glória
+@sky:glory#	Procure a sombra do seu avião nas nuvens: às vezes ela tem anéis de cor em volta.
+@sky:great-conjunction-2020	Grande Conjunção 2020
+@sky:great-conjunction-2020#	Em 21 de dezembro de 2020, Júpiter e Saturno quase se tocavam. Algo inédito desde 1623.
+@sky:solar-halo	Halo solar
+@sky:solar-halo#	Cristais de gelo, em nuvens muito altas, desenham um círculo em volta do Sol.
+@sky:gigantic-jet	Jato gigante
+@sky:gigantic-jet#	Um raio ao contrário: sai do topo da tempestade e sobe até a beira do espaço.
+@sky:iss-transit	A ISS diante do Sol
+@sky:iss-transit#	A Estação Espacial passa diante do Sol a 28.000 km/h. Não dá tempo de piscar!
+@sky:leonids	Leônidas
+@sky:leonids#	Em novembro de 1833, caíam dezenas de milhares por hora!
+@sky:airglow	Luminescência noturna
+@sky:airglow#	Mesmo sem Lua nem lâmpadas, a noite nunca é toda preta: o ar brilha um pouco sozinho.
+@sky:earthshine	Luz cinérea
+@sky:earthshine#	A parte escura da Lua é iluminada pela Terra. Leonardo da Vinci já tinha entendido isso.
+@sky:zodiacal-light	Luz zodiacal
+@sky:zodiacal-light#	Um grande cone de luz pálida: o Sol ilumina a poeira que flutua entre os planetas.
+@sky:blood-moon	Lua de sangue
+@sky:blood-moon#	A luz vermelha de todos os pores do sol da Terra tinge a Lua.
+@sky:mammatus#	Bolsas penduradas sob as nuvens, muitas vezes perto de uma grande tempestade.
+@sky:lenticular-cloud	Nuvem lenticular
+@sky:lenticular-cloud#	Com sua forma de disco, muitas vezes foi confundida com um óvni.
+@sky:iridescent-clouds	Nuvens iridescentes
+@sky:iridescent-clouds#	Gotas minúsculas, quase todas do mesmo tamanho, dão a elas cores de bolha de sabão.
+@sky:nacreous-clouds	Nuvens nacaradas
+@sky:nacreous-clouds#	Nuvens de gelo com cores de concha, que se formam no inverno perto dos polos.
+@sky:noctilucent-clouds	Nuvens noctilucentes
+@sky:noctilucent-clouds#	As nuvens mais altas do mundo brilham no verão, bem depois do pôr do sol.
+@sky:volcanic-lightning	Tempestade vulcânica
+@sky:volcanic-lightning#	As cinzas do vulcão se esfregam e criam seus próprios raios. Aqui, o Taal, nas Filipinas.
+@sky:perseids	Perseidas
+@sky:perseids#	Todo mês de agosto, a poeira de um cometa: até 100 estrelas cadentes por hora.
+@sky:sun-pillar	Pilar solar
+@sky:sun-pillar#	Uma coluna de luz acima do Sol poente, refletida por cristais de gelo.
+@sky:light-pillars	Pilares de luz
+@sky:light-pillars#	As luzes da cidade se refletem em cristais que flutuam no ar gelado.
+@sky:full-moon	Lua cheia
+@sky:full-moon#	O Sol ilumina toda a face que vemos, a cada 4 semanas mais ou menos.
+@sky:green-flash	Raio verde
+@sky:green-flash#	Bem quando o Sol desaparece, sua última borda pode ficar verde.
+@sky:anticrepuscular-rays	Raios anticrepusculares
+@sky:anticrepuscular-rays#	Estes raios parecem se juntar do lado oposto ao Sol: é preciso dar as costas a ele para vê-los.
+@sky:crepuscular-rays	Raios crepusculares
+@sky:crepuscular-rays#	Estes raios são quase paralelos: é a perspectiva que os separa, como uma estrada.
+@sky:brocken-spectre	Espectro de Brocken
+@sky:brocken-spectre#	Sua sombra gigante na neblina, cercada de cores. Já assustou muitos caminhantes.
+@sky:steve#	Uma fita lilás notada por caçadores de auroras. O nome vem de um desenho animado!
+@sky:supermoon	Superlua
+@sky:supermoon#	Quando a Lua cheia passa mais perto da Terra, ela parece um pouco maior.
+@sky:sprite	Sprite vermelho
+@sky:sprite#	Um clarão vermelho gigante acima das tempestades. Dura menos de 0,1 segundo.
+@sky:transit-mercury	Trânsito de Mercúrio
+@sky:transit-mercury#	O minúsculo ponto preto é Mercúrio. Isso acontece 13 ou 14 vezes por século.
+@sky:transit-venus	Trânsito de Vênus
+@sky:transit-venus#	O pequeno círculo preto é Vênus. Sua última passagem diante do Sol foi em 2012.
+@sky:milky-way	Via Láctea
+@sky:milky-way#	Esta faixa leitosa é a nossa galáxia vista de dentro: bilhões de estrelas.
 1 392 700 km	1.392.700 km
 5 500 °C	5.500 °C
 4,6 milliards d'années	4,6 bilhões de anos
@@ -2688,3 +2868,27 @@ ESA / Japon	ESA / Japão
 396 jours	396 dias
 329 jours	329 dias
 92 jours	92 dias
+365 jours	365 dias
+42°	42°
+100 – 300 km	100 – 300 km
+jusqu'à 72 km/s	até 72 km/s
+42° / 51°	42° / 51°
+30 000 °C	30.000 °C
+jusqu'à 12 min	até 12 min
+jusqu'à 7 min	até 7 min
+22°	22°
+2040	2040
+jusqu'à 90 km	até 90 km
+environ 1 s	cerca de 1 s
+environ 90 km	cerca de 90 km
+jusqu'à 1 h 47	até 1 h 47
+15 – 25 km	15 – 25 km
+environ 80 km	cerca de 80 km
+29,5 jours	29,5 dias
+1 – 2 s	1 – 2 s
+3 000 °C	3.000 °C
+environ 357 000 km	cerca de 357.000 km
+50 – 90 km	50 – 90 km
+2032	2032
+2117	2117
+environ 100 000 a.-l.	cerca de 100.000 a.l.

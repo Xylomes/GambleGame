@@ -1,4 +1,4 @@
-# Icônes des 9 types de cartes pour le combat (Assets/Art/UI/Type_1.png … Type_9.png, ordre de CardDatabase.Kinds).
+# Icônes des 10 types de cartes pour le combat (Assets/Art/UI/Type_1.png … Type_10.png, ordre de CardDatabase.Kinds).
 # Dessin blanc sur fond transparent, teinté dans Unity. Lancer : python Tools/UI/make_type_icons.py
 import math, random
 from PIL import Image, ImageDraw, ImageFilter
@@ -61,7 +61,11 @@ def sun():
         a = math.radians(i * 45); r0, r1, w = 270, 480 if i % 2 == 0 else 400, 62; c, s = math.cos(a), math.sin(a)
         d.polygon([(C + r0 * c - w * s, C + r0 * s + w * c), (C + r0 * c + w * s, C + r0 * s - w * c), (C + r1 * c, C + r1 * s)], fill=W)
     return im
-ALL = [planet, comet, galaxy, nebula, cluster, probe, helmet, constellation, sun]
+def rainbow():
+    im, d = new(); y = 700
+    for r in (470, 300): d.arc((C - r, y - r, C + r, y + r), 180, 360, fill=W, width=100)
+    star(d, C, 700, 175, .36); return im
+ALL = [planet, comet, galaxy, nebula, cluster, probe, helmet, constellation, sun, rainbow]
 if __name__ == '__main__':
     for i, f in enumerate(ALL, 1):
         a = f().getchannel('A').resize((128, 128), Image.LANCZOS); im = Image.new('RGBA', (128, 128), (255, 255, 255, 0)); im.putalpha(a); im.save(f'Assets/Art/UI/Type_{i}.png')

@@ -124,13 +124,17 @@ public static class CardDatabase
     // ---------- Grands types (filtre de la collection) ----------
     // 0 = tous les types ; les autres regroupent les ~50 familles des cartes.
     public static readonly string[] Kinds =
-        { "TOUS LES TYPES", "PLANÈTES ET LUNES", "PETITS CORPS", "GALAXIES", "NÉBULEUSES", "AMAS D'ÉTOILES", "ENGINS SPATIAUX", "ASTRONAUTES", "CONSTELLATIONS", "ÉTOILES" };
+        { "TOUS LES TYPES", "PLANÈTES ET LUNES", "PETITS CORPS", "GALAXIES", "NÉBULEUSES", "AMAS D'ÉTOILES", "ENGINS SPATIAUX", "ASTRONAUTES", "CONSTELLATIONS", "ÉTOILES", "PHÉNOMÈNES" };
 
     // Nom d'un type en minuscules, traduit : « Planètes et lunes »
     public static string KindName(int kind) => Lang.T(Kinds[kind].Substring(0, 1) + Kinds[kind].Substring(1).ToLowerInvariant());
 
+    // Familles de l'album MERVEILLES DU CIEL
+    static readonly string[] SkyFamilies = { "Éclipse", "Lueur du ciel", "Ciel étoilé", "Orage", "Nuage", "Rencontre céleste", "Étoiles filantes", "Clair de lune", "Lumière", "Arc", "Halo" };
+
     static int KindOf(string f)
     {
+        if (System.Array.IndexOf(SkyFamilies, f) >= 0) return 10;
         if (f == "Lune d'astéroïde" || f == "Astéroïde" || f == "Objet de Kuiper" || f.StartsWith("Comète")) return 2;
         if (f == "Étoile" || f.StartsWith("Planète") || f.StartsWith("Lune")) return 1;   // le Soleil reste avec les planètes (son rôle de combat ne change pas)
         if (IsStarFamily(f)) return 9;

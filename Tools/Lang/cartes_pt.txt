@@ -662,3 +662,53 @@ astronaut:pesquet||O francês que passou mais tempo no espaço. Comandou a ISS e
 astronaut:koch||328 dias seguidos no espaço e a primeira caminhada espacial só de mulheres.
 astronaut:hurley||Pilotou o último voo do ônibus espacial em 2011, depois o primeiro voo tripulado da Crew Dragon.
 astronaut:isaacman||Liderou a primeira tripulação toda civil, depois a primeira caminhada espacial privada.
+sky:total-solar-eclipse|Eclipse total do Sol|Em pleno dia, a Lua esconde o Sol: anoitece por alguns minutos e a coroa aparece.
+sky:aurora|Aurora polar|Partículas vindas do Sol fazem o ar brilhar perto dos polos, como uma cortina de luz.
+sky:milky-way|Via Láctea|Esta faixa leitosa é a nossa galáxia vista de dentro: bilhões de estrelas.
+sky:annular-eclipse|Eclipse anular|A Lua está longe demais para esconder todo o Sol: sobra um anel de fogo.
+sky:blood-moon|Lua de sangue|A luz vermelha de todos os pores do sol da Terra tinge a Lua.
+sky:diamond-ring|Anel de diamante|O último raio de Sol passa entre as montanhas da Lua, logo antes da noite do eclipse.
+sky:gigantic-jet|Jato gigante|Um raio ao contrário: sai do topo da tempestade e sobe até a beira do espaço.
+sky:steve||Uma fita lilás notada por caçadores de auroras. O nome vem de um desenho animado!
+sky:noctilucent-clouds|Nuvens noctilucentes|As nuvens mais altas do mundo brilham no verão, bem depois do pôr do sol.
+sky:nacreous-clouds|Nuvens nacaradas|Nuvens de gelo com cores de concha, que se formam no inverno perto dos polos.
+sky:volcanic-lightning|Tempestade vulcânica|As cinzas do vulcão se esfregam e criam seus próprios raios. Aqui, o Taal, nas Filipinas.
+sky:transit-venus|Trânsito de Vênus|O pequeno círculo preto é Vênus. Sua última passagem diante do Sol foi em 2012.
+sky:great-conjunction-2020|Grande Conjunção 2020|Em 21 de dezembro de 2020, Júpiter e Saturno quase se tocavam. Algo inédito desde 1623.
+sky:perseids|Perseidas|Todo mês de agosto, a poeira de um cometa: até 100 estrelas cadentes por hora.
+sky:supermoon|Superlua|Quando a Lua cheia passa mais perto da Terra, ela parece um pouco maior.
+sky:zodiacal-light|Luz zodiacal|Um grande cone de luz pálida: o Sol ilumina a poeira que flutua entre os planetas.
+sky:sprite|Sprite vermelho|Um clarão vermelho gigante acima das tempestades. Dura menos de 0,1 segundo.
+sky:green-flash|Raio verde|Bem quando o Sol desaparece, sua última borda pode ficar verde.
+sky:moonbow|Arco-íris lunar|Um arco-íris feito pela Lua. É tão pálido que o olho o vê quase branco.
+sky:brocken-spectre|Espectro de Brocken|Sua sombra gigante na neblina, cercada de cores. Já assustou muitos caminhantes.
+sky:light-pillars|Pilares de luz|As luzes da cidade se refletem em cristais que flutuam no ar gelado.
+sky:fireball|Bólido|Uma estrela cadente mais brilhante que Vênus. As maiores deixam cair meteoritos.
+sky:leonids|Leônidas|Em novembro de 1833, caíam dezenas de milhares por hora!
+sky:transit-mercury|Trânsito de Mercúrio|O minúsculo ponto preto é Mercúrio. Isso acontece 13 ou 14 vezes por século.
+sky:iss-transit|A ISS diante do Sol|A Estação Espacial passa diante do Sol a 28.000 km/h. Não dá tempo de piscar!
+sky:analemma|Analema|O Sol fotografado na mesma hora durante um ano: ele desenha um 8 no céu.
+sky:solar-halo|Halo solar|Cristais de gelo, em nuvens muito altas, desenham um círculo em volta do Sol.
+sky:sun-dog|Falso sol|Duas manchas brilhantes de cada lado do Sol. Também são chamadas de parélios.
+sky:parhelic-circle|Círculo parélico|Um grande círculo branco que pode dar a volta no céu, na altura do Sol.
+sky:circumzenithal-arc|Arco circunzenital|Um sorriso de cores acima da sua cabeça. Só aparece se o Sol estiver baixo o bastante.
+sky:circumhorizontal-arc|Arco-íris de fogo|Nem fogo nem chuva: cristais de gelo e um Sol bem alto no céu.
+sky:tangent-arc|Arco tangente|Ele se apoia no alto do halo solar e muda de forma quando o Sol sobe.
+sky:sun-pillar|Pilar solar|Uma coluna de luz acima do Sol poente, refletida por cristais de gelo.
+sky:double-rainbow|Arco-íris duplo|Olhe bem: no segundo arco, as cores estão invertidas!
+sky:fogbow|Arco branco|Um arco-íris quase branco: as gotas da neblina são pequenas demais para separar bem as cores.
+sky:glory|Glória|Procure a sombra do seu avião nas nuvens: às vezes ela tem anéis de cor em volta.
+sky:lunar-corona|Coroa lunar|Anéis coloridos bem junto da Lua, quando uma nuvem muito fina passa diante dela.
+sky:iridescent-clouds|Nuvens iridescentes|Gotas minúsculas, quase todas do mesmo tamanho, dão a elas cores de bolha de sabão.
+sky:lenticular-cloud|Nuvem lenticular|Com sua forma de disco, muitas vezes foi confundida com um óvni.
+sky:mammatus||Bolsas penduradas sob as nuvens, muitas vezes perto de uma grande tempestade.
+sky:crepuscular-rays|Raios crepusculares|Estes raios são quase paralelos: é a perspectiva que os separa, como uma estrada.
+sky:anticrepuscular-rays|Raios anticrepusculares|Estes raios parecem se juntar do lado oposto ao Sol: é preciso dar as costas a ele para vê-los.
+sky:belt-of-venus|Cinturão de Vênus|Uma faixa rosa em frente ao Sol poente. Logo abaixo, o azul-escuro é a sombra da Terra.
+sky:alpenglow|Brilho alpino|No nascer ou no pôr do sol, os picos se acendem em rosa e vermelho.
+sky:airglow|Luminescência noturna|Mesmo sem Lua nem lâmpadas, a noite nunca é toda preta: o ar brilha um pouco sozinho.
+sky:lightning|Raio|Um raio é cinco vezes mais quente que a superfície do Sol.
+sky:earthshine|Luz cinérea|A parte escura da Lua é iluminada pela Terra. Leonardo da Vinci já tinha entendido isso.
+sky:full-moon|Lua cheia|O Sol ilumina toda a face que vemos, a cada 4 semanas mais ou menos.
+sky:star-trails|Rastros de estrelas|Uma foto muito longa: a Terra gira e as estrelas viram círculos.
+sky:meteor|Estrela cadente|Um grão de poeira que queima no ar, muitas vezes não maior que um grão de areia.

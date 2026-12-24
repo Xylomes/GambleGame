@@ -9,7 +9,7 @@ Images dans `images/` : icône 512, bannière 1024×500, captures 1080×1920 (fr
 Supernova TCG : jeu de cartes
 
 ### Description courte
-Ouvre des boosters, collectionne 618 cartes de l'espace et bats les boss du ciel
+Ouvre des boosters, collectionne 668 cartes de l'espace et bats les boss du ciel
 
 ### Description
 Tranche ton booster d'un geste, retourne tes cartes et pars à la découverte de l'univers.
@@ -17,7 +17,7 @@ Tranche ton booster d'un geste, retourne tes cartes et pars à la découverte de
 Supernova TCG est un jeu de collection de cartes sur l'espace. Planètes, lunes, comètes, étoiles, nébuleuses, galaxies et engins spatiaux : chaque carte a son image, ses chiffres et une phrase pour apprendre quelque chose.
 
 COLLECTIONNE
-• 618 cartes réparties en 7 albums : Système solaire, Constellations, Étoiles célèbres, Ciel profond, Caldwell, NGC et Exploration
+• 668 cartes réparties en 8 albums : Système solaire, Constellations, Étoiles célèbres, Ciel profond, Caldwell, NGC, Exploration et Merveilles du ciel
 • 5 raretés, de Poussière à Supernova, et des versions prismatiques
 • Les cartes en double donnent de la poussière d'étoile, qui sert à fabriquer celles qui te manquent
 
@@ -46,7 +46,7 @@ Les auteurs et les licences des images sont dans Réglages > Crédits. Ce jeu n'
 Supernova TCG: Space Cards
 
 ### Description courte
-Open packs, collect 618 space cards and defeat the bosses of the night sky
+Open packs, collect 668 space cards and defeat the bosses of the night sky
 
 ### Description
 Slice your pack open with one swipe, flip your cards and set off to discover the universe.
@@ -54,7 +54,7 @@ Slice your pack open with one swipe, flip your cards and set off to discover the
 Supernova TCG is a card collecting game about space. Planets, moons, comets, stars, nebulae, galaxies and spacecraft: every card has its own image, its figures and a sentence that teaches you something.
 
 COLLECT
-• 618 cards in 7 albums: Solar System, Constellations, Famous Stars, Deep Sky, Caldwell, NGC and Exploration
+• 668 cards in 8 albums: Solar System, Constellations, Famous Stars, Deep Sky, Caldwell, NGC, Exploration and Sky Wonders
 • 5 rarities, from Dust to Supernova, plus prismatic versions
 • Duplicates give you stardust, used to craft the cards you are missing
 

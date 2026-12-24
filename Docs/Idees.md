@@ -315,3 +315,25 @@ Pas de pub imposée : un bouton « +5 » sur l'accueil, on regarde une pub, on g
 
 **Ce que 18 et 19 changent tous les deux** : remettre la permission INTERNET (`PublicBuild`), refaire la page de confidentialité, la phrase des crédits (6 langues), le formulaire « Sécurité des données » et la fiche Google Play, qui promet aujourd'hui « sans publicité, sans achat, sans internet ». Le jeu doit rester jouable hors connexion.
 **Ordre conseillé** : 18 d'abord, test avec les 12 testeurs, puis 19 si `reserve_vide` montre que l'attente gêne.
+
+### 20. Nouvelle collection de cartes : 6 thèmes proposés — ✅ « Merveilles du ciel » fait (25/12/2026) ; les 5 autres restent des idées
+Compté sur Wikimedia Commons : photo principale de l'article Wikipédia anglais, licence libre pour un jeu vendu (pas de NC, ND ni GFDL seule), au moins 600 px. Les descriptions et les images restent à vérifier une par une (voir `Docs/Sortie.md`).
+
+| Thème | Photos libres / sujets testés | À savoir |
+|---|---|---|
+| **Merveilles du ciel** (aurores, éclipses, halos, étoiles filantes) — **conseillé** | 39 / 50 | aucun album ne ressemble à ça ; surtout CC BY-SA (crédits obligatoires) |
+| **Paysages d'ailleurs** (Olympus Mons, Grande Tache rouge, cratères) | 56 / 69 | presque tout en domaine public ; beaucoup de photos grises |
+| **Univers extrême** (trous noirs, restes de supernovas, galaxies lointaines) | 52 / 68 | retirer les doublons (M87, Persée A, Quintette de Stephan) ; proche des albums Ciel profond, Caldwell et NGC |
+| **La Terre vue de l'espace** (ouragans, volcans, deltas) | 47 / 60, dont environ 27 prises de l'espace | les autres photos à chercher chez la NASA ou Copernicus |
+| **Météorites et cratères** | 43 / 57 | beaucoup de cailloux sur fond blanc |
+| **Observatoires** | 50 / 60 | des bâtiments ; l'ELT est une image de synthèse, à remplacer |
+
+- **Écarté** : exoplanètes, car il n'existe presque pas de vraies photos (dessins d'artiste).
+- **Un album, c'est aussi** : booster 3D, dos de carte, zone de combat avec 10 niveaux et règle de boss, textes en 6 langues, crédits.
+- Outils et résultats de la recherche : `Temp/Themes/` (pas dans git).
+
+**Liste proposée pour « Merveilles du ciel » (25/12/2026)** : 50 cartes dans `Tools/CardData/catalog_sky.json` (clé, nom, famille, rareté, photo, licence, auteur). 3 Supernova, 4 Nébuleuse, 7 Stellaire, 12 Lunaire, 24 Poussière (comme Étoiles célèbres).
+- Photos regardées une par une en petit ; écartés : tableau, gravure, simulation (« parade des planètes »), carte dessinée de la Voie lactée.
+- Photos faibles : Grande Conjonction 2020 (très noire), Sylphe rouge (minuscule sur la photo), Rayon vert (montage de 16 images), Transit de Mercure (point très petit).
+- Décidé avec l'utilisateur (25/12/2026) : type « Phénomènes » ajouté, booster **Aurore** choisi parmi 3 (Aurore, Éclipse, les deux).
+- En réserve : Géminides, Êta aquarides, Lune et Vénus, sous-soleil, crépuscule, mirage.

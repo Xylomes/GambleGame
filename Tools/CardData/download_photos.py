@@ -58,7 +58,7 @@ for obj in json.load(open(os.path.join(HERE, "catalog_%s.json" % NAME), encoding
         if code != "200": print("  essai", attempt + 1, "raté (code", code + ")", key, flush=True)
         if code == "429":   # bloqué : réessayer pendant le blocage le prolonge, on attend qu'il soit fini (10 min)
             print("429 (trop de demandes), pause de 11 min", key, flush=True); time.sleep(660)
-    else:
+    if not (complete(final) or complete(tmp)):   # vérifié après le dernier essai, qui peut avoir réussi
         if os.path.exists(tmp): os.remove(tmp)
         failed.append(key); print("BLOQUÉE, sautée :", key, url, flush=True); continue
     if complete(tmp): ready.append((tmp, final))

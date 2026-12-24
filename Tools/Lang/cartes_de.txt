@@ -662,3 +662,53 @@ astronaut:pesquet||Kein Franzose war länger im All. 2021 kommandierte er die IS
 astronaut:koch||328 Tage am Stück im All und der erste Außeneinsatz nur mit Frauen.
 astronaut:hurley||Er steuerte 2011 den letzten Shuttle-Flug und dann den ersten bemannten Flug von Crew Dragon.
 astronaut:isaacman||Er leitete die erste rein zivile Crew und dann den ersten privaten Weltraumausstieg.
+sky:total-solar-eclipse|Totale Sonnenfinsternis|Mitten am Tag verdeckt der Mond die Sonne: Es wird kurz Nacht und ihre Korona erscheint.
+sky:aurora|Polarlicht|Teilchen von der Sonne bringen die Luft nahe den Polen zum Leuchten, wie ein Vorhang aus Licht.
+sky:milky-way|Milchstraße|Dieses milchige Band ist unsere Galaxie von innen gesehen: Milliarden von Sternen.
+sky:annular-eclipse|Ringförmige Finsternis|Der Mond ist zu weit weg, um die ganze Sonne zu verdecken: Ein Feuerring bleibt.
+sky:blood-moon|Blutmond|Das rote Licht aller Sonnenuntergänge der Erde färbt den Mond.
+sky:diamond-ring|Diamantring|Der letzte Sonnenstrahl dringt zwischen den Mondbergen hindurch, kurz bevor es dunkel wird.
+sky:gigantic-jet|Riesenjet|Ein umgekehrter Blitz: Er steigt vom Gewitter bis an den Rand des Weltraums.
+sky:steve||Ein lila Band, entdeckt von Polarlichtjägern. Sein Name stammt aus einem Zeichentrickfilm!
+sky:noctilucent-clouds|Leuchtende Nachtwolken|Die höchsten Wolken der Welt leuchten im Sommer, lange nach Sonnenuntergang.
+sky:nacreous-clouds|Perlmuttwolken|Eiswolken in den Farben einer Muschel, die im Winter nahe den Polen entstehen.
+sky:volcanic-lightning|Vulkangewitter|Vulkanasche reibt aneinander und erzeugt Blitze. Hier der Taal auf den Philippinen.
+sky:transit-venus|Venustransit|Der kleine schwarze Kreis ist die Venus. Zuletzt zog sie 2012 vor der Sonne vorbei.
+sky:great-conjunction-2020|Große Konjunktion 2020|Am 21. Dezember 2020 berührten sich Jupiter und Saturn fast. So nah wirkten sie zuletzt 1623.
+sky:perseids|Perseiden|Jeden Sommer der Staub eines Kometen: bis zu 100 Sternschnuppen pro Stunde.
+sky:supermoon|Supermond|Wenn der Vollmond der Erde am nächsten kommt, wirkt er etwas größer.
+sky:zodiacal-light|Zodiakallicht|Ein großer Kegel aus blassem Licht: Die Sonne beleuchtet den Staub zwischen den Planeten.
+sky:sprite|Roter Kobold|Ein riesiger roter Blitz hoch über den Gewittern. Er dauert weniger als eine Zehntelsekunde.
+sky:green-flash|Grüner Blitz|Genau wenn die Sonne verschwindet, kann ihr letzter Rand grün werden.
+sky:moonbow|Mondregenbogen|Ein Regenbogen durch Mondlicht. Er ist so blass, dass das Auge ihn fast weiß sieht.
+sky:brocken-spectre|Brockengespenst|Dein riesiger Schatten auf dem Nebel, von Farben umringt. Er hat schon viele Wanderer erschreckt.
+sky:light-pillars|Lichtsäulen|Die Lichter der Stadt spiegeln sich in Kristallen, die in der eisigen Luft schweben.
+sky:fireball|Feuerkugel|Eine Sternschnuppe, heller als die Venus. Die größten lassen Meteoriten fallen.
+sky:leonids|Leoniden|Im November 1833 fielen Zehntausende pro Stunde!
+sky:transit-mercury|Merkurtransit|Der winzige schwarze Punkt ist Merkur. Das passiert 13- oder 14-mal pro Jahrhundert.
+sky:iss-transit|ISS vor der Sonne|Die Raumstation rast mit 28.000 km/h vor der Sonne vorbei. Keine Zeit zum Blinzeln!
+sky:analemma|Analemma|Die Sonne, ein Jahr lang zur selben Uhrzeit fotografiert: Sie malt eine 8 an den Himmel.
+sky:solar-halo|Sonnenhalo|Eiskristalle in sehr hohen Wolken zeichnen einen Kreis um die Sonne.
+sky:sun-dog|Nebensonne|Zwei helle Flecken links und rechts der Sonne. Man nennt sie auch Parhelia.
+sky:parhelic-circle|Horizontalkreis|Ein großer weißer Kreis, der auf Höhe der Sonne um den ganzen Himmel laufen kann.
+sky:circumzenithal-arc|Zirkumzenitalbogen|Ein Lächeln aus Farben über deinem Kopf. Es erscheint nur, wenn die Sonne tief genug steht.
+sky:circumhorizontal-arc|Feuerregenbogen|Weder Feuer noch Regen: Eiskristalle und eine sehr hoch stehende Sonne.
+sky:tangent-arc|Berührungsbogen|Er sitzt oben auf dem Sonnenhalo und ändert seine Form, wenn die Sonne steigt.
+sky:sun-pillar|Sonnensäule|Eine Lichtsäule über der untergehenden Sonne, von Eiskristallen gespiegelt.
+sky:double-rainbow|Doppelter Regenbogen|Schau genau hin: Im zweiten Bogen sind die Farben umgekehrt!
+sky:fogbow|Nebelbogen|Ein fast weißer Regenbogen: Nebeltröpfchen sind zu klein, um die Farben gut zu trennen.
+sky:glory|Glorie|Such den Schatten deines Flugzeugs auf den Wolken: Manchmal ist er von Farbringen umgeben.
+sky:lunar-corona|Mondkorona|Farbige Ringe dicht um den Mond, wenn eine sehr dünne Wolke vor ihm vorbeizieht.
+sky:iridescent-clouds|Irisierende Wolken|Winzige, fast gleich große Tröpfchen geben ihnen die Farben einer Seifenblase.
+sky:lenticular-cloud|Linsenwolke|Mit ihrer Untertassenform wurde sie oft für ein UFO gehalten.
+sky:mammatus||Beutel, die unter den Wolken hängen, oft nahe einem starken Gewitter.
+sky:crepuscular-rays|Dämmerungsstrahlen|Diese Strahlen sind fast parallel: Die Perspektive lässt sie auseinanderlaufen, wie eine Straße.
+sky:anticrepuscular-rays|Gegendämmerungsstrahlen|Diese Strahlen scheinen sich gegenüber der Sonne zu treffen: Dreh ihr den Rücken zu.
+sky:belt-of-venus|Venusgürtel|Ein rosa Band gegenüber der Abendsonne. Das Blau darunter ist der Erdschatten.
+sky:alpenglow|Alpenglühen|Bei Sonnenauf- oder -untergang leuchten die Gipfel rosa und rot.
+sky:airglow|Nachthimmelsleuchten|Auch ohne Mond und Lampen ist die Nacht nie ganz schwarz: Die Luft leuchtet selbst ein wenig.
+sky:lightning|Blitz|Ein Blitz ist fünfmal heißer als die Oberfläche der Sonne.
+sky:earthshine|Erdschein|Die dunkle Seite der Mondsichel wird von der Erde beleuchtet. Leonardo da Vinci wusste das schon.
+sky:full-moon|Vollmond|Etwa alle 4 Wochen beleuchtet die Sonne die ganze Seite, die wir sehen.
+sky:star-trails|Sternspuren|Ein sehr lange belichtetes Foto: Die Erde dreht sich, und die Sterne werden zu Kreisen.
+sky:meteor|Sternschnuppe|Ein Staubkorn, das in der Luft verglüht, oft nicht größer als ein Sandkorn.

@@ -10,7 +10,7 @@ Audit du 24/12/2026 (remplace la décision du 10/12/2026 « le jeu ne sera pas p
 | Bahnschrift (logo, sachets) | ✅ dans des images seulement : Microsoft permet les logos ; ne jamais mettre le fichier de police dans le jeu |
 | Icônes, drapeaux, tour, booster, effets | ✅ dessinés par nos scripts ou dans Blender |
 | Photos des sachets, de l'icône, des fonds | ✅ domaine public ou CC BY, sauf le fond Constellations (CC BY-SA) ; le sachet Astronautes (McCandless) est absent de la version publique |
-| 664 photos de cartes | ✅ aucune licence « non commercial » ou « sans modification » ; 24 remplacées le 24/12/2026 |
+| 714 photos de cartes | ✅ aucune licence « non commercial » ou « sans modification » ; 24 remplacées le 24/12/2026 |
 
 Licences relues une par une sur Wikimedia Commons (API) le 24/12/2026.
 
@@ -35,8 +35,8 @@ Une photo libre ne donne pas le droit à l'image de la personne.
 Autorisé dans un jeu vendu si les crédits sont complets. Les photos recadrées restent sous leur licence. Le reste du jeu n'est normalement pas concerné, mais Creative Commons n'a pas de règle claire pour les jeux.
 
 ## Fait le 24/12/2026
-- Écran Crédits : auteur, licence et fichier d'origine pour les 664 photos (`CREDIT_FIX` dans `build_cards.py` complète ce que Commons ne donne pas ; le script s'arrête si une photo n'a pas de crédit), police, musique, liens des licences, 6 langues.
-- **Version publique** : menu Unity « Supernova TCG > Fabriquer l'APK publique » (`Assets/Editor/PublicBuild.cs`, voir Architecture). Sans triche, sans astronautes (618 cartes, 7 albums), avec Conquête à la place de l'ancien combat.
+- Écran Crédits : auteur, licence et fichier d'origine pour les 714 photos (`CREDIT_FIX` dans `build_cards.py` complète ce que Commons ne donne pas ; le script s'arrête si une photo n'a pas de crédit), police, musique, liens des licences, 6 langues.
+- **Version publique** : menu Unity « Supernova TCG > Fabriquer l'APK publique » (`Assets/Editor/PublicBuild.cs`, voir Architecture). Sans triche, sans astronautes (668 cartes, 8 albums depuis « Merveilles du ciel »), avec Conquête à la place de l'ancien combat.
 - **Identifiant public** : `com.xylomes.supernovatcg` (accord de l'utilisateur), mis par `PublicBuild` pendant la fabrication seulement ; les autres versions gardent `com.DefaultCompany.SupernovaTCG`. Les deux s'installent côte à côte : passer sa partie avec « Sauvegarder ma partie ».
 - **Internet** : la permission INTERNET est de nouveau dans les APK depuis les statistiques (`Docs/Statistiques.md`). Rien n'est envoyé sans l'accord du joueur ; crédits, page de confidentialité et fiche corrigés.
 - **Page de confidentialité** (français et anglais) : `Docs/Boutique/confidentialite.html`, pas encore en ligne. Phrase aussi dans les crédits du jeu, 6 langues.

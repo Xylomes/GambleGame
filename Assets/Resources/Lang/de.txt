@@ -149,6 +149,76 @@ France	Frankreich
 Allemagne	Deutschland
 Canada	Kanada
 Royaume-Uni	Großbritannien
+Lumière	Licht
+Température	Temperatur
+Altitude	Höhe
+Durée	Dauer
+Éclipse	Finsternis
+Lueur du ciel	Himmelsleuchten
+Ciel étoilé	Sternenhimmel
+Orage	Gewitter
+Nuage	Wolke
+Rencontre céleste	Himmelstreffen
+Étoiles filantes	Sternschnuppen
+Clair de lune	Mondschein
+Halo	Halo
+Cause	Ursache
+Moment	Zeit
+Prochaine fois	Nächstes Mal
+Mois	Monat
+Où	Wo
+Angle	Winkel
+Forme	Form
+Cycle	Zyklus
+Le jour	Tagsüber
+La nuit	Nachts
+Au crépuscule	In der Dämmerung
+Jour et nuit	Tag und Nacht
+Cristaux de glace	Eiskristalle
+Gouttes d'eau	Wassertropfen
+Électricité	Elektrizität
+Lune devant le Soleil	Mond vor der Sonne
+Poussières de comète	Kometenstaub
+Vent solaire	Sonnenwind
+Notre galaxie	Unsere Galaxie
+Ombre de la Terre	Erdschatten
+Gaz très chaud	Sehr heißes Gas
+Cendres qui se frottent	Reibende Asche
+Vénus devant le Soleil	Venus vor der Sonne
+Mercure devant le Soleil	Merkur vor der Sonne
+Station devant le Soleil	Station vor der Sonne
+Planètes alignées	Planeten in einer Linie
+Lune au plus près	Mond in Erdnähe
+Poussière entre les planètes	Staub zwischen Planeten
+Air qui dévie la lumière	Luft lenkt Licht ab
+Roche venue de l'espace	Gestein aus dem All
+Terre penchée	Geneigte Erde
+Vent et montagnes	Wind und Berge
+Air froid qui descend	Sinkende Kaltluft
+Ombre des nuages	Wolkenschatten
+Soleil très bas	Sehr tiefe Sonne
+Air qui brille	Leuchtende Luft
+Reflet de la Terre	Licht der Erde
+Soleil en face	Sonne gegenüber
+Terre qui tourne	Drehende Erde
+Poussières de l'espace	Weltraumstaub
+quelques secondes	einige Sekunden
+plusieurs heures	mehrere Stunden
+Août	August
+Novembre	November
+Loin des villes	Fern der Städte
+Montagne	Gebirge
+Depuis un avion	Im Flugzeug
+Colonne	Säule
+Cercle	Kreis
+Arc	Bogen
+Bande	Band
+Disque	Scheibe
+Taches	Flecken
+Soucoupe	Untertasse
+Poches	Beutel
+Rayons	Strahlen
+Croissant	Sichel
 Poussière	Staub
 Lunaire	Lunar
 Stellaire	Stellar
@@ -468,7 +538,6 @@ Question {0} / {1}   ·   Booster : {2} / {3} bonnes réponses	Frage {0} / {1}  
 Booster du jour gagné ! Tu joues pour le plaisir	Booster des Tages gewonnen! Du spielst zum Spaß
 Quiz du jour fini : retente ta chance demain	Quiz für heute vorbei: Versuch es morgen wieder
 +1 booster	+1 Booster
-Étoiles filantes	Sternschnuppen
 Cette nuit, les {0} traversent le ciel	Heute Nacht ziehen die {0} über den Himmel
 Tranche-le !	Schneide ihn auf!
 Traverse tout le booster d'un seul geste, dans le sens que tu veux.	Wische in einem Zug quer über den ganzen Booster, egal in welche Richtung.
@@ -521,7 +590,6 @@ Mars	Mars
 Amas de la Vierge	Virgo-Haufen
 Nuage d'Orion	Orionwolke
 Halo galactique	Galaktischer Halo
-Ciel étoilé	Sternenhimmel
 Disque de poussière	Staubscheibe
 Engins et astronautes	Raumfahrzeuge und Astronauten
 Planètes, lunes, astéroïdes et comètes	Planeten, Monde, Asteroiden und Kometen
@@ -578,7 +646,6 @@ Expansion	Ausdehnung
 Berceau	Wiege
 Groupe	Gruppe
 Sonde	Sonde
-Lumière	Licht
 -1 à chaque carte adverse ici	-1 für jede gegnerische Karte hier
 Peut changer de lieu à chaque tour : +2 par voyage	Kann jede Runde den Ort wechseln: +2 pro Reise
 +1 à chaque tour	+1 in jeder Runde
@@ -632,6 +699,21 @@ Non merci	Nein danke
 D'accord	Einverstanden
 Statistiques  <size=26><color=#B3B3D9>(aident à améliorer le jeu)</color></size>	Statistiken  <size=26><color=#B3B3D9>(helfen, das Spiel zu verbessern)</color></size>
 Acceptes-tu d'envoyer des statistiques ? Elles montrent où les joueurs s'arrêtent : écrans ouverts, boosters, combats, tuto.\n\nElles passent par Unity, qui reçoit aussi ton adresse IP, ton modèle de téléphone et un numéro d'installation. Jamais ton nom ni ton code de sauvegarde.\n\nTu peux changer d'avis dans les Réglages : tes statistiques seront alors effacées.\n\nMoins de 16 ans ? Demande d'abord à un parent.	Möchtest du Statistiken senden? Sie zeigen, wo Spieler aufhören: geöffnete Bildschirme, Booster, Kämpfe, Tutorial.\n\nSie laufen über Unity. Unity erhält auch deine IP-Adresse, dein Handymodell und eine Installationsnummer. Niemals deinen Namen oder deinen Speichercode.\n\nDu kannst das in den Einstellungen ändern: Deine Statistiken werden dann gelöscht.\n\nUnter 16? Frag zuerst deine Eltern.
+Merveilles du ciel	Himmelswunder
+Phénomènes	Phänomene
+Chasseur d'aurores	Polarlichtjäger
+Éphémère	Flüchtig
++4 au tour où tu la poses, puis 1 de moins à chaque tour	+4 in der Runde, in der du sie legst, dann jede Runde 1 weniger
+Tempête solaire	Sonnensturm
+Au dernier tour, les bonus des lieux s'éteignent.	In der letzten Runde erlöschen die Boni der Orte.
+La tempête solaire frappe : les bonus des lieux s'éteignent !	Der Sonnensturm schlägt zu: Die Boni der Orte erlöschen!
+Nuit polaire	Polarnacht
+Nuit en plein jour	Nacht am Tag
+Au début, - vitesse et - attaque pour toute l'équipe adverse.	Zu Beginn - Tempo und - Angriff für das ganze gegnerische Team.
+Rideau de lumière	Lichtvorhang
+Au début, + PV pour toute son équipe.	Zu Beginn + LP für das ganze Team.
+Pluie d'étoiles	Sternenregen
+Au début, + attaque pour toute son équipe.	Zu Beginn + Angriff für das ganze Team.
 @star:sun	Sonne
 @star:sun#	Jede Sekunde verwandelt sie 4 Millionen Tonnen Materie in Licht.
 @planet:mercury	Merkur
@@ -1588,6 +1670,104 @@ Acceptes-tu d'envoyer des statistiques ? Elles montrent où les joueurs s'arrêt
 @astronaut:koch#	328 Tage am Stück im All und der erste Außeneinsatz nur mit Frauen.
 @astronaut:hurley#	Er steuerte 2011 den letzten Shuttle-Flug und dann den ersten bemannten Flug von Crew Dragon.
 @astronaut:isaacman#	Er leitete die erste rein zivile Crew und dann den ersten privaten Weltraumausstieg.
+@sky:alpenglow	Alpenglühen
+@sky:alpenglow#	Bei Sonnenauf- oder -untergang leuchten die Gipfel rosa und rot.
+@sky:analemma	Analemma
+@sky:analemma#	Die Sonne, ein Jahr lang zur selben Uhrzeit fotografiert: Sie malt eine 8 an den Himmel.
+@sky:diamond-ring	Diamantring
+@sky:diamond-ring#	Der letzte Sonnenstrahl dringt zwischen den Mondbergen hindurch, kurz bevor es dunkel wird.
+@sky:fogbow	Nebelbogen
+@sky:fogbow#	Ein fast weißer Regenbogen: Nebeltröpfchen sind zu klein, um die Farben gut zu trennen.
+@sky:circumzenithal-arc	Zirkumzenitalbogen
+@sky:circumzenithal-arc#	Ein Lächeln aus Farben über deinem Kopf. Es erscheint nur, wenn die Sonne tief genug steht.
+@sky:tangent-arc	Berührungsbogen
+@sky:tangent-arc#	Er sitzt oben auf dem Sonnenhalo und ändert seine Form, wenn die Sonne steigt.
+@sky:circumhorizontal-arc	Feuerregenbogen
+@sky:circumhorizontal-arc#	Weder Feuer noch Regen: Eiskristalle und eine sehr hoch stehende Sonne.
+@sky:moonbow	Mondregenbogen
+@sky:moonbow#	Ein Regenbogen durch Mondlicht. Er ist so blass, dass das Auge ihn fast weiß sieht.
+@sky:aurora	Polarlicht
+@sky:aurora#	Teilchen von der Sonne bringen die Luft nahe den Polen zum Leuchten, wie ein Vorhang aus Licht.
+@sky:fireball	Feuerkugel
+@sky:fireball#	Eine Sternschnuppe, heller als die Venus. Die größten lassen Meteoriten fallen.
+@sky:belt-of-venus	Venusgürtel
+@sky:belt-of-venus#	Ein rosa Band gegenüber der Abendsonne. Das Blau darunter ist der Erdschatten.
+@sky:parhelic-circle	Horizontalkreis
+@sky:parhelic-circle#	Ein großer weißer Kreis, der auf Höhe der Sonne um den ganzen Himmel laufen kann.
+@sky:lunar-corona	Mondkorona
+@sky:lunar-corona#	Farbige Ringe dicht um den Mond, wenn eine sehr dünne Wolke vor ihm vorbeizieht.
+@sky:double-rainbow	Doppelter Regenbogen
+@sky:double-rainbow#	Schau genau hin: Im zweiten Bogen sind die Farben umgekehrt!
+@sky:lightning	Blitz
+@sky:lightning#	Ein Blitz ist fünfmal heißer als die Oberfläche der Sonne.
+@sky:annular-eclipse	Ringförmige Finsternis
+@sky:annular-eclipse#	Der Mond ist zu weit weg, um die ganze Sonne zu verdecken: Ein Feuerring bleibt.
+@sky:total-solar-eclipse	Totale Sonnenfinsternis
+@sky:total-solar-eclipse#	Mitten am Tag verdeckt der Mond die Sonne: Es wird kurz Nacht und ihre Korona erscheint.
+@sky:meteor	Sternschnuppe
+@sky:meteor#	Ein Staubkorn, das in der Luft verglüht, oft nicht größer als ein Sandkorn.
+@sky:sun-dog	Nebensonne
+@sky:sun-dog#	Zwei helle Flecken links und rechts der Sonne. Man nennt sie auch Parhelia.
+@sky:star-trails	Sternspuren
+@sky:star-trails#	Ein sehr lange belichtetes Foto: Die Erde dreht sich, und die Sterne werden zu Kreisen.
+@sky:glory	Glorie
+@sky:glory#	Such den Schatten deines Flugzeugs auf den Wolken: Manchmal ist er von Farbringen umgeben.
+@sky:great-conjunction-2020	Große Konjunktion 2020
+@sky:great-conjunction-2020#	Am 21. Dezember 2020 berührten sich Jupiter und Saturn fast. So nah wirkten sie zuletzt 1623.
+@sky:solar-halo	Sonnenhalo
+@sky:solar-halo#	Eiskristalle in sehr hohen Wolken zeichnen einen Kreis um die Sonne.
+@sky:gigantic-jet	Riesenjet
+@sky:gigantic-jet#	Ein umgekehrter Blitz: Er steigt vom Gewitter bis an den Rand des Weltraums.
+@sky:iss-transit	ISS vor der Sonne
+@sky:iss-transit#	Die Raumstation rast mit 28.000 km/h vor der Sonne vorbei. Keine Zeit zum Blinzeln!
+@sky:leonids	Leoniden
+@sky:leonids#	Im November 1833 fielen Zehntausende pro Stunde!
+@sky:airglow	Nachthimmelsleuchten
+@sky:airglow#	Auch ohne Mond und Lampen ist die Nacht nie ganz schwarz: Die Luft leuchtet selbst ein wenig.
+@sky:earthshine	Erdschein
+@sky:earthshine#	Die dunkle Seite der Mondsichel wird von der Erde beleuchtet. Leonardo da Vinci wusste das schon.
+@sky:zodiacal-light	Zodiakallicht
+@sky:zodiacal-light#	Ein großer Kegel aus blassem Licht: Die Sonne beleuchtet den Staub zwischen den Planeten.
+@sky:blood-moon	Blutmond
+@sky:blood-moon#	Das rote Licht aller Sonnenuntergänge der Erde färbt den Mond.
+@sky:mammatus#	Beutel, die unter den Wolken hängen, oft nahe einem starken Gewitter.
+@sky:lenticular-cloud	Linsenwolke
+@sky:lenticular-cloud#	Mit ihrer Untertassenform wurde sie oft für ein UFO gehalten.
+@sky:iridescent-clouds	Irisierende Wolken
+@sky:iridescent-clouds#	Winzige, fast gleich große Tröpfchen geben ihnen die Farben einer Seifenblase.
+@sky:nacreous-clouds	Perlmuttwolken
+@sky:nacreous-clouds#	Eiswolken in den Farben einer Muschel, die im Winter nahe den Polen entstehen.
+@sky:noctilucent-clouds	Leuchtende Nachtwolken
+@sky:noctilucent-clouds#	Die höchsten Wolken der Welt leuchten im Sommer, lange nach Sonnenuntergang.
+@sky:volcanic-lightning	Vulkangewitter
+@sky:volcanic-lightning#	Vulkanasche reibt aneinander und erzeugt Blitze. Hier der Taal auf den Philippinen.
+@sky:perseids	Perseiden
+@sky:perseids#	Jeden Sommer der Staub eines Kometen: bis zu 100 Sternschnuppen pro Stunde.
+@sky:sun-pillar	Sonnensäule
+@sky:sun-pillar#	Eine Lichtsäule über der untergehenden Sonne, von Eiskristallen gespiegelt.
+@sky:light-pillars	Lichtsäulen
+@sky:light-pillars#	Die Lichter der Stadt spiegeln sich in Kristallen, die in der eisigen Luft schweben.
+@sky:full-moon	Vollmond
+@sky:full-moon#	Etwa alle 4 Wochen beleuchtet die Sonne die ganze Seite, die wir sehen.
+@sky:green-flash	Grüner Blitz
+@sky:green-flash#	Genau wenn die Sonne verschwindet, kann ihr letzter Rand grün werden.
+@sky:anticrepuscular-rays	Gegendämmerungsstrahlen
+@sky:anticrepuscular-rays#	Diese Strahlen scheinen sich gegenüber der Sonne zu treffen: Dreh ihr den Rücken zu.
+@sky:crepuscular-rays	Dämmerungsstrahlen
+@sky:crepuscular-rays#	Diese Strahlen sind fast parallel: Die Perspektive lässt sie auseinanderlaufen, wie eine Straße.
+@sky:brocken-spectre	Brockengespenst
+@sky:brocken-spectre#	Dein riesiger Schatten auf dem Nebel, von Farben umringt. Er hat schon viele Wanderer erschreckt.
+@sky:steve#	Ein lila Band, entdeckt von Polarlichtjägern. Sein Name stammt aus einem Zeichentrickfilm!
+@sky:supermoon	Supermond
+@sky:supermoon#	Wenn der Vollmond der Erde am nächsten kommt, wirkt er etwas größer.
+@sky:sprite	Roter Kobold
+@sky:sprite#	Ein riesiger roter Blitz hoch über den Gewittern. Er dauert weniger als eine Zehntelsekunde.
+@sky:transit-mercury	Merkurtransit
+@sky:transit-mercury#	Der winzige schwarze Punkt ist Merkur. Das passiert 13- oder 14-mal pro Jahrhundert.
+@sky:transit-venus	Venustransit
+@sky:transit-venus#	Der kleine schwarze Kreis ist die Venus. Zuletzt zog sie 2012 vor der Sonne vorbei.
+@sky:milky-way	Milchstraße
+@sky:milky-way#	Dieses milchige Band ist unsere Galaxie von innen gesehen: Milliarden von Sternen.
 1 392 700 km	1.392.700 km
 5 500 °C	5.500 °C
 4,6 milliards d'années	4,6 Mrd. Jahre
@@ -2679,3 +2859,27 @@ ESA / Japon	ESA / Japan
 396 jours	396 Tage
 329 jours	329 Tage
 92 jours	92 Tage
+365 jours	365 Tage
+42°	42°
+100 – 300 km	100 – 300 km
+jusqu'à 72 km/s	bis zu 72 km/s
+42° / 51°	42° / 51°
+30 000 °C	30.000 °C
+jusqu'à 12 min	bis zu 12 min
+jusqu'à 7 min	bis zu 7 min
+22°	22°
+2040	2040
+jusqu'à 90 km	bis zu 90 km
+environ 1 s	etwa 1 s
+environ 90 km	etwa 90 km
+jusqu'à 1 h 47	bis zu 1 h 47
+15 – 25 km	15 – 25 km
+environ 80 km	etwa 80 km
+29,5 jours	29,5 Tage
+1 – 2 s	1 – 2 s
+3 000 °C	3.000 °C
+environ 357 000 km	etwa 357.000 km
+50 – 90 km	50 – 90 km
+2032	2032
+2117	2117
+environ 100 000 a.-l.	etwa 100.000 Lj.

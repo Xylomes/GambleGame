@@ -32,7 +32,7 @@ def draw_orion(img, glow, cx, cy, w, h, col, size=1.0, width=5):
 
 
 # ---------------------------------------------------------------- 1. Noir et or : hublot rond, gravures dorées
-ASTRO = ("astronaut_mccandless.jpg", .58, .43, .80)
+FRAMED = {"astro": ("astronaut_mccandless.jpg", .58, .43, .80), "sky": ("sky_aurora.jpg", .5, .5, .65)}
 
 
 R, CY = 335, H * .492          # hublot
@@ -45,12 +45,12 @@ def hublot(key):
         art, ag = m.sky(52, (4, 6, 16), (10, 16, 40), (5, 8, 20), (40, 70, 150), (60, 40, 120), 2.4).convert("RGBA"), none()
         draw_orion(art, ag, CX, cy, 560, 500, (240, 205, 130), .8)
         src = art; dx = dy = 0; z = 1
-    elif key == "astro":   # photo de carte non retouchée, seulement cadrée : (photo, centre x, centre y, largeur gardée)
-        f, px, py, z0 = ASTRO
+    elif key in FRAMED:   # photo de carte non retouchée, seulement cadrée : (photo, centre x, centre y, largeur gardée)
+        f, px, py, z0 = FRAMED[key]
         ph = Image.open(os.path.join(m.HERE, "..", "..", "Assets/Resources/Cards/Photos", f)).convert("RGB")
         n = int(ph.width * z0); x0, y0 = int(ph.width * px - n / 2), int(ph.height * py - n / 2)
         src = Image.new("RGBA", (W, H)); src.paste(ph.crop((x0, y0, x0 + n, y0 + n)).resize((2 * R, 2 * R), Image.LANCZOS), (int(CX - R), int(cy - R)))
-        ag = none(); dx = 0; dy = 0; z = 1
+        ag = bright(src, .45, 110) if key == "sky" else none(); dx = 0; dy = 0; z = 1
     else:
         src, ag = SETS[key][4]()
         dx, dy, z = {"solar": (0, .04, .80), "stars": (.04, .02, 1), "deep": (0, .06, .95), "caldwell": (0, .035, .88), "ngc": (0, 0, 1.0), "explo": (0, 0, .86), "astro": (0, .045, .95)}[key]
@@ -160,7 +160,7 @@ def style_or(key, count):
 # ---------------------------------------------------------------- 2. Plein cadre : la photo couvre tout le sachet, même les soudures
 FULL = {  # photo, centre, zoom
     "solar": ("planet_jupiter", .56, .54, 1.12), "stars": ("star_v838-mon", .50, .50, 1.0), "deep": ("messier_m42", .46, .5, 1.0), "caldwell": ("caldwell_c69", .5, .5, 1.02),
-    "ngc": ("ngc_3603", .5, .45, 1.0), "explo": ("explo_space-shuttle", .55, .52, 1.0), "astro": ("explo_apollo-lm", .5, .46, 1.0)}
+    "ngc": ("ngc_3603", .5, .45, 1.0), "explo": ("explo_space-shuttle", .55, .52, 1.0), "astro": ("explo_apollo-lm", .5, .46, 1.0), "sky": ("sky_aurora", .5, .5, 1.0)}
 
 
 def style_plein(key, count):
@@ -188,7 +188,7 @@ def style_plein(key, count):
 
 
 # ---------------------------------------------------------------- 3. Métal : une couleur par album, un emblème gravé
-METAL = {"solar": (236, 150, 40), "const": (44, 84, 214), "stars": (206, 36, 52), "deep": (132, 58, 206), "caldwell": (176, 88, 44), "ngc": (30, 138, 196), "explo": (20, 156, 134), "astro": (150, 160, 182)}
+METAL = {"solar": (236, 150, 40), "const": (44, 84, 214), "stars": (206, 36, 52), "deep": (132, 58, 206), "caldwell": (176, 88, 44), "ngc": (30, 138, 196), "explo": (20, 156, 134), "astro": (150, 160, 182), "sky": (30, 160, 120)}
 
 
 def emblem(key, d, cx, cy):
@@ -232,6 +232,11 @@ def emblem(key, d, cx, cy):
         for q in (-1, 1): poly([R(q * 105, 0), R(q * 195, 120), R(q * 195, 205), R(q * 100, 130)])
         for x, l in ((-55, 250), (0, 320), (55, 250)): poly([R(x, 172), R(x, l)])
         spark(cx - 235, cy - 175, 56); spark(cx + 250, cy + 165, 36)
+    elif key == "sky":                                                                                                    # arc-en-ciel et étoile, comme le logo du type Phénomènes
+        y0 = cy + 110
+        for r, ww in ((300, 20), (236, 11), (182, 7)): d.arc(P(cx - r, y0 - r, cx + r, y0 + r), 180, 360, fill=c, width=ww * S)
+        spark(cx, y0 - 10, 150)
+        for q in (-1, 1): poly([(cx + q * 300, y0 + 52), (cx + q * 90, y0 + 52)], 8 * S); spark(cx + q * 215, y0 + 120, 34)
     else:
         ci(cx, cy, 262, 17 * S); d.rounded_rectangle(P(cx - 192, cy - 130, cx + 192, cy + 128), 125 * S, outline=c, width=w)
         for q in (-1, 1): d.rounded_rectangle(P(cx + q * 292 - 28, cy - 75, cx + q * 292 + 28, cy + 75), 24 * S, fill=c)

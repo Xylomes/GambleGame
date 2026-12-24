@@ -106,6 +106,9 @@ public static class Battle
         { "astronaut:gagarin",   new[] { "Poyekhali !", "Au début, + vitesse et + attaque pour toute son équipe." } },
         { "astronaut:pesquet",   new[] { "Commandant de l'ISS", "Au début, + attaque pour toute son équipe, et + PV en plus si l'ISS est avec lui." } },
         { "astronaut:armstrong", new[] { "Premier pas", "Son bonus de Pilote compte double, et toute son équipe a + attaque." } },
+        { "sky:total-solar-eclipse", new[] { "Nuit en plein jour", "Au début, - vitesse et - attaque pour toute l'équipe adverse." } },
+        { "sky:aurora",          new[] { "Rideau de lumière", "Au début, + PV pour toute son équipe." } },
+        { "sky:milky-way",       new[] { "Pluie d'étoiles", "Au début, + attaque pour toute son équipe." } },
     };
 
     // ---------- Combat ----------
@@ -291,6 +294,21 @@ public static class Battle
             if ((p = Find(side, "astronaut:armstrong")) != null)
             {
                 foreach (var f in team) f.atk *= p.P(1.1f, 1.2f);
+                Power(p);
+            }
+            if ((p = Find(side, "sky:total-solar-eclipse")) != null)
+            {
+                foreach (var f in Team(1 - side)) { f.spd *= p.P(0.9f, 0.8f); f.atk *= p.P(0.93f, 0.87f); }
+                Power(p);
+            }
+            if ((p = Find(side, "sky:aurora")) != null)
+            {
+                foreach (var f in team) { f.maxHp = Mathf.RoundToInt(f.maxHp * p.P(1.15f, 1.25f)); f.hp = f.maxHp; }
+                Power(p);
+            }
+            if ((p = Find(side, "sky:milky-way")) != null)
+            {
+                foreach (var f in team) f.atk *= p.P(1.15f, 1.25f);
                 Power(p);
             }
             if ((p = Find(side, "moon:moon")) != null)

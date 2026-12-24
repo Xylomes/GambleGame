@@ -8,15 +8,16 @@ public static class ConquestFoes
     static readonly int[] Weak = { 0, 0, 0, 0, 0, 0, 0, 0, 1, 1 }, Full = { 0, 0, 1, 1, 1, 2, 2, 3, 3, 4 };   // raretés du paquet ; Full = le mélange le plus fort (voir Conquest.RandomDeck)
     public const int FullDeck = 15;   // somme de Full - somme de Weak
 
-    // À force égale, certains albums sont plus faibles (ordre des albums). Tout est réglé avec le menu Supernova TCG > Difficulté du nouveau combat.
-    static readonly int[] AlbumForce = { 0, 3, 0, 0, 0, 0, 2, 5 };
+    // À force égale, certains albums sont plus faibles (même ordre que RuleSets). Tout est réglé avec le menu Supernova TCG > Difficulté du nouveau combat.
+    static readonly int[] AlbumForce = { 0, 0, 3, 0, 0, 0, 0, 2, 5, 0 };
 
     // Règle spéciale du boss de chaque album, dans l'ordre de ConquestRule (la tour n'en a pas)
-    static readonly string[] RuleSets = { "", "SYSTÈME SOLAIRE", "CONSTELLATIONS", "ÉTOILES CÉLÈBRES", "CIEL PROFOND", "CALDWELL", "NGC", "EXPLORATION", "ASTRONAUTES" };
+    static readonly string[] RuleSets = { "", "SYSTÈME SOLAIRE", "CONSTELLATIONS", "ÉTOILES CÉLÈBRES", "CIEL PROFOND", "CALDWELL", "NGC", "EXPLORATION", "ASTRONAUTES", "MERVEILLES DU CIEL" };
     // Force en plus d'un boss, dans le même ordre : certaines règles l'aident déjà beaucoup
-    static readonly int[] RuleForce = { 3, 9, 3, 3, 2, -6, 5, -4, 3 };
+    static readonly int[] RuleForce = { 3, 9, 3, 3, 2, -6, 5, -4, 3, -3 };
     public static ConquestRule RuleOf(int zone, int level) =>
-        zone == Tower.Zone || level < SkyMap.LevelsPerZone ? ConquestRule.None : (ConquestRule)Mathf.Max(0, System.Array.IndexOf(RuleSets, SkyMap.ZoneSet(zone)));
+        zone == Tower.Zone || level < SkyMap.LevelsPerZone ? ConquestRule.None : (ConquestRule)Rank(zone);
+    static int Rank(int album) => Mathf.Max(0, System.Array.IndexOf(RuleSets, SkyMap.ZoneSet(album)));
 
     // level : niveau de la zone (1 à 10, 10 = boss), ou étage si zone = Tower.Zone
     public static int Force(int zone, int level)
@@ -24,8 +25,7 @@ public static class ConquestFoes
         bool tower = zone == Tower.Zone, boss = level == SkyMap.LevelsPerZone;
         float f = tower ? 3f + 0.45f * level
             : Mathf.Lerp(2f + 1.6f * zone, 9f + 1.3f * zone, (level - 1) / (SkyMap.LevelsPerZone - 2f)) + (boss ? RuleForce[(int)RuleOf(zone, level)] : 0f);
-        int album = Album(zone, level);
-        return Mathf.RoundToInt(f) + (album < AlbumForce.Length ? AlbumForce[album] : 0);
+        return Mathf.RoundToInt(f) + AlbumForce[Rank(Album(zone, level))];
     }
 
     static int Album(int zone, int level) => zone == Tower.Zone ? (level - 1) % SkyMap.ZoneCount : zone;
