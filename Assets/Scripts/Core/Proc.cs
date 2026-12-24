@@ -287,10 +287,13 @@ public static class Proc
 
     static bool HasArt(CardDef c) => (photoCache.TryGetValue(c.id, out var p) && p != null) || (artCache.TryGetValue(c.id, out var t) && t != null);
 
+    // Oublie la photo demandée pour cette image
+    public static void ForgetArt(UnityEngine.UI.RawImage target) { foreach (var p in pending) if (p.target == target) p.target = null; }
+
     // Affiche l'illustration sur "target" : tout de suite si elle est prête, sinon dès qu'elle est chargée (en arrière-plan) ou générée
     public static void RequestArt(CardDef c, UnityEngine.UI.RawImage target)
     {
-        foreach (var p in pending) if (p.target == target) p.target = null;   // image réutilisée (case de la collection) : oublier l'ancienne demande
+        ForgetArt(target);   // image réutilisée (case de la collection)
         if (HasArt(c)) { target.texture = Art(c); target.color = Color.white; return; }
         target.texture = null;
         target.color = new Color(0.05f, 0.05f, 0.12f, 1f);

@@ -9370,6 +9370,40 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e85d373f248a92140a141fe241664ad6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Sfx
+  click: {fileID: 8300000, guid: 8efc8cafaddaa8a46a7170f2f2dc9381, type: 3}
+  whoosh: {fileID: 8300000, guid: 801ef4d545ab7ec48b9375a36adc35f7, type: 3}
+  ding: {fileID: 8300000, guid: cf7582be850047f498179b5d8c43c9f4, type: 3}
+  error: {fileID: 8300000, guid: 4659af4ed1924214e86e58f0a4cbc664, type: 3}
+  dust: {fileID: 8300000, guid: 637a06d1c00a7514e965b7f769b2da48, type: 3}
+  slash: {fileID: 8300000, guid: 81146e8a709205f45a176a0f2bd0a230, type: 3}
+  open: {fileID: 8300000, guid: b04ff12bf7f908c41baff0fdb6d91298, type: 3}
+  flip: {fileID: 8300000, guid: feec2dcaacf5a4c4496efd07f5249fe9, type: 3}
+  riserClip: {fileID: 8300000, guid: 3932c2968a81c7842b81e08902148092, type: 3}
+  step: {fileID: 8300000, guid: 7c284320ce09e5c47aa93e330bb64cbd, type: 3}
+  prism: {fileID: 8300000, guid: cacae45a70f46834f94a23427d71395b, type: 3}
+  zap: {fileID: 8300000, guid: 66cf4232222b7da41a2a20c05aa5af1a, type: 3}
+  hyper: {fileID: 8300000, guid: a338116190ac7794280c0a7adc366e40, type: 3}
+  reveals:
+  - {fileID: 8300000, guid: 85f02598556dcdb43b9196b288bd6d8b, type: 3}
+  - {fileID: 8300000, guid: 36ef2834d25405541a11e894d5fea734, type: 3}
+  - {fileID: 8300000, guid: 09024ce630ca0e4498c309fd3dd1ae99, type: 3}
+  - {fileID: 8300000, guid: a11bb0607c385cf448cd84d49e35cd41, type: 3}
+  - {fileID: 8300000, guid: 3b01817fc7c7da14facf70889b594ef7, type: 3}
+  thud: {fileID: 8300000, guid: 4850a49eef33f5b4a84d82dd03dc8cdc, type: 3}
+  power: {fileID: 8300000, guid: 3e5dff2578bf595448612f473186ed8a, type: 3}
+  ko: {fileID: 8300000, guid: d7ea08d0237d9cf4eaa86a0efddb0a1b, type: 3}
+  victory: {fileID: 8300000, guid: 915a3c979b0782840addd36bd541c245, type: 3}
+  defeat: {fileID: 8300000, guid: b60c715213026134482da557dfbbb237, type: 3}
+  round: {fileID: 8300000, guid: 33c126b6ea532a94d836b34306a0ac11, type: 3}
+  swing: {fileID: 8300000, guid: 00f2e2366a98b1c4c8b462e330cc8718, type: 3}
+  hit: {fileID: 8300000, guid: 96b537a793fd93e41ba01cfb30bc3f22, type: 3}
+  dodge: {fileID: 8300000, guid: 3e9d71dedcde84a4f861fb2c89169d70, type: 3}
+  heal: {fileID: 8300000, guid: f39b06d4a9ae0d64584dee855227ad19, type: 3}
+  revive: {fileID: 8300000, guid: fde461d1f404784429b6ae896282e6eb, type: 3}
+  combatWhoosh: {fileID: 8300000, guid: c5c275659c406b149b3996dfe96b6fc9, type: 3}
+  combatDing: {fileID: 8300000, guid: af85d9fb509ed324ebabf40c75d85feb, type: 3}
+  combatFlip: {fileID: 8300000, guid: c072ec0b1dcaf6b41999fa3370433641, type: 3}
+  combatStep: {fileID: 8300000, guid: 0d804e3844db93b49bb730b6df6a881b, type: 3}
   riserSource: {fileID: 1382381214}
 --- !u!82 &1382381214
 AudioSource:

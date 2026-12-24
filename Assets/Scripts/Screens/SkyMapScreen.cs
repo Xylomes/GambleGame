@@ -3,7 +3,7 @@ using UnityEngine.UI;
 
 // Carte du ciel (combat contre les bots) : une zone par album, 10 niveaux chacune, le 10e est un boss.
 // Mise en page : objet Canvas/World/SafeArea/Screens/SkyMapScreen de la scène (10 LevelNode posés en chemin).
-// Toucher un niveau débloqué → écran de préparation de l'équipe (TeamScreen).
+// Toucher un niveau débloqué → écran de préparation de l'équipe (TeamScreen, ou DeckScreen pour Conquête).
 public class SkyMapScreen : GameScreen
 {
     [SerializeField] Text zoneName, zoneInfo, zoneTitle, lockedText;
@@ -21,7 +21,7 @@ public class SkyMapScreen : GameScreen
     [SerializeField] RectTransform titleRowTemplate;    // modèle d'une ligne (désactivé) : enfants "Syntax" (titre) et "Desc" (album)
 
     // Zone affichée : gardée d'une visite à l'autre (on revient sur la zone où on joue)
-    static int zone = -1;
+    public static int zone = -1;
 
     protected override void OnShow()
     {
@@ -79,8 +79,7 @@ public class SkyMapScreen : GameScreen
     void Play(int level)
     {
         if (!SkyMap.LevelUnlocked(zone, level)) return;
-        TeamScreen.Prepare(zone, level);
-        GameManager.I.Show<TeamScreen>();
+        SkyMap.Enter(zone, level);
     }
 
     static int OwnedTitles()

@@ -252,7 +252,16 @@ Après essai sur téléphone, il n'aime ni les animations ni le déroulement. Co
 - **Où** : la carte du ciel (8 zones, 10 niveaux) avec une règle spéciale par boss ; poussière, boosters et titres à gagner. Pas de ligues.
 - **On doit voir tout de suite le type de chaque carte en combat** (étoile, galaxie, planète…) : « là c'est pas super clair » (demande de l'utilisateur, 24/12/2026). Prévu : une icône par type, toujours au même endroit sur la carte, la même dans le paquet, les lieux et l'aide.
 - **Pouvoirs, acceptés le 24/12/2026** : Planètes et lunes = Gravité (-1 à chaque carte adverse du lieu) ; Petits corps = Orbite (change de lieu une fois) ; Galaxies = Expansion (+1 par tour) ; Nébuleuses = Berceau (la prochaine carte coûte 1 de moins) ; Amas = Groupe (+1 par autre carte à soi sur le lieu) ; Engins = Sonde (pioche 1 carte) ; Astronautes = Mission (+3 si on perd sur ce lieu en la posant) ; Constellations = Guide (+1 sur les 2 autres lieux) ; Étoiles = Lumière (+1 à chacune de ses autres cartes du lieu). Explosion : double les points d'une carte posée, mais le joueur ne peut plus rien poser sur ce lieu. Équilibre à simuler.
-- **Étapes 1 et 2 faites le 24/12/2026** (pouvoirs, Explosion, icônes, écran, animations, tuto, 6 langues). **Reste l'étape 3** : carte du ciel avec une règle spéciale par boss, récompenses.
+- **Étapes 1 et 2 faites le 24/12/2026** (pouvoirs, Explosion, icônes, écran, animations, tuto, 6 langues). **Étape 3, première partie faite le 24/12/2026** : carte du ciel, tour, difficulté, récompenses.
+- **Règle spéciale de chaque boss : ✅ validées par l'utilisateur et faites le 24/12/2026** (la règle vaut pour les deux camps sauf si c'est écrit, et elle est annoncée avant la partie) :
+  1. Terre, « Terrain connu » : les bonus des lieux sont doublés.
+  2. Orion, « Nuit noire » : un seul lieu est visible au 1er tour, puis un de plus à chaque tour.
+  3. Bételgeuse, « Supernova » : à la fin du tour 3, le lieu du milieu explose et ses cartes disparaissent.
+  4. Galaxie d'Andromède, « Collision » : au tour 4, les cartes des lieux du haut et du bas échangent leur place.
+  5. Nébuleuse de la Carène, « Pouponnière » : le boss reçoit une petite carte gratuite à chaque tour.
+  6. Falaises cosmiques, « Brouillard » : les cartes du boss restent cachées jusqu'au dernier tour.
+  7. Télescope Hubble, « Il voit tout » : le boss voit tes cartes avant de poser les siennes.
+  8. Thomas Pesquet, « Apesanteur » : toutes les cartes peuvent changer de lieu, comme avec Orbite.
 - **Changé après simulation** par rapport aux pouvoirs acceptés (trop faibles, moins de 30 % de parties gagnées) : Orbite = peut bouger **à chaque tour**, +2 par voyage ; Berceau = -1 énergie **et +2 points** ; Sonde = +1 aux cartes en main, en plus de la carte. Résultat : 39 à 53 % selon le type. Orbite à +3 : 82 % en abusant des comètes, donc refusé.
 - Jouer au hasard gagne 7 % des parties, toujours la plus forte carte 15 %, 10 Supernova 0 %.
 
@@ -260,7 +269,9 @@ Après essai sur téléphone, il n'aime ni les animations ni le déroulement. Co
 - **Mettre le logo du type de carte juste en dessous de chaque lieu.** Exemple de l'utilisateur : Mars aime bien les engins, donc afficher le petit logo « engin » juste sous Mars, pour comprendre tout de suite quelles cartes y vont. Aujourd'hui c'est seulement écrit, et les logos ne sont pas clairs.
 - Résultat : jusqu'à 2 logos sous la planète. « Disque de poussière » aime une rareté et non un type : une étoile de la couleur de Poussière et une de Lunaire (choix de Claude, à confirmer).
 
-### 17. Changer tous les sons — 💡 (demandée par l'utilisateur le 23/12/2026)
-- Aujourd'hui, les effets sont fabriqués par code (`Assets/Scripts/Core/Sfx.cs`) ; la musique est `Assets/Audio/Music/SpaceAmbient.wav`.
-- À demander avant de commencer : la musique change-t-elle aussi ? Puis faire écouter plusieurs styles avant de les mettre dans le jeu.
-- Les sons de combat attendent la refonte (idée 16).
+### 17. Changer tous les sons — ✅ 24/12/2026 (demandée par l'utilisateur le 23/12/2026)
+- Avant, les effets étaient fabriqués par code dans `Assets/Scripts/Core/Sfx.cs` ; la musique est `Assets/Audio/Music/SpaceAmbient.wav`.
+- **24/12/2026 : 5 ambiances proposées ; choix de l'utilisateur : Cristal pour les menus et les boosters, Cinéma pour les combats. C'est dans le jeu.** Page d'écoute : `Tools/Sons/index.html` (29 sons par ambiance + les sons actuels) : 1 Cristal, 2 Cockpit, 3 Cinéma, 4 Matière, 5 Rétro. La musique actuelle reste.
+- Sons fabriqués par `Tools/Sons/make.py` (Python + numpy), accordés à la musique (ré majeur ; les sons actuels sont en do). Refaire la page : `make.py <dossier>`, `page.py bandes <dossier>`, `mp3.ps1 <dossier>`, `page.py page <dossier>` (les sons actuels demandent les `.f32` extraits de Unity).
+- Vrais sons enregistrés possibles à la place : Kenney (CC0 : Casino Audio, Interface Sounds, Sci-fi Sounds), OpenGameArt (papier, CC0). Demander avant de télécharger.
+- Les sons de combat sont dans les propositions ; ceux de l'ancien combat (manche, élan, coup, esquive, soin, retour) partiront avec lui.

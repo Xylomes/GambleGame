@@ -1,7 +1,7 @@
-// Booster coupé en 2 (essai, scène TestOuverture) : montre un côté de la coupe du sachet filmé par Pack3DStudio.
+// Booster coupé en 2 (PackSlash, et scène d'essai TestOuverture) : montre un côté de la coupe du sachet filmé par Pack3DStudio.
 // La coupe est une courbe : point _Cut.xy, direction _Cut.zw, et hauteur lue dans _Curve
 // (r = hauteur, g = écart entre les 2 bords, b = épaisseur du papier déchiré, a = petites dents comprises dans la hauteur).
-Shader "Test/PackCut"
+Shader "UI/PackCut"
 {
     Properties
     {

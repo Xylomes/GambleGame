@@ -19,24 +19,34 @@ public class ConquestTile : MonoBehaviour
 
     public RectTransform rt => (RectTransform)transform;
     public ConquestCard Card { get; private set; }
+    bool hidden;
     public Sprite IconOf(int kind) => typeIcons[kind];
 
-    // power = points à afficher ; cost = prix (-1 = carte posée, pas de prix)
-    public void Show(ConquestCard c, int power, int cost = -1, bool playable = true, bool selected = false)
+    // power = points à afficher ; cost = prix (-1 = carte posée, pas de prix) ; hide = carte du boss cachée par le brouillard : un « ? »
+    public void Show(ConquestCard c, int power, int cost = -1, bool playable = true, bool selected = false, bool hide = false)
     {
         gameObject.SetActive(c != null);
         if (c == null) { Card = null; return; }
         var def = c.card.card;
-        if (Card != c) { Proc.RequestArt(def, photo); nameText.text = def.name; typeIcon.sprite = typeIcons[def.kind]; }
+        if (Card != c || hidden != hide)
+        {
+            if (hide) { Proc.ForgetArt(photo); Proc.Preload(def); photo.texture = null; photo.color = new Color(0.1f, 0.1f, 0.16f); }
+            else Proc.RequestArt(def, photo);
+            nameText.text = hide ? "?" : def.name;
+            typeIcon.sprite = typeIcons[def.kind];
+            typeIcon.transform.parent.gameObject.SetActive(!hide);
+            if (Card == c) Tween.Punch(rt, 0.25f, 0.4f);   // elle se dévoile
+            hidden = hide;
+        }
         Card = c;
-        border.color = selected ? Color.white : c.card.Color;
+        border.color = selected ? Color.white : hide ? Gui.Mute : c.card.Color;
         Crop(def.ratio, def.kind == 7 ? 0.72f : 0.5f);   // astronautes : garder le visage
         bool inHand = cost >= 0;
         var p = powerBadge.rectTransform;   // à droite dans la main (le prix est à gauche), à gauche sur un lieu
         p.anchorMin = p.anchorMax = new Vector2(inHand ? 1f : 0f, 1f);
         p.anchoredPosition = new Vector2(inHand ? -Mathf.Abs(p.anchoredPosition.x) : Mathf.Abs(p.anchoredPosition.x), p.anchoredPosition.y);
-        powerText.text = power.ToString();
-        powerBadge.color = power > c.Base ? bonusColor : power < c.Base ? malusColor : Gui.Gold;
+        powerText.text = hide ? "?" : power.ToString();
+        powerBadge.color = hide ? Gui.Mute : power > c.Base ? bonusColor : power < c.Base ? malusColor : Gui.Gold;
         costBadge.SetActive(inHand);
         costText.text = cost.ToString();
         costImage.color = cost < c.Cost ? bonusColor : costColor;   // moins chère grâce au Berceau

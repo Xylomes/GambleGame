@@ -23,6 +23,7 @@ public class ConquestLane : MonoBehaviour
 
     int place, shownMine, shownEnemy;
     float share;
+    bool visible;   // faux : lieu pas encore apparu (Nuit noire)
 
     public void Setup(Conquest g, int p, System.Action<ConquestCard> touchCard)
     {
@@ -30,28 +31,42 @@ public class ConquestLane : MonoBehaviour
         shownMine = shownEnemy = 0;
         share = 0.5f;
         myScore.text = enemyScore.text = "0";
-        var info = g.places[p];
-        title.text = Lang.T(info.name);
-        hint.text = Lang.T(info.hint) + "  <b><color=#" + ColorUtility.ToHtmlStringRGB(goodColor) + ">+" + info.bonus + "</color></b>";
+        ShowPlace(g);
+        foreach (var t in mine) { var tile = t; t.Show(null, 0); t.button.onClick = () => touchCard(tile.Card); }
+        foreach (var t in enemies) { var tile = t; t.Show(null, 0); t.button.onClick = () => touchCard(tile.Card); }
+    }
+
+    void ShowPlace(Conquest g)
+    {
+        var info = g.places[place];
+        visible = g.Visible(place);
+        title.text = visible ? Lang.T(info.name) : "?";
+        hint.text = visible ? Lang.T(info.hint) + "  <b><color=#" + ColorUtility.ToHtmlStringRGB(goodColor) + ">+" + g.BonusAt(place) + "</color></b>" : "";
         bool byKind = info.kinds.Length > 0;
         for (int i = 0; i < logos.Length; i++)
         {
-            bool shown = !byKind || i < info.kinds.Length;
+            bool shown = visible && (!byKind || i < info.kinds.Length);
             logos[i].transform.parent.gameObject.SetActive(shown);
             if (!shown) continue;
             logos[i].sprite = byKind ? mine[0].IconOf(info.kinds[i]) : rarityIcon;
             logos[i].color = byKind ? Gui.Ivory : RarityInfo.GetColor((Rarity)i);   // Poussière, Lunaire
         }
         var c = CardDatabase.ByKey(info.photo);
-        Proc.RequestArt(c, photo);
+        if (visible) Proc.RequestArt(c, photo);
+        else { Proc.ForgetArt(photo); Proc.Preload(c); photo.texture = null; photo.color = new Color(0.05f, 0.05f, 0.12f); }
         photoFitter.aspectRatio = c.ratio;
-        foreach (var t in mine) { var tile = t; t.Show(null, 0); t.button.onClick = () => touchCard(tile.Card); }
-        foreach (var t in enemies) { var tile = t; t.Show(null, 0); t.button.onClick = () => touchCard(tile.Card); }
     }
 
     // from = endroit d'où part la carte qui vient d'être posée (null : elle arrive du bord)
     public void Refresh(Conquest g, ConquestCard selected, Vector3? from)
     {
+        if (visible != g.Visible(place))
+        {
+            ShowPlace(g);
+            Tween.Punch(disc, 0.3f, 0.5f);
+            Juice.Ring(disc.position, Gui.Gold, 900f, 0.45f);
+            Sfx.CombatDing();
+        }
         Fill(g, mine, g.Cards(0, place), mySide, selected, from);
         Fill(g, enemies, g.Cards(1, place), enemySide, selected, from);
 
@@ -64,9 +79,10 @@ public class ConquestLane : MonoBehaviour
             enemyGain.text = down == 0 ? "" : down.ToString();
         }
 
-        int a = g.Total(0, place), b = g.Total(1, place);
+        int a = g.Total(0, place, g.Hidden), b = g.Total(1, place);
         Count(myScore, ref shownMine, a);
-        Count(enemyScore, ref shownEnemy, b);
+        if (g.Foggy) { enemyScore.text = "?"; shownEnemy = -1; a = b = 0; }   // on ne sait pas qui est devant
+        else Count(enemyScore, ref shownEnemy, b);
         ringMine.enabled = a + b > 0;
         ring.color = a + b > 0 ? foeColor : idleColor;
         halo.color = a == b ? Color.clear : WithAlpha(a > b ? Gui.Gold : foeColor, 0.4f);
@@ -85,7 +101,7 @@ public class ConquestLane : MonoBehaviour
     void Count(Text t, ref int shown, int to)
     {
         if (shown == to) return;
-        int from = shown;
+        int from = Mathf.Max(0, shown);
         shown = to;
         Tween.Run(t, Tween.ChOther, 0.25f, Ease.OutQuad, k => t.text = Mathf.RoundToInt(Mathf.Lerp(from, to, k)).ToString(), null, flyTime);
         Tween.Punch(t.transform.parent, 0.22f, 0.45f);
@@ -106,7 +122,7 @@ public class ConquestLane : MonoBehaviour
             var t = tiles[i];
             var c = i < cards.Count ? cards[i] : null;
             t.rt.sizeDelta = new Vector2(w, h);
-            t.Show(c, c != null ? g.Points(c) : 0, -1, true, c != null && c == selected);
+            t.Show(c, c != null ? g.Points(c, g.Hidden) : 0, -1, true, c != null && c == selected, c != null && g.Hidden(c));
             if (c == null) continue;
             var pos = new Vector2((i - (cards.Count - 1) / 2f) * step, 0f);
             if (before.Contains(c)) { Tween.Move(t.rt, pos, 0.12f); continue; }
@@ -116,19 +132,21 @@ public class ConquestLane : MonoBehaviour
             t.rt.localScale = Vector3.one * 1.3f;
             Tween.Move(t.rt, pos, flyTime, Ease.InQuad);
             Tween.Scale(t.rt, 1f, flyTime, Ease.InQuad);
-            Tween.Delay(t, flyTime, () => Land(t, c));
+            bool hidden = g.Hidden(c);
+            Tween.Delay(t, flyTime, () => Land(t, c, hidden));
         }
     }
 
-    void Land(ConquestTile t, ConquestCard c)
+    void Land(ConquestTile t, ConquestCard c, bool hidden)   // hidden : ne pas trahir la rareté d'une carte cachée
     {
         if (t.Card != c) return;
-        bool big = c.card.card.rarity == Rarity.Supernova;
+        bool big = c.card.card.rarity == Rarity.Supernova && !hidden;
         var pos = t.rt.position;
+        var color = hidden ? Gui.Mute : c.card.Color;
         Sfx.Thud();
         Tween.Punch(t.rt, big ? 0.2f : 0.08f, 0.3f);
-        Juice.Ring(pos, c.card.Color, big ? 1100f : 420f, big ? 0.5f : 0.3f);
-        Juice.Burst(pos, c.card.Color, big ? 45 : 8, big ? 1500f : 600f, big ? 0.7f : 0.4f, big ? 44f : 26f);
+        Juice.Ring(pos, color, big ? 1100f : 420f, big ? 0.5f : 0.3f);
+        Juice.Burst(pos, color, big ? 45 : 8, big ? 1500f : 600f, big ? 0.7f : 0.4f, big ? 44f : 26f);
         if (!big) return;
         Sfx.Power();
         Juice.HitStop(0.05f);
@@ -141,11 +159,18 @@ public class ConquestLane : MonoBehaviour
     public void Boom(ConquestCard c)
     {
         var t = System.Array.Find(c.side == 0 ? mine : enemies, x => x.Card == c);
-        if (t == null) return;
-        var pos = t.rt.position;
+        if (t != null) Blast(t.rt);
+    }
+
+    // Supernova : tout le lieu explose
+    public void Blast() => Blast(disc);
+
+    static void Blast(RectTransform t)
+    {
+        var pos = t.position;
         var hot = new Color(1f, 0.62f, 0.2f);
         Sfx.KO(); Sfx.Power();
-        Tween.Punch(t.rt, 0.45f, 0.5f);
+        Tween.Punch(t, 0.45f, 0.5f);
         Juice.HitStop(0.07f);
         Juice.Shake(0.7f);
         Juice.BloomPulse(5f);
@@ -161,6 +186,6 @@ public class ConquestLane : MonoBehaviour
     {
         Tween.Punch(disc, 0.18f, 0.4f);
         if (shownMine != shownEnemy) Juice.Ring(disc.position, shownMine > shownEnemy ? Gui.Gold : foeColor, 900f, 0.45f);
-        Sfx.Step(step);
+        Sfx.CombatStep(step);
     }
 }

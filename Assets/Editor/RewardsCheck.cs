@@ -90,10 +90,12 @@ public static class RewardsCheck
 
         // Conquête : règles respectées sur 400 parties ordinateur contre ordinateur, et aucun camp avantagé
         var all = CardDatabase.All.ConvertAll(c => new TeamCard(c));
+        // Une partie sur deux sans règle (la chance des deux camps se mesure sur celles-là), les autres avec chaque règle de boss à tour de rôle
         int won = 0, lost = 0;
-        for (int n = 0; n < 400; n++)
+        for (int n = 0; n < 800; n++)
         {
-            var g = new Conquest(Conquest.RandomDeck(all, rng), Conquest.RandomDeck(all, rng), n);
+            var rule = n % 2 == 0 ? ConquestRule.None : (ConquestRule)(1 + n / 2 % 8);
+            var g = new Conquest(Conquest.RandomDeck(all, rng), Conquest.RandomDeck(all, rng), n, null, 0, rule);
             Is(g.hand[0].Exists(c => c.Cost <= g.energy[0]) && g.hand[1].Exists(c => c.Cost <= g.energy[1]), "conquête : rien à jouer au 1er tour");
             Is(g.hand[0][0].Cost <= g.energy[0], "conquête : la 1re carte (tuto) n'est pas jouable");
             for (int t = 1; t <= Conquest.Turns; t++)
@@ -115,10 +117,15 @@ public static class RewardsCheck
                     Is(State(g) == before, "conquête : annuler ne remet pas tout comme avant");
                     foreach (var a in plans[s]) Is(g.Do(a), "conquête : refaire une action");
                 }
+                var top = g.Cards(0, 0).ToArray();
                 g.EndTurn();
+                if (t != Conquest.EventTurn) continue;
+                if (rule == ConquestRule.Collision) Is(string.Join(",", System.Array.ConvertAll(top, c => c.card.card.key)) == string.Join(",", g.Cards(0, 2).ConvertAll(c => c.card.card.key)) && g.Cards(0, 2).TrueForAll(c => c.place == 2), "conquête : Collision");
+                if (rule == ConquestRule.Nova) Is(g.Cards(0, 1).Count == 0 && g.Cards(1, 1).Count == 0, "conquête : Supernova");
             }
             Is(g.over && g.Plan(0).Count == 0, "conquête : la partie continue après la fin");
             for (int s = 0; s < 2; s++) for (int p = 0; p < Conquest.Places; p++) Is(g.Cards(s, p).Count <= Conquest.MaxPerPlace, "conquête : trop de cartes sur un lieu");
+            if (rule != ConquestRule.None) continue;
             if (g.Result() > 0) won++; else if (g.Result() < 0) lost++;
         }
         Is(Mathf.Abs(won - lost) < 80, "conquête : un camp est avantagé (" + won + " / " + lost + ")");
@@ -126,8 +133,22 @@ public static class RewardsCheck
         var mine = all.ConvertAll(t => new TeamCard(t.card, t.card.id % 7 == 0));
         var tip = Conquest.RandomDeck(mine, rng, true);
         Is(tip.Count == Conquest.DeckSize && new System.Collections.Generic.HashSet<CardDef>(tip.ConvertAll(t => t.card)).Count == Conquest.DeckSize && tip.TrueForAll(t => t.prismatic), "conquête : paquet conseillé");
-        var foe = Conquest.SameLevel(tip, rng);
-        Is(new System.Collections.Generic.HashSet<CardDef>(foe.ConvertAll(t => t.card)).Count == tip.Count && foe.FindIndex(t => t.card.rarity != tip[foe.IndexOf(t)].card.rarity) < 0, "conquête : adversaire de même niveau");
+        // Adversaires : 10 cartes différentes de l'album, toujours les mêmes, le boss dans le paquet du niveau 10, et de plus en plus forts
+        void Foe(int zone, int level, int album, bool boss)
+        {
+            var d = ConquestFoes.Deck(zone, level).ConvertAll(t => t.card);
+            string what = "conquête : adversaire, zone " + zone + " niveau " + level;
+            Is(new System.Collections.Generic.HashSet<CardDef>(d).Count == Conquest.DeckSize && d.TrueForAll(c => c.set == SkyMap.ZoneSet(album)), what);
+            Is(string.Join(",", d.ConvertAll(c => c.key)) == string.Join(",", ConquestFoes.Deck(zone, level).ConvertAll(t => t.card.key)), what + " change d'une fois à l'autre");
+            Is(!boss || d.Contains(SkyMap.Boss(album)), what + " sans son boss");
+        }
+        for (int z = 0; z < SkyMap.ZoneCount; z++) for (int l = 1; l <= SkyMap.LevelsPerZone; l++)
+        {
+            Foe(z, l, z, l == SkyMap.LevelsPerZone);
+            Is(l == 1 || l == SkyMap.LevelsPerZone || ConquestFoes.Force(z, l) >= ConquestFoes.Force(z, l - 1), "conquête : force de la zone " + z + " niveau " + l);
+        }
+        for (int z = 0; z < SkyMap.ZoneCount; z++) Is((int)ConquestFoes.RuleOf(z, SkyMap.LevelsPerZone) == z + 1 && ConquestFoes.RuleOf(z, 9) == ConquestRule.None, "conquête : règle du boss de la zone " + z);
+        for (int f = 1; f <= 100; f++) Foe(Tower.Zone, f, (f - 1) % SkyMap.ZoneCount, Tower.IsBoss(f));
         Is(JsonUtility.FromJson<SaveData>("{\"dust\":5}").deck.Count == 0, "conquête : paquet d'une ancienne sauvegarde");
         foreach (var p in Conquest.AllPlaces) Is(CardDatabase.ByKey(p.photo) != null, "conquête : photo inconnue " + p.photo);
         foreach (var p in Conquest.AllPlaces) Is(p.kinds.Length <= 2, "conquête : 2 logos au maximum sous un lieu, " + p.name);

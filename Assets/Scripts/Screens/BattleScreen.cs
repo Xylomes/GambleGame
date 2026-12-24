@@ -259,7 +259,7 @@ public class BattleScreen : GameScreen
         if (slots != null)
         {
             foreach (var s in slots) if (s.gameObject.activeSelf) Juice.Burst(s.position, color, 8, 400f, 0.5f, 26f, 200f);
-            Sfx.Ding();
+            Sfx.CombatDing();
         }
         yield return Wait(0.9f);
         Tween.Fade(banner, 0f, 0.2f);
@@ -296,14 +296,7 @@ public class BattleScreen : GameScreen
             var r = InTower ? Tower.Win(level) : SkyMap.Win(zone, level);
             resultTitle.text = Lang.T("VICTOIRE !");
             resultTitle.color = Gui.Gold;
-            var lines = new List<string>();
-            lines.Add(Lang.F("+{0} poussière d'étoile", r.dust) + (r.firstClear ? "   " + Lang.T("(1er passage ×3)") : ""));
-            if (r.packs > 0) lines.Add(Lang.F("+{0} booster", r.packs));
-            foreach (var s in r.specialPacks) lines.Add("+ " + Booster.SpecialName(s));
-            if (InTower) lines.Add("\n" + Lang.F("Nouveau record : étage {0} !", level));
-            if (r.title != null) lines.Add("\n" + Lang.F("Nouveau titre :\n<color=#FFD24D>« {0} »</color>", Lang.T(r.title)).Replace("#FFD24D", Gui.GoldHex));
-            if (r.firstClear && level == SkyMap.LevelsPerZone && zone + 1 < SkyMap.ZoneCount) lines.Add("\n" + Lang.F("Nouvelle zone : {0} !", CardDatabase.SetUpper(SkyMap.ZoneSet(zone + 1))));
-            resultText.text = string.Join("\n", lines);
+            resultText.text = SkyMap.Describe(r, zone, level);
             Juice.Flash(new Color(1f, 0.9f, 0.5f, 0.5f), 0.5f);
             Juice.Burst(resultTitle.rectTransform.position, Gui.Gold, 60, 1300f, 1f, 40f, -500f);
             Juice.BloomPulse(1.5f);
@@ -344,7 +337,7 @@ public class BattleScreen : GameScreen
             actionBtns[i].interactable = false;
             if (i != action - 1) actionBtns[i].gameObject.SetActive(false);   // celui qu'on a choisi reste affiché
         }
-        Sfx.Ding();
+        Sfx.CombatDing();
     }
 
     public void Skip() => ShowResult();

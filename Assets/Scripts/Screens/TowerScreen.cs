@@ -32,7 +32,7 @@ public class TowerScreen : GameScreen
     public static string PowerLabel(int floor)
     {
         int p = Mathf.RoundToInt((Tower.Growth(floor) - 1f) * 100f);
-        return p > 0 ? "  ·  " + Lang.F("ennemis +{0} %", p) : "";
+        return p > 0 && !SkyMap.ConquestOpen ? "  ·  " + Lang.F("ennemis +{0} %", p) : "";
     }
 
     static string RewardLabel(BattleReward r)
@@ -45,11 +45,7 @@ public class TowerScreen : GameScreen
 
     // ---------- Actions des boutons (réglées dans l'Inspector) ----------
 
-    public void Climb()
-    {
-        TeamScreen.Prepare(Tower.Zone, Tower.Next);
-        GameManager.I.Show<TeamScreen>();
-    }
+    public void Climb() => SkyMap.Enter(Tower.Zone, Tower.Next);
 
     public void Back() => GameManager.I.Show<SkyMapScreen>();
 }

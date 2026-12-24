@@ -1,0 +1,45 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sons : propositions</title>
+<style>*{box-sizing:border-box;margin:0}body{background:#0e1017;color:#eceae4;font:16px/1.45 system-ui;padding:0 14px 40px}main{max-width:760px;margin:auto}
+nav{position:sticky;top:0;background:#0e1017;padding:12px 0 10px;z-index:1;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;border-bottom:1px solid #2a2d38}
+button{font:inherit;color:inherit;background:#1d202a;border:1px solid #333745;border-radius:6px;padding:11px 10px;cursor:pointer;min-height:46px}button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+nav button[aria-pressed=true]{background:#efbb55;border-color:#efbb55;color:#14151b;font-weight:600}
+h1{font-size:24px;margin:20px 0 6px}#txt{color:#b9bcc8;min-height:4.4em;max-width:62ch}.sc{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0}.sc button{background:#2a3147;border-color:#46517a}
+label{display:flex;gap:10px;align-items:center;padding:8px 0;color:#b9bcc8}input{width:22px;height:22px;accent-color:#efbb55}
+h2{font-size:17px;margin:24px 0 6px;color:#efbb55}ol{list-style:none;padding:0}li button{width:100%;text-align:left;display:grid;grid-template-columns:28px 1fr;gap:10px;margin-bottom:6px;align-items:baseline}li span{color:#8c90a0;font-variant-numeric:tabular-nums}small{color:#9a9dab;display:block}
+.on{border-color:#efbb55!important;box-shadow:inset 0 0 0 1px #efbb55}@media(max-width:560px){.sc{grid-template-columns:1fr 1fr}nav{gap:6px}nav button{font-size:13px;padding:8px 2px}}</style>
+<main><nav id="nav"></nav><h1 id="nom"></h1><p id="txt"></p>
+<div class="sc" id="sc"></div><label><input type="checkbox" id="mus"> Avec la musique du jeu en fond</label><div id="liste"></div></main>
+<script>
+const POS=/*POS*/,MP3=/*MP3*/;
+const COMBAT=['thud','power','ko','victory','defeat','round','swing','hit','dodge','heal','revive'];
+const DA=[['melange','Ton mélange','Cristal pour les menus et les boosters, Cinéma pour les combats. C’est ce qui est maintenant dans le jeu.'],
+['cristal','1. Cristal','Verre, boîte à musique et souffle d’air. Doux, élégant, un peu magique. Les cartes rares scintillent.'],
+['cockpit','2. Cockpit','Tableau de bord de vaisseau : interrupteurs, bips radio, sas qui s’ouvre, réacteur qui démarre.'],
+['cinema','3. Cinéma','Bande-annonce de film spatial : grosses percussions, cuivres, chœur et basses profondes.'],
+['matiere','4. Matière','Papier déchiré, cartes, bois, harpe et kalimba. Comme si tu tenais les vraies cartes.'],
+['retro','5. Rétro','Console 8-bit : bips carrés, petites mélodies rapides, explosions pixel.'],
+['actuel','Anciens','Les anciens sons du jeu, pour comparer.']];
+const S=[['Menus',[['click','Toucher un bouton'],['whoosh','Changer d’écran'],['ding','C’est validé, ou nouvelle carte'],['error','Impossible'],['dust','Gagner de la poussière']]],
+['Booster et cartes',[['slash','Coup de lame'],['open','Le booster s’ouvre'],['flip','Retourner une carte'],['riser','Le suspense monte'],['step','Les crans du suspense'],['reveal0','Carte Poussière'],['reveal1','Carte Lunaire'],['reveal2','Carte Stellaire'],['reveal3','Carte Nébuleuse'],['reveal4','Carte Supernova'],['prism','En plus si la carte est prismatique'],['zap','Éclair avant une Hyper Supernova'],['hyper','Hyper Supernova']]],
+['Combat',[['thud','Poser une carte'],['power','Carte Supernova posée, ou boss annoncé'],['ko','Explosion, ou carte battue'],['victory','Victoire'],['defeat','Défaite']]],
+['Ancien combat',[['round','Nouvelle manche'],['swing','La carte fonce'],['hit','Coup'],['dodge','Esquive'],['heal','Soin'],['revive','Retour d’une carte battue']]]];
+const st=[1,9/8,5/4,3/2],steps=(t,g)=>st.map((r,i)=>[t+i*g,'step',r]);
+const SC=[['Menus',[[0,'click'],[.12,'whoosh'],[1.2,'click'],[1.35,'ding'],[2.5,'error'],[3.4,'click'],[3.5,'dust']]],
+['Booster',[[0,'slash'],[.28,'open'],[1.5,'flip'],[1.65,'reveal0'],[2.6,'flip'],[2.75,'reveal1'],[3.8,'flip'],[3.95,'reveal2'],[5.7,'riser'],...steps(5.8,.5),[7.7,'reveal4']]],
+['Combat',[[0,'thud'],[.55,'thud'],[1.3,'power'],[3.3,'thud'],[3.9,'ko'],...steps(5.2,.45).slice(0,3),[6.8,'victory']]],
+['Ancien combat',[[0,'round'],[.8,'swing'],[1,'hit'],[1.7,'swing'],[1.9,'dodge'],[2.6,'heal'],[3.7,'swing'],[3.9,'hit'],[4.1,'ko'],[5.3,'defeat']]]];
+let ac,cur='melange',last=null,live=[],mus=null,tick=[],token=0;const buf={},$=i=>document.getElementById(i);
+const load=n=>buf[n]??=(async()=>{const b=await ac.decodeAudioData(Uint8Array.from(atob(MP3[n]),c=>c.charCodeAt(0)).buffer);let o=0;if(n!='musique'){const d=b.getChannelData(0);while(o<d.length&&Math.abs(d[o])<.3)o++;o=o/b.sampleRate}return{b,o}})();
+let out;const wake=()=>{if(!ac){ac=new(window.AudioContext||webkitAudioContext)();out=ac.createGain();out.gain.value=.75;out.connect(ac.destination)}return ac.resume()};
+function stop(){token++;live.forEach(s=>{try{s.stop()}catch{}});live=[];tick.forEach(clearTimeout);tick=[];document.querySelectorAll('.on').forEach(e=>e.classList.remove('on'))}
+async function play(key,seq){stop();last=[key,seq];const mine=token;await wake();const fight=key=='sc2'||key=='sc3',src=k=>cur!='melange'?cur:fight||COMBAT.includes(k)?'cinema':'cristal';for(const n of new Set(seq.map(q=>src(q[1]))))await load(n);if(mine!=token)return;const t0=ac.currentTime+.06;let end=0;const bt=document.querySelector(`[data-k="${key}"]`);bt?.classList.add('on');
+for(const[t,k,r=1]of seq){const d=src(k),{b,o}=await load(d),s=ac.createBufferSource(),[p,l]=POS[d][k];s.buffer=b;s.playbackRate.value=r;s.connect(out);s.start(t0+t,o+p,k=='riser'&&seq.length>4?2:l);live.push(s);end=Math.max(end,t+l/r);if(seq.length>4){const e=document.querySelector(`[data-k="${k}"]`);tick.push(setTimeout(()=>e.classList.add('on'),t*1e3+60),setTimeout(()=>e.classList.remove('on'),t*1e3+Math.min(l,.7)*1e3))}}
+tick.push(setTimeout(()=>bt?.classList.remove('on'),end*1e3))}
+const one=k=>k=='step'?steps(0,.45):[[0,k]];
+function pick(n,replay){cur=n;const d=DA.find(x=>x[0]==n);$('nom').textContent=d[1];$('txt').textContent=d[2];document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.d==n));if(replay&&last)play(...last);else stop()}
+DA.forEach(d=>{const b=document.createElement('button');b.textContent=d[1];b.dataset.d=d[0];b.onclick=()=>pick(d[0],true);$('nav').append(b)});
+SC.forEach(([n,q],i)=>{const b=document.createElement('button');b.textContent='▶ '+n;b.dataset.k='sc'+i;b.onclick=()=>play('sc'+i,q);$('sc').append(b)});
+let num=0;S.forEach(([t,l])=>{const h=document.createElement('h2'),o=document.createElement('ol');h.textContent=t;l.forEach(([k,n])=>{const li=document.createElement('li'),b=document.createElement('button'),s=document.createElement('span');s.textContent=++num;b.append(s,n);b.dataset.k=k;b.onclick=()=>play(k,one(k));li.append(b);o.append(li)});$('liste').append(h,o)});
+$('mus').onchange=async e=>{if(!e.target.checked){mus?.stop();mus=null;return}await wake();const{b}=await load('musique');if(!e.target.checked||mus)return;const g=ac.createGain();g.gain.value=.32;mus=ac.createBufferSource();mus.buffer=b;mus.loop=true;mus.connect(g).connect(out);mus.start()};
+pick('melange');
+</script></html>

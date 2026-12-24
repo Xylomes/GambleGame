@@ -123,6 +123,25 @@ public static class SkyMap
         return r;
     }
 
+    // Une ligne par récompense, pour l'écran de victoire (combat déjà enregistré par Win)
+    public static string Describe(BattleReward r, int zone, int level)
+    {
+        var lines = new List<string> { Lang.F("+{0} poussière d'étoile", r.dust) + (r.firstClear ? "   " + Lang.T("(1er passage ×3)") : "") };
+        if (r.packs > 0) lines.Add(Lang.F("+{0} booster", r.packs));
+        foreach (var s in r.specialPacks) lines.Add("+ " + Booster.SpecialName(s));
+        if (zone == Tower.Zone) lines.Add("\n" + Lang.F("Nouveau record : étage {0} !", level));
+        if (r.title != null) lines.Add("\n" + Lang.F("Nouveau titre :\n<color=#FFD24D>« {0} »</color>", Lang.T(r.title)).Replace("#FFD24D", Gui.GoldHex));
+        if (r.firstClear && level == LevelsPerZone && zone + 1 < ZoneCount) lines.Add("\n" + Lang.F("Nouvelle zone : {0} !", CardDatabase.SetUpper(ZoneSet(zone + 1))));
+        return string.Join("\n", lines);
+    }
+
+    // Va préparer un combat de la carte du ciel, ou de la tour (zone = Tower.Zone)
+    public static void Enter(int zone, int level)
+    {
+        if (ConquestOpen) { ConquestScreen.Prepare(zone, level); GameManager.I.Show<DeckScreen>(); }
+        else { TeamScreen.Prepare(zone, level); GameManager.I.Show<TeamScreen>(); }
+    }
+
     // Donne les récompenses d'une victoire et enregistre (carte du ciel et tour sans fin)
     public static void Give(BattleReward r)
     {

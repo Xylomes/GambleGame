@@ -165,7 +165,7 @@ public class PackCutTest : MonoBehaviour, IInitializePotentialDragHandler, IPoin
         {
             trail.transform.position = pack.TransformPoint(p);
             bool outside = p.x < L || p.x > R || p.y < B || p.y > T;
-            if (outside && Slices(start, p, out _, out float done) && done > 0.85f) Slash(p);
+            if (outside && PackSlash.Slices(start, p, out _, out float done) && done > 0.85f) Slash(p);
         }
     }
 
@@ -176,7 +176,7 @@ public class PackCutTest : MonoBehaviour, IInitializePotentialDragHandler, IPoin
         if (mode == Mode.Finger && xb - xa > (R - L) * 0.5f) { Run(); return; }
         if (mode == Mode.Blade)
         {
-            bool good = Slices(start, last, out bool small, out float done);
+            bool good = PackSlash.Slices(start, last, out bool small, out float done);
             if (good && done > 0.7f) { Slash(last); return; }
             if (small && done > 0.5f) hint.text = "Juste un coin, ça ne s'ouvre pas !\nCoupe le booster en deux";
         }
@@ -199,7 +199,7 @@ public class PackCutTest : MonoBehaviour, IInitializePotentialDragHandler, IPoin
     // Le doigt, allé de a à b depuis la dernière image, est-il entré sur le sachet (même s'il l'a traversé d'un coup) ?
     static bool Enters(Vector2 a, Vector2 b, out Vector2 entry)
     {
-        if (!Chord(a, b, out entry, out var exit, out _)) return false;
+        if (!PackSlash.Chord(a, b, out entry, out var exit, out _)) return false;
         return Vector2.Dot(entry - a, b - a) >= 0f && Vector2.Dot(entry - b, b - a) <= 0f;
     }
 
@@ -265,62 +265,9 @@ public class PackCutTest : MonoBehaviour, IInitializePotentialDragHandler, IPoin
 
     // ---------- Coup de lame ----------
 
-    // Le geste a -> b coupe-t-il vraiment le sachet en 2 ? small : il n'enlève qu'un coin ou un bord.
-    // done : part de la coupe faite par le doigt (le reste de la ligne est prolongé).
-    public static bool Slices(Vector2 a, Vector2 b, out bool small, out float done)
-    {
-        small = false; done = 0f;
-        if (!Chord(a, b, out var p, out var q, out bool facing)) return false;
-        var d = (b - a).normalized;
-        float s0 = Vector2.Dot(p - a, d), s1 = Vector2.Dot(q - a, d), len = (b - a).magnitude;
-        done = Mathf.Max(0f, Mathf.Min(s1, len) - Mathf.Max(s0, 0f)) / Mathf.Max(1f, s1 - s0);
-
-        // Aire d'un côté de la ligne
-        var c = new[] { new Vector2(L, B), new Vector2(R, B), new Vector2(R, T), new Vector2(L, T) };
-        float area = 0f;
-        Vector2 prev = Vector2.zero, first = Vector2.zero;
-        bool any = false;
-        void Add(Vector2 v) { if (!any) { first = v; any = true; } else area += prev.x * v.y - prev.y * v.x; prev = v; }
-        for (int i = 0; i < 4; i++)
-        {
-            Vector2 u = c[i], v = c[(i + 1) % 4];
-            float du = d.x * (u.y - a.y) - d.y * (u.x - a.x), dv = d.x * (v.y - a.y) - d.y * (v.x - a.x);
-            if (du >= 0f) Add(u);
-            if (du * dv < 0f) Add(Vector2.Lerp(u, v, du / (du - dv)));
-        }
-        if (any) Add(first);
-        float part = Mathf.Abs(area) * 0.5f / ((R - L) * (T - B));
-        part = Mathf.Min(part, 1f - part);
-        // D'un bord au bord d'en face : il suffit de passer sous la soudure dorée. Sinon il faut un gros morceau.
-        small = part < (facing ? 0.09f : 0.2f);
-        return !small;
-    }
-
-    // Morceau de la droite (a, b) qui est dans le sachet, du début à la fin du geste ; facing : relie 2 bords opposés
-    static bool Chord(Vector2 a, Vector2 b, out Vector2 p, out Vector2 q, out bool facing)
-    {
-        p = q = a; facing = false;
-        var d = b - a;
-        if (d.magnitude < 1f) return false;
-        float t0 = float.NegativeInfinity, t1 = float.PositiveInfinity;
-        int in0 = 0, out1 = 0;
-        for (int k = 0; k < 2; k++)
-        {
-            float lo = k == 0 ? L : B, hi = k == 0 ? R : T;
-            if (Mathf.Abs(d[k]) < 1e-4f) { if (a[k] < lo || a[k] > hi) return false; continue; }
-            float u = (lo - a[k]) / d[k], v = (hi - a[k]) / d[k];
-            if (u > v) (u, v) = (v, u);
-            if (u > t0) { t0 = u; in0 = k; }
-            if (v < t1) { t1 = v; out1 = k; }
-        }
-        if (t0 >= t1) return false;
-        p = a + d * t0; q = a + d * t1; facing = in0 == out1;
-        return true;
-    }
-
     void Slash(Vector2 end)
     {
-        Chord(start, end, out var p, out var q, out _);
+        PackSlash.Chord(start, end, out var p, out var q, out _);
         var fine = Noise(1.3f, 9f);
         for (int i = 0; i < N; i++) { height[i] = 0f; jag[i] = fine(i) + Random.Range(-0.4f, 0.4f); lip[i] = 1.8f; }
         gap = 0f;
@@ -330,7 +277,7 @@ public class PackCutTest : MonoBehaviour, IInitializePotentialDragHandler, IPoin
         flash.rectTransform.anchoredPosition = cutPoint;
         flash.rectTransform.localEulerAngles = new Vector3(0f, 0f, Mathf.Atan2(cutDir.y, cutDir.x) * Mathf.Rad2Deg);
         for (int i = 0; i < 8; i++) Juice.Burst(pack.TransformPoint(Vector2.Lerp(p, q, i / 7f)), new Color(0.75f, 0.9f, 1f), 3, 420f, 0.6f, 22f, -700f);
-        Sfx.Whoosh(1.5f);
+        Sfx.Slash();
         Juice.Shake(0.35f);
         Open(new Color(0.8f, 0.92f, 1f, 0.15f));
     }

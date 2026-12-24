@@ -228,7 +228,7 @@ public static class BattleBalance
     }
 
     // Collection d'un joueur qui a ouvert k boosters (4 cartes libres + 1 au moins Lunaire, pitié de 10)
-    static List<TeamCard> SimulatedCollection(int k, System.Random rng)
+    public static List<TeamCard> SimulatedCollection(int k, System.Random rng)
     {
         var owned = new HashSet<CardDef>();
         int pity = 0;

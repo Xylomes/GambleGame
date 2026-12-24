@@ -11,7 +11,7 @@
 - Mesurer : dans l'éditeur, `EditorLoop` (~15 ms) est le temps de Unity lui-même, pas du jeu. Le compteur « GC Allocated In Frame » inclut l'éditeur : utiliser le Profiler (colonne GC Alloc du PlayerLoop) pour le jeu seul.
 - **Une photo ne doit pas bloquer le jeu** : passer par `Proc.RequestArt(card, image)` (chargement en arrière-plan, puis fondu) et prendre les proportions dans `card.ratio`. `Proc.Preload` charge d'avance. `Proc.Photo` / `Proc.Art` chargent tout de suite : seulement si la photo est déjà en mémoire ou s'il en faut une seule.
 - **Créer une carte coûte cher** (`CardView.Spawn`) : la garder et la reconfigurer (`CardView.Reuse`), comme la collection et l'écran d'équipe.
-- Sons fabriqués par code : calculés sur un autre fil (`Sfx.Build`), jamais dans `Awake`.
+- Sons : fichiers courts en Vorbis, décompressés au chargement et chargés en arrière-plan (`loadInBackground`).
 - Écrire la sauvegarde (`Save.Write`) après une animation, pas au début.
 - Images des boosters, dos des cartes et logo en **ASTC 5×5** (`CardPhotoImporter.Art`) : ajouter à cette liste tout nouveau dossier de grandes images.
 - Mesurer avant et après : menu « Supernova TCG > Mesurer les performances (mode Play) » (`PerfCheck`, résultat dans `Temp/perf.log`).

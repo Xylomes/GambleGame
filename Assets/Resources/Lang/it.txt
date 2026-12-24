@@ -317,8 +317,9 @@ BOOSTER {0}	BUSTINA: {0}
 Prévient quand ta réserve de boosters est pleine	Ti avvisa quando la riserva di bustine è piena
 Tes 10 boosters sont prêts !	Le tue 10 bustine sono pronte!
 Ta réserve est pleine : viens les ouvrir avant d'en perdre.	La riserva è piena: vieni ad aprirle prima di perderne.
-Glisse ton doigt pour le déchirer	Fai scorrere il dito per strapparla
-Glisse ton doigt sur le booster\npour le déchirer	Fai scorrere il dito sulla bustina\nper strapparla
+Tranche-le d'un geste	Tagliala con un solo gesto
+Tranche le booster\nd'un geste	Taglia la bustina\ncon un solo gesto
+Juste un coin, ça ne s'ouvre pas !\nCoupe le booster en deux	Solo un angolo non basta!\nTaglia la bustina in due
 DERNIÈRE CARTE !	ULTIMA CARTA!
 CARTE {0} / {1}	CARTA {0} / {1}
 Touche la carte pour la retourner	Tocca la carta per girarla
@@ -469,8 +470,8 @@ Quiz du jour fini : retente ta chance demain	Quiz del giorno finito: riprova dom
 +1 booster	+1 bustina
 Étoiles filantes	Stelle cadenti
 Cette nuit, les {0} traversent le ciel	Stanotte le {0} attraversano il cielo
-Déchire-le !	Strappala!
-Pose ton doigt sur le booster et glisse de gauche à droite.	Metti il dito sulla bustina e scorri da sinistra a destra.
+Tranche-le !	Tagliala!
+Traverse tout le booster d'un seul geste, dans le sens que tu veux.	Attraversa tutta la bustina con un solo gesto, nella direzione che vuoi.
 Tes 5 cartes	Le tue 5 carte
 Elles sont face cachée. Touche la première pour la retourner.	Sono coperte. Tocca la prima per girarla.
 Ta première carte !	La tua prima carta!
@@ -489,7 +490,26 @@ Fin du tour	Fine turno
 Rejouer	Rigioca
 ÉGALITÉ	PAREGGIO
 Lieux gagnés : toi {0}, adversaire {1}	Luoghi vinti: tu {0}, avversario {1}
-Partie d'essai : rien à gagner pour l'instant.	Partita di prova: per ora non si vince nulla.
+Terrain connu	Terreno amico
+Les bonus des lieux sont doublés.	I bonus dei luoghi sono raddoppiati.
+Nuit noire	Notte fonda
+Un seul lieu est visible au début, puis un de plus à chaque tour.	All'inizio si vede un solo luogo, poi uno in più a ogni turno.
+À la fin du tour 3, le lieu du milieu explose avec ses cartes.	Alla fine del turno 3, il luogo al centro esplode con le sue carte.
+Au tour 4, les cartes du haut et du bas échangent leur place.	Al turno 4, le carte in alto e in basso si scambiano di posto.
+Le boss reçoit une petite carte gratuite à chaque tour.	Il boss riceve una piccola carta gratis a ogni turno.
+Brouillard	Nebbia
+Les cartes du boss restent cachées jusqu'au dernier tour.	Le carte del boss restano nascoste fino all'ultimo turno.
+Il voit tout	Vede tutto
+Le boss voit tes cartes avant de poser les siennes.	Il boss vede le tue carte prima di giocare le sue.
+Apesanteur	Assenza di gravità
+Toutes les cartes peuvent changer de lieu, une fois par tour.	Tutte le carte possono cambiare luogo, una volta per turno.
+Cette carte reste cachée jusqu'au dernier tour.	Questa carta resta nascosta fino all'ultimo turno.
+Le lieu du milieu explose !	Il luogo al centro esplode!
+Les cartes du haut et du bas échangent leur place !	Le carte in alto e in basso si scambiano di posto!
+Un nouveau lieu apparaît !	Appare un nuovo luogo!
+Le brouillard se lève : voici les cartes du boss !	La nebbia si alza: ecco le carte del boss!
+Règle du boss	Regola del boss
+Change des cartes, ou ouvre des boosters pour en trouver de plus fortes.	Cambia qualche carta o apri delle bustine per trovarne di più forti.
 Touche une carte, puis un lieu.	Tocca una carta, poi un luogo.
 Touche d'abord une carte de ta main.	Prima tocca una carta della tua mano.
 Pas assez d'énergie pour cette carte.	Energia insufficiente per questa carta.
@@ -599,6 +619,10 @@ Un nouveau style	Un nuovo stile
 Nouvelle police d'écriture, nouvelle barre du bas et boutons aux coins coupés.	Nuovo carattere, nuova barra in basso e pulsanti con gli angoli tagliati.
 Choisis tes couleurs	Scegli i tuoi colori
 Dans les Réglages, touche « Couleurs » : 6 styles à essayer.	Nelle Impostazioni, tocca «Colori»: 6 stili da provare.
+Tranche ton booster	Taglia la tua bustina
+Coupe-le en deux d'un geste, dans le sens que tu veux.	Taglia in due con un gesto, nella direzione che vuoi.
+De nouveaux sons	Nuovi suoni
+Les menus, les boosters et les combats ont tous changé de sons.	I menu, le bustine e le battaglie hanno nuovi suoni.
 @star:sun	Sole
 @star:sun#	Ogni secondo trasforma 4 milioni di tonnellate di materia in luce.
 @planet:mercury	Mercurio

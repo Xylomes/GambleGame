@@ -317,8 +317,9 @@ BOOSTER {0}	PACK: {0}
 Prévient quand ta réserve de boosters est pleine	Tells you when your pack storage is full
 Tes 10 boosters sont prêts !	Your 10 packs are ready!
 Ta réserve est pleine : viens les ouvrir avant d'en perdre.	Your storage is full: come open them before you miss out.
-Glisse ton doigt pour le déchirer	Swipe to tear it open
-Glisse ton doigt sur le booster\npour le déchirer	Swipe across the pack\nto tear it open
+Tranche-le d'un geste	Slice it open with one swipe
+Tranche le booster\nd'un geste	Slice the pack open\nwith one swipe
+Juste un coin, ça ne s'ouvre pas !\nCoupe le booster en deux	Just a corner won't open it!\nCut the pack in two
 DERNIÈRE CARTE !	LAST CARD!
 CARTE {0} / {1}	CARD {0} / {1}
 Touche la carte pour la retourner	Tap the card to flip it
@@ -469,8 +470,8 @@ Quiz du jour fini : retente ta chance demain	Today's quiz is over: try again tom
 +1 booster	+1 pack
 Étoiles filantes	Shooting stars
 Cette nuit, les {0} traversent le ciel	Tonight, the {0} cross the sky
-Déchire-le !	Tear it open!
-Pose ton doigt sur le booster et glisse de gauche à droite.	Put your finger on the pack and swipe from left to right.
+Tranche-le !	Slice it open!
+Traverse tout le booster d'un seul geste, dans le sens que tu veux.	Swipe right across the pack in one go, in any direction.
 Tes 5 cartes	Your 5 cards
 Elles sont face cachée. Touche la première pour la retourner.	They are face down. Tap the first one to flip it.
 Ta première carte !	Your first card!
@@ -489,7 +490,26 @@ Fin du tour	End turn
 Rejouer	Play again
 ÉGALITÉ	DRAW
 Lieux gagnés : toi {0}, adversaire {1}	Places won: you {0}, opponent {1}
-Partie d'essai : rien à gagner pour l'instant.	Test game: nothing to win for now.
+Terrain connu	Home ground
+Les bonus des lieux sont doublés.	Place bonuses are doubled.
+Nuit noire	Pitch dark
+Un seul lieu est visible au début, puis un de plus à chaque tour.	Only one place is visible at first, then one more each turn.
+À la fin du tour 3, le lieu du milieu explose avec ses cartes.	At the end of turn 3, the middle place explodes with its cards.
+Au tour 4, les cartes du haut et du bas échangent leur place.	On turn 4, the top and bottom cards swap places.
+Le boss reçoit une petite carte gratuite à chaque tour.	The boss gets a small free card every turn.
+Brouillard	Fog
+Les cartes du boss restent cachées jusqu'au dernier tour.	The boss's cards stay hidden until the last turn.
+Il voit tout	It sees everything
+Le boss voit tes cartes avant de poser les siennes.	The boss sees your cards before playing its own.
+Apesanteur	Weightless
+Toutes les cartes peuvent changer de lieu, une fois par tour.	Every card can change places, once per turn.
+Cette carte reste cachée jusqu'au dernier tour.	This card stays hidden until the last turn.
+Le lieu du milieu explose !	The middle place explodes!
+Les cartes du haut et du bas échangent leur place !	The top and bottom cards swap places!
+Un nouveau lieu apparaît !	A new place appears!
+Le brouillard se lève : voici les cartes du boss !	The fog lifts: here are the boss's cards!
+Règle du boss	Boss rule
+Change des cartes, ou ouvre des boosters pour en trouver de plus fortes.	Swap some cards, or open boosters to find stronger ones.
 Touche une carte, puis un lieu.	Tap a card, then a place.
 Touche d'abord une carte de ta main.	First tap a card in your hand.
 Pas assez d'énergie pour cette carte.	Not enough energy for this card.
@@ -599,6 +619,10 @@ Un nouveau style	A new look
 Nouvelle police d'écriture, nouvelle barre du bas et boutons aux coins coupés.	New font, new bottom bar and buttons with cut corners.
 Choisis tes couleurs	Choose your colors
 Dans les Réglages, touche « Couleurs » : 6 styles à essayer.	In Settings, tap “Colors”: 6 styles to try.
+Tranche ton booster	Slice your pack
+Coupe-le en deux d'un geste, dans le sens que tu veux.	Cut it in two with one swipe, in any direction.
+De nouveaux sons	New sounds
+Les menus, les boosters et les combats ont tous changé de sons.	Menus, packs and battles all have new sounds.
 @star:sun	Sun
 @star:sun#	Every second, it turns 4 million tons of matter into light.
 @planet:mercury	Mercury

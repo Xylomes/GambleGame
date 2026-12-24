@@ -7,6 +7,7 @@ Les versions données aux amis (nouveau combat, sans cheat mode) sont dans [Amis
 
 | Version | Fichier | Date | Taille | Ce qui est nouveau |
 |---|---|---|---|---|
+| 1.19 | [SupernovaTCG_v1.19_2026-12-24_lame-et-sons.apk](SupernovaTCG_v1.19_2026-12-24_lame-et-sons.apk) | 24/12/2026 15:01 | 140 Mo | On tranche le booster d'un coup de lame, tous les sons ont changé ; le nouveau combat (règles des boss) reste caché derrière une commande |
 | 1.18 | [SupernovaTCG_v1.18_2026-12-24_couleurs.apk](SupernovaTCG_v1.18_2026-12-24_couleurs.apk) | 24/12/2026 09:27 | 140 Mo | Choix des couleurs dans les Réglages (6 palettes), nouvelle police, nouvelle barre du bas, boutons aux coins coupés |
 | 1.16 | [SupernovaTCG_v1.16_2026-12-23_combats.apk](SupernovaTCG_v1.16_2026-12-23_combats.apk) | 23/12/2026 23:35 | 140 Mo | Les combats sont rouverts (carte du ciel, tour sans fin, missions) ; le nouveau combat reste caché derrière une commande |
 | 15 | [15_2026-12-23_tuto-combat.apk](15_2026-12-23_tuto-combat.apk) | 23/12/2026 22:31 | 139 Mo | Tuto du nouveau combat (toujours fermé sauf en cheat mode avec la commande) |

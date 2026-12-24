@@ -3,20 +3,25 @@ using System.Linq;
 using UnityEngine;
 using UnityEngine.UI;
 
-// Choix du paquet de 10 cartes avant une partie de Conquête : ton paquet en haut, tes cartes en bas (par pages).
+// Choix du paquet de 10 cartes avant une partie de Conquête (niveau choisi sur la carte du ciel ou dans la tour) : ton paquet en haut, tes cartes en bas (par pages).
 // Toucher une carte l'ajoute ou l'enlève. Filtres : prix en énergie, et lieu où la carte gagne un bonus.
 // Mise en page : objet Canvas/World/SafeArea/Screens/DeckScreen de la scène.
 public class DeckScreen : GameScreen
 {
     const int Cols = 5;
 
-    [SerializeField] Text countText, tipText, pageText, emptyText;
+    [SerializeField] Text title, countText, tipText, pageText, emptyText;
     [SerializeField] ConquestTile[] deckTiles = new ConquestTile[Conquest.DeckSize];
     [SerializeField] JuicyButton[] costBtns;            // prix 1 à 5
     [SerializeField] JuicyButton placeBtn, fightBtn;
     [SerializeField] RectTransform pickArea;            // tes cartes (ConquestTile créées ici)
     [SerializeField] ConquestTile tilePrefab;
     [SerializeField] Vector2 pickCell = new Vector2(200f, 262f);
+    [Header("Fenêtre qui annonce la règle spéciale d'un boss")]
+    [SerializeField] CanvasGroup bossPanel;
+    [SerializeField] RawImage bossPhoto;
+    [SerializeField] AspectRatioFitter bossFitter;
+    [SerializeField] Text bossName, ruleName, ruleText;
     [SerializeField] Color costOn = new Color(0.18f, 0.48f, 0.88f);
 
     List<ConquestCard> owned;
@@ -36,6 +41,8 @@ public class DeckScreen : GameScreen
             }
         if (deck.Count == 0) Suggest();
         page = cost = place = 0;
+        title.text = ConquestScreen.LevelName;
+        ShowRule();
         for (int i = 0; i < deckTiles.Length; i++)
         {
             int n = i;
@@ -47,6 +54,26 @@ public class DeckScreen : GameScreen
             costBtns[i].onClick = () => { cost = cost == c ? 0 : c; page = 0; Refresh(); };
         }
         Refresh();
+    }
+
+    void ShowRule()
+    {
+        int rule = (int)ConquestScreen.Rule;
+        bossPanel.gameObject.SetActive(rule > 0);
+        if (rule == 0) return;
+        var boss = ConquestScreen.Boss;
+        Proc.RequestArt(boss, bossPhoto);
+        bossFitter.aspectRatio = boss.ratio;
+        bossPhoto.rectTransform.pivot = new Vector2(0.5f, boss.kind == 7 ? 1f : 0.5f);   // astronautes : garder le visage
+        bossName.text = boss.name;
+        ruleName.text = Lang.T(Conquest.RuleNames[rule]);
+        ruleText.text = Lang.T(Conquest.RuleTexts[rule]);
+        bossPanel.alpha = 0f;
+        Tween.Fade(bossPanel, 1f, 0.25f);
+        var frame = bossPanel.transform.GetChild(0);
+        frame.localScale = Vector3.one * 0.85f;
+        Tween.Scale(frame, 1f, 0.35f, Ease.OutBack);
+        Sfx.Power();
     }
 
     void Suggest()
@@ -63,7 +90,7 @@ public class DeckScreen : GameScreen
         deck.AddRange(sorted);
 
         int missing = Conquest.DeckSize - deck.Count;
-        countText.text = Lang.F("{0} / {1} cartes", deck.Count, Conquest.DeckSize);
+        countText.text = ConquestScreen.PlaceName + "   ·   " + Lang.F("{0} / {1} cartes", deck.Count, Conquest.DeckSize);
         fightBtn.label.text = missing == 0 ? Lang.T("Combattre") : missing == 1 ? Lang.T("Encore 1 carte") : Lang.F("Encore {0} cartes", missing);
         fightBtn.SetColor(missing == 0 ? Gui.Gold : Gui.Grey);
         tipText.text = Lang.T(missing > 0 ? "Touche une carte pour l'ajouter ou l'enlever."
@@ -128,13 +155,19 @@ public class DeckScreen : GameScreen
     public void PrevPage() { page--; Sfx.Whoosh(1.4f); Refresh(); }
     public void NextPage() { page++; Sfx.Whoosh(1.4f); Refresh(); }
 
+    public void CloseRule() => bossPanel.gameObject.SetActive(false);
+
     public void Fight()
     {
         if (deck.Count < Conquest.DeckSize) { fightBtn.Wiggle(); return; }
         if (Save.Data.deck.Count == 0) SaveDeck();
-        ConquestScreen.Prepare(deck.ConvertAll(c => c.card));
+        ConquestScreen.deck = deck.ConvertAll(c => c.card);
         Tween.Delay(this, 0.15f, () => GameManager.I.Show<ConquestScreen>());
     }
 
-    public void Back() => GameManager.I.Show<HomeScreen>();
+    public void Back()
+    {
+        if (ConquestScreen.InTower) GameManager.I.Show<TowerScreen>();
+        else GameManager.I.Show<SkyMapScreen>();
+    }
 }

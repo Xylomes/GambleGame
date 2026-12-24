@@ -5,13 +5,13 @@ using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
 // Ouverture d'un booster :
-// 1) on déchire le sachet en glissant le doigt
+// 1) on tranche le sachet d'un geste (PackSlash)
 // 2) les cartes sortent, on les retourne une par une : révélation rapide (la carte sort de l'ombre, un reflet la dévoile)
 //    ou, pour les plus rares, « Suspense » (EpicReveal : la couleur monte cran par cran)
 // 3) récapitulatif
 // Mise en page : objet Canvas/World/SafeArea/Screens/OpeningScreen de la scène.
 // Le sachet et les cartes sont créés dans "Stage" à partir des prefabs Pack et Card.
-public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBeginDragHandler
+public class OpeningScreen : GameScreen, IPointerClickHandler, IInitializePotentialDragHandler, IPointerDownHandler, IDragHandler, IPointerUpHandler
 {
     public enum State { Busy, Tear, Reveal, Shown, Summary }
 
@@ -46,7 +46,7 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
     List<Pull> pulls;
     readonly List<CardView> cards = new List<CardView>();
     PackView pack;
-    float tear, nextSpark, hintAlpha = 1f;
+    float hintAlpha = 1f;
     int index;
     Vector2 labelPos, sublabelPos;
     float dimAlpha;
@@ -70,7 +70,6 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
         foreach (Transform child in stage) if (child != rays.transform) Destroy(child.gameObject);
         cards.Clear();
         index = 0;
-        tear = 0f;
         rays.gameObject.SetActive(false);
         var dc = dim.color; dc.a = dimAlpha; dim.color = dc;
         Juice.SetVignette(0f);
@@ -90,13 +89,13 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
         if (pendingSpecial >= 0 && pendingSpecial < Save.Data.specialPacks.Count)
         {
             Pack3DStudio.I.SetAlbum(Booster.SpecialSet(Save.Data.specialPacks[pendingSpecial]));
-            SetHint(Booster.SpecialName(Save.Data.specialPacks[pendingSpecial]) + "\n" + Lang.T("Glisse ton doigt pour le déchirer"));
+            SetHint(Booster.SpecialName(Save.Data.specialPacks[pendingSpecial]) + "\n" + Lang.T("Tranche-le d'un geste"));
             pulls = Booster.OpenSpecial(pendingSpecial);
         }
         else
         {
             Pack3DStudio.I.SetAlbum(Save.Data.boosterSet);
-            SetHint(Lang.T("Glisse ton doigt sur le booster\npour le déchirer"));
+            SetHint(Lang.T("Tranche le booster\nd'un geste"));
             pulls = Booster.Open(Save.Data.boosterSet, Save.Data.packsOpened == 0, Booster.FavoriteChance);   // le tout premier contient une carte rare
         }
         pendingSpecial = -1;
@@ -159,13 +158,18 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
 
     // ---------- Entrées ----------
 
-    public void OnBeginDrag(PointerEventData e) { }
+    // Seulement pour trancher : ensuite, un toucher qui bouge un peu doit rester un toucher
+    public void OnInitializePotentialDrag(PointerEventData e) { if (state == State.Tear) e.useDragThreshold = false; }
 
-    public void OnDrag(PointerEventData e)
+    public void OnPointerDown(PointerEventData e) { if (state == State.Tear) pack.slash.Down(e); }
+
+    public void OnDrag(PointerEventData e) { if (state == State.Tear && pack.slash.Drag(e)) TearOpen(); }
+
+    public void OnPointerUp(PointerEventData e)
     {
         if (state != State.Tear) return;
-        float dx = e.delta.x / GameManager.I.canvas.scaleFactor;
-        AddTear(Mathf.Abs(dx) / 700f);
+        if (pack.slash.Up(e, out bool corner)) TearOpen();
+        else if (corner) SetHint(Lang.T("Juste un coin, ça ne s'ouvre pas !\nCoupe le booster en deux"));
     }
 
     public void OnPointerClick(PointerEventData e)
@@ -173,48 +177,23 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
         if (e.dragging) return;
         switch (state)
         {
-            case State.Tear: AddTear(0.34f); Tween.Punch(pack.rt, 0.06f, 0.3f, 1.1f); break;
+            case State.Tear: Tween.Punch(pack.rt, 0.06f, 0.3f, 1.1f); break;
             case State.Reveal: RevealCurrent(); break;
             case State.Shown: DismissCurrent(); break;
             case State.Busy: epic.Hurry(); break;   // pendant le suspense : on passe
         }
     }
 
-    // ---------- 1) Déchirer ----------
-
-    void AddTear(float amount)
-    {
-        if (amount <= 0f) return;
-        tear = Mathf.Clamp01(tear + amount);
-        pack.SetTear(tear);
-        pack.rt.localEulerAngles = new Vector3(0f, 0f, Random.Range(-1f, 1f) * (1f + tear * 4f));
-        Juice.Shake(amount * 0.5f);
-        if (Time.unscaledTime >= nextSpark)
-        {
-            nextSpark = Time.unscaledTime + 0.05f;
-            Sfx.TearGrain();
-            Juice.Burst(pack.TearPoint, new Color(1f, 0.85f, 0.4f), 4, 500f, 0.45f, 24f, -900f);
-        }
-        if (tear >= 1f) TearOpen();
-    }
+    // ---------- 1) Trancher ----------
 
     void TearOpen()
     {
         state = State.Busy;
         SetHint("");
-        pack.rt.localEulerAngles = Vector3.zero;
-
         Sfx.TearBig();
-        Juice.BloomPulse(2f);
+        Juice.BloomPulse(1.5f);
         Juice.Vibrate();
-        Juice.Flash(new Color(1f, 0.85f, 0.5f, 0.3f), 0.6f);
-        Juice.Burst(pack.top.position, new Color(1f, 0.85f, 0.5f), 24, 500f, 1.1f, 30f, 60f);
-
-        // Style « Cinéma » : le haut du sachet monte doucement et s'efface
-        var top = pack.top;
-        top.SetParent(stage, true);
-        Tween.Move(top, top.anchoredPosition + new Vector2(0f, 200f), 0.8f, Ease.OutCubic);
-        Tween.Fade(top.GetComponent<Graphic>(), 0f, 0.7f, Ease.InQuad);
+        Juice.Flash(new Color(0.8f, 0.92f, 1f, 0.15f), 0.5f);
 
         // Les cartes sont créées DERRIÈRE le sachet (face cachée), la carte 0 au-dessus de la pile
         for (int i = pulls.Count - 1; i >= 0; i--)
@@ -239,10 +218,8 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IDragHandler, IBe
 
         Tween.Delay(this, 0.12f, () => Sfx.Whoosh(1.1f));
 
-        // Le sachet vide descend et s'efface
-        var gone = pack;
-        Tween.Move(gone.rt, gone.rt.anchoredPosition + new Vector2(0f, -260f), 0.7f, Ease.InOutQuad, 0.1f);
-        Tween.Fade(gone.gameObject.AddComponent<CanvasGroup>(), 0f, 0.6f, Ease.InOutQuad, 0.1f, () => Destroy(gone.gameObject));
+        // Les 2 morceaux tombent tout seuls (PackSlash)
+        Destroy(pack.gameObject, 1f);
         Tween.Delay(this, 1.1f, () => { state = State.Reveal; SetHint(Lang.T("Touche la carte pour la retourner")); ShowCounter(); });
     }
 

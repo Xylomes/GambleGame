@@ -61,7 +61,6 @@ public class NavBar : MonoBehaviour
             home.ToggleMissions();
             return;
         }
-        if (i == Combat && SkyMap.ConquestOpen) { GameManager.I.Show<DeckScreen>(); return; }
         if (i == Combat && SkyMap.InProgress)
         {
             tabs[i].button.Wiggle();
@@ -71,7 +70,7 @@ public class NavBar : MonoBehaviour
             Tween.Scale(wipBubble, 1f, 0.3f, Ease.OutBack);
             return;
         }
-        if (i == Combat && !SkyMap.Unlocked)
+        if (i == Combat && !SkyMap.Unlocked && !SkyMap.ConquestOpen)
         {
             tabs[i].button.Wiggle();
             if (current != home) GameManager.I.Show(home);

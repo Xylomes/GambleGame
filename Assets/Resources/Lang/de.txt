@@ -317,8 +317,9 @@ BOOSTER {0}	BOOSTER: {0}
 Prévient quand ta réserve de boosters est pleine	Sagt dir, wenn dein Booster-Vorrat voll ist
 Tes 10 boosters sont prêts !	Deine 10 Booster sind bereit!
 Ta réserve est pleine : viens les ouvrir avant d'en perdre.	Dein Vorrat ist voll: Öffne sie, bevor dir welche entgehen.
-Glisse ton doigt pour le déchirer	Wische, um ihn aufzureißen
-Glisse ton doigt sur le booster\npour le déchirer	Wische über den Booster,\num ihn aufzureißen
+Tranche-le d'un geste	Schneide ihn mit einem Wisch auf
+Tranche le booster\nd'un geste	Schneide den Booster\nmit einem Wisch auf
+Juste un coin, ça ne s'ouvre pas !\nCoupe le booster en deux	Nur eine Ecke reicht nicht!\nSchneide den Booster durch
 DERNIÈRE CARTE !	LETZTE KARTE!
 CARTE {0} / {1}	KARTE {0} / {1}
 Touche la carte pour la retourner	Tippe auf die Karte, um sie umzudrehen
@@ -469,8 +470,8 @@ Quiz du jour fini : retente ta chance demain	Quiz für heute vorbei: Versuch es 
 +1 booster	+1 Booster
 Étoiles filantes	Sternschnuppen
 Cette nuit, les {0} traversent le ciel	Heute Nacht ziehen die {0} über den Himmel
-Déchire-le !	Reiß ihn auf!
-Pose ton doigt sur le booster et glisse de gauche à droite.	Leg den Finger auf den Booster und wische von links nach rechts.
+Tranche-le !	Schneide ihn auf!
+Traverse tout le booster d'un seul geste, dans le sens que tu veux.	Wische in einem Zug quer über den ganzen Booster, egal in welche Richtung.
 Tes 5 cartes	Deine 5 Karten
 Elles sont face cachée. Touche la première pour la retourner.	Sie liegen verdeckt. Tippe auf die erste, um sie umzudrehen.
 Ta première carte !	Deine erste Karte!
@@ -489,7 +490,26 @@ Fin du tour	Runde beenden
 Rejouer	Nochmal spielen
 ÉGALITÉ	UNENTSCHIEDEN
 Lieux gagnés : toi {0}, adversaire {1}	Gewonnene Orte: du {0}, Gegner {1}
-Partie d'essai : rien à gagner pour l'instant.	Testspiel: noch nichts zu gewinnen.
+Terrain connu	Heimvorteil
+Les bonus des lieux sont doublés.	Die Boni der Orte sind verdoppelt.
+Nuit noire	Finstere Nacht
+Un seul lieu est visible au début, puis un de plus à chaque tour.	Am Anfang ist nur ein Ort sichtbar, dann jede Runde einer mehr.
+À la fin du tour 3, le lieu du milieu explose avec ses cartes.	Am Ende von Runde 3 explodiert der mittlere Ort mit seinen Karten.
+Au tour 4, les cartes du haut et du bas échangent leur place.	In Runde 4 tauschen die Karten oben und unten ihre Plätze.
+Le boss reçoit une petite carte gratuite à chaque tour.	Der Boss bekommt jede Runde eine kleine Karte gratis.
+Brouillard	Nebel
+Les cartes du boss restent cachées jusqu'au dernier tour.	Die Karten des Bosses bleiben bis zur letzten Runde verdeckt.
+Il voit tout	Es sieht alles
+Le boss voit tes cartes avant de poser les siennes.	Der Boss sieht deine Karten, bevor er seine legt.
+Apesanteur	Schwerelos
+Toutes les cartes peuvent changer de lieu, une fois par tour.	Alle Karten können einmal pro Runde den Ort wechseln.
+Cette carte reste cachée jusqu'au dernier tour.	Diese Karte bleibt bis zur letzten Runde verdeckt.
+Le lieu du milieu explose !	Der mittlere Ort explodiert!
+Les cartes du haut et du bas échangent leur place !	Die Karten oben und unten tauschen die Plätze!
+Un nouveau lieu apparaît !	Ein neuer Ort erscheint!
+Le brouillard se lève : voici les cartes du boss !	Der Nebel lichtet sich: Hier sind die Karten des Bosses!
+Règle du boss	Boss-Regel
+Change des cartes, ou ouvre des boosters pour en trouver de plus fortes.	Tausche Karten oder öffne Booster, um stärkere zu finden.
 Touche une carte, puis un lieu.	Tippe auf eine Karte, dann auf einen Ort.
 Touche d'abord une carte de ta main.	Tippe zuerst auf eine Karte deiner Hand.
 Pas assez d'énergie pour cette carte.	Nicht genug Energie für diese Karte.
@@ -599,6 +619,10 @@ Un nouveau style	Ein neuer Look
 Nouvelle police d'écriture, nouvelle barre du bas et boutons aux coins coupés.	Neue Schrift, neue Leiste unten und Knöpfe mit abgeschnittenen Ecken.
 Choisis tes couleurs	Wähle deine Farben
 Dans les Réglages, touche « Couleurs » : 6 styles à essayer.	Tippe in den Einstellungen auf „Farben“: 6 Stile zum Ausprobieren.
+Tranche ton booster	Schneide dein Booster auf
+Coupe-le en deux d'un geste, dans le sens que tu veux.	Schneide es mit einem Wisch durch, in jede Richtung.
+De nouveaux sons	Neue Sounds
+Les menus, les boosters et les combats ont tous changé de sons.	Menüs, Booster und Kämpfe klingen jetzt anders.
 @star:sun	Sonne
 @star:sun#	Jede Sekunde verwandelt sie 4 Millionen Tonnen Materie in Licht.
 @planet:mercury	Merkur

@@ -317,8 +317,9 @@ BOOSTER {0}	SOBRE: {0}
 Prévient quand ta réserve de boosters est pleine	Te avisa cuando tu reserva de sobres está llena
 Tes 10 boosters sont prêts !	¡Tus 10 sobres están listos!
 Ta réserve est pleine : viens les ouvrir avant d'en perdre.	Tu reserva está llena: ven a abrirlos antes de perder alguno.
-Glisse ton doigt pour le déchirer	Desliza el dedo para rasgarlo
-Glisse ton doigt sur le booster\npour le déchirer	Desliza el dedo sobre el sobre\npara rasgarlo
+Tranche-le d'un geste	Córtalo de un solo gesto
+Tranche le booster\nd'un geste	Corta el sobre\nde un solo gesto
+Juste un coin, ça ne s'ouvre pas !\nCoupe le booster en deux	¡Con solo una esquina no se abre!\nCorta el sobre en dos
 DERNIÈRE CARTE !	¡ÚLTIMA CARTA!
 CARTE {0} / {1}	CARTA {0} / {1}
 Touche la carte pour la retourner	Toca la carta para girarla
@@ -469,8 +470,8 @@ Quiz du jour fini : retente ta chance demain	Quiz del día terminado: inténtalo
 +1 booster	+1 sobre
 Étoiles filantes	Estrellas fugaces
 Cette nuit, les {0} traversent le ciel	Esta noche, las {0} cruzan el cielo
-Déchire-le !	¡Ábrelo!
-Pose ton doigt sur le booster et glisse de gauche à droite.	Pon el dedo en el sobre y desliza de izquierda a derecha.
+Tranche-le !	¡Córtalo!
+Traverse tout le booster d'un seul geste, dans le sens que tu veux.	Atraviesa todo el sobre de un solo gesto, en la dirección que quieras.
 Tes 5 cartes	Tus 5 cartas
 Elles sont face cachée. Touche la première pour la retourner.	Están boca abajo. Toca la primera para darle la vuelta.
 Ta première carte !	¡Tu primera carta!
@@ -489,7 +490,26 @@ Fin du tour	Fin del turno
 Rejouer	Volver a jugar
 ÉGALITÉ	EMPATE
 Lieux gagnés : toi {0}, adversaire {1}	Lugares ganados: tú {0}, rival {1}
-Partie d'essai : rien à gagner pour l'instant.	Partida de prueba: nada que ganar por ahora.
+Terrain connu	Terreno conocido
+Les bonus des lieux sont doublés.	Las bonificaciones de los lugares se duplican.
+Nuit noire	Noche cerrada
+Un seul lieu est visible au début, puis un de plus à chaque tour.	Al principio solo se ve un lugar, y luego uno más cada turno.
+À la fin du tour 3, le lieu du milieu explose avec ses cartes.	Al final del turno 3, el lugar del medio explota con sus cartas.
+Au tour 4, les cartes du haut et du bas échangent leur place.	En el turno 4, las cartas de arriba y de abajo cambian de lugar.
+Le boss reçoit une petite carte gratuite à chaque tour.	El jefe recibe una carta pequeña gratis en cada turno.
+Brouillard	Niebla
+Les cartes du boss restent cachées jusqu'au dernier tour.	Las cartas del jefe siguen ocultas hasta el último turno.
+Il voit tout	Lo ve todo
+Le boss voit tes cartes avant de poser les siennes.	El jefe ve tus cartas antes de jugar las suyas.
+Apesanteur	Ingravidez
+Toutes les cartes peuvent changer de lieu, une fois par tour.	Todas las cartas pueden cambiar de lugar, una vez por turno.
+Cette carte reste cachée jusqu'au dernier tour.	Esta carta sigue oculta hasta el último turno.
+Le lieu du milieu explose !	¡El lugar del medio explota!
+Les cartes du haut et du bas échangent leur place !	¡Las cartas de arriba y de abajo cambian de lugar!
+Un nouveau lieu apparaît !	¡Aparece un nuevo lugar!
+Le brouillard se lève : voici les cartes du boss !	La niebla se disipa: ¡estas son las cartas del jefe!
+Règle du boss	Regla del jefe
+Change des cartes, ou ouvre des boosters pour en trouver de plus fortes.	Cambia algunas cartas o abre sobres para encontrar otras más fuertes.
 Touche une carte, puis un lieu.	Toca una carta y luego un lugar.
 Touche d'abord une carte de ta main.	Primero toca una carta de tu mano.
 Pas assez d'énergie pour cette carte.	No hay energía suficiente para esta carta.
@@ -599,6 +619,10 @@ Un nouveau style	Un nuevo estilo
 Nouvelle police d'écriture, nouvelle barre du bas et boutons aux coins coupés.	Nueva tipografía, nueva barra inferior y botones con esquinas cortadas.
 Choisis tes couleurs	Elige tus colores
 Dans les Réglages, touche « Couleurs » : 6 styles à essayer.	En Ajustes, toca «Colores»: 6 estilos para probar.
+Tranche ton booster	Corta tu sobre
+Coupe-le en deux d'un geste, dans le sens que tu veux.	Córtalo en dos con un gesto, en la dirección que quieras.
+De nouveaux sons	Nuevos sonidos
+Les menus, les boosters et les combats ont tous changé de sons.	Los menús, los sobres y los combates tienen sonidos nuevos.
 @star:sun	Sol
 @star:sun#	Cada segundo convierte 4 millones de toneladas de materia en luz.
 @planet:mercury	Mercurio
