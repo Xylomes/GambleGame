@@ -94,6 +94,7 @@ Liste des événements et règles : `Docs/Statistiques.md`.
 ## APK publique (`VERSION_PUBLIQUE`)
 Le jeu à publier (demande de l'utilisateur, 24/12/2026) : `SkyMap.PublicBuild`. **Le jeu normal garde tout** : une APK normale contient toujours les astronautes, la triche et l'ancien combat.
 - **Fabriquer** : menu « Supernova TCG > Fabriquer l'APK publique », ou `PublicBuild.Build(chemin)` depuis `EditorApplication.update`. Rangée dans `APK/Publique/`.
+- **Fichier Google Play** : `PublicBuild.Build` avec un chemin en `.aab` (menu à part, rangé dans `Builds/GooglePlay/`) : signé avec la clé cochée dans Publishing Settings, puis la case est décochée. Les APK gardent toujours la clé de test : une autre clé les empêcherait de s'installer par-dessus les anciennes.
 - **Identifiant** : `com.xylomes.supernovatcg`, mis pendant la fabrication puis remis (`PublicId`). Ne plus le changer après la première publication.
 - **Internet** : permission ajoutée par Unity, utilisée seulement par les statistiques (`Stats`), avec l'accord du joueur. Si le jeu envoie un jour autre chose, changer les crédits, la page de confidentialité et la fiche.
 - **Astronautes** : `CardDatabase` saute l'album (`CardDatabase.Astronauts`) ; pendant la fabrication, `PublicBuild` met les 46 photos de côté (`Assets/AstronautesDeCote`), les remet ensuite, et retire le sachet de la scène de l'APK. Si Unity se ferme au milieu : relancer la fabrication, ou remettre les photos dans `Resources/Cards/Photos`.
