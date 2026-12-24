@@ -9,8 +9,8 @@ Statuts : 📋 à faire · ✅ fait · ❌ refusé
 
 ## 24/12/2026 — Inneclipse (ami) — version Windows 1.16
 - ✅ **Police des textes** (« le truc principal qui me gêne ») : fait trop « IA ». → Chakra Petch dans tout le jeu depuis le 24/12/2026, choisie par l'utilisateur parmi 6 (`Tools/UI/polices/index.html`).
-- 📋 **Couleurs des textes** : font trop « IA » aussi, « choisis ta couleur toi-même ». Aujourd'hui : or `EFBB55`, ivoire `F4F0E6`.
-- 📋 **Bouton principal des boosters** : la forme arrondie le gêne un peu (avis personnel, dit-il).
+- 📋 **Couleurs des textes** : font trop « IA » aussi, « choisis ta couleur toi-même ». Aujourd'hui : or `EFBB55`, ivoire `F4F0E6`. 5 palettes proposées le 24/12/2026 sur de vraies captures (`Tools/UI/palettes/index.html`), toutes mises dans Réglages > Couleurs (APK 1.18) pour les comparer sur téléphone. Reste : choisir celle par défaut.
+- ✅ **Bouton arrondi des boosters** : c'était la bosse dorée derrière « Boosters », dans la barre du bas. → « Cockpit » dans le jeu depuis le 24/12/2026 (la barre monte au milieu, trait d'or), choisi par l'utilisateur parmi 5 (`Tools/UI/barre/index.html`). Coins coupés aussi sur tous les boutons du jeu.
 - 📋 **Découpe du booster : pas naturelle, « ça ressemble pas à une coupure »** (précisé par lui à 07:24)
   - Le trait ne part pas du point où on commence à glisser le doigt.
   - Le trait est beaucoup trop droit.

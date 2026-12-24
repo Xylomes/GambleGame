@@ -128,7 +128,7 @@ public class TeamScreen : GameScreen
             bool used = k < PerPage && start + k < owned.Count;
             if (k < cells.Count) cells[k].gameObject.SetActive(used);
             if (!used) continue;
-            if (k == cells.Count) cells.Add(Instantiate(pickPrefab, pickArea, false));
+            if (k == cells.Count) cells.Add(Palette.Apply(Instantiate(pickPrefab, pickArea, false)));
             var t = owned[start + k];
             int col = k % 4, row = k / 4;
             var cell = cells[k];

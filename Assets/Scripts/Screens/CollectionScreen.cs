@@ -302,7 +302,7 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
 
     public CollectionCell TakeCell(Transform parent, CardDef card, bool strip)
     {
-        var cell = cellPool.Count > 0 ? cellPool.Pop() : Instantiate(cellPrefab, parent, false);
+        var cell = cellPool.Count > 0 ? cellPool.Pop() : Palette.Apply(Instantiate(cellPrefab, parent, false));
         cell.transform.SetParent(parent, false);
         cell.gameObject.SetActive(true);
         cell.name = "Cell_" + card.Number;

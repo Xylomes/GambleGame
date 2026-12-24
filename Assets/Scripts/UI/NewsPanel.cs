@@ -57,7 +57,7 @@ public class NewsPanel : MonoBehaviour
         var s = new System.Text.StringBuilder();
         for (int i = 0; i < count; i++)
             if (!releases[i].friendOnly || SkyMap.FriendBuild) foreach (var item in releases[i].items)
-                s.Append(s.Length > 0 ? "\n\n" : "").Append("<color=#F2B84B><b>").Append(Lang.T(item.title)).Append("</b></color>\n").Append(Lang.T(item.text));
+                s.Append(s.Length > 0 ? "\n\n" : "").Append("<color=" + Gui.GoldHex + "><b>").Append(Lang.T(item.title)).Append("</b></color>\n").Append(Lang.T(item.text));
         return s.ToString();
     }
 

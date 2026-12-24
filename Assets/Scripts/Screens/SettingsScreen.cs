@@ -41,6 +41,13 @@ public class SettingsScreen : GameScreen
     [SerializeField] Image langFlag;       // drapeau de la langue actuelle, sur langBtn
     [SerializeField] Sprite[] langFlags;   // dans l'ordre de Lang.Codes (Tools/Lang/make_flags.py)
 
+    [Header("Couleurs de l'interface (Palette) : un bouton par palette, dans l'ordre de Palette.Names")]
+    [SerializeField] JuicyButton colorBtn;
+    [SerializeField] GameObject colorPanel;
+    [SerializeField] RectTransform colorWindow;
+    [SerializeField] JuicyButton[] colorChoices;
+    [SerializeField] GameObject[] colorChecks;   // coche de la palette actuelle
+
     [Header("Commandes de debug")]
     [Tooltip("Objets de la console (titre, champ, OK, COMMANDES, réponses) : visibles seulement en cheat mode")]
     [SerializeField] GameObject[] consoleObjects;
@@ -84,6 +91,8 @@ public class SettingsScreen : GameScreen
         creditsPanel.SetActive(false);
         savePanel.SetActive(false);
         langPanel.SetActive(false);
+        colorPanel.SetActive(false);
+        colorBtn.label.text = Lang.F("Couleurs : {0}", Lang.T(Palette.Names[Palette.Current]));
         langBtn.label.text = Lang.F("Langue : {0}", Lang.Name);
         langFlag.sprite = langFlags[System.Array.IndexOf(Lang.Codes, Lang.Code)];
         if (lines.Count == 0) Print("Tape une commande puis Entrée, ou touche COMMANDES pour les voir toutes.");
@@ -137,6 +146,30 @@ public class SettingsScreen : GameScreen
     {
         if (Lang.Codes[i] == Lang.Code) HideLanguages();
         else Lang.Set(Lang.Codes[i]);
+    }
+
+    // ---------- Couleurs ----------
+
+    public void ShowColors()
+    {
+        for (int i = 0; i < colorChoices.Length; i++)
+        {
+            colorChoices[i].label.text = Lang.T(Palette.Names[i]);
+            colorChoices[i].SetColor(Palette.Accents[i]);   // chaque bouton montre sa couleur
+            colorChecks[i].SetActive(i == Palette.Current);
+        }
+        colorPanel.SetActive(true);
+        colorPanel.transform.SetAsLastSibling();
+        colorWindow.localScale = Vector3.one * 0.8f;
+        Tween.Scale(colorWindow, 1f, 0.35f, Ease.OutBack);
+    }
+
+    public void HideColors() => colorPanel.SetActive(false);
+
+    public void PickColor(int i)
+    {
+        if (i == Palette.Current) HideColors();
+        else Palette.Set(i);
     }
 
     // ---------- Ma partie ----------

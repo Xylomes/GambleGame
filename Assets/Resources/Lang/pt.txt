@@ -522,7 +522,7 @@ Le but	O objetivo
 Qui gagne un lieu ?	Quem vence um local?
 Le bonus	O bônus
 Chaque lieu aime certaines cartes.\n\nSur Mars, les engins et les astronautes valent 3 points de plus.	Cada local favorece certas cartas.\n\nEm Marte, naves e astronautas valem 3 pontos a mais.
-Rond doré : les points de la carte.\n\nRond bleu : son prix en énergie.	Círculo dourado: os pontos que a carta dá.\n\nCírculo azul: quanto ela custa em energia.
+Rond de droite : les points de la carte.\n\nRond bleu : son prix en énergie.	Círculo da direita: os pontos que a carta dá.\n\nCírculo azul: quanto ela custa em energia.
 Ton énergie	Sua energia
 Elle sert à poser des cartes. Tu en as 2 à ce tour, puis 1 de plus à chaque tour.\n\nUne carte grisée coûte trop cher pour ce tour.	Ela serve para jogar cartas. Você tem 2 neste turno e 1 a mais a cada turno.\n\nUma carta acinzentada custa caro demais para este turno.
 Touche celle-ci : tu as assez d'énergie.	Toque nesta: você tem energia suficiente.
@@ -573,20 +573,32 @@ Touche un autre lieu pour la déplacer.	Toque em outro local para movê-la.
 Une de tes cartes a explosé ici : tu ne peux plus rien y poser.	Uma carta sua explodiu aqui: você não pode jogar mais nada.
 Une fois par partie : touche une de tes cartes posées, puis Explosion pour doubler ses points.	Uma vez por partida: toque em uma carta sua já jogada e depois em Explosão para dobrar os pontos.
 L'adversaire fait exploser {0} !	O adversário explode {0}!
-Gagne 2 lieux sur 3 en 5 tours. Un lieu va à celui qui y a le plus de points.\n\nRond doré : les points de la carte. Rond bleu : son prix en énergie. Chaque lieu donne un bonus à certains types.\n\nExplosion : une fois par partie, double les points d'une de tes cartes posées. Ensuite, tu ne peux plus rien poser sur ce lieu.	Ganhe 2 de 3 locais em 5 turnos. Um local fica com quem tiver mais pontos nele.\n\nCírculo dourado: os pontos da carta. Círculo azul: seu custo em energia. Cada local dá um bônus a certos tipos.\n\nExplosão: uma vez por partida, dobra os pontos de uma carta sua já jogada. Depois, você não pode jogar mais nada nesse local.
+Gagne 2 lieux sur 3 en 5 tours. Un lieu va à celui qui y a le plus de points.\n\nRond de droite : les points de la carte. Rond bleu : son prix en énergie. Chaque lieu donne un bonus à certains types.\n\nExplosion : une fois par partie, double les points d'une de tes cartes posées. Ensuite, tu ne peux plus rien poser sur ce lieu.	Ganhe 2 de 3 locais em 5 turnos. Um local fica com quem tiver mais pontos nele.\n\nCírculo da direita: os pontos da carta. Círculo azul: seu custo em energia. Cada local dá um bônus a certos tipos.\n\nExplosão: uma vez por partida, dobra os pontos de uma carta sua já jogada. Depois, você não pode jogar mais nada nesse local.
 Tes cartes vont à gauche, celles de l'adversaire à droite.\n\nGagne 2 lieux sur 3 en 5 tours !	Suas cartas ficam à esquerda, as do adversário à direita.\n\nGanhe 2 de 3 locais em 5 turnos!
-Celui qui y a le plus de points à la fin.\n\nL'anneau montre qui est devant : doré pour toi, rouge pour l'adversaire.	Quem tiver mais pontos ali no final.\n\nO anel mostra quem está na frente: dourado para você, vermelho para o adversário.
+Celui qui y a le plus de points à la fin.\n\nL'anneau montre qui est devant : ta couleur si c'est toi, rouge si c'est l'adversaire.	Quem tiver mais pontos ali no final.\n\nO anel mostra quem está na frente: sua cor se for você, vermelho se for o adversário.
 Son type	O tipo dela
 La petite icône à gauche montre le type de la carte : étoile, galaxie, astronaute…\n\nChaque type a son pouvoir.	O pequeno ícone à esquerda mostra o tipo da carta: estrela, galáxia, astronauta…\n\nCada tipo tem seu poder.
 Son pouvoir	O poder dela
 Quand tu touches une carte, son pouvoir s'affiche ici. Ça marche aussi avec celles de l'adversaire.	Quando você toca em uma carta, o poder dela aparece aqui. Também funciona com as do adversário.
 Le « + » montre combien de points tu vas gagner ici.	O “+” mostra quantos pontos você vai ganhar aqui.
-L'anneau est devenu doré : tu as plus de points que l'adversaire ici.	O anel ficou dourado: você tem mais pontos que o adversário aqui.
+L'anneau a pris ta couleur : tu as plus de points que l'adversaire ici.	O anel ficou com a sua cor: você tem mais pontos que o adversário aqui.
 Ton Explosion	Sua Explosão
 Une fois par partie : touche une de tes cartes posées, puis ce bouton. Ses points doublent.\n\nMais tu ne pourras plus rien poser sur ce lieu.	Uma vez por partida: toque em uma carta sua já jogada e depois neste botão. Os pontos dela dobram!\n\nMas você não poderá jogar mais nada nesse local.
 Pas besoin de gagner partout : 2 lieux suffisent. Abandonne celui où tu es trop loin derrière.\n\nPour revoir les règles et les pouvoirs, touche ce « ? ».	Não precisa ganhar em todos: 2 locais bastam. Abandone aquele em que você está muito atrás.\n\nPara rever as regras e os poderes, toque neste “?”.
 Le combat a été refait	Os combates foram refeitos
 Un nouvel écran, un pouvoir pour chaque type de carte, et une Explosion par partie. Le tuto t'explique tout.	Uma nova tela, um poder para cada tipo de carta e uma Explosão por partida. O tutorial explica tudo.
+Couleurs	Cores
+Couleurs : {0}	Cores: {0}
+Or	Ouro
+Blanc lune	Branco lunar
+Vert comète	Verde cometa
+Aurore	Aurora
+Rose nébuleuse	Rosa nebulosa
+Or rose	Ouro rosé
+Un nouveau style	Um novo visual
+Nouvelle police d'écriture, nouvelle barre du bas et boutons aux coins coupés.	Nova fonte, nova barra inferior e botões com cantos cortados.
+Choisis tes couleurs	Escolha suas cores
+Dans les Réglages, touche « Couleurs » : 6 styles à essayer.	Nas Configurações, toque em “Cores”: 6 estilos para experimentar.
 @star:sun	Sol
 @star:sun#	A cada segundo, transforma 4 milhões de toneladas de matéria em luz.
 @planet:mercury	Mercúrio

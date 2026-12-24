@@ -522,7 +522,7 @@ Le but	The goal
 Qui gagne un lieu ?	Who wins a place?
 Le bonus	The bonus
 Chaque lieu aime certaines cartes.\n\nSur Mars, les engins et les astronautes valent 3 points de plus.	Each place favours some cards.\n\nOn Mars, spacecraft and astronauts are worth 3 more points.
-Rond doré : les points de la carte.\n\nRond bleu : son prix en énergie.	Gold circle: the points the card gives you.\n\nBlue circle: what it costs in energy.
+Rond de droite : les points de la carte.\n\nRond bleu : son prix en énergie.	Right circle: the points the card gives you.\n\nBlue circle: what it costs in energy.
 Ton énergie	Your energy
 Elle sert à poser des cartes. Tu en as 2 à ce tour, puis 1 de plus à chaque tour.\n\nUne carte grisée coûte trop cher pour ce tour.	You spend it to play cards. You have 2 this turn, then 1 more each turn.\n\nA greyed-out card costs too much for this turn.
 Touche celle-ci : tu as assez d'énergie.	Tap this one: you have enough energy.
@@ -573,20 +573,32 @@ Touche un autre lieu pour la déplacer.	Tap another place to move it.
 Une de tes cartes a explosé ici : tu ne peux plus rien y poser.	One of your cards exploded here: you can't play anything more.
 Une fois par partie : touche une de tes cartes posées, puis Explosion pour doubler ses points.	Once per game: tap one of your played cards, then Explosion to double its points.
 L'adversaire fait exploser {0} !	Your opponent blows up {0}!
-Gagne 2 lieux sur 3 en 5 tours. Un lieu va à celui qui y a le plus de points.\n\nRond doré : les points de la carte. Rond bleu : son prix en énergie. Chaque lieu donne un bonus à certains types.\n\nExplosion : une fois par partie, double les points d'une de tes cartes posées. Ensuite, tu ne peux plus rien poser sur ce lieu.	Win 2 places out of 3 in 5 turns. A place goes to whoever has the most points there.\n\nGold circle: the card's points. Blue circle: its energy cost. Each place gives a bonus to certain types.\n\nExplosion: once per game, doubles the points of one of your played cards. After that, you can't play anything more on that place.
+Gagne 2 lieux sur 3 en 5 tours. Un lieu va à celui qui y a le plus de points.\n\nRond de droite : les points de la carte. Rond bleu : son prix en énergie. Chaque lieu donne un bonus à certains types.\n\nExplosion : une fois par partie, double les points d'une de tes cartes posées. Ensuite, tu ne peux plus rien poser sur ce lieu.	Win 2 places out of 3 in 5 turns. A place goes to whoever has the most points there.\n\nRight circle: the card's points. Blue circle: its energy cost. Each place gives a bonus to certain types.\n\nExplosion: once per game, doubles the points of one of your played cards. After that, you can't play anything more on that place.
 Tes cartes vont à gauche, celles de l'adversaire à droite.\n\nGagne 2 lieux sur 3 en 5 tours !	Your cards go on the left, your opponent's on the right.\n\nWin 2 places out of 3 in 5 turns!
-Celui qui y a le plus de points à la fin.\n\nL'anneau montre qui est devant : doré pour toi, rouge pour l'adversaire.	Whoever has the most points there at the end.\n\nThe ring shows who's ahead: gold for you, red for your opponent.
+Celui qui y a le plus de points à la fin.\n\nL'anneau montre qui est devant : ta couleur si c'est toi, rouge si c'est l'adversaire.	Whoever has the most points there at the end.\n\nThe ring shows who's ahead: your color if it's you, red if it's your opponent.
 Son type	Its type
 La petite icône à gauche montre le type de la carte : étoile, galaxie, astronaute…\n\nChaque type a son pouvoir.	The small icon on the left shows the card's type: star, galaxy, astronaut…\n\nEach type has its own power.
 Son pouvoir	Its power
 Quand tu touches une carte, son pouvoir s'affiche ici. Ça marche aussi avec celles de l'adversaire.	When you tap a card, its power appears here. It works with your opponent's cards too.
 Le « + » montre combien de points tu vas gagner ici.	The “+” shows how many points you'll gain here.
-L'anneau est devenu doré : tu as plus de points que l'adversaire ici.	The ring turned gold: you have more points than your opponent here.
+L'anneau a pris ta couleur : tu as plus de points que l'adversaire ici.	The ring took your color: you have more points than your opponent here.
 Ton Explosion	Your Explosion
 Une fois par partie : touche une de tes cartes posées, puis ce bouton. Ses points doublent.\n\nMais tu ne pourras plus rien poser sur ce lieu.	Once per game: tap one of your played cards, then this button. Its points double!\n\nBut you won't be able to play anything more on that place.
 Pas besoin de gagner partout : 2 lieux suffisent. Abandonne celui où tu es trop loin derrière.\n\nPour revoir les règles et les pouvoirs, touche ce « ? ».	You don't need to win everywhere: 2 places are enough. Give up the one where you're too far behind.\n\nTo see the rules and powers again, tap this “?”.
 Le combat a été refait	Battles have been remade
 Un nouvel écran, un pouvoir pour chaque type de carte, et une Explosion par partie. Le tuto t'explique tout.	A new screen, a power for each card type, and one Explosion per game. The tutorial explains everything.
+Couleurs	Colors
+Couleurs : {0}	Colors: {0}
+Or	Gold
+Blanc lune	Moon white
+Vert comète	Comet green
+Aurore	Aurora
+Rose nébuleuse	Nebula pink
+Or rose	Rose gold
+Un nouveau style	A new look
+Nouvelle police d'écriture, nouvelle barre du bas et boutons aux coins coupés.	New font, new bottom bar and buttons with cut corners.
+Choisis tes couleurs	Choose your colors
+Dans les Réglages, touche « Couleurs » : 6 styles à essayer.	In Settings, tap “Colors”: 6 styles to try.
 @star:sun	Sun
 @star:sun#	Every second, it turns 4 million tons of matter into light.
 @planet:mercury	Mercury

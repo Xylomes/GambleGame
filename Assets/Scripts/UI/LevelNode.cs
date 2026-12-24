@@ -12,8 +12,6 @@ public class LevelNode : MonoBehaviour
     [SerializeField] Text bossLabel;           // « BOSS »
     [SerializeField] Color lockedColor = new Color(0.13f, 0.14f, 0.18f);
     [SerializeField] Color lockedNumber = new Color(0.45f, 0.46f, 0.52f);
-    [SerializeField] Color openColor = new Color(0.957f, 0.941f, 0.902f);
-    [SerializeField] Color clearedColor = new Color(0.937f, 0.733f, 0.333f);
 
     public JuicyButton Button => button;
     bool pulse;
@@ -24,7 +22,7 @@ public class LevelNode : MonoBehaviour
         number.gameObject.SetActive(boss == null);
         star.SetActive(cleared);
         button.interactable = unlocked;
-        button.SetColor(!unlocked ? lockedColor : cleared ? clearedColor : openColor);
+        button.SetColor(!unlocked ? lockedColor : cleared ? Gui.Gold : Gui.Ivory);
         number.color = unlocked ? Gui.Ink : lockedNumber;   // après SetColor, qui change aussi le texte
         if (bossPhoto != null)
         {

@@ -21,7 +21,7 @@ public class BattleScreen : GameScreen
     [SerializeField] JuicyButton[] actionBtns;                                              // pouvoirs du joueur : MÉTÉORE, SOIN, BOUCLIER (On Pressed → UseAction 1 à 3)
     [SerializeField] CanvasGroup resultPanel;
     [SerializeField] Text resultTitle, resultText;
-    [SerializeField] Color damageColor = new Color(1f, 0.35f, 0.3f), healColor = new Color(0.4f, 1f, 0.5f), goldColor = new Color(1f, 0.8f, 0.3f);
+    [SerializeField] Color damageColor = new Color(1f, 0.35f, 0.3f), healColor = new Color(0.4f, 1f, 0.5f);
     [SerializeField] float stepTime = 0.45f;                                                // durée d'une étape à vitesse ×1
     [SerializeField] float attackTime = 0.34f;                                              // le pouvoir met ce temps à toucher sa cible
 
@@ -72,7 +72,7 @@ public class BattleScreen : GameScreen
                 slots[s].gameObject.SetActive(s < team.Count);
                 if (s >= team.Count) continue;
                 int index = side * Battle.TeamSize + s;
-                var fv = Instantiate(fighterPrefab, slots[s], false);
+                var fv = Palette.Apply(Instantiate(fighterPrefab, slots[s], false));
                 fv.Setup(team[s], result.fighters[FighterIndex(index)], side == 1);
                 fv.rt.anchoredPosition = Vector2.zero;
                 fv.rt.localScale = Vector3.zero;
@@ -121,16 +121,16 @@ public class BattleScreen : GameScreen
                     yield return Wait(0.25f);
                     break;
                 case BattleEventType.Buff:
-                    yield return Banner(e.text + "  +" + e.amount + " %", goldColor, e.source < Battle.TeamSize ? playerSlots : enemySlots);
+                    yield return Banner(e.text + "  +" + e.amount + " %", Gui.Gold, e.source < Battle.TeamSize ? playerSlots : enemySlots);
                     break;
                 case BattleEventType.Power:
                 {
                     var f = View(e.source);
                     Focus(f);
-                    if (f != null) { Juice.Burst(f.rt.position, goldColor, 30, 900f, 0.6f, 34f, 0f); Tween.Punch(f.rt, 0.2f, 0.4f); }
+                    if (f != null) { Juice.Burst(f.rt.position, Gui.Gold, 30, 900f, 0.6f, 34f, 0f); Tween.Punch(f.rt, 0.2f, 0.4f); }
                     Juice.Flash(new Color(1f, 0.9f, 0.6f, 0.35f), 0.3f);
                     Sfx.Power();
-                    yield return Banner((f != null ? f.Card.card.name.ToUpper() + "\n" : "") + e.text, goldColor, null);
+                    yield return Banner((f != null ? f.Card.card.name.ToUpper() + "\n" : "") + e.text, Gui.Gold, null);
                     break;
                 }
                 case BattleEventType.Attack:
@@ -148,7 +148,7 @@ public class BattleScreen : GameScreen
                     if (Duel(t).Shown == t)
                     {
                         Duel(t).Hit(new Vector2(20f, t.Enemy ? 45f : -45f), 0.35f / Speed);
-                        Juice.Burst(Duel(t).Center, goldColor, 14, 900f, 0.5f, 30f, -300f);
+                        Juice.Burst(Duel(t).Center, Gui.Gold, 14, 900f, 0.5f, 30f, -300f);
                     }
                     Juice.Shake(t.Enemy ? 0.08f : 0.12f);
                     Sfx.Hit(t.Enemy);
@@ -200,8 +200,8 @@ public class BattleScreen : GameScreen
                     t.SetKO(false);
                     SetHp(t, e.amount);
                     Focus(t);
-                    Popup(t, Lang.T("RETOUR !"), goldColor, 1.1f);
-                    Juice.Burst(t.rt.position, goldColor, 30, 700f, 0.7f, 30f, 200f);
+                    Popup(t, Lang.T("RETOUR !"), Gui.Gold, 1.1f);
+                    Juice.Burst(t.rt.position, Gui.Gold, 30, 700f, 0.7f, 30f, 200f);
                     Sfx.Revive();
                     yield return Wait(stepTime);
                     break;
@@ -295,17 +295,17 @@ public class BattleScreen : GameScreen
         {
             var r = InTower ? Tower.Win(level) : SkyMap.Win(zone, level);
             resultTitle.text = Lang.T("VICTOIRE !");
-            resultTitle.color = goldColor;
+            resultTitle.color = Gui.Gold;
             var lines = new List<string>();
             lines.Add(Lang.F("+{0} poussière d'étoile", r.dust) + (r.firstClear ? "   " + Lang.T("(1er passage ×3)") : ""));
             if (r.packs > 0) lines.Add(Lang.F("+{0} booster", r.packs));
             foreach (var s in r.specialPacks) lines.Add("+ " + Booster.SpecialName(s));
             if (InTower) lines.Add("\n" + Lang.F("Nouveau record : étage {0} !", level));
-            if (r.title != null) lines.Add("\n" + Lang.F("Nouveau titre :\n<color=#FFD24D>« {0} »</color>", Lang.T(r.title)));
+            if (r.title != null) lines.Add("\n" + Lang.F("Nouveau titre :\n<color=#FFD24D>« {0} »</color>", Lang.T(r.title)).Replace("#FFD24D", Gui.GoldHex));
             if (r.firstClear && level == SkyMap.LevelsPerZone && zone + 1 < SkyMap.ZoneCount) lines.Add("\n" + Lang.F("Nouvelle zone : {0} !", CardDatabase.SetUpper(SkyMap.ZoneSet(zone + 1))));
             resultText.text = string.Join("\n", lines);
             Juice.Flash(new Color(1f, 0.9f, 0.5f, 0.5f), 0.5f);
-            Juice.Burst(resultTitle.rectTransform.position, goldColor, 60, 1300f, 1f, 40f, -500f);
+            Juice.Burst(resultTitle.rectTransform.position, Gui.Gold, 60, 1300f, 1f, 40f, -500f);
             Juice.BloomPulse(1.5f);
             Sfx.Victory();
         }

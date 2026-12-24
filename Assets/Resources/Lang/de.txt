@@ -522,7 +522,7 @@ Le but	Das Ziel
 Qui gagne un lieu ?	Wer gewinnt einen Ort?
 Le bonus	Der Bonus
 Chaque lieu aime certaines cartes.\n\nSur Mars, les engins et les astronautes valent 3 points de plus.	Jeder Ort bevorzugt bestimmte Karten.\n\nAuf dem Mars zählen Raumfahrzeuge und Astronauten 3 Punkte mehr.
-Rond doré : les points de la carte.\n\nRond bleu : son prix en énergie.	Goldener Kreis: die Punkte, die die Karte bringt.\n\nBlauer Kreis: was sie an Energie kostet.
+Rond de droite : les points de la carte.\n\nRond bleu : son prix en énergie.	Rechter Kreis: die Punkte, die die Karte bringt.\n\nBlauer Kreis: was sie an Energie kostet.
 Ton énergie	Deine Energie
 Elle sert à poser des cartes. Tu en as 2 à ce tour, puis 1 de plus à chaque tour.\n\nUne carte grisée coûte trop cher pour ce tour.	Damit legst du Karten. Du hast 2 in dieser Runde, dann jede Runde 1 mehr.\n\nEine ausgegraute Karte ist in dieser Runde zu teuer.
 Touche celle-ci : tu as assez d'énergie.	Tippe auf diese: Du hast genug Energie.
@@ -573,20 +573,32 @@ Touche un autre lieu pour la déplacer.	Tippe auf einen anderen Ort, um sie zu b
 Une de tes cartes a explosé ici : tu ne peux plus rien y poser.	Eine deiner Karten ist hier explodiert: Du kannst nichts mehr ablegen.
 Une fois par partie : touche une de tes cartes posées, puis Explosion pour doubler ses points.	Einmal pro Partie: Tippe auf eine deiner gelegten Karten, dann auf Explosion, um ihre Punkte zu verdoppeln.
 L'adversaire fait exploser {0} !	Der Gegner lässt {0} explodieren!
-Gagne 2 lieux sur 3 en 5 tours. Un lieu va à celui qui y a le plus de points.\n\nRond doré : les points de la carte. Rond bleu : son prix en énergie. Chaque lieu donne un bonus à certains types.\n\nExplosion : une fois par partie, double les points d'une de tes cartes posées. Ensuite, tu ne peux plus rien poser sur ce lieu.	Gewinne in 5 Runden 2 von 3 Orten. Ein Ort geht an den, der dort die meisten Punkte hat.\n\nGoldener Kreis: die Punkte der Karte. Blauer Kreis: ihre Energiekosten. Jeder Ort gibt bestimmten Typen einen Bonus.\n\nExplosion: Einmal pro Partie verdoppelt sie die Punkte einer deiner gelegten Karten. Danach kannst du an diesem Ort nichts mehr ablegen.
+Gagne 2 lieux sur 3 en 5 tours. Un lieu va à celui qui y a le plus de points.\n\nRond de droite : les points de la carte. Rond bleu : son prix en énergie. Chaque lieu donne un bonus à certains types.\n\nExplosion : une fois par partie, double les points d'une de tes cartes posées. Ensuite, tu ne peux plus rien poser sur ce lieu.	Gewinne in 5 Runden 2 von 3 Orten. Ein Ort geht an den, der dort die meisten Punkte hat.\n\nRechter Kreis: die Punkte der Karte. Blauer Kreis: ihre Energiekosten. Jeder Ort gibt bestimmten Typen einen Bonus.\n\nExplosion: Einmal pro Partie verdoppelt sie die Punkte einer deiner gelegten Karten. Danach kannst du an diesem Ort nichts mehr ablegen.
 Tes cartes vont à gauche, celles de l'adversaire à droite.\n\nGagne 2 lieux sur 3 en 5 tours !	Deine Karten liegen links, die des Gegners rechts.\n\nGewinne in 5 Runden 2 von 3 Orten!
-Celui qui y a le plus de points à la fin.\n\nL'anneau montre qui est devant : doré pour toi, rouge pour l'adversaire.	Wer dort am Ende die meisten Punkte hat.\n\nDer Ring zeigt, wer vorn liegt: Gold für dich, Rot für den Gegner.
+Celui qui y a le plus de points à la fin.\n\nL'anneau montre qui est devant : ta couleur si c'est toi, rouge si c'est l'adversaire.	Wer dort am Ende die meisten Punkte hat.\n\nDer Ring zeigt, wer vorn liegt: deine Farbe, wenn du es bist, Rot beim Gegner.
 Son type	Ihr Typ
 La petite icône à gauche montre le type de la carte : étoile, galaxie, astronaute…\n\nChaque type a son pouvoir.	Das kleine Symbol links zeigt den Typ der Karte: Stern, Galaxie, Astronaut…\n\nJeder Typ hat seine eigene Kraft.
 Son pouvoir	Ihre Kraft
 Quand tu touches une carte, son pouvoir s'affiche ici. Ça marche aussi avec celles de l'adversaire.	Wenn du auf eine Karte tippst, erscheint hier ihre Kraft. Das klappt auch bei den Karten des Gegners.
 Le « + » montre combien de points tu vas gagner ici.	Das „+“ zeigt, wie viele Punkte du hier bekommst.
-L'anneau est devenu doré : tu as plus de points que l'adversaire ici.	Der Ring ist jetzt golden: Du hast hier mehr Punkte als der Gegner.
+L'anneau a pris ta couleur : tu as plus de points que l'adversaire ici.	Der Ring hat jetzt deine Farbe: Du hast hier mehr Punkte als der Gegner.
 Ton Explosion	Deine Explosion
 Une fois par partie : touche une de tes cartes posées, puis ce bouton. Ses points doublent.\n\nMais tu ne pourras plus rien poser sur ce lieu.	Einmal pro Partie: Tippe auf eine deiner gelegten Karten, dann auf diesen Knopf. Ihre Punkte verdoppeln sich!\n\nAber du kannst an diesem Ort nichts mehr ablegen.
 Pas besoin de gagner partout : 2 lieux suffisent. Abandonne celui où tu es trop loin derrière.\n\nPour revoir les règles et les pouvoirs, touche ce « ? ».	Du musst nicht überall gewinnen: 2 Orte reichen. Gib den auf, an dem du zu weit zurückliegst.\n\nUm Regeln und Kräfte noch einmal zu sehen, tippe auf dieses „?“.
 Le combat a été refait	Die Kämpfe wurden neu gemacht
 Un nouvel écran, un pouvoir pour chaque type de carte, et une Explosion par partie. Le tuto t'explique tout.	Ein neuer Bildschirm, eine Kraft für jeden Kartentyp und eine Explosion pro Partie. Das Tutorial erklärt dir alles.
+Couleurs	Farben
+Couleurs : {0}	Farben: {0}
+Or	Gold
+Blanc lune	Mondweiß
+Vert comète	Kometengrün
+Aurore	Polarlicht
+Rose nébuleuse	Nebelrosa
+Or rose	Roségold
+Un nouveau style	Ein neuer Look
+Nouvelle police d'écriture, nouvelle barre du bas et boutons aux coins coupés.	Neue Schrift, neue Leiste unten und Knöpfe mit abgeschnittenen Ecken.
+Choisis tes couleurs	Wähle deine Farben
+Dans les Réglages, touche « Couleurs » : 6 styles à essayer.	Tippe in den Einstellungen auf „Farben“: 6 Stile zum Ausprobieren.
 @star:sun	Sonne
 @star:sun#	Jede Sekunde verwandelt sie 4 Millionen Tonnen Materie in Licht.
 @planet:mercury	Merkur

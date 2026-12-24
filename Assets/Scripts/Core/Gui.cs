@@ -4,10 +4,12 @@ using UnityEngine.UI;
 // Petits raccourcis pour construire l'interface par code
 public static class Gui
 {
-    public static readonly Color Gold = new Color(0.937f, 0.733f, 0.333f);     // action principale, sélection
+    // Gold, Ivory et Ink changent avec la palette choisie dans les Réglages (Palette)
+    public static Color Gold = new Color(0.937f, 0.733f, 0.333f);              // action principale, sélection
+    public static string GoldHex => "#" + ColorUtility.ToHtmlStringRGB(Gold);   // pour <color=...>
     public static readonly Color Surface = new Color(0.165f, 0.175f, 0.225f);   // boutons secondaires
     public static readonly Color Grey = new Color(0.095f, 0.10f, 0.135f);       // boutons neutres ou inactifs
-    public static readonly Color Ivory = new Color(0.957f, 0.941f, 0.902f), Ink = new Color(0.10f, 0.07f, 0.02f);   // texte clair / texte sur fond clair
+    public static Color Ivory = new Color(0.957f, 0.941f, 0.902f), Ink = new Color(0.10f, 0.07f, 0.02f);   // texte clair / texte sur fond clair
     public static readonly Color Mute = new Color(0.70f, 0.71f, 0.75f);          // texte secondaire
 
     static Font font;

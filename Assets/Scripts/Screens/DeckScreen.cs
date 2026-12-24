@@ -93,7 +93,7 @@ public class DeckScreen : GameScreen
             if (k == cells.Count)
             {
                 int n = cells.Count;
-                cells.Add(Instantiate(tilePrefab, pickArea, false));
+                cells.Add(Palette.Apply(Instantiate(tilePrefab, pickArea, false)));
                 cells[n].button.onClick = () => Toggle(cells[n].Card);
             }
             cells[k].rt.sizeDelta = new Vector2(pickCell.x - 12f, rowH - 12f);

@@ -8,7 +8,7 @@ public class CardPhotoImporter : AssetPostprocessor
 {
     const int MaxSize = 1024;
     // Images des boosters, dos des cartes et logo : brutes, elles prenaient 75 Mo de mémoire en permanence
-    static readonly string[] Art = { "Assets/Art/Pack3D/", "Assets/Art/CardBacks/", "Assets/Art/Logo/Logo.png", "Assets/Resources/UI/CardBack.png" };
+    static readonly string[] Art = { "Assets/Art/Pack3D/", "Assets/Art/CardBacks/", "Assets/Art/Logo/Logo.png", "Assets/Art/UI/Cockpit", "Assets/Resources/UI/CardBack.png" };
 
     void OnPreprocessTexture()
     {

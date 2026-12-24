@@ -18,7 +18,7 @@ public class PackCarousel : MonoBehaviour
     [SerializeField] Image[] dots;             // un point par album
     [SerializeField] float spacing = 370f, sideScale = 0.54f, sideDrop = 30f, slideTime = 0.55f;
     [SerializeField] Color sideTint = new Color(0.55f, 0.55f, 0.6f);
-    [SerializeField] Color dotOn = Color.white, dotOff = Color.grey;
+    [SerializeField] Color dotOff = Color.grey;
 
     static readonly int[] Places = { -2, -1, 1, 2 };
     RawImage[] pictures;
@@ -91,7 +91,7 @@ public class PackCarousel : MonoBehaviour
         for (int i = 0; i < dots.Length; i++)
         {
             dots[i].gameObject.SetActive(i < Count);
-            dots[i].color = i == current ? dotOn : dotOff;
+            dots[i].color = i == current ? Gui.Gold : dotOff;
             dots[i].rectTransform.localScale = Vector3.one * (i == current ? 1.6f : 1f);
         }
     }

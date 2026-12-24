@@ -80,7 +80,7 @@ public static class BuildConquestUI
         var pre = PrefabUtility.SaveAsPrefabAsset(g, P + "ConquestTile.prefab"); Object.DestroyImmediate(g); return pre;
     }
 
-    const string Rules = "Gagne 2 lieux sur 3 en 5 tours. Un lieu va à celui qui y a le plus de points.\n\nRond doré : les points de la carte. Rond bleu : son prix en énergie. Chaque lieu donne un bonus à certains types.\n\nExplosion : une fois par partie, double les points d'une de tes cartes posées. Ensuite, tu ne peux plus rien poser sur ce lieu.";
+    const string Rules = "Gagne 2 lieux sur 3 en 5 tours. Un lieu va à celui qui y a le plus de points.\n\nRond de droite : les points de la carte. Rond bleu : son prix en énergie. Chaque lieu donne un bonus à certains types.\n\nExplosion : une fois par partie, double les points d'une de tes cartes posées. Ensuite, tu ne peux plus rien poser sur ce lieu.";
 
     // Bulles du tuto (SafeArea/Tuto), à partir de Tutorial.ConquestStep : leurs cibles sont dans l'écran qu'on vient de refaire
     static void TutorialSteps(ConquestScreen s, JuicyButton ask, DeckScreen deck)
@@ -99,15 +99,15 @@ public static class BuildConquestUI
         Add("Changer une carte", "Touche une carte de ton paquet pour l'enlever, puis une de tes cartes, plus bas, pour la remplacer.", null, false, deck, deck.transform.Find("Paquet"));
         Add("C'est parti !", "Quand tu as 10 cartes, touche ici.", null, true, deck, deck.transform.Find("Btn_COMBAT"));
         Add("Le but", "Tes cartes vont à gauche, celles de l'adversaire à droite.\n\nGagne 2 lieux sur 3 en 5 tours !", "Lieux", false);
-        Add("Qui gagne un lieu ?", "Celui qui y a le plus de points à la fin.\n\nL'anneau montre qui est devant : doré pour toi, rouge pour l'adversaire.", "Lieux/Lieu_1/Milieu", false);
+        Add("Qui gagne un lieu ?", "Celui qui y a le plus de points à la fin.\n\nL'anneau montre qui est devant : ta couleur si c'est toi, rouge si c'est l'adversaire.", "Lieux/Lieu_1/Milieu", false);
         Add("Le bonus", "Chaque lieu aime certaines cartes.\n\nSur Mars, les engins et les astronautes valent 3 points de plus.", "Lieux/Lieu_1/Milieu", false);
-        Add("Tes cartes", "Rond doré : les points de la carte.\n\nRond bleu : son prix en énergie.", "Main/Carte_1", false);
+        Add("Tes cartes", "Rond de droite : les points de la carte.\n\nRond bleu : son prix en énergie.", "Main/Carte_1", false);
         Add("Son type", "La petite icône à gauche montre le type de la carte : étoile, galaxie, astronaute…\n\nChaque type a son pouvoir.", "Main/Carte_1", false);
         Add("Ton énergie", "Elle sert à poser des cartes. Tu en as 2 à ce tour, puis 1 de plus à chaque tour.\n\nUne carte grisée coûte trop cher pour ce tour.", "Énergie", false);
         Add("Choisis une carte", "Touche celle-ci : tu as assez d'énergie.", "Main/Carte_1", true);
         Add("Son pouvoir", "Quand tu touches une carte, son pouvoir s'affiche ici. Ça marche aussi avec celles de l'adversaire.", "Infos", false);
         Add("Pose-la sur Mars", "Le « + » montre combien de points tu vas gagner ici.", "Lieux/Lieu_1", true);
-        Add("Tu es devant !", "L'anneau est devenu doré : tu as plus de points que l'adversaire ici.", "Lieux/Lieu_1", false);
+        Add("Tu es devant !", "L'anneau a pris ta couleur : tu as plus de points que l'adversaire ici.", "Lieux/Lieu_1", false);
         Add("Termine ton tour", "L'adversaire joue en même temps que toi, sans voir tes cartes. Touche ici pour découvrir les siennes.", "Btn_FIN_DU_TOUR", true);
         Add("Et on recommence", "À chaque tour, tu reçois une carte et plus d'énergie.\n\nAu bout de 5 tours, on compte les points.", "Main", false);
         Add("Ton Explosion", "Une fois par partie : touche une de tes cartes posées, puis ce bouton. Ses points doublent.\n\nMais tu ne pourras plus rien poser sur ce lieu.", "Infos/Btn_EXPLOSION", false);
