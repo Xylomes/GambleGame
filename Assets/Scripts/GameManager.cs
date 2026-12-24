@@ -17,6 +17,7 @@ public class GameManager : MonoBehaviour
     public NavBar nav;
 
     GameScreen current;
+    float playStart;   // début de la partie en cours (Stats)
     public GameScreen Current => current;
 
     void Awake()
@@ -39,7 +40,12 @@ public class GameManager : MonoBehaviour
     }
 
     // Jeu en arrière-plan : programme la notification « 10 boosters prêts » ; retour : l'annule
-    void OnApplicationPause(bool paused) => PackNotifications.OnPause(paused);
+    void OnApplicationPause(bool paused)
+    {
+        PackNotifications.OnPause(paused);
+        if (paused && current != null) Stats.Log("jeu_quitte", ("ecran", current.GetType().Name), ("secondes", (int)(Time.realtimeSinceStartup - playStart)));
+        if (!paused) playStart = Time.realtimeSinceStartup;
+    }
 
     // Change d'écran (animation « Voyage » : on avance dans l'espace, on recule en revenant à l'accueil)
     public void Show<T>() where T : GameScreen
@@ -54,6 +60,7 @@ public class GameManager : MonoBehaviour
         bool back = next == firstScreen;
         if (current != null && current != next) { current.Exit(back); Starfield.Warp(back ? -1f : 1f); }
         current = next;
+        Stats.Log("ecran", ("ecran", next.GetType().Name));
         next.Enter(back);
         nav.OnScreen(next);
     }

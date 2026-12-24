@@ -398,3 +398,12 @@
   - Permission INTERNET : Unity l'ajoutait seul. Retirée du manifeste de toutes les APK ; phrase « Confidentialité » ajoutée aux crédits, 6 langues.
   - APK d'essai lancée sur un téléphone virtuel Android 16 (première fois) : anglais choisi tout seul, booster tranché au doigt, réglages, crédits. Pour que ça marche : `emulator -gpu host -feature -Vulkan,GLESDynamicVersion` (avec Vulkan, l'émulateur s'arrête ; avec `swiftshader`, Unity refuse de démarrer).
   - Pièges : la fabrication attend si la scène est « modifiée » (fenêtre Save de Unity) ; `SetCustomRenderingResolution` ne marche qu'en vue Game, pas Simulator ; `CaptureScreenshot` prend l'image à la fin de l'étape, ne pas changer d'écran juste après.
+- **Statistiques de jeu (Unity Analytics)**, idée 18 : module 6.3.0, fenêtre d'accord au premier lancement, case dans les Réglages, 12 événements (`Docs/Statistiques.md`). Permission INTERNET remise ; crédits, page de confidentialité et fiche corrigés, 6 langues.
+  - Essayé dans Unity : non (rien ne démarre), oui (événements reçus, réponse 204), case décochée (effacement confirmé).
+  - Piège trouvé sur le téléphone virtuel : le moteur Unity envoyait ses propres statistiques avant la réponse du joueur. Coupé à deux endroits.
+  - Les 12 événements créés et activés sur le site de Unity, puis essayés : 12 reçus sur 12 dans « Event Browser » (onglet Valid Events). Cette page a 3 à 7 minutes de retard : ne pas conclure trop vite qu'un événement manque.
+- **Version publique 1.21, Android et Windows (24/12/2026)** :
+  - APK `APK/Publique/SupernovaTCG_v1.21_2026-12-24_publique.apk` (137 Mo), envoyée sur le WhatsApp de l'utilisateur à 20 h 54. Vérifié : version, identifiant public, même clé de test, permissions (internet, vibration, notifications), 618 photos et aucune d'astronaute. Pas essayée sur un vrai téléphone.
+  - Windows : `Build Windows/1.21` sur son bureau, à côté de `1.16` (rangement demandé par lui). Vérifié : s'ouvre sans erreur, 618 cartes, fenêtre d'accord. Pas vérifié : les clics et les autres écrans.
+  - Piège : la fabrication est restée bloquée plusieurs minutes sur la fenêtre de Unity « Scene(s) Have Been Modified ». Si rien n'avance (`Logs/Editor.log` ne bouge plus), regarder d'abord si une fenêtre attend une réponse.
+  - Piège : prendre l'écran masque l'intérieur de WhatsApp (`msedgewebview2.exe`) et la fenêtre reste vide : demander cet accès une fois WhatsApp ouvert, puis réduire et rouvrir la fenêtre.

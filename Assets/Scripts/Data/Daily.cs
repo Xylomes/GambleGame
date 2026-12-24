@@ -118,6 +118,7 @@ public static class Daily
         d.dust += MissionDust;
         d.packs += MissionPacks;   // peut dépasser la réserve de 10 : c'est un cadeau
         Save.Write();
+        Stats.Log("recompense", ("type", "mission"));
         return true;
     }
 
@@ -129,6 +130,7 @@ public static class Daily
         if (d.streak == StreakDays) d.specialPacks.Add(Booster.SpecialRare);
         else d.dust += GiftDustPerDay * d.streak;
         Save.Write();
+        Stats.Log("recompense", ("type", "cadeau_du_jour"));
         return true;
     }
 }

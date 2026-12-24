@@ -83,7 +83,7 @@ public class Tutorial : MonoBehaviour
 
     int ResumeOf(int i) => i < steps.Length ? steps[i].resume : Done;
 
-    bool Ready(Step s) => GameManager.I.Current == s.screen && !NewsPanel.IsOpen
+    bool Ready(Step s) => GameManager.I.Current == s.screen && !NewsPanel.IsOpen && !StatsPanel.IsOpen
         && (!s.tap || s.target.gameObject.activeInHierarchy)
         && (s.during == OpeningScreen.State.Busy || Phase(s) == s.during)
         && (step < CombatStep || (step < ConquestStep ? SkyMap.Unlocked && !SkyMap.ConquestOpen : SkyMap.ConquestOpen))
@@ -99,6 +99,7 @@ public class Tutorial : MonoBehaviour
             tapped.onPressed.AddListener(Next);
         }
         shown = step;
+        Stats.Log("tuto_etape", ("etape", step));
         s.onShow.Invoke();
         title.text = Lang.T(s.title);
         body.text = Lang.F(s.text, SkyMap.CardsToUnlock);
@@ -160,7 +161,7 @@ public class Tutorial : MonoBehaviour
     public void Next() { Hide(); GoTo(step + 1 == ConquestStep ? Done : step + 1); }
 
     // Bouton « Passer » : saute la partie en cours (débuts, ou combat)
-    public void Skip() { Hide(); GoTo(step < CombatStep ? CombatStep : Done); }
+    public void Skip() { Stats.Log("tuto_passe", ("etape", step)); Hide(); GoTo(step < CombatStep ? CombatStep : Done); }
 
     void Hide()
     {

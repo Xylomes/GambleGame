@@ -48,6 +48,7 @@ public static class AlbumRewards
             default: d.specialPacks.Add(Booster.SpecialRare); text = Lang.T("un booster rare et l'album maîtrisé"); break;
         }
         Save.Write();
+        Stats.Log("recompense", ("type", "album"));
         return Lang.F("{0} % : {1} !", Tiers[tier], text);
     }
 }

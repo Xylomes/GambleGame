@@ -275,3 +275,43 @@ Après essai sur téléphone, il n'aime ni les animations ni le déroulement. Co
 - Sons fabriqués par `Tools/Sons/make.py` (Python + numpy), accordés à la musique (ré majeur ; les sons actuels sont en do). Refaire la page : `make.py <dossier>`, `page.py bandes <dossier>`, `mp3.ps1 <dossier>`, `page.py page <dossier>` (les sons actuels demandent les `.f32` extraits de Unity).
 - Vrais sons enregistrés possibles à la place : Kenney (CC0 : Casino Audio, Interface Sounds, Sci-fi Sounds), OpenGameArt (papier, CC0). Demander avant de télécharger.
 - Les sons de combat sont dans les propositions ; ceux de l'ancien combat (manche, élan, coup, esquive, soin, retour) partiront avec lui.
+
+### 18. Statistiques de jeu (Unity Analytics) — ✅ (24/12/2026 ; liste exacte des événements : `Docs/Statistiques.md`)
+But : voir où les joueurs s'arrêtent. Les chiffres sont pour l'utilisateur seulement.
+- **Prix** : gratuit jusqu'à 50 000 joueurs par mois, puis environ 0,0036 $ par joueur ; environ 500 événements conseillés par joueur et par mois ([prix](https://unity.com/products/gaming-services/pricing), [FAQ](https://docs.unity.com/ugs/en-us/manual/analytics/manual/faq)). Tableau de bord avec entonnoirs (« funnels ») ; événements bruts gardés 13 mois.
+- **Flags proposés** (événement : où dans le code → ce qu'on apprend) :
+
+| Événement | Où | Ce qu'on apprend |
+|---|---|---|
+| `tuto_etape` (numéro) | `Tutorial.Open` | l'étape où on abandonne |
+| `tuto_passe` (numéro) | `Tutorial.Skip` | qui saute le tuto, et quand |
+| `booster_ouvert` (album, nombre total, spécial) | `Booster.Open` et boosters spéciaux | combien de boosters avant d'arrêter |
+| `reserve_vide` | `HomeScreen.OpenPack`, quand il reste 0 | si l'attente fait partir les gens (utile pour l'idée 19) |
+| `ecran` (nom) | `GameManager.Show` | les écrans utilisés ou ignorés |
+| `jeu_quitte` (dernier écran, durée) | `GameManager.OnApplicationPause` | où on ferme le jeu |
+| `combat_debut` (zone, niveau, tour ou carte du ciel) | `DeckScreen.Fight` | si le combat est essayé |
+| `combat_fin` (zone, niveau, résultat, boss) | `ConquestScreen.ShowResult` | niveaux trop durs ou trop faciles |
+| `combat_abandon` (zone, niveau, tour) | `ConquestScreen.Back` avant la fin | parties lâchées en route |
+| `carte_fabriquee` (rareté) | `Save.Craft` | si la poussière sert |
+| `recompense` (cadeau, mission, album, quiz, événement) | `Daily`, `AlbumRewards`, `Quiz`, `SkyEvents` | ce qui fait revenir |
+| `reglage` (langue, couleur) | `SettingsScreen` | couleur et langue préférées |
+
+- **Les 3 entonnoirs à regarder d'abord** : tuto (étape par étape) ; 1er booster → 5e → 20e → premier combat ; niveaux de la carte du ciel. Plus le retour le lendemain et après 7 jours.
+- **Ne jamais envoyer** : nom, texte tapé, code de sauvegarde.
+- **Consentement** : demander avant (oui ou non), et pouvoir changer dans les Réglages. Sans accord, rien n'est collecté : `EndUserConsent` / `AnalyticsIntent` ([doc](https://docs.unity.com/en-us/analytics/privacy-and-consent/manage-data-privacy)). La [CNIL](https://www.cnil.fr/fr/cookies-solutions-pour-la-mesure-daudience) dispense certaines mesures d'audience de consentement, mais à des conditions strictes ; rien trouvé qui dise que Unity Analytics les remplit, donc on demande. On ne verra que ceux qui disent oui. En France, avant 15 ans il faut aussi [l'accord d'un parent](https://www.cnil.fr/fr/recommandation-4-rechercher-le-consentement-dun-parent-pour-les-mineurs-de-moins-de-15-ans).
+- **Collecté tout seul par Unity** : adresse IP et numéro d'installation, entre autres ([liste](https://docs.unity.com/en-us/analytics/privacy-and-consent/privacy-overview)). À déclarer à Google ([réponses proposées par Unity](https://docs.unity.com/en-us/analytics/privacy-and-consent/google-data-safety)).
+- **Quand** : au plus tard pour le test fermé avec les 12 testeurs, c'est là que ça sert le plus.
+
+### 19. Pub au choix : « +5 boosters » — 💡 (demandée par l'utilisateur le 24/12/2026, rien n'est codé)
+Pas de pub imposée : un bouton « +5 » sur l'accueil, on regarde une pub, on gagne 5 boosters. C'est le format « avec récompense » (rewarded).
+- **Réglage proposé, à décider** : bouton visible seulement quand la réserve est vide, 2 fois par jour au plus. 5 boosters = 50 min d'attente (1 toutes les 10 min, 10 max). Sans limite, l'attente ne sert plus à rien et la collection se finit trop vite.
+- **Règles AdMob** ([page](https://support.google.com/admob/answer/7313578)) : le joueur accepte avant ; il peut quitter la pub ; refuser ne bloque rien ; la récompense annoncée est donnée ; elle reste dans le jeu et ne s'échange pas. **Récompense au hasard permise** si on dit avant la pub que c'est du hasard, avec toutes les récompenses possibles faciles à voir. Le jeu n'affiche les chances nulle part : ajouter une petite fenêtre (60 / 25 / 10 / 4 / 1 %).
+- **Google Play** : les pubs choisies par le joueur échappent à la règle des 15 secondes ([page](https://support.google.com/googleplay/android-developer/answer/9857753)). Si des enfants sont visés, règles bien plus strictes ([Familles](https://support.google.com/googleplay/android-developer/answer/9893335)) : garder 13 ans et plus.
+- **Consentement en Europe** : outil certifié par Google obligatoire pour les pubs personnalisées ([page](https://support.google.com/admob/answer/13554116)). Même les pubs non personnalisées utilisent des identifiants et demandent un accord là où la loi l'exige ([page](https://support.google.com/admob/answer/7676680)). Proposition : pubs **non personnalisées** seulement, avec l'outil de Google (UMP).
+- **Quel réseau** : AdMob seul, le plus simple. Unity Ads en direct : Unity prévient que les résultats peuvent baisser depuis avril 2026 et conseille LevelPlay ([doc](https://docs.unity.com/en-us/ads-unity/4.19.0/sdk-integration/rewarded-ads)), trop lourd pour débuter.
+- **Combien ça rapporte** : environ 9 $ pour 1 000 pubs vues en Europe sur Android ([estimation](https://blog.playio.co/mobile-game-ecpm-benchmarks-2026), sources peu sûres, sans doute moins en non personnalisé). 100 joueurs × 1 pub par jour ≈ 27 $ par mois.
+- **À vérifier par l'utilisateur avant** : âge minimum et compte de paiement AdMob, déclaration des revenus, lois sur les « loot boxes » dans les pays visés.
+- **Flags** : `pub_proposee`, `pub_acceptee`, `pub_finie`, `pub_echec`.
+
+**Ce que 18 et 19 changent tous les deux** : remettre la permission INTERNET (`PublicBuild`), refaire la page de confidentialité, la phrase des crédits (6 langues), le formulaire « Sécurité des données » et la fiche Google Play, qui promet aujourd'hui « sans publicité, sans achat, sans internet ». Le jeu doit rester jouable hors connexion.
+**Ordre conseillé** : 18 d'abord, test avec les 12 testeurs, puis 19 si `reserve_vide` montre que l'attente gêne.
