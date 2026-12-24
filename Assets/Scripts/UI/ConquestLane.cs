@@ -13,6 +13,8 @@ public class ConquestLane : MonoBehaviour
     [SerializeField] RawImage photo;
     [SerializeField] AspectRatioFitter photoFitter;
     [SerializeField] Text title, hint, myScore, enemyScore, myGain, enemyGain;
+    [SerializeField] Image[] logos = new Image[2];   // sous la planète : types de cartes qui gagnent des points ici (même icône que sur les cartes)
+    [SerializeField] Sprite rarityIcon;               // logo d'un lieu qui aime une rareté
     [SerializeField] RectTransform mySide, enemySide;
     [SerializeField] ConquestTile[] mine = new ConquestTile[Conquest.MaxPerPlace], enemies = new ConquestTile[Conquest.MaxPerPlace];
     [SerializeField] Color goodColor = new Color(0.48f, 0.85f, 0.64f), foeColor = new Color(1f, 0.35f, 0.25f), idleColor = new Color(0.2f, 0.21f, 0.25f);
@@ -31,6 +33,15 @@ public class ConquestLane : MonoBehaviour
         var info = g.places[p];
         title.text = Lang.T(info.name);
         hint.text = Lang.T(info.hint) + "  <b><color=#" + ColorUtility.ToHtmlStringRGB(goodColor) + ">+" + info.bonus + "</color></b>";
+        bool byKind = info.kinds.Length > 0;
+        for (int i = 0; i < logos.Length; i++)
+        {
+            bool shown = !byKind || i < info.kinds.Length;
+            logos[i].transform.parent.gameObject.SetActive(shown);
+            if (!shown) continue;
+            logos[i].sprite = byKind ? mine[0].IconOf(info.kinds[i]) : rarityIcon;
+            logos[i].color = byKind ? Gui.Ivory : RarityInfo.GetColor((Rarity)i);   // Poussière, Lunaire
+        }
         var c = CardDatabase.ByKey(info.photo);
         Proc.RequestArt(c, photo);
         photoFitter.aspectRatio = c.ratio;

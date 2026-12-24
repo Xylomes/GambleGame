@@ -75,7 +75,7 @@ public static class BuildMainUI
             if (ti == null || (ti.textureType == TextureImporterType.Sprite && ti.spriteImportMode == SpriteImportMode.Single && !ti.mipmapEnabled)) continue;
             ti.textureType = TextureImporterType.Sprite; ti.spriteImportMode = SpriteImportMode.Single; ti.mipmapEnabled = false; ti.alphaIsTransparency = true; ti.wrapMode = TextureWrapMode.Clamp; ti.SaveAndReimport();
         }
-        regular = AssetDatabase.LoadAssetAtPath<Font>(Art + "Roboto-Regular.ttf"); bold = AssetDatabase.LoadAssetAtPath<Font>(Art + "Roboto-Bold.ttf");
+        regular = AssetDatabase.LoadAssetAtPath<Font>(Art + "ChakraPetch-Regular.ttf"); bold = AssetDatabase.LoadAssetAtPath<Font>(Art + "ChakraPetch-Bold.ttf");
         rounded = Sp("Assets/Resources/UI/Rounded.png"); circle = Sp("Assets/Resources/UI/Circle.png"); star = Icon("star");
         if (regular == null || bold == null || star == null || Icon("gear") == null) throw new Exception("images ou police absentes");
 
@@ -286,7 +286,7 @@ public static class BuildMainUI
     [MenuItem("Supernova TCG/Retouches du style")]
     public static void Fix()
     {
-        regular = AssetDatabase.LoadAssetAtPath<Font>(Art + "Roboto-Regular.ttf"); bold = AssetDatabase.LoadAssetAtPath<Font>(Art + "Roboto-Bold.ttf");
+        regular = AssetDatabase.LoadAssetAtPath<Font>(Art + "ChakraPetch-Regular.ttf"); bold = AssetDatabase.LoadAssetAtPath<Font>(Art + "ChakraPetch-Bold.ttf");
         rounded = Sp("Assets/Resources/UI/Rounded.png"); circle = Sp("Assets/Resources/UI/Circle.png"); star = Icon("star");
         var scene = EditorSceneManager.OpenScene("Assets/Scenes/Main.unity");
         var canvas = scene.GetRootGameObjects().First(o => o.name == "Canvas"); var log = "";

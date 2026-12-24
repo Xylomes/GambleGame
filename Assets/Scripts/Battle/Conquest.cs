@@ -7,7 +7,8 @@ public class ConquestPlace
 {
     public string name, hint, photo;   // photo = clé de la carte dont on montre la photo
     public int bonus = 3;
-    public System.Func<CardDef, bool> likes;
+    public int[] kinds = { };          // types de cartes qui y gagnent le bonus (CardDatabase.Kinds) ; vide = cartes Poussière et Lunaire
+    public bool Likes(CardDef c) => kinds.Length > 0 ? System.Array.IndexOf(kinds, c.kind) >= 0 : c.rarity <= Rarity.Lunaire;
 }
 
 // Pouvoir d'une carte, selon son type : même numéro que CardDatabase.Kinds
@@ -63,16 +64,15 @@ public class Conquest
         "+1 aux cartes de ta main, et 1 carte de plus", "+3 si tu perds ici quand tu la poses", "+1 sur les 2 autres lieux", "+1 à tes autres cartes ici",
     };
 
-    static bool Kind(CardDef c, params int[] kinds) => System.Array.IndexOf(kinds, c.kind) >= 0;   // voir CardDatabase.Kinds
     public static readonly ConquestPlace[] AllPlaces =
     {
-        new ConquestPlace { name = "Mars", hint = "Engins et astronautes", photo = "planet:mars", likes = c => Kind(c, 6, 7) },
-        new ConquestPlace { name = "Système solaire", hint = "Planètes, lunes, astéroïdes et comètes", photo = "planet:saturn", likes = c => Kind(c, 1, 2) },
-        new ConquestPlace { name = "Amas de la Vierge", hint = "Galaxies", photo = "messier:m87", likes = c => Kind(c, 3) },
-        new ConquestPlace { name = "Nuage d'Orion", hint = "Nébuleuses et étoiles", photo = "messier:m42", likes = c => Kind(c, 4, 9) },
-        new ConquestPlace { name = "Halo galactique", hint = "Amas d'étoiles", photo = "messier:m13", likes = c => Kind(c, 5) },
-        new ConquestPlace { name = "Ciel étoilé", hint = "Constellations et étoiles", photo = "messier:m45", likes = c => Kind(c, 8, 9) },
-        new ConquestPlace { name = "Disque de poussière", hint = "Cartes Poussière et Lunaire", photo = "star:fomalhaut", bonus = 2, likes = c => c.rarity <= Rarity.Lunaire },
+        new ConquestPlace { name = "Mars", hint = "Engins et astronautes", photo = "planet:mars", kinds = new[] { 6, 7 } },
+        new ConquestPlace { name = "Système solaire", hint = "Planètes, lunes, astéroïdes et comètes", photo = "planet:saturn", kinds = new[] { 1, 2 } },
+        new ConquestPlace { name = "Amas de la Vierge", hint = "Galaxies", photo = "messier:m87", kinds = new[] { 3 } },
+        new ConquestPlace { name = "Nuage d'Orion", hint = "Nébuleuses et étoiles", photo = "messier:m42", kinds = new[] { 4, 9 } },
+        new ConquestPlace { name = "Halo galactique", hint = "Amas d'étoiles", photo = "messier:m13", kinds = new[] { 5 } },
+        new ConquestPlace { name = "Ciel étoilé", hint = "Constellations et étoiles", photo = "messier:m45", kinds = new[] { 8, 9 } },
+        new ConquestPlace { name = "Disque de poussière", hint = "Cartes Poussière et Lunaire", photo = "star:fomalhaut", bonus = 2 },
     };
 
     public readonly ConquestPlace[] places = new ConquestPlace[Places];
@@ -121,7 +121,7 @@ public class Conquest
     }
 
     public List<ConquestCard> Cards(int side, int place) => board[side, place];
-    public int Bonus(ConquestCard c, int place) => places[place].likes(c.card.card) ? places[place].bonus : 0;
+    public int Bonus(ConquestCard c, int place) => places[place].Likes(c.card.card) ? places[place].bonus : 0;
 
     // Points d'une carte posée. hide = cartes qu'on ne compte pas (celles que ce camp ne peut pas encore voir)
     public int Points(ConquestCard c, System.Predicate<ConquestCard> hide = null)

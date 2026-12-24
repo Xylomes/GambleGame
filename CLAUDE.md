@@ -20,6 +20,7 @@ Demande de l'utilisateur (23/12/2026) : pour comprendre le code, **interroger Gr
 | `Docs/AFaire.md` | ce qui reste à faire, points ouverts | quand on demande quoi faire ensuite, et à la fin d'un travail |
 | `Docs/Journal.md` | tout ce qui a été fait, jour par jour (détails, tests, pièges rencontrés) | avant de toucher à une partie déjà travaillée |
 | `Docs/Idees.md` | boîte à idées (statuts, décisions prises avec l'utilisateur, plan des cartes réelles) | quand on parle d'une idée ou d'ajouter des cartes |
+| `Docs/Retours.md` | retours des testeurs (utilisateur, amis), avec la version de l'APK testée et leur statut | quand on reçoit un retour ou qu'on en corrige un |
 
 ## Le projet
 - Jeu mobile (portrait 1080×1920) de **collection de cartes sur le thème de l'espace** : on ouvre des boosters de 5 cartes, on collectionne, on fabrique les cartes manquantes avec de la « poussière d'étoile ».

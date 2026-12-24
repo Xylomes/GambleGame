@@ -130,6 +130,7 @@ public static class RewardsCheck
         Is(new System.Collections.Generic.HashSet<CardDef>(foe.ConvertAll(t => t.card)).Count == tip.Count && foe.FindIndex(t => t.card.rarity != tip[foe.IndexOf(t)].card.rarity) < 0, "conquête : adversaire de même niveau");
         Is(JsonUtility.FromJson<SaveData>("{\"dust\":5}").deck.Count == 0, "conquête : paquet d'une ancienne sauvegarde");
         foreach (var p in Conquest.AllPlaces) Is(CardDatabase.ByKey(p.photo) != null, "conquête : photo inconnue " + p.photo);
+        foreach (var p in Conquest.AllPlaces) Is(p.kinds.Length <= 2, "conquête : 2 logos au maximum sous un lieu, " + p.name);
 
         if (errors == 0) Debug.Log("[RewardsCheck] tout est bon");
     }

@@ -85,7 +85,7 @@ public static class BuildScreensUI
     [MenuItem("Supernova TCG/Nouvelle mise en page des écrans")]
     public static void Build()
     {
-        regular = AssetDatabase.LoadAssetAtPath<Font>(Art + "Roboto-Regular.ttf"); bold = AssetDatabase.LoadAssetAtPath<Font>(Art + "Roboto-Bold.ttf");
+        regular = AssetDatabase.LoadAssetAtPath<Font>(Art + "ChakraPetch-Regular.ttf"); bold = AssetDatabase.LoadAssetAtPath<Font>(Art + "ChakraPetch-Bold.ttf");
         rounded = Sp("Assets/Resources/UI/Rounded.png"); circle = Sp("Assets/Resources/UI/Circle.png"); star = Icon("star");
         var scene = EditorSceneManager.GetActiveScene(); if (scene.name != "Main") throw new Exception("ouvrir Main");
         var canvas = scene.GetRootGameObjects().First(o => o.name == "Canvas");

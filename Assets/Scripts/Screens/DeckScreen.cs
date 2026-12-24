@@ -74,7 +74,7 @@ public class DeckScreen : GameScreen
         placeBtn.label.text = place == 0 ? Lang.T("Toutes les cartes") : Lang.F("Bonus : {0}", Lang.T(Conquest.AllPlaces[place - 1].name));
 
         // Pages : 3 à 4 rangées selon la hauteur de l'écran
-        var list = owned.FindAll(c => (cost == 0 || c.Cost == cost) && (place == 0 || Conquest.AllPlaces[place - 1].likes(c.card.card)));
+        var list = owned.FindAll(c => (cost == 0 || c.Cost == cost) && (place == 0 || Conquest.AllPlaces[place - 1].Likes(c.card.card)));
         int rows = Mathf.Clamp(Mathf.RoundToInt(pickArea.rect.height / pickCell.y), 2, 4), perPage = rows * Cols;
         int pages = Mathf.Max(1, (list.Count + perPage - 1) / perPage);
         page = (page + pages) % pages;

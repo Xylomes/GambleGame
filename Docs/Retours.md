@@ -1,0 +1,21 @@
+# Retours des testeurs
+
+Un titre par testeur et par version : date, qui, version de l'APK ou de la build Windows (demander la version si elle n'est pas donnée). Le plus récent en haut.
+
+Statuts : 📋 à faire · ✅ fait · ❌ refusé
+
+## 24/12/2026 — Utilisateur — APK 1.17
+- ✅ **Combats** : mettre le logo du type de carte juste en dessous de chaque lieu (ex. le logo « engin » sous Mars), les logos n'étaient pas clairs. → Fait le 24/12/2026 : gros logos sous la planète, et logo plus grand sur les cartes. « Disque de poussière » (pas de type) : une étoile grise et une bleue, couleurs des raretés Poussière et Lunaire.
+
+## 24/12/2026 — Inneclipse (ami) — version Windows 1.16
+- ✅ **Police des textes** (« le truc principal qui me gêne ») : fait trop « IA ». → Chakra Petch dans tout le jeu depuis le 24/12/2026, choisie par l'utilisateur parmi 6 (`Tools/UI/polices/index.html`).
+- 📋 **Couleurs des textes** : font trop « IA » aussi, « choisis ta couleur toi-même ». Aujourd'hui : or `EFBB55`, ivoire `F4F0E6`.
+- 📋 **Bouton principal des boosters** : la forme arrondie le gêne un peu (avis personnel, dit-il).
+- 📋 **Découpe du booster : pas naturelle, « ça ressemble pas à une coupure »** (précisé par lui à 07:24)
+  - Le trait ne part pas du point où on commence à glisser le doigt.
+  - Le trait est beaucoup trop droit.
+  - Le booster s'ouvre toujours de la même façon.
+  - Quand on s'arrête au milieu du geste, il reste un « vieux trait blanc dégueulasse », qui ne revient pas à zéro.
+  - Prototype jouable le 24/12/2026 : `Tools/Pack3D/ouvertures/index.html` (déchirure au doigt, coup de lame, et « déchirure libre » qui mélange les deux : dans tous les sens, bord irrégulier si le geste est lent, presque net s'il est vif). L'utilisateur aime les deux premières, la bande arrachée est écartée. Ensuite, **scène d'essai Unity** `Assets/Scenes/TestOuverture.unity` avec les 2 préférées (coup de lame, déchirure au doigt) sur le vrai booster 3D ; retour de l'utilisateur corrigé dedans : couper juste un coin n'ouvre plus le sachet, et la déchirure marche aussi quand le doigt part d'en dehors du booster (elle commence là où il entre). Rien dans le jeu : **mis de côté** par l'utilisateur le 24/12/2026, à reprendre plus tard.
+  - Dans le code : `PackView.SetTear` allonge une ligne fixe (`TearLine`) depuis le bord gauche ; `OpeningScreen.OnDrag` compte seulement la distance parcourue, pas la position du doigt ; rien n'est prévu quand on lâche.
+- 👍 **Il adore** le fond qui change quand on choisit son booster : à garder.

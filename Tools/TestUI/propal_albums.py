@@ -4,7 +4,7 @@ D='Temp/Screenshots/album/'; W,H=1080,2160
 GOLD=(229,184,92); IV=(240,235,225); INK=(35,28,15)
 NAMES=['Tous les albums','Système solaire','Constellations','Étoiles célèbres','Ciel profond','Caldwell','NGC','Exploration','Astronautes']
 TOT=[664,78,88,50,110,109,105,78,46]; OWN=[37,9,6,2,5,4,3,4,4]
-def font(s,k='Bold'): return ImageFont.truetype(f'Assets/Art/UI/Roboto-{k}.ttf',s)
+def font(s,k='Bold'): return ImageFont.truetype(f'Assets/Art/UI/ChakraPetch-{k}.ttf',s)
 def fond(i): return Image.open(D+f'fond_{i}.png').convert('RGBA')
 def raw(i):
     p=Image.open(D+f'body_{i}.png').convert('RGBA'); p.alpha_composite(Image.open(D+f'top_{i}.png').convert('RGBA')); return p

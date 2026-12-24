@@ -136,7 +136,7 @@ public static class BuildTestUI
             if (ti.textureType == TextureImporterType.Sprite && ti.spriteImportMode == SpriteImportMode.Single && !ti.mipmapEnabled) continue;
             ti.textureType = TextureImporterType.Sprite; ti.spriteImportMode = SpriteImportMode.Single; ti.mipmapEnabled = false; ti.alphaIsTransparency = true; ti.wrapMode = TextureWrapMode.Clamp; ti.SaveAndReimport();
         }
-        regular = AssetDatabase.LoadAssetAtPath<Font>(Art + "Roboto-Regular.ttf"); medium = AssetDatabase.LoadAssetAtPath<Font>(Art + "Roboto-Medium.ttf"); bold = AssetDatabase.LoadAssetAtPath<Font>(Art + "Roboto-Bold.ttf");
+        regular = AssetDatabase.LoadAssetAtPath<Font>(Art + "ChakraPetch-Regular.ttf"); medium = AssetDatabase.LoadAssetAtPath<Font>(Art + "Roboto-Medium.ttf"); bold = AssetDatabase.LoadAssetAtPath<Font>(Art + "ChakraPetch-Bold.ttf");
         rounded = Sp("Assets/Resources/UI/Rounded.png"); circle = Sp("Assets/Resources/UI/Circle.png"); sparkle = Icon("star");
         Save.Load(); navs.Clear();
 

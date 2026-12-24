@@ -71,7 +71,7 @@ public static class BuildConquestUI
         var name = Best(Txt("Nom", r, "Nom", 26, bold, Gui.Ivory, TextAnchor.LowerCenter), 15); name.rectTransform.anchorMax = new Vector2(1, 0); name.rectTransform.pivot = new Vector2(.5f, 0); name.rectTransform.offsetMin = new Vector2(10, 9); name.rectTransform.offsetMax = new Vector2(-10, 71);
         var pow = Img("Force", r, circle, Gui.Gold); Mid(pow, 1, 1, -31, -31, 56, 56); var pt = Txt("Texte", pow.transform, "0", 34, bold, Gui.Ink);
         var cost = Img("Prix", r, circle, Hex("2F7BE0")); Mid(cost, 0, 1, 31, -31, 56, 56); var ct = Txt("Texte", cost.transform, "0", 34, bold, Color.white);
-        var type = Img("Type", r, circle, Gui.Gold); Mid(type, 0, 1, 31, -92, 56, 56); var tb = Img("Fond", type.transform, circle, Black); Fill(tb.rectTransform, 3, 3, 3, 3); var ti = Img("Icône", type.transform, TypeIcon(3), Gui.Ivory); Fill(ti.rectTransform, 8, 8, 8, 8);
+        var type = Img("Type", r, circle, Gui.Gold); Mid(type, 0, 1, 38, -98, 70, 70); var tb = Img("Fond", type.transform, circle, Black); Fill(tb.rectTransform, 3, 3, 3, 3); var ti = Img("Icône", type.transform, TypeIcon(3), Gui.Ivory); Fill(ti.rectTransform, 8, 8, 8, 8);
         var x2 = Img("Explosée", r, null, Hex("FF8033"), 16); Mid(x2, 1, 1, -36, -28, 62, 44); Txt("Texte", x2.transform, "×2", 32, bold, Gui.Ink); x2.gameObject.SetActive(false);
         var shade = Img("Ombre", r, null, A(Black, .6f), 20); shade.gameObject.SetActive(false); type.transform.SetAsLastSibling();   // le type reste clair même si la carte est trop chère
         var t = g.AddComponent<ConquestTile>(); t.button = b;
@@ -153,7 +153,7 @@ public static class BuildConquestUI
     [MenuItem("Supernova TCG/Construire l'écran Conquête")]
     public static void Build()
     {
-        regular = AssetDatabase.LoadAssetAtPath<Font>(Art + "Roboto-Regular.ttf"); bold = AssetDatabase.LoadAssetAtPath<Font>(Art + "Roboto-Bold.ttf");
+        regular = AssetDatabase.LoadAssetAtPath<Font>(Art + "ChakraPetch-Regular.ttf"); bold = AssetDatabase.LoadAssetAtPath<Font>(Art + "ChakraPetch-Bold.ttf");
         rounded = Sp("Assets/Resources/UI/Rounded.png"); circle = Sp("Assets/Resources/UI/Circle.png");
         var scene = EditorSceneManager.GetActiveScene(); if (scene.name != "Main") throw new Exception("ouvrir Main");
         var canvas = scene.GetRootGameObjects().First(o => o.name == "Canvas");
@@ -183,21 +183,26 @@ public static class BuildConquestUI
                 return l;
             }
             var mid = Node("Milieu", fr); Mid(mid, .5f, .5f, 0, 0, 350, 356);
-            var halo = Img("Halo", mid, Sp("Assets/Resources/UI/Glow.png"), Color.clear); Mid(halo, .5f, .5f, 0, 42, 430, 430);
-            var disc = Node("Planète", mid); Mid(disc, .5f, .5f, 0, 42, 230, 230);
+            var halo = Img("Halo", mid, Sp("Assets/Resources/UI/Glow.png"), Color.clear); Mid(halo, .5f, .5f, 0, 72, 390, 390);
+            var disc = Node("Planète", mid); Mid(disc, .5f, .5f, 0, 72, 200, 200);
             var ring = Img("Anneau", disc, circle, Line);
             var gold = Img("Anneau_toi", disc, circle, Gui.Gold); gold.type = Image.Type.Filled; gold.fillMethod = Image.FillMethod.Radial360; gold.fillOrigin = (int)Image.Origin360.Left; gold.fillClockwise = true; gold.enabled = false;
             Fill(Img("Noir", disc, circle, Black).rectTransform, 10, 10, 10, 10);
             var mask = Img("Cadre", disc, circle, Black); Fill(mask.rectTransform, 15, 15, 15, 15); mask.gameObject.AddComponent<Mask>(); var photo = Raw("Photo", mask.transform); var fit = Fit(photo);
-            var title = Best(Txt("Nom", mid, "Mars", 34, bold, Gui.Gold), 20); Mid(title, .5f, .5f, 0, -95, 346, 40);
-            var hint = Best(Txt("Bonus", mid, "Engins et astronautes  +3", 26, regular, Gui.Ivory), 17); Mid(hint, .5f, .5f, 0, -145, 346, 58);
+            var title = Best(Txt("Nom", mid, "Mars", 34, bold, Gui.Gold), 20); Mid(title, .5f, .5f, 0, -102, 346, 38);
+            var hint = Best(Txt("Bonus", mid, "Engins et astronautes  +3", 26, regular, Gui.Ivory), 17); Mid(hint, .5f, .5f, 0, -148, 346, 58);
+            // Logos des types aimés, sous la planète (remplis par ConquestLane.Setup)
+            var row = Node("Logos", mid); Mid(row, .5f, .5f, 0, -45, 170, 74); var lg = row.gameObject.AddComponent<HorizontalLayoutGroup>(); lg.childAlignment = TextAnchor.MiddleCenter; lg.spacing = 8; lg.childControlWidth = lg.childControlHeight = lg.childForceExpandWidth = lg.childForceExpandHeight = false;
+            var logos = new Object[2];
+            for (int k = 0; k < 2; k++) { var o = Img("Logo_" + (k + 1), row, circle, Gui.Gold); Mid(o, 0, 1, 0, 0, 74, 74); Fill(Img("Fond", o.transform, circle, Black).rectTransform, 4, 4, 4, 4); var ic2 = Img("Icône", o.transform, TypeIcon(6), Gui.Ivory); Fill(ic2.rectTransform, 11, 11, 11, 11); logos[k] = ic2; }
+            Arr(lane, "logos", logos); Set(lane, "rarityIcon", Icon("star"));
             var my = Side("Toi", 0); var his = Side("Adversaire", 1); Arr(lane, "mine", Tiles(my)); Arr(lane, "enemies", Tiles(his));
             (Text score, Text gain) Score(string n, float x, Color col, Color text)
             {
-                var o = Img(n, fr, circle, col); Mid(o, .5f, .5f, x, 42, 86, 86); Fill(Img("Fond", o.transform, circle, Black).rectTransform, 5, 5, 5, 5); var t = Txt("Score", o.transform, "0", 44, bold, text);
-                var gain = Txt(n + "_gain", fr, "+5", 38, bold, Green); Mid(gain, .5f, .5f, x * 1.12f, 112, 120, 48); var ol = gain.gameObject.AddComponent<Outline>(); ol.effectColor = Black; ol.effectDistance = new Vector2(3, -3); gain.enabled = false; return (t, gain);
+                var o = Img(n, fr, circle, col); Mid(o, .5f, .5f, x, 72, 86, 86); Fill(Img("Fond", o.transform, circle, Black).rectTransform, 5, 5, 5, 5); var t = Txt("Score", o.transform, "0", 44, bold, text);
+                var gain = Txt(n + "_gain", fr, "+5", 38, bold, Green); Mid(gain, .5f, .5f, x * 1.16f, 142, 120, 48); var ol = gain.gameObject.AddComponent<Outline>(); ol.effectColor = Black; ol.effectDistance = new Vector2(3, -3); gain.enabled = false; return (t, gain);
             }
-            var a = Score("Score_toi", -118, Gui.Gold, Gui.Ivory); var d = Score("Score_adversaire", 118, Red, Gui.Ivory);
+            var a = Score("Score_toi", -112, Gui.Gold, Gui.Ivory); var d = Score("Score_adversaire", 112, Red, Gui.Ivory);
             Set(lane, "highlight", hi); Set(lane, "disc", disc); Set(lane, "ring", ring); Set(lane, "ringMine", gold); Set(lane, "halo", halo); Set(lane, "photo", photo); Set(lane, "photoFitter", fit); Set(lane, "title", title); Set(lane, "hint", hint);
             Set(lane, "myScore", a.score); Set(lane, "enemyScore", d.score); Set(lane, "myGain", a.gain); Set(lane, "enemyGain", d.gain); Set(lane, "mySide", my); Set(lane, "enemySide", his); lanes[i] = lane;
         }
