@@ -85453,6 +85453,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewsPanel
   releases:
+  - version: 1.26
+    items:
+    - title: "Supernova corrig\xE9es"
+      text: "Plus de petits carr\xE9s dans le nuage de gaz, et il tourne maintenant avec la carte."
   - version: 1.25
     items:
     - title: Nouvelles Supernova

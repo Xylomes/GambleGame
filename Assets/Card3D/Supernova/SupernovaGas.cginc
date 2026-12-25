@@ -6,15 +6,23 @@ sampler2D _GasTex;
 #define GAS_CELLS 8.0       // cases de bruit dans l'image (CELLS du script)
 #define GAS_PERIOD 16.0     // secondes : le gaz s'écarte pendant ce temps, puis laisse la place à sa copie décalée (fondu)
 
-float Hash(float n) { return frac(sin(n * 12.9898) * 43758.547); }
+// Hasard (0..1) en nombres ENTIERS : même résultat sur toutes les puces. Ne pas revenir à frac(sin(n) * 43758) :
+// les téléphones l'arrondissent autrement que le PC et des petits carrés apparaissent (retour du 25/12/2026).
+float Hash(int n)
+{
+    uint h = (uint)n * 747796405u + 2891336453u;
+    h = ((h >> ((h >> 28) + 4u)) ^ h) * 277803737u;
+    h = (h >> 22) ^ h;
+    return (h >> 8) / 16777216.0;
+}
 
 // Bruit doux
 float Soft(float2 x)
 {
-    float2 i = floor(x), f = frac(x);
+    float2 c = floor(x), f = x - c;
     f = f * f * (3.0 - 2.0 * f);
-    float n = i.x + i.y * 57.0;
-    return lerp(lerp(Hash(n), Hash(n + 1.0), f.x), lerp(Hash(n + 57.0), Hash(n + 58.0), f.x), f.y);
+    int n = (int)c.x + (int)c.y * 57;
+    return lerp(lerp(Hash(n), Hash(n + 1), f.x), lerp(Hash(n + 57), Hash(n + 58), f.x), f.y);
 }
 
 // size = rayon de la coquille de gaz

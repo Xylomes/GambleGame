@@ -714,6 +714,8 @@ L'anneau a pris ta couleur : tu as plus de points que l'adversaire ici.	L'anello
 Ton Explosion	La tua Esplosione
 Une fois par partie : touche une de tes cartes posées, puis ce bouton. Ses points doublent.\n\nMais tu ne pourras plus rien poser sur ce lieu.	Una volta a partita: tocca una tua carta giocata, poi questo pulsante. I suoi punti raddoppiano!\n\nMa non potrai più giocare nulla in quel luogo.
 Pas besoin de gagner partout : 2 lieux suffisent. Abandonne celui où tu es trop loin derrière.\n\nPour revoir les règles et les pouvoirs, touche ce « ? ».	Non serve vincere ovunque: bastano 2 luoghi. Abbandona quello dove sei troppo indietro.\n\nPer rivedere regole e poteri, tocca questo «?».
+Supernova corrigées	Supernove corrette
+Plus de petits carrés dans le nuage de gaz, et il tourne maintenant avec la carte.	Niente più quadratini nella nube di gas, che ora gira insieme alla carta.
 Nouvelles Supernova	Nuove Supernove
 Leurs éclairs sont remplacés par un nuage de gaz doré, comme les restes d'une vraie étoile explosée. En bleu pour les Hyper.	I fulmini lasciano il posto a una nube di gas dorato, come i resti di una vera stella esplosa. In blu per le Hyper.
 Astronautes retirés	Astronauti rimossi

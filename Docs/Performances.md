@@ -17,3 +17,4 @@
 - Mesurer avant et après : menu « Supernova TCG > Mesurer les performances (mode Play) » (`PerfCheck`, résultat dans `Temp/perf.log`).
 - Photos des cartes en **ASTC 8×8** sur mobile (`Assets/Editor/CardPhotoImporter.cs`) : l'ETC2 par défaut laisse brutes les photos dont la largeur ou la hauteur n'est pas un multiple de 4.
 - Android : garder **Optimized Frame Pacing désactivé** (Player Settings) : il bloque le jeu à 30 FPS dès que quelques images dépassent 16 ms.
+- **Hasard dans un shader** : jamais `frac(sin(x) * grand nombre)` pour un bruit lissé entre des cases (petits carrés sur téléphone, invisibles sur PC). Utiliser le `Hash` en nombres entiers de `SupernovaGas.cginc`.

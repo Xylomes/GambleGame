@@ -4,6 +4,10 @@ Un titre par testeur et par version : date, qui, version de l'APK ou de la build
 
 Statuts : 📋 à faire · ✅ fait · ❌ refusé
 
+## 25/12/2026 — Utilisateur — APK 1.25
+- ✅ **Supernova : « des petits carrés avec des portions de la carte »** (capture : Halley, dos). → Corrigé dans la 1.26 : le hasard du nuage (`frac(sin(n) * 43758)`) était arrondi autrement par le téléphone. Reproduit sur PC avec un écart ajouté à la main, puis remplacé par un calcul en nombres entiers. À confirmer sur son téléphone.
+- ✅ **« Quand on retourne la carte l'arrière ne bouge pas »** : le nuage restait fixe derrière la carte. → 1.26 : il penche et se retourne avec elle.
+
 ## 24/12/2026 — Utilisateur — APK 1.17
 - ✅ **Combats** : mettre le logo du type de carte juste en dessous de chaque lieu (ex. le logo « engin » sous Mars), les logos n'étaient pas clairs. → Fait le 24/12/2026 : gros logos sous la planète, et logo plus grand sur les cartes. « Disque de poussière » (pas de type) : une étoile grise et une bleue, couleurs des raretés Poussière et Lunaire.
 
