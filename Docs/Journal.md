@@ -467,3 +467,8 @@
   - Nuage fixe derrière la carte : `SupernovaFX.LateUpdate` lui donne la position et la rotation de la carte 3D (+ demi-tour, pour prolonger le gaz du dos).
   - Testé dans Unity (partie remise, identique) : retournement, dos en grand, Hyper penchée, aucune erreur.
   - **APK 1.26**, normale, Android seulement : `APK/SupernovaTCG_v1.26_2026-12-25_supernova-corrigees.apk` (171 Mo). Vérifié : version, même clé que la 1.25, 768 photos dont 0 astronaute, aucune erreur de shader à la fabrication. Pas essayée sur téléphone.
+- **Révélation spéciale des Supernova et des Hyper (25/12/2026)** : 4 scènes filmées (effondrement, astrolabe, trou noir, vitesse lumière), puis trou noir, astrolabe et un mélange des deux → **mélange** choisi. La nébuleuse déjà faite est gardée : elle gagne le dos pendant que les cercles tournent.
+  - Hyper : l'ancien doute (la lumière gagne le dos, puis 6e étoile) est remplacé par la double explosion, dorée puis bleue.
+  - Testé dans Unity avec de vrais boosters (partie remise, identique) : Supernova, Hyper, Nébuleuse (inchangée), passer d'un toucher, carte rangée avant la fin du gaz, écran rouvert en plein trou noir, aucune erreur. Coût mesuré sur PC : +0,1 à 0,25 ms de carte graphique. Pas testé : téléphone (fluidité), sons à l'oreille.
+  - Piège : la carte suivante de la pile se voyait à travers le noir quand la carte était avalée → `_Dark`.
+  - **APK 1.27**, normale, Android seulement : `APK/SupernovaTCG_v1.27_2026-12-25_revelation-supernova.apk` (171 Mo). Vérifié : version, même clé que la 1.26, 768 photos dont 0 astronaute, aucune erreur de shader à la fabrication. Pas essayée sur téléphone.

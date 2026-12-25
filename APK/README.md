@@ -7,6 +7,7 @@ Les versions données aux amis (sans cheat mode) sont dans [Amis](Amis/README.md
 
 | Version | Fichier | Date | Taille | Ce qui est nouveau |
 |---|---|---|---|---|
+| 1.27 | [SupernovaTCG_v1.27_2026-12-25_revelation-supernova.apk](SupernovaTCG_v1.27_2026-12-25_revelation-supernova.apk) | 25/12/2026 14:04 | 171 Mo | Révélation spéciale des Supernova et des Hyper dans les boosters : cercles dorés, trou noir, explosion |
 | 1.26 | [SupernovaTCG_v1.26_2026-12-25_supernova-corrigees.apk](SupernovaTCG_v1.26_2026-12-25_supernova-corrigees.apk) | 25/12/2026 13:09 | 171 Mo | Supernova corrigées : plus de petits carrés sur téléphone, et le nuage de gaz tourne avec la carte |
 | 1.25 | [SupernovaTCG_v1.25_2026-12-25_supernova-nebuleuse.apk](SupernovaTCG_v1.25_2026-12-25_supernova-nebuleuse.apk) | 25/12/2026 12:47 | 171 Mo | Nouvelle animation des Supernova (nuage de gaz doré) et des Hyper (bleu) ; album Astronautes retiré (768 cartes) ; aide du combat complétée |
 | 1.24 | [SupernovaTCG_v1.24_2026-12-25_nouveau-combat.apk](SupernovaTCG_v1.24_2026-12-25_nouveau-combat.apk) | 25/12/2026 12:14 | 172 Mo | Le nouveau combat pour tout le monde, dès 10 cartes, avec son tuto ; l'ancien combat est supprimé |
