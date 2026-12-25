@@ -7,6 +7,7 @@ Les versions données aux amis (nouveau combat, sans cheat mode) sont dans [Amis
 
 | Version | Fichier | Date | Taille | Ce qui est nouveau |
 |---|---|---|---|---|
+| 1.23 | [SupernovaTCG_v1.23_2026-12-25_terre-et-univers-extreme.apk](SupernovaTCG_v1.23_2026-12-25_terre-et-univers-extreme.apk) | 25/12/2026 11:47 | 172 Mo | Deux albums de 50 cartes : « La Terre vue de l'espace » et « Univers extrême », avec leurs boosters, 2 types de cartes et 2 boss |
 | 1.22 | [SupernovaTCG_v1.22_2026-12-25_merveilles-du-ciel.apk](SupernovaTCG_v1.22_2026-12-25_merveilles-du-ciel.apk) | 25/12/2026 09:34 | 153 Mo | Album « Merveilles du ciel » : 50 cartes, son booster, le type Phénomènes et le boss Aurore polaire ; 24 photos remplacées ; statistiques avec ton accord |
 | 1.19 | [SupernovaTCG_v1.19_2026-12-24_lame-et-sons.apk](SupernovaTCG_v1.19_2026-12-24_lame-et-sons.apk) | 24/12/2026 15:01 | 140 Mo | On tranche le booster d'un coup de lame, tous les sons ont changé ; le nouveau combat (règles des boss) reste caché derrière une commande |
 | 1.18 | [SupernovaTCG_v1.18_2026-12-24_couleurs.apk](SupernovaTCG_v1.18_2026-12-24_couleurs.apk) | 24/12/2026 09:27 | 140 Mo | Choix des couleurs dans les Réglages (6 palettes), nouvelle police, nouvelle barre du bas, boutons aux coins coupés |

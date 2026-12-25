@@ -112,6 +112,9 @@ public static class Battle
         { "earth:blue-marble",   new[] { "Planète vivante", "Au début, + PV pour toute son équipe." } },
         { "earth:earthrise",     new[] { "Nouveau regard", "Au début, + vitesse et + attaque pour toute son équipe." } },
         { "earth:nile-night",    new[] { "Mille lumières", "Au début, - vitesse et - attaque pour toute l'équipe adverse." } },
+        { "extreme:m87-shadow",  new[] { "Point de non-retour", "Au début, - vitesse et - attaque pour toute l'équipe adverse." } },
+        { "extreme:cas-a",       new[] { "Onde de choc", "Au début, + attaque pour toute son équipe." } },
+        { "extreme:cmb",         new[] { "Aube de l'Univers", "Au début, + PV pour toute son équipe." } },
     };
 
     // ---------- Combat ----------
@@ -299,12 +302,12 @@ public static class Battle
                 foreach (var f in team) f.atk *= p.P(1.1f, 1.2f);
                 Power(p);
             }
-            foreach (var key in new[] { "sky:total-solar-eclipse", "earth:nile-night" }) if ((p = Find(side, key)) != null)
+            foreach (var key in new[] { "sky:total-solar-eclipse", "earth:nile-night", "extreme:m87-shadow" }) if ((p = Find(side, key)) != null)
             {
                 foreach (var f in Team(1 - side)) { f.spd *= p.P(0.9f, 0.8f); f.atk *= p.P(0.93f, 0.87f); }
                 Power(p);
             }
-            foreach (var key in new[] { "sky:aurora", "earth:blue-marble" }) if ((p = Find(side, key)) != null)
+            foreach (var key in new[] { "sky:aurora", "earth:blue-marble", "extreme:cmb" }) if ((p = Find(side, key)) != null)
             {
                 foreach (var f in team) { f.maxHp = Mathf.RoundToInt(f.maxHp * p.P(1.15f, 1.25f)); f.hp = f.maxHp; }
                 Power(p);
@@ -314,7 +317,7 @@ public static class Battle
                 foreach (var f in team) { f.spd *= p.P(1.1f, 1.2f); f.atk *= p.P(1.1f, 1.2f); }
                 Power(p);
             }
-            if ((p = Find(side, "sky:milky-way")) != null)
+            foreach (var key in new[] { "sky:milky-way", "extreme:cas-a" }) if ((p = Find(side, key)) != null)
             {
                 foreach (var f in team) f.atk *= p.P(1.15f, 1.25f);
                 Power(p);

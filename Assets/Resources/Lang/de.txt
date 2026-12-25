@@ -282,6 +282,48 @@ environ 37 millions	etwa 37 Mio.
 environ 20 millions	etwa 20 Mio.
 1 000 km de la côte	1.000 km vor der Küste
 moins de 2 mm par an	unter 2 mm im Jahr
+Trou noir	Schwarzes Loch
+Quasar	Quasar
+Vestige d'explosion	Explosionsrest
+Étoile à neutrons	Neutronenstern
+Étoile mourante	Sterbender Stern
+Étoile naissante	Junger Stern
+Choc de galaxies	Galaxiencrash
+Galaxie étrange	Seltsame Galaxie
+Mirage gravitationnel	Gravitationslinse
+Univers lointain	Fernes Universum
+Tout le ciel	Ganzer Himmel
+Galaxies	Galaxien
+Un tour	Eine Runde
+Anneaux	Ringe
+Hauteur	Höhe
+6,5 milliards de Soleils	6,5 Mrd. Sonnen
+4 millions de Soleils	4 Mio. Sonnen
+2,5 milliards de Soleils	2,5 Mrd. Sonnen
+10 fois la Voie lactée	10-mal Milchstraße
+30 tours par seconde	30-mal pro Sekunde
+7 tours par seconde	7-mal pro Sekunde
+Anneau d'Einstein	Einsteinring
+Faisceaux	Strahlen
+Filaments	Fäden
+X	X
+1 an	1 Jahr
+2 amas	2 Haufen
+4 amas	4 Haufen
+plusieurs centaines	mehrere Hundert
+Télescope Fermi	Fermi-Teleskop
+au moins 17	mindestens 17
+12 millions de km/h	12 Mio. km/h
+7 millions de km/h	7 Mio. km/h
+près d'un million de km/h	fast 1 Mio. km/h
+quelques milliers d'années	einige Tausend Jahre
+juillet 2022	Juli 2022
+février 1987	Februar 1987
+février 2015	Februar 2015
+octobre 1604	Oktober 1604
+mai 1006	Mai 1006
+Anneau	Ring
+Rotation	Drehung
 Poussière	Staub
 Lunaire	Lunar
 Stellaire	Stellar
@@ -309,7 +351,6 @@ Astronautes	Astronauten
 Tous les types	Alle Typen
 Planètes et lunes	Planeten und Monde
 Petits corps	Kleinkörper
-Galaxies	Galaxien
 Nébuleuses	Nebel
 Amas d'étoiles	Sternhaufen
 Engins spatiaux	Raumfahrzeuge
@@ -792,6 +833,20 @@ Planète bleue	Blauer Planet
 Planète vivante	Lebendiger Planet
 Nouveau regard	Neuer Blick
 Mille lumières	Tausend Lichter
+Univers extrême	Extremes Universum
+Extrêmes	Extreme
+Dompteur de trous noirs	Bändiger der Schwarzen Löcher
+Appétit	Appetit
++2 si l'adversaire a au moins 2 cartes ici	+2, wenn der Gegner hier mindestens 2 Karten hat
+À la fin du tour 3, un trou noir avale la carte la plus forte de chaque camp.	Am Ende von Runde 3 verschluckt ein Schwarzes Loch die stärkste Karte jeder Seite.
+Le trou noir avale la carte la plus forte de chaque camp !	Das Schwarze Loch verschluckt die stärkste Karte jeder Seite!
+Bord du trou noir	Rand des Schwarzen Lochs
+Point de non-retour	Punkt ohne Wiederkehr
+Onde de choc	Schockwelle
+Aube de l'Univers	Morgen des Universums
+50 cartes : volcans, déserts, îles et villes la nuit, photographiés par la NASA. Avec son propre booster.	50 Karten: Vulkane, Wüsten, Inseln und Städte bei Nacht, fotografiert von der NASA. Mit eigenem Booster.
+50 cartes : trous noirs, étoiles explosées et galaxies en choc. Avec son propre booster.	50 Karten: Schwarze Löcher, explodierte Sterne und kollidierende Galaxien. Mit eigenem Booster.
+Deux nouveaux types de cartes, Paysages et Extrêmes, et deux nouveaux boss sur la carte du ciel.	Zwei neue Kartentypen, Landschaften und Extreme, und zwei neue Bosse auf der Himmelskarte.
 @star:sun	Sonne
 @star:sun#	Jede Sekunde verwandelt sie 4 Millionen Tonnen Materie in Licht.
 @planet:mercury	Merkur
@@ -1946,6 +2001,106 @@ Mille lumières	Tausend Lichter
 @earth:hurricane-isabel#	2003 flog die Station über Isabels Auge. In der Mitte ist es fast windstill.
 @earth:richat	Auge der Sahara
 @earth:richat#	Man hielt es für einen Asteroidenkrater. Es ist eine vom Wetter abgetragene Felskuppel.
+@extreme:ag-carinae	AG Carinae
+@extreme:ag-carinae#	Er leuchtet wie eine Million Sonnen und kämpft ständig gegen seine Selbstzerstörung.
+@extreme:abell370	Haufen Abell 370
+@extreme:abell370#	Seine Masse krümmt das Licht: Die Bögen sind Galaxien weit dahinter.
+@extreme:bullet	Bullet-Haufen
+@extreme:bullet#	Zwei Haufen durchquerten sich. Ihr Zusammenstoß half, die Dunkle Materie zu beweisen.
+@extreme:macs0717	Haufen MACS J0717
+@extreme:macs0717#	Vier Galaxienhaufen prallen aufeinander. Violett: ihr glühend heißes Gas.
+@extreme:am0644	Ring AM 0644-741
+@extreme:am0644#	Ein Armband aus jungen blauen Sternen, entstanden, als eine andere Galaxie hindurchflog.
+@extreme:wr140	Ringe von WR 140
+@extreme:wr140#	Alle acht Jahre kommen sich zwei Sterne nahe und stoßen einen Staubring aus.
+@extreme:apep	Apep
+@extreme:apep#	Eine Schlange aus Staub um Riesensterne. Benannt nach einem ägyptischen Gott.
+@extreme:arp148	Arp 148
+@extreme:arp148#	Der Zusammenstoß machte aus der einen einen Ring, aus der anderen einen langen Streifen.
+@extreme:orion-bullets	Orion-Geschosse
+@extreme:orion-bullets#	Gaskugeln in rasendem Flug ziehen diese langen Spuren hinter sich her.
+@extreme:sn0509	Blase SNR 0509
+@extreme:sn0509#	Diese zarte Blase ist eine Explosion: Sie wächst jede Stunde um 18 Millionen km.
+@extreme:cas-a	Kassiopeia A
+@extreme:cas-a#	Hier explodierte vor etwa 340 Jahren ein Stern. Seine Trümmer rasen noch immer.
+@extreme:galactic-centre	Zentrum der Milchstraße
+@extreme:galactic-centre#	Das Herz der Milchstraße. Infrarot lässt uns durch den Staub sehen.
+@extreme:hudf	Hubbles tiefer Blick
+@extreme:hudf#	Hubble starrte auf ein scheinbar leeres Stück Himmel. Es war voller Galaxien.
+@extreme:first-deep-field	Webbs tiefer Blick
+@extreme:first-deep-field#	Ein Stück Himmel, klein wie ein Sandkorn auf Armlänge: Tausende Galaxien!
+@extreme:gamma-sky	Himmel in Gammastrahlen
+@extreme:gamma-sky#	Der Himmel, wenn wir Gammastrahlen sähen. Die helle Linie ist die Milchstraße.
+@extreme:earendel	Earendel
+@extreme:earendel#	Hier versteckt: Earendel, der fernste Stern, der je entdeckt wurde.
+@extreme:horseshoe	Kosmisches Hufeisen
+@extreme:horseshoe#	Die Galaxie in der Mitte biegt das Licht einer blauen, die genau dahinter liegt.
+@extreme:tadpole	Kaulquappen-Galaxie
+@extreme:tadpole#	Eine kleine Galaxie zog dicht vorbei und riss diesen langen Sternenschweif heraus.
+@extreme:jellyfish-galaxy	Quallengalaxie
+@extreme:jellyfish-galaxy#	Sie rast so schnell, dass ihr Gas in langen blauen Fäden abgerissen wird.
+@extreme:hercules-a	Herkules A
+@extreme:hercules-a#	Sein Schwarzes Loch schießt zwei riesige Strahlen ins All. Rosa sind ihre Radiowellen.
+@extreme:hh211	Jets von HH 211
+@extreme:hh211#	Ein Stern wird geboren und spuckt zwei Gasstrahlen aus, einen auf jeder Seite.
+@extreme:hh24	Jets von HH 24
+@extreme:hh24#	Im Staub versteckt wurde gerade ein Stern geboren. Seine Strahlen durchbohren die Wolke.
+@extreme:hh46	Jets von HH 46/47
+@extreme:hh46#	Zwei junge Sterne, in der Mitte versteckt, stoßen auf beiden Seiten Materie aus.
+@extreme:magnetar	Magnetar SGR 1900+14
+@extreme:magnetar#	Mitten im Ring: ein toter Stern mit einem ungeheuren Magnetfeld.
+@extreme:hand	Kosmische Hand
+@extreme:hand#	Ein toter Stern, nur etwa 20 km groß, bläst diese Wolke auf. Die Handform ist Zufall.
+@extreme:mystic-mountain	Mystischer Berg
+@extreme:mystic-mountain#	Ein Berg aus Gas und Staub. In seinem Inneren verstecken sich Sterne.
+@extreme:egg	Eiernebel
+@extreme:egg#	Ein sterbender Stern, versteckt im Staub. Sein Licht entweicht wie bei einem Leuchtturm.
+@extreme:calabash	Kalebassennebel
+@extreme:calabash#	Auch Faules-Ei-Nebel genannt: Er enthält Schwefel, und der stinkt.
+@extreme:jellyfish-nebula	Quallennebel
+@extreme:jellyfish-nebula#	Die Druckwelle eines explodierten Sterns schiebt Wolken vor sich her und lässt sie leuchten.
+@extreme:boomerang	Bumerangnebel
+@extreme:boomerang#	Der kälteste bekannte Ort der Natur: ein Grad über dem absoluten Nullpunkt.
+@extreme:hanny	Hannys Objekt
+@extreme:hanny#	Hanny van Arkel, eine Lehrkraft, fand diese grüne Wolke beim Sortieren von Fotos im Netz.
+@extreme:hoag	Hoags Objekt
+@extreme:hoag#	Ein fast perfekter Ring aus blauen Sternen. Niemand weiß genau, wie er entstand.
+@extreme:arp142	Pinguin und sein Ei
+@extreme:arp142#	Wie ein Pinguin, der sein Ei bewacht. Es sind zwei Galaxien, die sich umkreisen.
+@extreme:cmb	Erstes Licht
+@extreme:cmb#	Das älteste Licht, das wir sehen können: Das Universum war gerade erst geboren.
+@extreme:crab-pulsar	Krebspulsar
+@extreme:crab-pulsar#	Im Herzen des Krebses rast ein toter Stern, so groß wie eine Stadt, im Kreis.
+@extreme:3c273	Quasar 3C 273
+@extreme:3c273#	Der erste erkannte Quasar: ein so gieriges Schwarzes Loch, dass es seine Galaxie überstrahlt.
+@extreme:red-rectangle	Rotes Rechteck
+@extreme:red-rectangle#	Im All ist fast alles rund. Hier nicht: Das Gas zeichnet ein großes X.
+@extreme:vela-remnant	Vela-Überrest
+@extreme:vela-remnant#	Alles, was von einem Riesenstern blieb: Gasschleier, 100 Lichtjahre breit.
+@extreme:arp273	Galaxienrose
+@extreme:arp273#	Die kleine streifte die große und verformte sie. Zusammen bilden sie eine Rose.
+@extreme:cartwheel	Wagenradgalaxie
+@extreme:cartwheel#	Eine kleine Galaxie flog hindurch. Seitdem wächst der Ring wie eine Welle im Wasser.
+@extreme:l1527	Sanduhr L1527
+@extreme:l1527#	In der Mitte versteckt sich ein Babystern. Was er ausstößt, lässt die Sanduhr leuchten.
+@extreme:sgr-a	Sagittarius A*
+@extreme:sgr-a#	Das riesige Schwarze Loch im Zentrum unserer Galaxie, fotografiert von acht Observatorien.
+@extreme:sn1006	SN 1006
+@extreme:sn1006#	Ein Gasband von einem Stern, der so hell war, dass man ihn am Tag sah.
+@extreme:sn1987a	SN 1987A
+@extreme:sn1987a#	1987 sah man diesen Stern mit bloßem Auge explodieren. Sein Ring leuchtet noch.
+@extreme:smiley	Kosmisches Lächeln
+@extreme:smiley#	Zwei Galaxien sind die Augen. Die Schwerkraft krümmt Licht und malt das Lächeln.
+@extreme:ll-pegasi	Spirale von LL Pegasi
+@extreme:ll-pegasi#	Schau nach links: Ein sterbender Stern hinterlässt eine fast perfekte Spirale.
+@extreme:kepler	Keplers Supernova
+@extreme:kepler#	Die letzte mit bloßem Auge gesehene Sternexplosion unserer Galaxie. Kepler erforschte sie.
+@extreme:m87-shadow	Schwarzes Loch M87*
+@extreme:m87-shadow#	Das allererste Foto eines Schwarzen Lochs, gezeigt im April 2019. In der Mitte: sein Schatten.
+@extreme:e0102	Überrest E0102
+@extreme:e0102#	Zur Zeit der Römer explodierte hier ein Stern. Seine Trümmer sind die kleine blaue Wolke.
+@extreme:n49	Überrest N49
+@extreme:n49#	Wie ein eingefrorenes Feuerwerk: Jeder Faden ist ein Stück Stern.
 1 392 700 km	1.392.700 km
 5 500 °C	5.500 °C
 4,6 milliards d'années	4,6 Mrd. Jahre
@@ -3098,3 +3253,49 @@ plus de 100	über 100
 Alaska	Alaska
 1 730 m	1.730 m
 jusqu'à 270 km/h	bis zu 270 km/h
+20 000 a.-l.	20.000 Lj.
+5 a.-l.	5 Lj.
+5 milliards d'a.-l.	5 Mrd. Lj.
+3,8 milliards d'a.-l.	3,8 Mrd. Lj.
+5,4 milliards d'a.-l.	5,4 Mrd. Lj.
+300 millions d'a.-l.	300 Mio. Lj.
+150 000 a.-l.	150.000 Lj.
+environ 8 000 a.-l.	etwa 8.000 Lj.
+500 millions d'a.-l.	500 Mio. Lj.
+400 km/s	400 km/s
+23 a.-l.	23 Lj.
+11 000 a.-l.	11.000 Lj.
+environ 10 a.-l.	etwa 10 Lj.
+plus de 500 000	über 500.000
+environ 10 000	etwa 10.000
+environ 11 jours	etwa 11 Tage
+4,6 milliards d'a.-l.	4,6 Mrd. Lj.
+28 milliards d'a.-l.	28 Mrd. Lj.
+12,9 milliards d'années	12,9 Mrd. Jahre
+420 millions d'a.-l.	420 Mio. Lj.
+280 000 a.-l.	280.000 Lj.
+220 millions d'a.-l.	220 Mio. Lj.
+2 milliards d'a.-l.	2 Mrd. Lj.
+environ 300 000 km/h	etwa 300.000 km/h
+1 350 a.-l.	1.350 Lj.
+7 a.-l.	7 Lj.
+17 000 a.-l.	17.000 Lj.
+3 a.-l.	3 Lj.
+environ 3 000 a.-l.	etwa 3.000 Lj.
+environ 70 a.-l.	etwa 70 Lj.
+-272 °C	-272 °C
+Petit Lion	Kleiner Löwe
+650 millions d'a.-l.	650 Mio. Lj.
+600 millions d'a.-l.	600 Mio. Lj.
+120 000 a.-l.	120.000 Lj.
+326 millions d'a.-l.	326 Mio. Lj.
+13,8 milliards d'années	13,8 Mrd. Jahre
+-270 °C	-270 °C
+2,5 milliards d'a.-l.	2,5 Mrd. Lj.
+environ 11 000 ans	etwa 11.000 Jahre
+environ 100 000 ans	etwa 100.000 Jahre
+Loup	Wolf
+168 000 a.-l.	168.000 Lj.
+environ 800 ans	etwa 800 Jahre
+environ 17 000 a.-l.	etwa 17.000 Lj.
+environ 1 700 ans	etwa 1.700 Jahre

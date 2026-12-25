@@ -916,6 +916,8 @@ MonoBehaviour:
     texture: {fileID: 2800000, guid: 4867dc752d7c14847828cce1f8497299, type: 3}
   - set: LA TERRE VUE DE L'ESPACE
     texture: {fileID: 2800000, guid: 37bf2a9e95ec0fa47add8954304f52e6, type: 3}
+  - set: "UNIVERS EXTR\xCAME"
+    texture: {fileID: 2800000, guid: 21538ad972bdbf34ea84c0affc3a5f93, type: 3}
   normalBackInset: 5
   hyperBackInset: 22
   statLabels:

@@ -762,3 +762,53 @@ earth:storm-anvil|Incudine temporalesca|La nuvola sale così in alto che si appi
 earth:plankton|Nube di plancton|Queste volute blu sono alghe troppo piccole per essere viste una a una.
 earth:orbital-sunset|Tramonto in orbita|A bordo della Stazione si vedono 16 tramonti al giorno!
 earth:kamchatka-ice|Ghiaccio della Kamčatka|Le correnti fanno girare il ghiaccio marino, come il latte in una tazza di caffè.
+extreme:m87-shadow|Buco nero M87*|La primissima foto di un buco nero, mostrata nell'aprile 2019. Al centro, la sua ombra.
+extreme:cas-a|Cassiopea A|Qui una stella è esplosa circa 340 anni fa. I suoi detriti corrono ancora.
+extreme:cmb|Prima luce|La luce più antica che possiamo vedere: l'Universo era appena nato.
+extreme:sgr-a|Sagittarius A*|Il buco nero gigante al centro della nostra galassia, fotografato da otto osservatori.
+extreme:hercules-a|Ercole A|Il suo buco nero lancia due getti immensi. In rosa, le loro onde radio.
+extreme:first-deep-field|Campo profondo di Webb|Un pezzo di cielo come un granello di sabbia a un braccio: migliaia di galassie!
+extreme:mystic-mountain|Montagna mistica|Una montagna di gas e polvere. Dentro si nascondono delle stelle.
+extreme:arp273|Rosa di galassie|La piccola ha sfiorato la grande e l'ha deformata. Insieme disegnano una rosa.
+extreme:cartwheel|Galassia Ruota di Carro|Una piccola galassia l'ha attraversata. Da allora l'anello cresce come un'onda nell'acqua.
+extreme:crab-pulsar|Pulsar del Granchio|Nel cuore del Granchio, una stella morta grande come una città gira a tutta velocità.
+extreme:hand|Mano cosmica|Una stella morta di circa 20 km soffia questa nube. Sembra una mano, ma è un caso.
+extreme:vela-remnant|Resto delle Vele|Ciò che resta di una stella gigante: veli di gas larghi 100 anni luce.
+extreme:boomerang|Nebulosa Boomerang|Il luogo naturale più freddo conosciuto: un grado sopra lo zero assoluto.
+extreme:hudf|Campo profondo di Hubble|Hubble ha fissato un angolo di cielo che sembrava vuoto. Era pieno di galassie.
+extreme:l1527|Clessidra L1527|Al centro si nasconde una stella neonata. La materia che espelle illumina la clessidra.
+extreme:sn1987a|SN 1987A|Nel 1987 questa stella è stata vista esplodere a occhio nudo. Il suo anello brilla ancora.
+extreme:earendel|Earendel|Nascosta qui, Earendel è la stella più lontana mai individuata.
+extreme:hoag|Oggetto di Hoag|Un anello di stelle blu quasi perfetto. Nessuno sa bene come sia nato.
+extreme:smiley|Sorriso cosmico|Due galassie fanno gli occhi. La gravità curva la luce e disegna il sorriso.
+extreme:egg|Nebulosa Uovo|Una stella morente nascosta nella polvere. La sua luce esce come da un faro.
+extreme:kepler|Supernova di Keplero|L'ultima esplosione di una stella della nostra galassia vista a occhio nudo. Keplero la studiò.
+extreme:hh211|Getti di HH 211|Una stella che sta nascendo sputa due getti di gas, uno per lato.
+extreme:gamma-sky|Cielo in raggi gamma|Il cielo se vedessimo i raggi gamma. La linea brillante è la Via Lattea.
+extreme:apep|Apep|Un serpente di polvere attorno a stelle giganti. Porta il nome di un dio egizio.
+extreme:tadpole|Galassia Girino|Una piccola galassia è passata vicino e le ha strappato questa lunga coda di stelle.
+extreme:bullet|Ammasso Proiettile|Due ammassi si sono attraversati. Lo scontro ha aiutato a provare che la materia oscura esiste.
+extreme:3c273|Quasar 3C 273|Il primo quasar riconosciuto: un buco nero così ingordo da oscurare la sua galassia.
+extreme:hanny|Oggetto di Hanny|Hanny van Arkel, insegnante, ha scoperto questa nube verde ordinando foto su Internet.
+extreme:galactic-centre|Centro della Via Lattea|Il cuore della Via Lattea. L'infrarosso permette di vedere attraverso la polvere.
+extreme:sn1006|SN 1006|Un nastro di gas lasciato da una stella così brillante da vedersi in pieno giorno.
+extreme:sn0509|Bolla SNR 0509|Questa fragile bolla è un'esplosione: cresce di 18 milioni di km all'ora.
+extreme:e0102|Resto E0102|Al tempo dei Romani, qui esplose una stella. I suoi detriti formano questa nuvoletta blu.
+extreme:n49|Resto N49|Come fuochi d'artificio congelati: ogni filamento è un pezzo di stella.
+extreme:jellyfish-nebula|Nebulosa Medusa|Il soffio di una stella esplosa spinge le nubi vicine e le fa brillare.
+extreme:magnetar|Magnetar SGR 1900+14|In mezzo all'anello, una stella morta dal campo magnetico mostruoso.
+extreme:wr140|Anelli di WR 140|Ogni otto anni due stelle si avvicinano e rilasciano un anello di polvere.
+extreme:ag-carinae|AG Carinae|Brilla come un milione di Soli e lotta senza sosta per non distruggersi.
+extreme:red-rectangle|Rettangolo Rosso|Nello spazio quasi tutto è rotondo. Lei no: i suoi gas disegnano una grande X.
+extreme:calabash|Nebulosa Zucca|La chiamano anche Uovo Marcio: contiene zolfo, che ha un pessimo odore.
+extreme:ll-pegasi|Spirale di LL Pegasi|Guarda a sinistra: una stella morente lascia una spirale quasi perfetta.
+extreme:hh46|Getti di HH 46/47|Due giovani stelle nascoste al centro espellono materia da entrambi i lati.
+extreme:hh24|Getti di HH 24|Nascosta nella polvere, una stella è appena nata. I suoi getti trafiggono la nube.
+extreme:orion-bullets|Proiettili di Orione|Palle di gas lanciate a tutta velocità lasciano dietro di sé queste lunghe scie.
+extreme:arp148|Arp 148|Lo scontro ha trasformato una in un anello e l'altra in una lunga scia.
+extreme:arp142|Pinguino e il suo uovo|Sembra un pinguino che cova il suo uovo. Sono due galassie che si girano attorno.
+extreme:am0644|Anello AM 0644-741|Un bracciale di giovani stelle blu, nato quando un'altra galassia l'ha attraversata.
+extreme:jellyfish-galaxy|Galassia Medusa|Corre così veloce che il suo gas viene strappato in lunghi filamenti blu.
+extreme:abell370|Ammasso Abell 370|La sua massa curva la luce: gli archi sono galassie nascoste molto più lontano.
+extreme:macs0717|Ammasso MACS J0717|Quattro ammassi di galassie si scontrano. In viola, il loro gas rovente.
+extreme:horseshoe|Ferro di cavallo cosmico|La galassia al centro piega la luce di un'altra, blu, posta proprio dietro.

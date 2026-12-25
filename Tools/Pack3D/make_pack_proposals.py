@@ -32,7 +32,7 @@ def draw_orion(img, glow, cx, cy, w, h, col, size=1.0, width=5):
 
 
 # ---------------------------------------------------------------- 1. Noir et or : hublot rond, gravures dorées
-FRAMED = {"astro": ("astronaut_mccandless.jpg", .58, .43, .80), "sky": ("sky_aurora.jpg", .5, .5, .65), "earth": ("earth_blue-marble.jpg", .5, .5, .88)}
+FRAMED = {"astro": ("astronaut_mccandless.jpg", .58, .43, .80), "sky": ("sky_aurora.jpg", .5, .5, .65), "earth": ("earth_blue-marble.jpg", .5, .5, .88), "extreme": ("extreme_cas-a.jpg", .52, .47, .98)}
 
 
 R, CY = 335, H * .492          # hublot
@@ -50,7 +50,7 @@ def hublot(key):
         ph = Image.open(os.path.join(m.HERE, "..", "..", "Assets/Resources/Cards/Photos", f)).convert("RGB")
         n = int(ph.width * z0); x0, y0 = int(ph.width * px - n / 2), int(ph.height * py - n / 2)
         src = Image.new("RGBA", (W, H)); src.paste(ph.crop((x0, y0, x0 + n, y0 + n)).resize((2 * R, 2 * R), Image.LANCZOS), (int(CX - R), int(cy - R)))
-        ag = bright(src, .45, 110) if key in ("sky", "earth") else none(); dx = 0; dy = 0; z = 1
+        ag = bright(src, .45, 110) if key in ("sky", "earth", "extreme") else none(); dx = 0; dy = 0; z = 1
     else:
         src, ag = SETS[key][4]()
         dx, dy, z = {"solar": (0, .04, .80), "stars": (.04, .02, 1), "deep": (0, .06, .95), "caldwell": (0, .035, .88), "ngc": (0, 0, 1.0), "explo": (0, 0, .86), "astro": (0, .045, .95)}[key]
@@ -160,7 +160,7 @@ def style_or(key, count):
 # ---------------------------------------------------------------- 2. Plein cadre : la photo couvre tout le sachet, même les soudures
 FULL = {  # photo, centre, zoom
     "solar": ("planet_jupiter", .56, .54, 1.12), "stars": ("star_v838-mon", .50, .50, 1.0), "deep": ("messier_m42", .46, .5, 1.0), "caldwell": ("caldwell_c69", .5, .5, 1.02),
-    "ngc": ("ngc_3603", .5, .45, 1.0), "explo": ("explo_space-shuttle", .55, .52, 1.0), "astro": ("explo_apollo-lm", .5, .46, 1.0), "sky": ("sky_aurora", .5, .5, 1.0), "earth": ("earth_blue-marble", .5, .5, 1.0)}
+    "ngc": ("ngc_3603", .5, .45, 1.0), "explo": ("explo_space-shuttle", .55, .52, 1.0), "astro": ("explo_apollo-lm", .5, .46, 1.0), "sky": ("sky_aurora", .5, .5, 1.0), "earth": ("earth_blue-marble", .5, .5, 1.0), "extreme": ("extreme_cas-a", .52, .47, 1.0)}
 
 
 def style_plein(key, count):
@@ -188,7 +188,7 @@ def style_plein(key, count):
 
 
 # ---------------------------------------------------------------- 3. Métal : une couleur par album, un emblème gravé
-METAL = {"solar": (236, 150, 40), "const": (44, 84, 214), "stars": (206, 36, 52), "deep": (132, 58, 206), "caldwell": (176, 88, 44), "ngc": (30, 138, 196), "explo": (20, 156, 134), "astro": (150, 160, 182), "sky": (30, 160, 120), "earth": (36, 120, 200)}
+METAL = {"solar": (236, 150, 40), "const": (44, 84, 214), "stars": (206, 36, 52), "deep": (132, 58, 206), "caldwell": (176, 88, 44), "ngc": (30, 138, 196), "explo": (20, 156, 134), "astro": (150, 160, 182), "sky": (30, 160, 120), "earth": (36, 120, 200), "extreme": (200, 84, 30)}
 
 
 def emblem(key, d, cx, cy):
@@ -244,6 +244,12 @@ def emblem(key, d, cx, cy):
         for y in (-108, 0, 108): q = math.sqrt(215 ** 2 - y ** 2); poly([(cx - q, cy + y), (cx + q, cy + y)], 7 * S)
         poly([(cx + 300 * math.cos(t), cy + 300 * math.sin(t)) for t in np.linspace(-.55, math.tau - 1.05, 200)], 9 * S)
         a = -.80; x, y = cx + 300 * math.cos(a), cy + 300 * math.sin(a); spark(x, y, 74, .24); spark(cx - 285, cy + 255, 36); spark(cx + 290, cy + 250, 26)
+    elif key == "extreme":                                                                                                # trou noir : disque de gaz devant, arc de lumière au-dessus
+        ci(cx, cy, 128, f=c); d.ellipse(P(cx - 108, cy - 108, cx + 108, cy + 108), fill=(0, 0, 0, 0))
+        for r, ww in ((186, 17), (226, 8)): d.arc(P(cx - r, cy - r, cx + r, cy + r), 180, 360, fill=c, width=ww * S)
+        d.ellipse(P(cx - 335, cy - 62, cx + 335, cy + 62), outline=c, width=w); poly(ell(262, 34, 0, math.pi, 0), 8 * S)
+        d.pieslice(P(cx - 106, cy - 106, cx + 106, cy + 106), 180, 360, fill=(0, 0, 0, 0)); d.arc(P(cx - 128, cy - 128, cx + 128, cy + 128), 180, 360, fill=c, width=20 * S)
+        spark(cx - 250, cy - 230, 56); spark(cx + 255, cy + 215, 44); spark(cx + 275, cy - 190, 26); spark(cx - 235, cy + 225, 26)
     else:
         ci(cx, cy, 262, 17 * S); d.rounded_rectangle(P(cx - 192, cy - 130, cx + 192, cy + 128), 125 * S, outline=c, width=w)
         for q in (-1, 1): d.rounded_rectangle(P(cx + q * 292 - 28, cy - 75, cx + q * 292 + 28, cy + 75), 24 * S, fill=c)

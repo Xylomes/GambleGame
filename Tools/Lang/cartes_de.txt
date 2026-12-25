@@ -762,3 +762,53 @@ earth:storm-anvil|Gewitteramboss|Die Wolke steigt so hoch, dass sie sich abflach
 earth:plankton|Planktonblüte|Diese blauen Schleier bestehen aus Algen, die einzeln zu klein zum Sehen sind.
 earth:orbital-sunset|Sonnenuntergang im Orbit|An Bord der Station sieht man 16 Sonnenuntergänge am Tag!
 earth:kamchatka-ice|Eis vor Kamtschatka|Strömungen lassen das Meereis kreisen, wie Milch in einer Tasse Kaffee.
+extreme:m87-shadow|Schwarzes Loch M87*|Das allererste Foto eines Schwarzen Lochs, gezeigt im April 2019. In der Mitte: sein Schatten.
+extreme:cas-a|Kassiopeia A|Hier explodierte vor etwa 340 Jahren ein Stern. Seine Trümmer rasen noch immer.
+extreme:cmb|Erstes Licht|Das älteste Licht, das wir sehen können: Das Universum war gerade erst geboren.
+extreme:sgr-a|Sagittarius A*|Das riesige Schwarze Loch im Zentrum unserer Galaxie, fotografiert von acht Observatorien.
+extreme:hercules-a|Herkules A|Sein Schwarzes Loch schießt zwei riesige Strahlen ins All. Rosa sind ihre Radiowellen.
+extreme:first-deep-field|Webbs tiefer Blick|Ein Stück Himmel, klein wie ein Sandkorn auf Armlänge: Tausende Galaxien!
+extreme:mystic-mountain|Mystischer Berg|Ein Berg aus Gas und Staub. In seinem Inneren verstecken sich Sterne.
+extreme:arp273|Galaxienrose|Die kleine streifte die große und verformte sie. Zusammen bilden sie eine Rose.
+extreme:cartwheel|Wagenradgalaxie|Eine kleine Galaxie flog hindurch. Seitdem wächst der Ring wie eine Welle im Wasser.
+extreme:crab-pulsar|Krebspulsar|Im Herzen des Krebses rast ein toter Stern, so groß wie eine Stadt, im Kreis.
+extreme:hand|Kosmische Hand|Ein toter Stern, nur etwa 20 km groß, bläst diese Wolke auf. Die Handform ist Zufall.
+extreme:vela-remnant|Vela-Überrest|Alles, was von einem Riesenstern blieb: Gasschleier, 100 Lichtjahre breit.
+extreme:boomerang|Bumerangnebel|Der kälteste bekannte Ort der Natur: ein Grad über dem absoluten Nullpunkt.
+extreme:hudf|Hubbles tiefer Blick|Hubble starrte auf ein scheinbar leeres Stück Himmel. Es war voller Galaxien.
+extreme:l1527|Sanduhr L1527|In der Mitte versteckt sich ein Babystern. Was er ausstößt, lässt die Sanduhr leuchten.
+extreme:sn1987a|SN 1987A|1987 sah man diesen Stern mit bloßem Auge explodieren. Sein Ring leuchtet noch.
+extreme:earendel|Earendel|Hier versteckt: Earendel, der fernste Stern, der je entdeckt wurde.
+extreme:hoag|Hoags Objekt|Ein fast perfekter Ring aus blauen Sternen. Niemand weiß genau, wie er entstand.
+extreme:smiley|Kosmisches Lächeln|Zwei Galaxien sind die Augen. Die Schwerkraft krümmt Licht und malt das Lächeln.
+extreme:egg|Eiernebel|Ein sterbender Stern, versteckt im Staub. Sein Licht entweicht wie bei einem Leuchtturm.
+extreme:kepler|Keplers Supernova|Die letzte mit bloßem Auge gesehene Sternexplosion unserer Galaxie. Kepler erforschte sie.
+extreme:hh211|Jets von HH 211|Ein Stern wird geboren und spuckt zwei Gasstrahlen aus, einen auf jeder Seite.
+extreme:gamma-sky|Himmel in Gammastrahlen|Der Himmel, wenn wir Gammastrahlen sähen. Die helle Linie ist die Milchstraße.
+extreme:apep|Apep|Eine Schlange aus Staub um Riesensterne. Benannt nach einem ägyptischen Gott.
+extreme:tadpole|Kaulquappen-Galaxie|Eine kleine Galaxie zog dicht vorbei und riss diesen langen Sternenschweif heraus.
+extreme:bullet|Bullet-Haufen|Zwei Haufen durchquerten sich. Ihr Zusammenstoß half, die Dunkle Materie zu beweisen.
+extreme:3c273|Quasar 3C 273|Der erste erkannte Quasar: ein so gieriges Schwarzes Loch, dass es seine Galaxie überstrahlt.
+extreme:hanny|Hannys Objekt|Hanny van Arkel, eine Lehrkraft, fand diese grüne Wolke beim Sortieren von Fotos im Netz.
+extreme:galactic-centre|Zentrum der Milchstraße|Das Herz der Milchstraße. Infrarot lässt uns durch den Staub sehen.
+extreme:sn1006|SN 1006|Ein Gasband von einem Stern, der so hell war, dass man ihn am Tag sah.
+extreme:sn0509|Blase SNR 0509|Diese zarte Blase ist eine Explosion: Sie wächst jede Stunde um 18 Millionen km.
+extreme:e0102|Überrest E0102|Zur Zeit der Römer explodierte hier ein Stern. Seine Trümmer sind die kleine blaue Wolke.
+extreme:n49|Überrest N49|Wie ein eingefrorenes Feuerwerk: Jeder Faden ist ein Stück Stern.
+extreme:jellyfish-nebula|Quallennebel|Die Druckwelle eines explodierten Sterns schiebt Wolken vor sich her und lässt sie leuchten.
+extreme:magnetar|Magnetar SGR 1900+14|Mitten im Ring: ein toter Stern mit einem ungeheuren Magnetfeld.
+extreme:wr140|Ringe von WR 140|Alle acht Jahre kommen sich zwei Sterne nahe und stoßen einen Staubring aus.
+extreme:ag-carinae|AG Carinae|Er leuchtet wie eine Million Sonnen und kämpft ständig gegen seine Selbstzerstörung.
+extreme:red-rectangle|Rotes Rechteck|Im All ist fast alles rund. Hier nicht: Das Gas zeichnet ein großes X.
+extreme:calabash|Kalebassennebel|Auch Faules-Ei-Nebel genannt: Er enthält Schwefel, und der stinkt.
+extreme:ll-pegasi|Spirale von LL Pegasi|Schau nach links: Ein sterbender Stern hinterlässt eine fast perfekte Spirale.
+extreme:hh46|Jets von HH 46/47|Zwei junge Sterne, in der Mitte versteckt, stoßen auf beiden Seiten Materie aus.
+extreme:hh24|Jets von HH 24|Im Staub versteckt wurde gerade ein Stern geboren. Seine Strahlen durchbohren die Wolke.
+extreme:orion-bullets|Orion-Geschosse|Gaskugeln in rasendem Flug ziehen diese langen Spuren hinter sich her.
+extreme:arp148|Arp 148|Der Zusammenstoß machte aus der einen einen Ring, aus der anderen einen langen Streifen.
+extreme:arp142|Pinguin und sein Ei|Wie ein Pinguin, der sein Ei bewacht. Es sind zwei Galaxien, die sich umkreisen.
+extreme:am0644|Ring AM 0644-741|Ein Armband aus jungen blauen Sternen, entstanden, als eine andere Galaxie hindurchflog.
+extreme:jellyfish-galaxy|Quallengalaxie|Sie rast so schnell, dass ihr Gas in langen blauen Fäden abgerissen wird.
+extreme:abell370|Haufen Abell 370|Seine Masse krümmt das Licht: Die Bögen sind Galaxien weit dahinter.
+extreme:macs0717|Haufen MACS J0717|Vier Galaxienhaufen prallen aufeinander. Violett: ihr glühend heißes Gas.
+extreme:horseshoe|Kosmisches Hufeisen|Die Galaxie in der Mitte biegt das Licht einer blauen, die genau dahinter liegt.

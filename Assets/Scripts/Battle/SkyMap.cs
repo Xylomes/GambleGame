@@ -56,6 +56,7 @@ public static class SkyMap
         { "ASTRONAUTES", "Légende de l'espace" },
         { "MERVEILLES DU CIEL", "Chasseur d'aurores" },
         { "LA TERRE VUE DE L'ESPACE", "Veilleur de la Terre" },
+        { "UNIVERS EXTRÊME", "Dompteur de trous noirs" },
     };
 
     public static int ZoneCount => CardDatabase.Sets.Count;
@@ -68,7 +69,7 @@ public static class SkyMap
     {
         new[] { 1.00f, 1.00f, 0.96f }, new[] { 1.00f, 0.95f, 1.00f }, new[] { 0.95f, 1.00f, 0.97f }, new[] { 1.16f, 1.12f, 1.21f },
         new[] { 1.16f, 1.07f, 1.25f }, new[] { 0.88f, 0.93f, 1.10f }, new[] { 0.88f, 0.88f, 1.02f }, new[] { 0.87f, 0.92f, 1.20f }, new[] { 0.84f, 0.89f, 1.08f },
-        new[] { 0.84f, 0.84f, 1.10f },
+        new[] { 0.84f, 0.84f, 1.10f }, new[] { 0.84f, 0.84f, 1.10f },
     };
     public static float Power(int zone, int level)
     {
@@ -80,6 +81,8 @@ public static class SkyMap
     // Boss de la zone : une Supernova de l'album (toujours la même), sinon la carte la plus rare
     public static CardDef Boss(int zone)
     {
+        var hole = ZoneSet(zone) == "UNIVERS EXTRÊME" ? CardDatabase.ByKey("extreme:m87-shadow") : null;   // sa règle est « Trou noir »
+        if (hole != null) return hole;
         var album = CardDatabase.InSet(ZoneSet(zone));
         var novas = album.FindAll(c => c.rarity == Rarity.Supernova);
         if (novas.Count == 0) { novas = new List<CardDef>(album); novas.Sort((a, b) => b.rarity.CompareTo(a.rarity)); novas = novas.GetRange(0, 1); }

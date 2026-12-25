@@ -10,7 +10,7 @@ Audit du 24/12/2026 (remplace la décision du 10/12/2026 « le jeu ne sera pas p
 | Bahnschrift (logo, sachets) | ✅ dans des images seulement : Microsoft permet les logos ; ne jamais mettre le fichier de police dans le jeu |
 | Icônes, drapeaux, tour, booster, effets | ✅ dessinés par nos scripts ou dans Blender |
 | Photos des sachets, de l'icône, des fonds | ✅ domaine public ou CC BY, sauf le fond Constellations (CC BY-SA) ; le sachet Astronautes (McCandless) est absent de la version publique |
-| 764 photos de cartes | ✅ aucune licence « non commercial » ou « sans modification » ; 24 remplacées le 24/12/2026 |
+| 814 photos de cartes | ✅ aucune licence « non commercial » ou « sans modification » ; 24 remplacées le 24/12/2026 |
 
 Licences relues une par une sur Wikimedia Commons (API) le 24/12/2026.
 
@@ -30,6 +30,14 @@ Licences relues une par une sur Wikimedia Commons (API) le 24/12/2026.
 - La NASA demande de ne pas laisser croire qu'elle soutient le jeu : ne pas mettre son nom ni son logo en avant dans la boutique.
 - Photo source de chaque carte : `Tools/CardData/credits_earth.json`.
 
+### Album « Univers extrême » (50 photos, 25/12/2026)
+- Licences : 44 en CC BY 4.0, 6 en Public domain. Pages officielles relues le 25/12/2026 : ESA/Hubble, ESA/Webb, ESO et NOIRLab publient en CC BY 4.0, usage commercial permis **si le crédit est complet et lisible** (ne jamais le raccourcir) ; NASA : domaine public.
+- **Refusé** : dessins d'artistes et simulations, visages, logos, relevé DSS (la photo en couleur de SN 1006 de l'ESO en contient). Pages propres au NRAO pas vérifiées : Hercule A est prise sur le site ESA/Hubble, qui la publie en CC BY.
+- Photos recadrées (permis par la CC BY) ; le logo Fermi du « Ciel en rayons gamma » est caché par du noir. « Première lumière » : carte WMAP, domaine public.
+- Nom « Sabre laser » évité (marque de Star Wars) : la carte s'appelle « Jets de HH 24 ».
+- Booster : Cassiopée A, photo de Webb en CC BY 4.0, créditée avec sa carte.
+- Photo source de chaque carte : `Tools/CardData/credits_extreme.json`.
+
 ### Astronautes : retirés de la version publique
 Décision de l'utilisateur (24/12/2026) : pas d'astronautes dans la version publique, **mais on les garde dans le jeu normal**. Raison :
 Une photo libre ne donne pas le droit à l'image de la personne.
@@ -42,8 +50,8 @@ Une photo libre ne donne pas le droit à l'image de la personne.
 Autorisé dans un jeu vendu si les crédits sont complets. Les photos recadrées restent sous leur licence. Le reste du jeu n'est normalement pas concerné, mais Creative Commons n'a pas de règle claire pour les jeux.
 
 ## Fait le 24/12/2026
-- Écran Crédits : auteur, licence et fichier d'origine pour les 764 photos (`CREDIT_FIX` dans `build_cards.py` complète ce que Commons ne donne pas ; le script s'arrête si une photo n'a pas de crédit), police, musique, liens des licences, 6 langues.
-- **Version publique** : menu Unity « Supernova TCG > Fabriquer l'APK publique » (`Assets/Editor/PublicBuild.cs`, voir Architecture). Sans triche, sans astronautes (718 cartes, 9 albums depuis « La Terre vue de l'espace »), avec Conquête à la place de l'ancien combat.
+- Écran Crédits : auteur, licence et fichier d'origine pour les 814 photos (`CREDIT_FIX` dans `build_cards.py` complète ce que Commons ne donne pas ; le script s'arrête si une photo n'a pas de crédit), police, musique, liens des licences, 6 langues.
+- **Version publique** : menu Unity « Supernova TCG > Fabriquer l'APK publique » (`Assets/Editor/PublicBuild.cs`, voir Architecture). Sans triche, sans astronautes (768 cartes, 10 albums depuis « Univers extrême »), avec Conquête à la place de l'ancien combat.
 - **Identifiant public** : `com.xylomes.supernovatcg` (accord de l'utilisateur), mis par `PublicBuild` pendant la fabrication seulement ; les autres versions gardent `com.DefaultCompany.SupernovaTCG`. Les deux s'installent côte à côte : passer sa partie avec « Sauvegarder ma partie ».
 - **Internet** : la permission INTERNET est de nouveau dans les APK depuis les statistiques (`Docs/Statistiques.md`). Rien n'est envoyé sans l'accord du joueur ; crédits, page de confidentialité et fiche corrigés.
 - **Page de confidentialité** (français et anglais) : `Docs/Boutique/confidentialite.html`, pas encore en ligne. Phrase aussi dans les crédits du jeu, 6 langues.

@@ -762,3 +762,53 @@ earth:storm-anvil|Bigorna de tempestade|A nuvem sobe tanto que se achata, como c
 earth:plankton|Nuvem de plâncton|Estas espirais azuis são algas pequenas demais para ver uma a uma.
 earth:orbital-sunset|Pôr do sol em órbita|A bordo da Estação, dá para ver 16 pores do sol por dia!
 earth:kamchatka-ice|Gelo de Kamchatka|As correntes fazem girar o gelo marinho, como leite em uma xícara de café.
+extreme:m87-shadow|Buraco negro M87*|A primeira foto de um buraco negro, mostrada em abril de 2019. No centro, sua sombra.
+extreme:cas-a|Cassiopeia A|Uma estrela explodiu aqui há cerca de 340 anos. Seus restos ainda voam.
+extreme:cmb|Primeira luz|A luz mais antiga que podemos ver: o Universo tinha acabado de nascer.
+extreme:sgr-a|Sagitário A*|O buraco negro gigante no centro da nossa galáxia, fotografado por oito observatórios.
+extreme:hercules-a|Hércules A|Seu buraco negro lança dois jatos imensos. Em rosa, suas ondas de rádio.
+extreme:first-deep-field|Campo profundo do Webb|Um pedaço de céu como um grão de areia à distância do braço: milhares de galáxias!
+extreme:mystic-mountain|Montanha Mística|Uma montanha de gás e poeira. Estrelas se escondem lá dentro.
+extreme:arp273|Rosa de galáxias|A pequena passou raspando na grande e a deformou. Juntas, desenham uma rosa.
+extreme:cartwheel|Roda de Carroça|Uma galáxia pequena a atravessou. Desde então, o anel cresce como uma onda na água.
+extreme:crab-pulsar|Pulsar do Caranguejo|No coração do Caranguejo, uma estrela morta do tamanho de uma cidade gira sem parar.
+extreme:hand|Mão cósmica|Uma estrela morta de cerca de 20 km sopra esta nuvem. Parece uma mão, por acaso.
+extreme:vela-remnant|Remanescente da Vela|O que resta de uma estrela gigante: véus de gás com 100 anos-luz de largura.
+extreme:boomerang|Nebulosa do Bumerangue|O lugar natural mais frio conhecido: um grau acima do zero absoluto.
+extreme:hudf|Campo profundo do Hubble|O Hubble olhou para um canto de céu que parecia vazio. Estava cheio de galáxias.
+extreme:l1527|Ampulheta L1527|Uma estrela bebê se esconde no centro. A matéria que ela expele ilumina a ampulheta.
+extreme:sn1987a|SN 1987A|Em 1987, esta estrela foi vista explodindo a olho nu. Seu anel ainda brilha.
+extreme:earendel|Earendel|Escondida aqui, Earendel é a estrela mais distante já detectada.
+extreme:hoag|Objeto de Hoag|Um anel quase perfeito de estrelas azuis. Ninguém sabe bem como nasceu.
+extreme:smiley|Sorriso cósmico|Duas galáxias são os olhos. A gravidade curva a luz e desenha o sorriso.
+extreme:egg|Nebulosa do Ovo|Uma estrela moribunda escondida na poeira. Sua luz escapa como a de um farol.
+extreme:kepler|Supernova de Kepler|A última explosão de estrela da nossa galáxia vista a olho nu. Kepler a estudou.
+extreme:hh211|Jatos de HH 211|Uma estrela que está nascendo cospe dois jatos de gás, um de cada lado.
+extreme:gamma-sky|Céu em raios gama|O céu se víssemos os raios gama. A linha brilhante é a Via Láctea.
+extreme:apep|Apep|Uma serpente de poeira em volta de estrelas gigantes. Tem o nome de um deus egípcio.
+extreme:tadpole|Galáxia do Girino|Uma galáxia pequena passou bem perto e arrancou esta longa cauda de estrelas.
+extreme:bullet|Aglomerado da Bala|Dois aglomerados se atravessaram. O choque ajudou a provar que a matéria escura existe.
+extreme:3c273|Quasar 3C 273|O primeiro quasar reconhecido: um buraco negro tão guloso que ofusca sua galáxia.
+extreme:hanny|Objeto de Hanny|Hanny van Arkel, docente, achou esta nuvem verde ao classificar fotos na internet.
+extreme:galactic-centre|Centro da Via Láctea|O coração da Via Láctea. O infravermelho permite ver através da poeira.
+extreme:sn1006|SN 1006|Uma fita de gás deixada por uma estrela tão brilhante que era vista em pleno dia.
+extreme:sn0509|Bolha SNR 0509|Esta bolha frágil é uma explosão: ela cresce 18 milhões de km por hora.
+extreme:e0102|Resto E0102|No tempo dos romanos, uma estrela explodiu aqui. Seus restos formam esta nuvem azul.
+extreme:n49|Resto N49|Como fogos de artifício congelados: cada filamento é um pedaço de estrela.
+extreme:jellyfish-nebula|Nebulosa da Água-viva|O sopro de uma estrela que explodiu empurra as nuvens vizinhas e as faz brilhar.
+extreme:magnetar|Magnetar SGR 1900+14|No meio do anel, uma estrela morta com um campo magnético monstruoso.
+extreme:wr140|Anéis de WR 140|A cada oito anos, duas estrelas se aproximam e soltam um anel de poeira.
+extreme:ag-carinae|AG Carinae|Brilha como um milhão de Sóis e luta sem parar para não se destruir.
+extreme:red-rectangle|Retângulo Vermelho|No espaço, quase tudo é redondo. Ela não: seus gases desenham um grande X.
+extreme:calabash|Nebulosa da Cabaça|Também chamada de Ovo Podre: contém enxofre, que cheira muito mal.
+extreme:ll-pegasi|Espiral de LL Pegasi|Olhe à esquerda: uma estrela moribunda deixa uma espiral quase perfeita.
+extreme:hh46|Jatos de HH 46/47|Duas estrelas jovens escondidas no centro expelem matéria dos dois lados.
+extreme:hh24|Jatos de HH 24|Escondida na poeira, uma estrela acabou de nascer. Seus jatos perfuram a nuvem.
+extreme:orion-bullets|Balas de Órion|Bolas de gás lançadas a toda velocidade deixam estes longos rastros.
+extreme:arp148|Arp 148|O choque transformou uma em anel e a outra em um longo rastro.
+extreme:arp142|Pinguim e seu ovo|Parece um pinguim cuidando do ovo. São duas galáxias que giram uma em torno da outra.
+extreme:am0644|Anel AM 0644-741|Uma pulseira de jovens estrelas azuis, nascida quando outra galáxia a atravessou.
+extreme:jellyfish-galaxy|Galáxia Água-viva|Ela corre tão rápido que seu gás é arrancado em longos filamentos azuis.
+extreme:abell370|Aglomerado Abell 370|Sua massa curva a luz: os arcos são galáxias escondidas bem atrás dele.
+extreme:macs0717|Aglomerado MACS J0717|Quatro aglomerados de galáxias se chocam. Em roxo, seu gás escaldante.
+extreme:horseshoe|Ferradura cósmica|A galáxia do centro curva a luz de outra, azul, que está logo atrás dela.

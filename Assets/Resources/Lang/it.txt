@@ -282,6 +282,48 @@ environ 37 millions	circa 37 milioni
 environ 20 millions	circa 20 milioni
 1 000 km de la côte	1.000 km dalla costa
 moins de 2 mm par an	meno di 2 mm all'anno
+Trou noir	Buco nero
+Quasar	Quasar
+Vestige d'explosion	Resto di esplosione
+Étoile à neutrons	Stella di neutroni
+Étoile mourante	Stella morente
+Étoile naissante	Stella nascente
+Choc de galaxies	Scontro di galassie
+Galaxie étrange	Galassia strana
+Mirage gravitationnel	Lente gravitazionale
+Univers lointain	Universo lontano
+Tout le ciel	Tutto il cielo
+Galaxies	Galassie
+Un tour	Un giro
+Anneaux	Anelli
+Hauteur	Altezza
+6,5 milliards de Soleils	6,5 miliardi di Soli
+4 millions de Soleils	4 milioni di Soli
+2,5 milliards de Soleils	2,5 miliardi di Soli
+10 fois la Voie lactée	10 volte la Via Lattea
+30 tours par seconde	30 giri al secondo
+7 tours par seconde	7 giri al secondo
+Anneau d'Einstein	Anello di Einstein
+Faisceaux	Fasci
+Filaments	Filamenti
+X	X
+1 an	1 anno
+2 amas	2 ammassi
+4 amas	4 ammassi
+plusieurs centaines	diverse centinaia
+Télescope Fermi	Telescopio Fermi
+au moins 17	almeno 17
+12 millions de km/h	12 milioni di km/h
+7 millions de km/h	7 milioni di km/h
+près d'un million de km/h	quasi 1 milione di km/h
+quelques milliers d'années	qualche migliaio di anni
+juillet 2022	luglio 2022
+février 1987	febbraio 1987
+février 2015	febbraio 2015
+octobre 1604	ottobre 1604
+mai 1006	maggio 1006
+Anneau	Anello
+Rotation	Rotazione
 Poussière	Polvere
 Lunaire	Lunare
 Stellaire	Stellare
@@ -309,7 +351,6 @@ Astronautes	Astronauti
 Tous les types	Tutti i tipi
 Planètes et lunes	Pianeti e lune
 Petits corps	Corpi minori
-Galaxies	Galassie
 Nébuleuses	Nebulose
 Amas d'étoiles	Ammassi stellari
 Engins spatiaux	Veicoli spaziali
@@ -792,6 +833,20 @@ Planète bleue	Pianeta azzurro
 Planète vivante	Pianeta vivente
 Nouveau regard	Nuovo sguardo
 Mille lumières	Mille luci
+Univers extrême	Universo estremo
+Extrêmes	Estremi
+Dompteur de trous noirs	Domatore di buchi neri
+Appétit	Appetito
++2 si l'adversaire a au moins 2 cartes ici	+2 se l'avversario ha almeno 2 carte qui
+À la fin du tour 3, un trou noir avale la carte la plus forte de chaque camp.	Alla fine del turno 3, un buco nero inghiotte la carta più forte di ogni squadra.
+Le trou noir avale la carte la plus forte de chaque camp !	Il buco nero inghiotte la carta più forte di ogni squadra!
+Bord du trou noir	Bordo del buco nero
+Point de non-retour	Punto di non ritorno
+Onde de choc	Onda d'urto
+Aube de l'Univers	Alba dell'Universo
+50 cartes : volcans, déserts, îles et villes la nuit, photographiés par la NASA. Avec son propre booster.	50 carte: vulcani, deserti, isole e città di notte, fotografati dalla NASA. Con la sua bustina.
+50 cartes : trous noirs, étoiles explosées et galaxies en choc. Avec son propre booster.	50 carte: buchi neri, stelle esplose e galassie in collisione. Con la sua bustina.
+Deux nouveaux types de cartes, Paysages et Extrêmes, et deux nouveaux boss sur la carte du ciel.	Due nuovi tipi di carte, Paesaggi ed Estremi, e due nuovi boss sulla mappa del cielo.
 @star:sun	Sole
 @star:sun#	Ogni secondo trasforma 4 milioni di tonnellate di materia in luce.
 @planet:mercury	Mercurio
@@ -1957,6 +2012,106 @@ Mille lumières	Mille luci
 @earth:hurricane-isabel#	Nel 2003 la Stazione sorvola l'occhio di Isabel. Al centro il vento è quasi calmo.
 @earth:richat	Occhio del Sahara
 @earth:richat#	Si pensava a un cratere da asteroide. È una cupola di roccia consumata dal tempo.
+@extreme:ag-carinae	AG Carinae
+@extreme:ag-carinae#	Brilla come un milione di Soli e lotta senza sosta per non distruggersi.
+@extreme:abell370	Ammasso Abell 370
+@extreme:abell370#	La sua massa curva la luce: gli archi sono galassie nascoste molto più lontano.
+@extreme:bullet	Ammasso Proiettile
+@extreme:bullet#	Due ammassi si sono attraversati. Lo scontro ha aiutato a provare che la materia oscura esiste.
+@extreme:macs0717	Ammasso MACS J0717
+@extreme:macs0717#	Quattro ammassi di galassie si scontrano. In viola, il loro gas rovente.
+@extreme:am0644	Anello AM 0644-741
+@extreme:am0644#	Un bracciale di giovani stelle blu, nato quando un'altra galassia l'ha attraversata.
+@extreme:wr140	Anelli di WR 140
+@extreme:wr140#	Ogni otto anni due stelle si avvicinano e rilasciano un anello di polvere.
+@extreme:apep	Apep
+@extreme:apep#	Un serpente di polvere attorno a stelle giganti. Porta il nome di un dio egizio.
+@extreme:arp148	Arp 148
+@extreme:arp148#	Lo scontro ha trasformato una in un anello e l'altra in una lunga scia.
+@extreme:orion-bullets	Proiettili di Orione
+@extreme:orion-bullets#	Palle di gas lanciate a tutta velocità lasciano dietro di sé queste lunghe scie.
+@extreme:sn0509	Bolla SNR 0509
+@extreme:sn0509#	Questa fragile bolla è un'esplosione: cresce di 18 milioni di km all'ora.
+@extreme:cas-a	Cassiopea A
+@extreme:cas-a#	Qui una stella è esplosa circa 340 anni fa. I suoi detriti corrono ancora.
+@extreme:galactic-centre	Centro della Via Lattea
+@extreme:galactic-centre#	Il cuore della Via Lattea. L'infrarosso permette di vedere attraverso la polvere.
+@extreme:hudf	Campo profondo di Hubble
+@extreme:hudf#	Hubble ha fissato un angolo di cielo che sembrava vuoto. Era pieno di galassie.
+@extreme:first-deep-field	Campo profondo di Webb
+@extreme:first-deep-field#	Un pezzo di cielo come un granello di sabbia a un braccio: migliaia di galassie!
+@extreme:gamma-sky	Cielo in raggi gamma
+@extreme:gamma-sky#	Il cielo se vedessimo i raggi gamma. La linea brillante è la Via Lattea.
+@extreme:earendel	Earendel
+@extreme:earendel#	Nascosta qui, Earendel è la stella più lontana mai individuata.
+@extreme:horseshoe	Ferro di cavallo cosmico
+@extreme:horseshoe#	La galassia al centro piega la luce di un'altra, blu, posta proprio dietro.
+@extreme:tadpole	Galassia Girino
+@extreme:tadpole#	Una piccola galassia è passata vicino e le ha strappato questa lunga coda di stelle.
+@extreme:jellyfish-galaxy	Galassia Medusa
+@extreme:jellyfish-galaxy#	Corre così veloce che il suo gas viene strappato in lunghi filamenti blu.
+@extreme:hercules-a	Ercole A
+@extreme:hercules-a#	Il suo buco nero lancia due getti immensi. In rosa, le loro onde radio.
+@extreme:hh211	Getti di HH 211
+@extreme:hh211#	Una stella che sta nascendo sputa due getti di gas, uno per lato.
+@extreme:hh24	Getti di HH 24
+@extreme:hh24#	Nascosta nella polvere, una stella è appena nata. I suoi getti trafiggono la nube.
+@extreme:hh46	Getti di HH 46/47
+@extreme:hh46#	Due giovani stelle nascoste al centro espellono materia da entrambi i lati.
+@extreme:magnetar	Magnetar SGR 1900+14
+@extreme:magnetar#	In mezzo all'anello, una stella morta dal campo magnetico mostruoso.
+@extreme:hand	Mano cosmica
+@extreme:hand#	Una stella morta di circa 20 km soffia questa nube. Sembra una mano, ma è un caso.
+@extreme:mystic-mountain	Montagna mistica
+@extreme:mystic-mountain#	Una montagna di gas e polvere. Dentro si nascondono delle stelle.
+@extreme:egg	Nebulosa Uovo
+@extreme:egg#	Una stella morente nascosta nella polvere. La sua luce esce come da un faro.
+@extreme:calabash	Nebulosa Zucca
+@extreme:calabash#	La chiamano anche Uovo Marcio: contiene zolfo, che ha un pessimo odore.
+@extreme:jellyfish-nebula	Nebulosa Medusa
+@extreme:jellyfish-nebula#	Il soffio di una stella esplosa spinge le nubi vicine e le fa brillare.
+@extreme:boomerang	Nebulosa Boomerang
+@extreme:boomerang#	Il luogo naturale più freddo conosciuto: un grado sopra lo zero assoluto.
+@extreme:hanny	Oggetto di Hanny
+@extreme:hanny#	Hanny van Arkel, insegnante, ha scoperto questa nube verde ordinando foto su Internet.
+@extreme:hoag	Oggetto di Hoag
+@extreme:hoag#	Un anello di stelle blu quasi perfetto. Nessuno sa bene come sia nato.
+@extreme:arp142	Pinguino e il suo uovo
+@extreme:arp142#	Sembra un pinguino che cova il suo uovo. Sono due galassie che si girano attorno.
+@extreme:cmb	Prima luce
+@extreme:cmb#	La luce più antica che possiamo vedere: l'Universo era appena nato.
+@extreme:crab-pulsar	Pulsar del Granchio
+@extreme:crab-pulsar#	Nel cuore del Granchio, una stella morta grande come una città gira a tutta velocità.
+@extreme:3c273	Quasar 3C 273
+@extreme:3c273#	Il primo quasar riconosciuto: un buco nero così ingordo da oscurare la sua galassia.
+@extreme:red-rectangle	Rettangolo Rosso
+@extreme:red-rectangle#	Nello spazio quasi tutto è rotondo. Lei no: i suoi gas disegnano una grande X.
+@extreme:vela-remnant	Resto delle Vele
+@extreme:vela-remnant#	Ciò che resta di una stella gigante: veli di gas larghi 100 anni luce.
+@extreme:arp273	Rosa di galassie
+@extreme:arp273#	La piccola ha sfiorato la grande e l'ha deformata. Insieme disegnano una rosa.
+@extreme:cartwheel	Galassia Ruota di Carro
+@extreme:cartwheel#	Una piccola galassia l'ha attraversata. Da allora l'anello cresce come un'onda nell'acqua.
+@extreme:l1527	Clessidra L1527
+@extreme:l1527#	Al centro si nasconde una stella neonata. La materia che espelle illumina la clessidra.
+@extreme:sgr-a	Sagittarius A*
+@extreme:sgr-a#	Il buco nero gigante al centro della nostra galassia, fotografato da otto osservatori.
+@extreme:sn1006	SN 1006
+@extreme:sn1006#	Un nastro di gas lasciato da una stella così brillante da vedersi in pieno giorno.
+@extreme:sn1987a	SN 1987A
+@extreme:sn1987a#	Nel 1987 questa stella è stata vista esplodere a occhio nudo. Il suo anello brilla ancora.
+@extreme:smiley	Sorriso cosmico
+@extreme:smiley#	Due galassie fanno gli occhi. La gravità curva la luce e disegna il sorriso.
+@extreme:ll-pegasi	Spirale di LL Pegasi
+@extreme:ll-pegasi#	Guarda a sinistra: una stella morente lascia una spirale quasi perfetta.
+@extreme:kepler	Supernova di Keplero
+@extreme:kepler#	L'ultima esplosione di una stella della nostra galassia vista a occhio nudo. Keplero la studiò.
+@extreme:m87-shadow	Buco nero M87*
+@extreme:m87-shadow#	La primissima foto di un buco nero, mostrata nell'aprile 2019. Al centro, la sua ombra.
+@extreme:e0102	Resto E0102
+@extreme:e0102#	Al tempo dei Romani, qui esplose una stella. I suoi detriti formano questa nuvoletta blu.
+@extreme:n49	Resto N49
+@extreme:n49#	Come fuochi d'artificio congelati: ogni filamento è un pezzo di stella.
 1 392 700 km	1.392.700 km
 5 500 °C	5.500 °C
 4,6 milliards d'années	4,6 miliardi di anni
@@ -3109,3 +3264,49 @@ plus de 100	più di 100
 Alaska	Alaska
 1 730 m	1.730 m
 jusqu'à 270 km/h	fino a 270 km/h
+20 000 a.-l.	20.000 a.l.
+5 a.-l.	5 a.l.
+5 milliards d'a.-l.	5 miliardi di a.l.
+3,8 milliards d'a.-l.	3,8 miliardi di a.l.
+5,4 milliards d'a.-l.	5,4 miliardi di a.l.
+300 millions d'a.-l.	300 milioni di a.l.
+150 000 a.-l.	150.000 a.l.
+environ 8 000 a.-l.	circa 8.000 a.l.
+500 millions d'a.-l.	500 milioni di a.l.
+400 km/s	400 km/s
+23 a.-l.	23 a.l.
+11 000 a.-l.	11.000 a.l.
+environ 10 a.-l.	circa 10 a.l.
+plus de 500 000	più di 500.000
+environ 10 000	circa 10.000
+environ 11 jours	circa 11 giorni
+4,6 milliards d'a.-l.	4,6 miliardi di a.l.
+28 milliards d'a.-l.	28 miliardi di a.l.
+12,9 milliards d'années	12,9 miliardi di anni
+420 millions d'a.-l.	420 milioni di a.l.
+280 000 a.-l.	280.000 a.l.
+220 millions d'a.-l.	220 milioni di a.l.
+2 milliards d'a.-l.	2 miliardi di a.l.
+environ 300 000 km/h	circa 300.000 km/h
+1 350 a.-l.	1.350 a.l.
+7 a.-l.	7 a.l.
+17 000 a.-l.	17.000 a.l.
+3 a.-l.	3 a.l.
+environ 3 000 a.-l.	circa 3.000 a.l.
+environ 70 a.-l.	circa 70 a.l.
+-272 °C	-272 °C
+Petit Lion	Leone Minore
+650 millions d'a.-l.	650 milioni di a.l.
+600 millions d'a.-l.	600 milioni di a.l.
+120 000 a.-l.	120.000 a.l.
+326 millions d'a.-l.	326 milioni di a.l.
+13,8 milliards d'années	13,8 miliardi di anni
+-270 °C	-270 °C
+2,5 milliards d'a.-l.	2,5 miliardi di a.l.
+environ 11 000 ans	circa 11.000 anni
+environ 100 000 ans	circa 100.000 anni
+Loup	Lupo
+168 000 a.-l.	168.000 a.l.
+environ 800 ans	circa 800 anni
+environ 17 000 a.-l.	circa 17.000 a.l.
+environ 1 700 ans	circa 1.700 anni

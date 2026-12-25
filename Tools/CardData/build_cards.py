@@ -981,9 +981,84 @@ for o in sorted(earthcat, key=lambda o: fold(o["name"])):   # rangées par nom f
         "source": cr["source"] if cr else "",
     })
 
+# ---------- Set « UNIVERS EXTRÊME » : 50 objets choisis à la main (catalog_extreme.json : nom, famille, rareté, photo, crédit) ----------
+# Photos : download_sites.py extreme (crédits dans credits_extreme.json). Sites officiels ESA/Hubble, ESA/Webb, ESO, NOIRLab (CC BY 4.0) et NASA (domaine public).
+# clé -> (constellation, distance ou autre 2e info, 3e info, phrase)
+EXTREME_SET = "UNIVERS EXTRÊME"
+EXTREME = {
+ "m87-shadow": ("Vierge", "55 millions d'a.-l.", ("Masse", "6,5 milliards de Soleils"), "La toute première photo d'un trou noir, montrée en avril 2019. Au centre, son ombre."),
+ "cas-a": ("Cassiopée", "11 000 a.-l.", ("Diamètre", "environ 10 a.-l."), "Une étoile a explosé ici il y a environ 340 ans. Ses débris filent toujours."),
+ "cmb": ("Tout le ciel", ("Âge", "13,8 milliards d'années"), ("Température", "-270 °C"), "La plus vieille lumière qu'on puisse voir : l'Univers venait à peine de naître."),
+ "sgr-a": ("Sagittaire", "27 000 a.-l.", ("Masse", "4 millions de Soleils"), "Le trou noir géant au centre de notre galaxie, photographié par huit observatoires."),
+ "hercules-a": ("Hercule", "2 milliards d'a.-l.", ("Masse", "2,5 milliards de Soleils"), "Son trou noir lance deux jets immenses. En rose, ce sont leurs ondes radio."),
+ "first-deep-field": ("Poisson volant", "4,6 milliards d'a.-l.", ("Date", "juillet 2022"), "Un bout de ciel grand comme un grain de sable à bout de bras : des milliers de galaxies !"),
+ "mystic-mountain": ("Carène", "7 500 a.-l.", ("Hauteur", "3 a.-l."), "Une montagne de gaz et de poussière. Des étoiles se cachent à l'intérieur."),
+ "arp273": ("Andromède", "300 millions d'a.-l.", ("Galaxies", "2"), "La petite a frôlé la grande et l'a déformée. Ensemble, elles dessinent une rose."),
+ "cartwheel": ("Sculpteur", "500 millions d'a.-l.", ("Forme", "Anneau"), "Une petite galaxie l'a traversée. Depuis, l'anneau grandit comme une vague dans l'eau."),
+ "crab-pulsar": ("Taureau", "6 500 a.-l.", ("Rotation", "30 tours par seconde"), "Au cœur du Crabe, une étoile morte grande comme une ville tourne à toute vitesse."),
+ "hand": ("Compas", "17 000 a.-l.", ("Rotation", "7 tours par seconde"), "Une étoile morte d'environ 20 km souffle ce nuage. On dirait une main, c'est un hasard."),
+ "vela-remnant": ("Voiles", "800 a.-l.", ("Âge", "environ 11 000 ans"), "Tout ce qui reste d'une étoile géante : des voiles de gaz larges de 100 années-lumière."),
+ "boomerang": ("Centaure", "5 000 a.-l.", ("Température", "-272 °C"), "L'endroit naturel le plus froid connu : un degré au-dessus du froid absolu."),
+ "hudf": ("Fourneau", ("Galaxies", "environ 10 000"), ("Durée", "environ 11 jours"), "Hubble a fixé un coin de ciel qui semblait vide. Il était rempli de galaxies."),
+ "l1527": ("Taureau", "460 a.-l.", ("Âge", "environ 100 000 ans"), "Une étoile bébé se cache au centre. La matière qu'elle rejette éclaire ce sablier."),
+ "sn1987a": ("Dorade", "168 000 a.-l.", ("Date", "février 1987"), "En 1987, on a vu cette étoile exploser à l'œil nu. Son anneau brille encore."),
+ "earendel": ("Baleine", "28 milliards d'a.-l.", ("Lumière", "12,9 milliards d'années"), "Cachée ici, Earendel est l'étoile la plus lointaine jamais repérée."),
+ "hoag": ("Serpent", "600 millions d'a.-l.", ("Diamètre", "120 000 a.-l."), "Un anneau d'étoiles bleues presque parfait. Personne ne sait bien comment il est né."),
+ "smiley": ("Grande Ourse", ("Forme", "Anneau d'Einstein"), ("Date", "février 2015"), "Deux galaxies font les yeux. La gravité courbe la lumière et dessine le sourire."),
+ "egg": ("Cygne", "environ 3 000 a.-l.", ("Forme", "Faisceaux"), "Une étoile mourante cachée dans la poussière. Sa lumière en sort comme d'un phare."),
+ "kepler": ("Ophiuchus", "environ 17 000 a.-l.", ("Date", "octobre 1604"), "La dernière explosion d'étoile de notre galaxie vue à l'œil nu. Kepler l'a étudiée."),
+ "hh211": ("Persée", "1 000 a.-l.", ("Vitesse", "environ 300 000 km/h"), "Une étoile en train de naître crache deux jets de gaz, un de chaque côté."),
+ "gamma-sky": ("Tout le ciel", ("Durée", "1 an"), ("Vue depuis", "Télescope Fermi"), "Le ciel si nos yeux voyaient les rayons gamma. La ligne brillante est la Voie lactée."),
+ "apep": ("Règle", "environ 8 000 a.-l.", ("Vitesse", "12 millions de km/h"), "Un serpent de poussière autour d'étoiles géantes. Son nom vient d'un dieu égyptien."),
+ "tadpole": ("Dragon", "420 millions d'a.-l.", ("Queue", "280 000 a.-l."), "Une petite galaxie est passée tout près et lui a arraché cette longue queue d'étoiles."),
+ "bullet": ("Carène", "3,8 milliards d'a.-l.", ("Galaxies", "2 amas"), "Deux amas se sont traversés. Leur choc a aidé à prouver que la matière noire existe."),
+ "3c273": ("Vierge", "2,5 milliards d'a.-l.", ("Découverte", "1963"), "Le premier quasar reconnu : un trou noir si glouton qu'il éclipse sa galaxie."),
+ "hanny": ("Petit Lion", "650 millions d'a.-l.", ("Découverte", "2007"), "Une enseignante, Hanny van Arkel, a repéré ce nuage vert en triant des photos en ligne."),
+ "galactic-centre": ("Sagittaire", "27 000 a.-l.", ("Étoiles", "plus de 500 000"), "Le cœur de la Voie lactée. L'infrarouge permet de voir à travers la poussière."),
+ "sn1006": ("Loup", "7 000 a.-l.", ("Date", "mai 1006"), "Un ruban de gaz laissé par une étoile si brillante qu'on la voyait en plein jour."),
+ "sn0509": ("Dorade", "160 000 a.-l.", ("Diamètre", "23 a.-l."), "Cette bulle fragile est une explosion : elle grandit de 18 millions de km par heure."),
+ "e0102": ("Toucan", "200 000 a.-l.", ("Âge", "environ 1 700 ans"), "Au temps des Romains, une étoile a explosé ici. Ses débris forment ce petit nuage bleu."),
+ "n49": ("Dorade", "160 000 a.-l.", ("Forme", "Filaments"), "Comme un feu d'artifice figé : chaque filament est un débris d'étoile."),
+ "jellyfish-nebula": ("Gémeaux", "5 000 a.-l.", ("Diamètre", "environ 70 a.-l."), "Le souffle d'une étoile explosée pousse les nuages voisins et les fait briller."),
+ "magnetar": ("Aigle", "20 000 a.-l.", ("Anneau", "7 a.-l."), "Au milieu de l'anneau, une étoile morte au champ magnétique monstrueux."),
+ "wr140": ("Cygne", "5 000 a.-l.", ("Anneaux", "au moins 17"), "Tous les huit ans, deux étoiles se rapprochent et lâchent un anneau de poussière."),
+ "ag-carinae": ("Carène", "20 000 a.-l.", ("Diamètre", "5 a.-l."), "Elle brille comme un million de Soleils et lutte sans cesse pour ne pas se détruire."),
+ "red-rectangle": ("Licorne", "2 300 a.-l.", ("Forme", "X"), "Dans l'espace, presque tout est rond. Pas elle : ses gaz dessinent un grand X."),
+ "calabash": ("Poupe", "5 000 a.-l.", ("Vitesse", "près d'un million de km/h"), "On l'appelle aussi l'œuf pourri : elle contient du soufre, qui sent très mauvais."),
+ "ll-pegasi": ("Pégase", "3 000 a.-l.", ("Un tour", "environ 800 ans"), "Regarde à gauche : une étoile mourante laisse une spirale presque parfaite."),
+ "hh46": ("Voiles", "1 470 a.-l.", ("Âge", "quelques milliers d'années"), "Deux jeunes étoiles cachées au centre rejettent de la matière des deux côtés."),
+ "hh24": ("Orion", "1 350 a.-l.", ("Âge", "quelques milliers d'années"), "Cachée dans la poussière, une étoile vient de naître. Ses jets transpercent le nuage."),
+ "orion-bullets": ("Orion", "1 500 a.-l.", ("Vitesse", "400 km/s"), "Des boules de gaz lancées à toute allure laissent ces longues traînées derrière elles."),
+ "arp148": ("Grande Ourse", "500 millions d'a.-l.", ("Galaxies", "2"), "Le choc a changé l'une en anneau et l'autre en longue traînée."),
+ "arp142": ("Hydre", "326 millions d'a.-l.", ("Galaxies", "2"), "On dirait un pingouin qui garde son œuf. Ce sont deux galaxies qui se tournent autour."),
+ "am0644": ("Poisson volant", "300 millions d'a.-l.", ("Diamètre", "150 000 a.-l."), "Un bracelet de jeunes étoiles bleues, né quand une autre galaxie l'a traversée."),
+ "jellyfish-galaxy": ("Triangle austral", "220 millions d'a.-l.", ("Vitesse", "7 millions de km/h"), "Elle file si vite que son gaz est arraché en longs filaments bleus."),
+ "abell370": ("Baleine", "5 milliards d'a.-l.", ("Galaxies", "plusieurs centaines"), "Sa masse courbe la lumière : les arcs sont des galaxies cachées loin derrière."),
+ "macs0717": ("Cocher", "5,4 milliards d'a.-l.", ("Galaxies", "4 amas"), "Quatre amas de galaxies se rentrent dedans. En violet, leur gaz brûlant."),
+ "horseshoe": ("Lion", ("Masse", "10 fois la Voie lactée"), ("Découverte", "2007"), "La galaxie du centre plie la lumière d'une autre, bleue, placée juste derrière elle."),
+}
+extcat = load("catalog_extreme.json")
+extcredits = {c["key"]: c for c in load("credits_extreme.json", [])}
+assert sorted(EXTREME) == sorted(o["key"][8:] for o in extcat), "EXTREME et catalog_extreme.json n'ont pas les mêmes cartes"
+for o in sorted(extcat, key=lambda o: fold(o["name"])):   # rangées par nom français
+    key = o["key"]
+    assert key not in keys, "clé en double : " + key
+    keys.add(key)
+    where, second, third, flavor = EXTREME[key[8:]]
+    cr = photo_credit(extcredits, key)
+    cards.append({
+        "key": key, "set": EXTREME_SET, "name": o["name"], "family": o["family"], "rarity": o["rarity"], "visual": "Nebula",
+        "c1": "FF9A5C", "c2": "3A1450", "size": 0.7, "flavor": flavor,
+        "stats": [{"label": l, "value": v} for l, v in [("Où" if where == "Tout le ciel" else "Constellation", where), second if isinstance(second, tuple) else ("Distance", second), third]],
+        "photo": os.path.splitext(cr["photo"])[0] if cr else "",
+        "credit": clean(cr["artist"]) if cr else "",   # jamais coupé : la licence CC BY demande le crédit complet
+        "license": cr["license"] if cr else "",
+        "source": cr["source"] if cr else "",
+    })
+
 # Ordre des albums (et des cartes dans le grand album) : du plus proche au plus lointain, puis l'exploration.
 # Un nouvel album va à la fin : les zones de combat suivent cet ordre et leur difficulté est réglée une par une.
-SET_ORDER = [SET, CONST_SET, STAR_SET, MESSIER_SET, CALDWELL_SET, NGC_SET, EXPLO_SET, ASTRO_SET, SKY_SET, EARTH_SET]
+SET_ORDER = [SET, CONST_SET, STAR_SET, MESSIER_SET, CALDWELL_SET, NGC_SET, EXPLO_SET, ASTRO_SET, SKY_SET, EARTH_SET, EXTREME_SET]
 cards.sort(key=lambda c: SET_ORDER.index(c["set"]))   # tri stable : l'ordre dans chaque set ne change pas
 
 # Auteur ou licence absents de l'API de Commons : lus à la main sur la page de la photo (24/12/2026)
