@@ -82,17 +82,17 @@ public static class BuildConquestUI
 
     const string Rules = "Gagne 2 lieux sur 3 en 5 tours. Un lieu va à celui qui y a le plus de points.\n\nRond de droite : les points de la carte. Rond bleu : son prix en énergie. Chaque lieu donne un bonus à certains types.\n\nExplosion : une fois par partie, double les points d'une de tes cartes posées. Ensuite, tu ne peux plus rien poser sur ce lieu.";
 
-    // Bulles du tuto (SafeArea/Tuto), à partir de Tutorial.ConquestStep : leurs cibles sont dans l'écran qu'on vient de refaire
+    // Bulles du tuto (SafeArea/Tuto), à partir de Tutorial.CombatStep : leurs cibles sont dans l'écran qu'on vient de refaire
     static void TutorialSteps(ConquestScreen s, JuicyButton ask, DeckScreen deck)
     {
-        var t = Object.FindAnyObjectByType<Tutorial>(FindObjectsInactive.Include); var so = new SerializedObject(t); var st = so.FindProperty("steps"); int i = Tutorial.ConquestStep;
+        var t = Object.FindAnyObjectByType<Tutorial>(FindObjectsInactive.Include); var so = new SerializedObject(t); var st = so.FindProperty("steps"); int i = Tutorial.CombatStep;
         var first = st.GetArrayElementAtIndex(i); Object home = first.FindPropertyRelative("screen").objectReferenceValue, tab = first.FindPropertyRelative("target").objectReferenceValue;
         st.arraySize = i;
         void Add(string title, string text, string target, bool tap, Object screen = null, Object exact = null, string button = "Suivant")
         {
             st.arraySize = i + 1; var e = st.GetArrayElementAtIndex(i++); var tr = exact != null ? exact : s.transform.Find(target); if (tr == null) throw new Exception("cible du tuto : " + target);
             e.FindPropertyRelative("title").stringValue = title; e.FindPropertyRelative("text").stringValue = text; e.FindPropertyRelative("screen").objectReferenceValue = screen != null ? screen : s; e.FindPropertyRelative("target").objectReferenceValue = tr;
-            e.FindPropertyRelative("tap").boolValue = tap; e.FindPropertyRelative("during").intValue = 0; e.FindPropertyRelative("button").stringValue = button; e.FindPropertyRelative("resume").intValue = Tutorial.ConquestStep; e.FindPropertyRelative("onShow.m_PersistentCalls.m_Calls").arraySize = 0;
+            e.FindPropertyRelative("tap").boolValue = tap; e.FindPropertyRelative("during").intValue = 0; e.FindPropertyRelative("button").stringValue = button; e.FindPropertyRelative("resume").intValue = Tutorial.CombatStep; e.FindPropertyRelative("onShow.m_PersistentCalls.m_Calls").arraySize = 0;
         }
         Add("Nouveau combat !", "Le combat est débloqué. Touche ici, je t'explique comment jouer.", null, true, home, tab);
         Add("Ton paquet", "Tu joues avec 10 cartes. Pour ta première partie, je les ai choisies pour toi.", null, false, deck, deck.transform.Find("Paquet"));
@@ -113,7 +113,7 @@ public static class BuildConquestUI
         Add("Ton Explosion", "Une fois par partie : touche une de tes cartes posées, puis ce bouton. Ses points doublent.\n\nMais tu ne pourras plus rien poser sur ce lieu.", "Infos/Btn_EXPLOSION", false);
         Add("Un conseil", "Pas besoin de gagner partout : 2 lieux suffisent. Abandonne celui où tu es trop loin derrière.\n\nPour revoir les règles et les pouvoirs, touche ce « ? ».", null, false, null, ask.transform, "Jouer");
         so.ApplyModifiedPropertiesWithoutUndo();
-        var step = ((Array)typeof(Tutorial).GetField("steps", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance).GetValue(t)).GetValue(Tutorial.ConquestStep + 4);   // « Le but » : 1re bulle dans le combat
+        var step = ((Array)typeof(Tutorial).GetField("steps", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance).GetValue(t)).GetValue(Tutorial.CombatStep + 4);   // « Le but » : 1re bulle dans le combat
         UnityEventTools.AddPersistentListener((UnityEngine.Events.UnityEvent)step.GetType().GetField("onShow").GetValue(step), s.TutorialStart); EditorUtility.SetDirty(t);
     }
 

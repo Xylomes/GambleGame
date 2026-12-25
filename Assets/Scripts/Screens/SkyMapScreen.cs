@@ -3,7 +3,7 @@ using UnityEngine.UI;
 
 // Carte du ciel (combat contre les bots) : une zone par album, 10 niveaux chacune, le 10e est un boss.
 // Mise en page : objet Canvas/World/SafeArea/Screens/SkyMapScreen de la scène (10 LevelNode posés en chemin).
-// Toucher un niveau débloqué → écran de préparation de l'équipe (TeamScreen, ou DeckScreen pour Conquête).
+// Toucher un niveau débloqué → choix du paquet (DeckScreen).
 public class SkyMapScreen : GameScreen
 {
     [SerializeField] Text zoneName, zoneInfo, zoneTitle, lockedText;

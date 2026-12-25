@@ -8,7 +8,7 @@ public static class ConquestFoes
     static readonly int[] Weak = { 0, 0, 0, 0, 0, 0, 0, 0, 1, 1 }, Full = { 0, 0, 1, 1, 1, 2, 2, 3, 3, 4 };   // raretés du paquet ; Full = le mélange le plus fort (voir Conquest.RandomDeck)
     public const int FullDeck = 15;   // somme de Full - somme de Weak
 
-    // À force égale, certains albums sont plus faibles (même ordre que RuleSets). Tout est réglé avec le menu Supernova TCG > Difficulté du nouveau combat.
+    // À force égale, certains albums sont plus faibles (même ordre que RuleSets). Tout est réglé avec le menu Supernova TCG > Difficulté du combat.
     static readonly int[] AlbumForce = { 0, 0, 3, 0, 0, 0, 0, 2, 5, 0, 0, -1 };
 
     // Règle spéciale du boss de chaque album, dans l'ordre de ConquestRule (la tour n'en a pas)
@@ -38,13 +38,21 @@ public static class ConquestFoes
         return Deck(album, force, level, IsBoss(zone, level) ? SkyMap.Boss(album) : null);
     }
 
+    // FNV-1a : même résultat sur toutes les plateformes (string.GetHashCode peut changer)
+    public static uint StableHash(string s)
+    {
+        uint h = 2166136261;
+        foreach (char ch in s) { h ^= ch; h *= 16777619; }
+        return h;
+    }
+
     public static int Boost(int force) => Mathf.Max(0, force - FullDeck);
 
     // seed : le niveau ou l'étage ; boss : la Supernova de l'album est dans le paquet
     public static List<TeamCard> Deck(int zone, int force, int seed, CardDef boss)
     {
         string set = SkyMap.ZoneSet(zone);
-        var rng = new System.Random((int)BattleStats.StableHash(set) ^ (seed * 7919));
+        var rng = new System.Random((int)StableHash(set) ^ (seed * 7919));
         var ranks = (int[])Weak.Clone();
         for (int n = Mathf.Min(force, FullDeck), i = 0; n > 0; i = (i + 1) % ranks.Length)
             if (ranks[i] < Full[i]) { ranks[i]++; n--; }

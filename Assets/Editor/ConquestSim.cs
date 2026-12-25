@@ -1,12 +1,36 @@
 using System.Collections.Generic;
+using System.Linq;
 using UnityEditor;
 using UnityEngine;
 
 // Équilibre des pouvoirs de Conquête : pour chaque type, un paquet avec 5 cartes de ce type contre des paquets variés.
-// Menu Supernova TCG > Équilibre du nouveau combat (résultat dans la console, quelques secondes).
+// Menu Supernova TCG > Équilibre du combat (résultat dans la console, quelques secondes).
 public static class ConquestSim
 {
     static readonly int[] FiveCards = { 0, 1, 1, 2, 3 };   // raretés des 5 cartes échangées
+
+    // Collection d'un joueur qui a ouvert k boosters (4 cartes libres + 1 au moins Lunaire, pitié de 10)
+    public static List<TeamCard> SimulatedCollection(int k, System.Random rng)
+    {
+        var owned = new HashSet<CardDef>();
+        int pity = 0;
+        for (int b = 0; b < k; b++)
+        {
+            var rs = new List<int>();
+            for (int i = 0; i < 5; i++) rs.Add(RollRarity(rng, i == 4 ? 1 : 0));
+            if (rs.Max() >= 3) pity = 0; else if (++pity >= 10) { rs[4] = 3; pity = 0; }
+            foreach (int r in rs) { var pool = CardDatabase.OfRarity((Rarity)r); owned.Add(pool[rng.Next(pool.Count)]); }
+        }
+        return owned.Select(c => new TeamCard(c)).ToList();
+    }
+
+    static int RollRarity(System.Random rng, int min)
+    {
+        float total = 0f; for (int i = min; i < RarityInfo.Count; i++) total += RarityInfo.Weights[i];
+        float roll = (float)rng.NextDouble() * total;
+        for (int i = min; i < RarityInfo.Count; i++) { roll -= RarityInfo.Weights[i]; if (roll <= 0f) return i; }
+        return RarityInfo.Count - 1;
+    }
 
     public static int Play(List<TeamCard> a, List<TeamCard> b, int seed, int foeBoost = 0, ConquestRule rule = ConquestRule.None)
     {
@@ -28,7 +52,7 @@ public static class ConquestSim
         for (int n = 0; n < games; n++)
         {
             var rng = new System.Random(n * 97 + boosters);
-            var mine = Conquest.RandomDeck(BattleBalance.SimulatedCollection(boosters, rng), rng);
+            var mine = Conquest.RandomDeck(SimulatedCollection(boosters, rng), rng);
             if (Play(mine, ConquestFoes.Deck(zone, force, n, boss), n * 31 + zone, ConquestFoes.Boost(force)) > 0) won++;
         }
         return 100 * won / games;
@@ -36,7 +60,7 @@ public static class ConquestSim
 
     // % de victoires à chaque niveau, avec le nombre de boosters qu'un joueur a ouverts en y arrivant (à peu près)
     static readonly int[] Boosters = { 15, 25, 40, 60, 85, 110, 140, 170 };
-    [MenuItem("Supernova TCG/Difficulté du nouveau combat")]
+    [MenuItem("Supernova TCG/Difficulté du combat")]
     public static void LogLevels() => Debug.Log("[Conquête] " + Levels(200));
 
     public static string Levels(int games)
@@ -79,12 +103,12 @@ public static class ConquestSim
         for (int n = 0; n < games; n++)
         {
             var rng = new System.Random(n * 97 + boosters);
-            if (Play(Conquest.RandomDeck(BattleBalance.SimulatedCollection(boosters, rng), rng), foe, n * 31 + level, boost, rule) > 0) won++;
+            if (Play(Conquest.RandomDeck(SimulatedCollection(boosters, rng), rng), foe, n * 31 + level, boost, rule) > 0) won++;
         }
         return 100 * won / games;
     }
 
-    [MenuItem("Supernova TCG/Équilibre du nouveau combat")]
+    [MenuItem("Supernova TCG/Équilibre du combat")]
     public static void Log() => Debug.Log("[Conquête] " + Run(800));
 
     public static string Run(int games)

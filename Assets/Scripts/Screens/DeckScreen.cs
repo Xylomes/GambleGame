@@ -31,9 +31,9 @@ public class DeckScreen : GameScreen
 
     protected override void OnShow()
     {
-        owned = BattleBots.OwnedCards().ConvertAll(t => new ConquestCard { card = t }).OrderByDescending(c => c.Power).ToList();
+        owned = TeamCard.Owned().ConvertAll(t => new ConquestCard { card = t }).OrderByDescending(c => c.Power).ToList();
         deck.Clear();
-        if (Save.Data.tutorial != Tutorial.ConquestStep)   // tuto : paquet conseillé (il faut une carte jouable au 1er tour)
+        if (Save.Data.tutorial != Tutorial.CombatStep)   // tuto : paquet conseillé (il faut une carte jouable au 1er tour)
             foreach (var key in Save.Data.deck)
             {
                 var c = owned.Find(o => o.card.card.key == key);

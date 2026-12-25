@@ -22,17 +22,10 @@ public class TowerScreen : GameScreen
             string gift = r.specialPacks.Count > 0 ? Lang.T("Booster rare") : r.packs > 0 ? Lang.F("{0} booster", r.packs) : Lang.F("{0} poussière", r.dust);
             ladder[i].text = Lang.F(Tower.IsBoss(floor + i) ? "Boss {0}" : "Étage {0}", floor + i) + "\n<size=30>" + gift + "</size>";
         }
-        infoText.text = (Tower.IsBoss(floor) ? "<color=#FF8A70>" + Lang.T("Boss") + "</color>  ·  " : "") + set + PowerLabel(floor);
+        infoText.text = (Tower.IsBoss(floor) ? "<color=#FF8A70>" + Lang.T("Boss") + "</color>  ·  " : "") + set;
         rewardText.text = Lang.F("À gagner : {0}", RewardLabel(Tower.Reward(floor)));
         tower.localScale = Vector3.one * 0.9f;
         Tween.Scale(tower, 1f, 0.5f, Ease.OutBack);
-    }
-
-    // Force gagnée par les ennemis avec les étages : « · ennemis +12 % » (rien avant l'étage 41)
-    public static string PowerLabel(int floor)
-    {
-        int p = Mathf.RoundToInt((Tower.Growth(floor) - 1f) * 100f);
-        return p > 0 && !SkyMap.ConquestOpen ? "  ·  " + Lang.F("ennemis +{0} %", p) : "";
     }
 
     static string RewardLabel(BattleReward r)

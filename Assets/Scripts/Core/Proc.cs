@@ -364,7 +364,7 @@ public static class Proc
     // Vraie photo de la carte (Resources/Cards/Photos), ou null si elle n'en a pas
     // On garde les 40 dernières photos utilisées ; les plus anciennes sont libérées (sinon, en feuilletant
     // 1000 cartes, toutes resteraient en mémoire). ⚠ Une photo libérée encore affichée devient noire :
-    // un écran qui garde des cartes visibles pendant qu'on en charge d'autres doit rappeler Photo() pour elles (ex. TeamScreen.BuildPage).
+    // un écran qui garde des cartes visibles pendant qu'on en charge d'autres doit rappeler Photo() pour elles (Proc.KeepPhoto).
     const int MaxCachedPhotos = 40;
     static readonly Dictionary<int, Texture2D> photoCache = new Dictionary<int, Texture2D>();
     static readonly LinkedList<int> photoOrder = new LinkedList<int>();
