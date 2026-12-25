@@ -64,7 +64,6 @@ public class DeckScreen : GameScreen
         var boss = ConquestScreen.Boss;
         Proc.RequestArt(boss, bossPhoto);
         bossFitter.aspectRatio = boss.ratio;
-        bossPhoto.rectTransform.pivot = new Vector2(0.5f, boss.kind == 7 ? 1f : 0.5f);   // astronautes : garder le visage
         bossName.text = boss.name;
         ruleName.text = Lang.T(Conquest.RuleNames[rule]);
         ruleText.text = Lang.T(Conquest.RuleTexts[rule]);

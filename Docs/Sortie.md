@@ -9,8 +9,8 @@ Audit du 24/12/2026 (remplace la décision du 10/12/2026 « le jeu ne sera pas p
 | Police Chakra Petch | ✅ SIL OFL 1.1 (`Assets/Art/UI/ChakraPetch-OFL.txt`), citée dans les crédits |
 | Bahnschrift (logo, sachets) | ✅ dans des images seulement : Microsoft permet les logos ; ne jamais mettre le fichier de police dans le jeu |
 | Icônes, drapeaux, tour, booster, effets | ✅ dessinés par nos scripts ou dans Blender |
-| Photos des sachets, de l'icône, des fonds | ✅ domaine public ou CC BY, sauf le fond Constellations (CC BY-SA) ; le sachet Astronautes (McCandless) est absent de la version publique |
-| 814 photos de cartes | ✅ aucune licence « non commercial » ou « sans modification » ; 24 remplacées le 24/12/2026 |
+| Photos des sachets, de l'icône, des fonds | ✅ domaine public ou CC BY, sauf le fond Constellations (CC BY-SA) ; le sachet Astronautes (McCandless) n'est plus dans le jeu |
+| 768 photos de cartes | ✅ aucune licence « non commercial » ou « sans modification » ; 24 remplacées le 24/12/2026 |
 
 Licences relues une par une sur Wikimedia Commons (API) le 24/12/2026.
 
@@ -38,20 +38,20 @@ Licences relues une par une sur Wikimedia Commons (API) le 24/12/2026.
 - Booster : Cassiopée A, photo de Webb en CC BY 4.0, créditée avec sa carte.
 - Photo source de chaque carte : `Tools/CardData/credits_extreme.json`.
 
-### Astronautes : retirés de la version publique
-Décision de l'utilisateur (24/12/2026) : pas d'astronautes dans la version publique, **mais on les garde dans le jeu normal**. Raison :
+### Astronautes : retirés du jeu
+Décision de l'utilisateur : retirés de la version publique le 24/12/2026, puis **de toutes les versions le 25/12/2026** (1.25). Gardés dans `Tools/Astronautes/`, hors des APK. ⚠ Les APK normales jusqu'à la 1.24 les contiennent encore : ne pas les publier. Raison :
 Une photo libre ne donne pas le droit à l'image de la personne.
 - **28 vivants** : tereshkova, aldrin, duke, schmitt, savitskaya, chretien, bluford, merbold, musgrave, sharma, krikalev, jemison, eileen-collins, hadfield, haignere, wakata, scott-kelly, tito, whitson, yang-liwei, wang-yaping, cristoforetti, gerst, peake, pesquet, koch, hurley, isaacman. En France il faut leur accord, même célèbres.
 - **18 décédés** : moins risqué en France, mais la NASA rappelle que les héritiers peuvent garder des droits.
 - **NASA** (https://www.nasa.gov/nasa-brand-center/images-and-media/) : nom et image des employés actuels interdits sur un produit commercial ; ne pas laisser croire à un soutien de la NASA ; logo interdit sans accord (il apparaît sur des combinaisons et des engins : ne pas le mettre dans l'icône ni les images de la boutique).
-- Il reste des noms dans des phrases (Gagarine sur Vostok 1, Yang Liwei sur Shenzhou 5) : des faits historiques, sans photo. Les fiches des 46 astronautes restent en texte dans `cards.json` à l'intérieur de l'APK publique, jamais affichées.
+- Il reste des noms dans des phrases (Gagarine sur Vostok 1, Yang Liwei sur Shenzhou 5) : des faits historiques, sans photo. Les fiches des 46 astronautes ne sont plus dans `cards.json`.
 
 ### CC BY-SA (215 cartes, dont les 88 constellations)
 Autorisé dans un jeu vendu si les crédits sont complets. Les photos recadrées restent sous leur licence. Le reste du jeu n'est normalement pas concerné, mais Creative Commons n'a pas de règle claire pour les jeux.
 
 ## Fait le 24/12/2026
-- Écran Crédits : auteur, licence et fichier d'origine pour les 814 photos (`CREDIT_FIX` dans `build_cards.py` complète ce que Commons ne donne pas ; le script s'arrête si une photo n'a pas de crédit), police, musique, liens des licences, 6 langues.
-- **Version publique** : menu Unity « Supernova TCG > Fabriquer l'APK publique » (`Assets/Editor/PublicBuild.cs`, voir Architecture). Sans triche, sans astronautes (768 cartes, 10 albums depuis « Univers extrême »).
+- Écran Crédits : auteur, licence et fichier d'origine pour les 768 photos (`CREDIT_FIX` dans `build_cards.py` complète ce que Commons ne donne pas ; le script s'arrête si une photo n'a pas de crédit), police, musique, liens des licences, 6 langues.
+- **Version publique** : menu Unity « Supernova TCG > Fabriquer l'APK publique » (`Assets/Editor/PublicBuild.cs`, voir Architecture). Sans triche (768 cartes, 10 albums depuis « Univers extrême »).
 - **Identifiant public** : `com.xylomes.supernovatcg` (accord de l'utilisateur), mis par `PublicBuild` pendant la fabrication seulement ; les autres versions gardent `com.DefaultCompany.SupernovaTCG`. Les deux s'installent côte à côte : passer sa partie avec « Sauvegarder ma partie ».
 - **Internet** : la permission INTERNET est de nouveau dans les APK depuis les statistiques (`Docs/Statistiques.md`). Rien n'est envoyé sans l'accord du joueur ; crédits, page de confidentialité et fiche corrigés.
 - **Page de confidentialité** (français et anglais) : `Docs/Boutique/confidentialite.html`, pas encore en ligne. Phrase aussi dans les crédits du jeu, 6 langues.

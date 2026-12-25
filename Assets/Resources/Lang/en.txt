@@ -523,14 +523,10 @@ PLUTON	PLUTO
 18 février 1930 : découverte de Pluton	February 18, 1930: Pluto is discovered
 URANUS	URANUS
 13 mars 1781 : découverte d'Uranus	March 13, 1781: Uranus is discovered
-GAGARINE	GAGARIN
-12 avril 1961 : premier humain dans l'espace	April 12, 1961: first human in space
 Lyrides	Lyrids
 HUBBLE	HUBBLE
 24 avril 1990 : lancement du télescope Hubble	April 24, 1990: the Hubble telescope is launched
 Êta aquarides	Eta Aquariids
-TERECHKOVA	TERESHKOVA
-16 juin 1963 : première femme dans l'espace	June 16, 1963: first woman in space
 APOLLO 11	APOLLO 11
 20 juillet 1969 : premiers pas sur la Lune	July 20, 1969: first steps on the Moon
 Perséides	Perseids
@@ -638,7 +634,6 @@ Amas de la Vierge	Virgo Cluster
 Nuage d'Orion	Orion Cloud
 Halo galactique	Galactic halo
 Disque de poussière	Dust disk
-Engins et astronautes	Spacecraft and astronauts
 Planètes, lunes, astéroïdes et comètes	Planets, moons, asteroids and comets
 Nébuleuses et étoiles	Nebulae and stars
 Constellations et étoiles	Constellations and stars
@@ -719,6 +714,12 @@ L'anneau a pris ta couleur : tu as plus de points que l'adversaire ici.	The ring
 Ton Explosion	Your Explosion
 Une fois par partie : touche une de tes cartes posées, puis ce bouton. Ses points doublent.\n\nMais tu ne pourras plus rien poser sur ce lieu.	Once per game: tap one of your played cards, then this button. Its points double!\n\nBut you won't be able to play anything more on that place.
 Pas besoin de gagner partout : 2 lieux suffisent. Abandonne celui où tu es trop loin derrière.\n\nPour revoir les règles et les pouvoirs, touche ce « ? ».	You don't need to win everywhere: 2 places are enough. Give up the one where you're too far behind.\n\nTo see the rules and powers again, tap this “?”.
+Nouvelles Supernova	New Supernovas
+Leurs éclairs sont remplacés par un nuage de gaz doré, comme les restes d'une vraie étoile explosée. En bleu pour les Hyper.	Their lightning is replaced by a cloud of golden gas, like the remains of a real exploded star. In blue for Hypers.
+Astronautes retirés	Astronauts removed
+L'album et son booster ne sont plus dans le jeu. Tes cartes restent gardées dans ta partie, mais elles sont cachées.	The album and its pack are no longer in the game. Your cards are still kept in your save, but hidden.
+Aide du combat	Battle help
+Le bouton « ? » explique maintenant tous les pouvoirs, avec Éphémère, Horizon et Appétit.	The “?” button now explains every power, including Fleeting, Horizon and Hunger.
 Le combat a été refait	Battles have been remade
 Un nouvel écran, un pouvoir pour chaque type de carte, et une Explosion par partie. Le tuto t'explique tout.	A new screen, a power for each card type, and one Explosion per game. The tutorial explains everything.
 Couleurs	Colors
@@ -1669,59 +1670,6 @@ Il suffit de 10 cartes différentes pour jouer, au lieu de 50. Tes niveaux déj�
 @explo:ingenuity#	The first helicopter to fly on another planet.
 @explo:zhurong#	The first Chinese rover on Mars, in 2021.
 @explo:chandrayaan-3#	In 2023, India landed near the Moon's south pole: a first.
-@astronaut:gagarin	Yuri Gagarin
-@astronaut:gagarin#	On April 12, 1961, he became the first human in space: 108 minutes around the Earth.
-@astronaut:titov	Gherman Titov
-@astronaut:titov#	The second man in orbit, he was the first to sleep in space... and to get space sick.
-@astronaut:shepard#	The first American in space, he later played golf on the Moon.
-@astronaut:glenn#	The first American in orbit in 1962, he returned to space at the age of 77.
-@astronaut:tereshkova	Valentina Tereshkova
-@astronaut:tereshkova#	In 1963, she became the first woman in space, alone on board for three days.
-@astronaut:leonov	Alexei Leonov
-@astronaut:leonov#	The first to float in the void, in 1965. His swollen suit nearly kept him from getting back in.
-@astronaut:ed-white#	The first American to walk in space. He didn't want to come back in.
-@astronaut:armstrong#	"One small step for man..." The first to walk on the Moon, in July 1969.
-@astronaut:aldrin#	The second man on the Moon, a few minutes after Neil Armstrong.
-@astronaut:collins#	While others walked on the Moon, he circled it alone, more isolated than any human before him.
-@astronaut:lovell#	Commander of Apollo 13: he brought his crew home alive after a tank exploded.
-@astronaut:borman#	Commander of Apollo 8, the first crewed flight around the Moon.
-@astronaut:anders#	He took the "Earthrise" photo from lunar orbit at Christmas 1968.
-@astronaut:conrad#	The third man on the Moon, he joked about his height as he jumped off the ladder.
-@astronaut:bean#	The fourth man on the Moon, he became a painter and slipped moon dust into his canvases.
-@astronaut:young#	He walked on the Moon, then commanded the very first space shuttle flight.
-@astronaut:duke#	The youngest to walk on the Moon, at 36. He left a photo of his family there.
-@astronaut:cernan#	The last man to have walked on the Moon, in December 1972.
-@astronaut:schmitt#	The only geologist to have walked on the Moon. He knew which rocks to pick up.
-@astronaut:savitskaya	Svetlana Savitskaya
-@astronaut:savitskaya#	The first woman to walk in space, in 1984.
-@astronaut:chretien#	The first French person in space, in 1982, aboard a Soviet station.
-@astronaut:sally-ride#	The first American woman in space, in 1983, aboard the shuttle Challenger.
-@astronaut:bluford#	The first African American in space, in 1983.
-@astronaut:merbold#	The first European Space Agency astronaut, in 1983.
-@astronaut:musgrave#	He flew on all five space shuttles and helped repair Hubble.
-@astronaut:mccandless#	In 1984, he drifted away from the shuttle with no tether at all, in a jet-powered chair.
-@astronaut:sharma#	The first Indian in space. Seen from above, he said India was "the best in the world".
-@astronaut:polyakov	Valeri Polyakov
-@astronaut:polyakov#	The all-time record: 437 days in a row in space, aboard the Mir station.
-@astronaut:krikalev	Sergei Krikalev
-@astronaut:krikalev#	He left the USSR in 1991 and came back to Earth in another country: Russia.
-@astronaut:jemison#	The first African American woman in space, in 1992. She is also a doctor and a dancer.
-@astronaut:eileen-collins#	The first woman to pilot, then to command, a space shuttle.
-@astronaut:hadfield#	He sang and played guitar on the ISS in a video seen millions of times.
-@astronaut:haignere#	The first French woman in space, in 1996. She is also a doctor.
-@astronaut:wakata#	The first Japanese person to command the International Space Station, in 2014.
-@astronaut:scott-kelly#	Almost a year on the ISS while his twin brother stayed on Earth, to compare.
-@astronaut:tito#	The first space tourist, in 2001. His ticket cost 20 million dollars.
-@astronaut:whitson#	Nearly 700 days in space in total: the record for an American.
-@astronaut:yang-liwei#	The first Chinese person in space, in 2003, aboard Shenzhou 5.
-@astronaut:wang-yaping#	She taught physics live from space to millions of students.
-@astronaut:cristoforetti#	The first European woman to command the ISS. She drank the first espresso in space there.
-@astronaut:gerst#	He spent 362 days in space and commanded the ISS in 2018.
-@astronaut:peake#	He ran the London Marathon on the ISS treadmill.
-@astronaut:pesquet#	The French astronaut who has spent the most time in space. He commanded the ISS in 2021.
-@astronaut:koch#	328 days in a row in space, and the first all-female spacewalk.
-@astronaut:hurley#	He piloted the last shuttle flight in 2011, then the first crewed flight of Crew Dragon.
-@astronaut:isaacman#	He led the first all-civilian crew, then the first private spacewalk.
 @sky:alpenglow	Alpenglow
 @sky:alpenglow#	At sunrise or sunset, the peaks light up in pink and red.
 @sky:analemma	Analemma
@@ -3062,55 +3010,6 @@ ESA / Japon	ESA / Japan
 1,8 kg	1.8 kg
 240 kg	240 kg
 3 900 kg	3,900 kg
-1 h 48	1 h 48
-25 h 18	25 h 18
-9 jours	9 days
-1962	1962
-1963	1963
-3 jours	3 days
-1965	1965
-7 jours	7 days
-4 jours	4 days
-12 jours	12 days
-11 jours	11 days
-30 jours	30 days
-20 jours	20 days
-6 jours	6 days
-49 jours	49 days
-70 jours	70 days
-35 jours	35 days
-1972	1972
-24 jours	24 days
-13 jours	13 days
-1982	1982
-43 jours	43 days
-1983	1983
-14 jours	14 days
-29 jours	29 days
-50 jours	50 days
-53 jours	53 days
-1984	1984
-8 jours	8 days
-1988	1988
-679 jours	679 days
-803 jours	803 days
-1992	1992
-38 jours	38 days
-166 jours	166 days
-26 jours	26 days
-505 jours	505 days
-520 jours	520 days
-2001	2001
-695 jours	695 days
-21 h 22	21 h 22
-197 jours	197 days
-200 jours	200 days
-362 jours	362 days
-2015	2015
-186 jours	186 days
-396 jours	396 days
-329 jours	329 days
-92 jours	92 days
 365 jours	365 days
 42°	42°
 100 – 300 km	100 – 300 km
@@ -3211,6 +3110,7 @@ Petit Lion	Leo Minor
 13,8 milliards d'années	13.8 billion years
 -270 °C	-270 °C
 2,5 milliards d'a.-l.	2.5 billion ly
+1963	1963
 environ 11 000 ans	about 11,000 years
 environ 100 000 ans	about 100,000 years
 Loup	Lupus

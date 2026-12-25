@@ -7,7 +7,7 @@ using UnityEngine.UI;
 // Piloté par OpeningScreen : Suspense (carte de dos) → retournement 3D → Impact → Release (la carte est rangée).
 // - Suspense : la couleur monte cran par cran, de Poussière à la rareté de la carte ; une étoile s'allume à chaque cran.
 //   Tout est pareil jusqu'au dernier cran, pour ne pas deviner où ça s'arrête.
-//   Hyper Supernova : on croit que c'est fini à 5 étoiles, le dos se fissure, puis la 6e étoile (bleue) arrive.
+//   Hyper Supernova : on croit que c'est fini à 5 étoiles, la lumière gagne le dos, puis la 6e étoile (bleue) arrive.
 // - Impact Nébuleuse : flash, onde de choc, nuages qui explosent derrière la carte, rayons qui tournent.
 // - Impact Supernova : énorme flash, 3 ondes de choc, ralenti d'un instant, braises ; la couronne (SupernovaFX) s'allume.
 // Prototype : scène Assets/Scenes/TestReveal.unity (RevealFXTest). Tous les réglages sont dans l'Inspector.
@@ -47,6 +47,7 @@ public class EpicReveal : MonoBehaviour
     [SerializeField] Image dim;                    // OpeningScreen/Dim
     [SerializeField] Image glow;                   // lueur derrière la carte
     [SerializeField] Image raysA, raysB;           // rayons qui tournent en sens inverse
+    [SerializeField] Sprite waveSprite;            // onde de choc de l'impact : trait fin (vide = anneau épais de Juice)
     [SerializeField] RectTransform cloudLayer;     // nuages de nébuleuse (créés à partir de cloudTemplate)
     [SerializeField] Image cloudTemplate;
     [SerializeField] float raysSpin = 22f;
@@ -60,7 +61,7 @@ public class EpicReveal : MonoBehaviour
     [SerializeField] Image[] stars = new Image[6];
     [SerializeField] Color starOff = new Color(0.17f, 0.18f, 0.23f);
     [SerializeField] float firstStep = 0.35f, stepTime = 0.33f, stepSlowdown = 0.11f;   // chaque cran est un peu plus long que le précédent
-    [SerializeField] float hyperDoubt = 1.1f;      // Hyper : on croit que c'est fini, la carte se fissure
+    [SerializeField] float hyperDoubt = 1.1f;      // Hyper : on croit que c'est fini, la lumière gagne la carte
     [SerializeField] float dimAmount = 0.85f;      // écran assombri
 
     [Header("L'explosion, selon la rareté")]
@@ -140,7 +141,7 @@ public class EpicReveal : MonoBehaviour
             yield return Tremble(cv, basePos, i == last ? stepTime : stepTime + stepSlowdown * i, i * 1.6f);
         }
         cv.rt.anchoredPosition = basePos;
-        studio.SetSupernovaCracks(false);
+        studio.SetSupernovaBack(false);
         frame.gameObject.SetActive(false);   // sinon on le voit quand la carte tourne
     }
 
@@ -181,7 +182,7 @@ public class EpicReveal : MonoBehaviour
         }
     }
 
-    // Hyper : plus rien ne bouge... puis des fissures de lumière poussent sur le dos
+    // Hyper : plus rien ne bouge... puis une étoile s'allume au centre du dos et gagne toute la carte
     IEnumerator Doubt(CardView cv, Vector2 basePos, Card3DStudio studio)
     {
         for (float u = 0f; u < hyperDoubt && !hurry; u += Time.deltaTime)
@@ -189,9 +190,8 @@ public class EpicReveal : MonoBehaviour
             float k = Mathf.Clamp01((u / hyperDoubt - 0.3f) / 0.7f);
             if (k > 0f)
             {
-                studio.SetSupernovaCracks(true, k * 1.05f, 0.5f + 0.5f * k);
+                studio.SetSupernovaBack(true, k * 1.05f, 0.5f + 0.5f * k);
                 Juice.Shake(Time.deltaTime * 2.5f * k);
-                if (Random.value < 0.08f) Sfx.Zap();
             }
             cv.rt.anchoredPosition = basePos + Random.insideUnitCircle * (14f * k * k);
             yield return null;
@@ -223,7 +223,7 @@ public class EpicReveal : MonoBehaviour
         if (t.slowMoTime > 0f) Juice.SlowMo(t.slowMoScale, t.slowMoTime);
         Tween.Scale(cv.rt, 1f, 0.5f, Ease.OutBack);
         for (int i = 0; i < t.shockwaves; i++)
-            Juice.Ring(pos, i == 0 ? Color.white : Color.Lerp(tint, Color.white, 0.3f), t.shockwaveSize * (1f - 0.15f * i), 0.7f + 0.15f * i, i * t.shockwaveDelay);
+            Juice.Ring(pos, i == 0 ? Color.white : Color.Lerp(tint, Color.white, 0.3f), t.shockwaveSize * (1f - 0.15f * i), 0.7f + 0.15f * i, i * t.shockwaveDelay, waveSprite);
         Juice.Burst(pos, tint, t.sparks, t.sparkSpeed, 1.2f, t.sparkSize, -500f);
         Juice.Burst(pos, Color.white, t.sparks / 4, t.sparkSpeed * 1.2f, 0.9f, t.sparkSize * 0.8f, -300f);
         for (int i = 0; i < t.clouds; i++) SpawnCloud(t);

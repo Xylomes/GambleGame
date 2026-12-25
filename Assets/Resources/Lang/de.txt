@@ -523,14 +523,10 @@ PLUTON	PLUTO
 18 février 1930 : découverte de Pluton	18. Februar 1930: Entdeckung des Pluto
 URANUS	URANUS
 13 mars 1781 : découverte d'Uranus	13. März 1781: Entdeckung des Uranus
-GAGARINE	GAGARIN
-12 avril 1961 : premier humain dans l'espace	12. April 1961: erster Mensch im All
 Lyrides	Lyriden
 HUBBLE	HUBBLE
 24 avril 1990 : lancement du télescope Hubble	24. April 1990: Start des Hubble-Teleskops
 Êta aquarides	Eta-Aquariiden
-TERECHKOVA	TERESCHKOWA
-16 juin 1963 : première femme dans l'espace	16. Juni 1963: erste Frau im All
 APOLLO 11	APOLLO 11
 20 juillet 1969 : premiers pas sur la Lune	20. Juli 1969: erste Schritte auf dem Mond
 Perséides	Perseiden
@@ -638,7 +634,6 @@ Amas de la Vierge	Virgo-Haufen
 Nuage d'Orion	Orionwolke
 Halo galactique	Galaktischer Halo
 Disque de poussière	Staubscheibe
-Engins et astronautes	Raumfahrzeuge und Astronauten
 Planètes, lunes, astéroïdes et comètes	Planeten, Monde, Asteroiden und Kometen
 Nébuleuses et étoiles	Nebel und Sterne
 Constellations et étoiles	Sternbilder und Sterne
@@ -719,6 +714,12 @@ L'anneau a pris ta couleur : tu as plus de points que l'adversaire ici.	Der Ring
 Ton Explosion	Deine Explosion
 Une fois par partie : touche une de tes cartes posées, puis ce bouton. Ses points doublent.\n\nMais tu ne pourras plus rien poser sur ce lieu.	Einmal pro Partie: Tippe auf eine deiner gelegten Karten, dann auf diesen Knopf. Ihre Punkte verdoppeln sich!\n\nAber du kannst an diesem Ort nichts mehr ablegen.
 Pas besoin de gagner partout : 2 lieux suffisent. Abandonne celui où tu es trop loin derrière.\n\nPour revoir les règles et les pouvoirs, touche ce « ? ».	Du musst nicht überall gewinnen: 2 Orte reichen. Gib den auf, an dem du zu weit zurückliegst.\n\nUm Regeln und Kräfte noch einmal zu sehen, tippe auf dieses „?“.
+Nouvelles Supernova	Neue Supernovas
+Leurs éclairs sont remplacés par un nuage de gaz doré, comme les restes d'une vraie étoile explosée. En bleu pour les Hyper.	Statt Blitzen umgibt sie jetzt eine goldene Gaswolke, wie die Reste eines echten explodierten Sterns. In Blau bei den Hypers.
+Astronautes retirés	Astronauten entfernt
+L'album et son booster ne sont plus dans le jeu. Tes cartes restent gardées dans ta partie, mais elles sont cachées.	Das Album und sein Booster sind nicht mehr im Spiel. Deine Karten bleiben in deinem Spielstand, sind aber versteckt.
+Aide du combat	Kampfhilfe
+Le bouton « ? » explique maintenant tous les pouvoirs, avec Éphémère, Horizon et Appétit.	Der Knopf „?“ erklärt jetzt alle Kräfte, auch Flüchtig, Horizont und Appetit.
 Le combat a été refait	Die Kämpfe wurden neu gemacht
 Un nouvel écran, un pouvoir pour chaque type de carte, et une Explosion par partie. Le tuto t'explique tout.	Ein neuer Bildschirm, eine Kraft für jeden Kartentyp und eine Explosion pro Partie. Das Tutorial erklärt dir alles.
 Couleurs	Farben
@@ -1683,59 +1684,6 @@ Il suffit de 10 cartes différentes pour jouer, au lieu de 50. Tes niveaux déj�
 @explo:ingenuity#	Der erste Hubschrauber, der auf einem anderen Planeten flog.
 @explo:zhurong#	Der erste chinesische Rover auf dem Mars, 2021.
 @explo:chandrayaan-3#	2023 landete Indien nahe dem Südpol des Mondes: eine Premiere.
-@astronaut:gagarin	Juri Gagarin
-@astronaut:gagarin#	Am 12. April 1961 war er der erste Mensch im All: 108 Minuten um die Erde.
-@astronaut:titov	German Titow
-@astronaut:titov#	Als zweiter Mensch in der Umlaufbahn schlief er als Erster im All ... und wurde als Erster raumkrank.
-@astronaut:shepard#	Der erste Amerikaner im All, später spielte er auf dem Mond Golf.
-@astronaut:glenn#	1962 der erste Amerikaner in der Umlaufbahn, mit 77 Jahren flog er noch einmal ins All.
-@astronaut:tereshkova	Walentina Tereschkowa
-@astronaut:tereshkova#	1963 war sie die erste Frau im All, drei Tage lang allein an Bord.
-@astronaut:leonov	Alexei Leonow
-@astronaut:leonov#	1965 schwebte er als Erster im freien All. Sein aufgeblähter Anzug hinderte ihn fast an der Rückkehr.
-@astronaut:ed-white#	Der erste Amerikaner, der ins freie All ausstieg. Er wollte nicht wieder hinein.
-@astronaut:armstrong#	„Ein kleiner Schritt für einen Menschen ...“ Der Erste auf dem Mond, im Juli 1969.
-@astronaut:aldrin#	Der zweite Mensch auf dem Mond, wenige Minuten nach Neil Armstrong.
-@astronaut:collins#	Während die anderen über den Mond liefen, umkreiste er ihn allein, einsamer als jeder Mensch zuvor.
-@astronaut:lovell#	Kommandant von Apollo 13: Nach der Explosion eines Tanks brachte er seine Crew lebend zurück.
-@astronaut:borman#	Kommandant von Apollo 8, dem ersten bemannten Flug um den Mond.
-@astronaut:anders#	Er machte an Weihnachten 1968 aus der Mondumlaufbahn das Foto „Erdaufgang“.
-@astronaut:conrad#	Der dritte Mensch auf dem Mond scherzte beim Sprung von der Leiter über seine Größe.
-@astronaut:bean#	Der vierte Mensch auf dem Mond wurde Maler und mischte Mondstaub in seine Bilder.
-@astronaut:young#	Er lief auf dem Mond und kommandierte dann den allerersten Flug des Space Shuttles.
-@astronaut:duke#	Mit 36 der Jüngste auf dem Mond. Er ließ dort ein Foto seiner Familie zurück.
-@astronaut:cernan#	Der letzte Mensch, der auf dem Mond lief, im Dezember 1972.
-@astronaut:schmitt#	Der einzige Geologe, der auf dem Mond lief. Er wusste, welche Steine er sammeln musste.
-@astronaut:savitskaya	Swetlana Sawizkaja
-@astronaut:savitskaya#	Die erste Frau, die ins freie All ausstieg, 1984.
-@astronaut:chretien#	Der erste Franzose im All, 1982 an Bord einer sowjetischen Station.
-@astronaut:sally-ride#	Die erste Amerikanerin im All, 1983 an Bord der Raumfähre Challenger.
-@astronaut:bluford#	Der erste Afroamerikaner im All, 1983.
-@astronaut:merbold#	Der erste Astronaut der Europäischen Weltraumorganisation, 1983.
-@astronaut:musgrave#	Er flog mit allen fünf Raumfähren und half, Hubble zu reparieren.
-@astronaut:mccandless#	1984 entfernte er sich ohne jedes Seil vom Shuttle, in einem Sessel mit Düsenantrieb.
-@astronaut:sharma#	Der erste Inder im All. Von oben, sagte er, sei Indien „das schönste Land der Welt“.
-@astronaut:polyakov	Waleri Poljakow
-@astronaut:polyakov#	Der absolute Rekord: 437 Tage am Stück im All, an Bord der Station Mir.
-@astronaut:krikalev	Sergei Krikaljow
-@astronaut:krikalev#	1991 startete er in der UdSSR und kehrte in ein anderes Land zurück: Russland.
-@astronaut:jemison#	Die erste Afroamerikanerin im All, 1992. Sie ist auch Ärztin und Tänzerin.
-@astronaut:eileen-collins#	Die erste Frau, die ein Space Shuttle flog und später kommandierte.
-@astronaut:hadfield#	Er sang und spielte Gitarre auf der ISS, in einem millionenfach gesehenen Video.
-@astronaut:haignere#	Die erste Französin im All, 1996. Sie ist auch Ärztin.
-@astronaut:wakata#	2014 der erste Japaner als Kommandant der Internationalen Raumstation.
-@astronaut:scott-kelly#	Fast ein Jahr auf der ISS, während sein Zwillingsbruder zum Vergleich auf der Erde blieb.
-@astronaut:tito#	Der erste Weltraumtourist, 2001. Sein Ticket kostete 20 Millionen Dollar.
-@astronaut:whitson#	Insgesamt fast 700 Tage im All: der amerikanische Rekord.
-@astronaut:yang-liwei#	Der erste Chinese im All, 2003 an Bord von Shenzhou 5.
-@astronaut:wang-yaping#	Sie gab Millionen Schülern live aus dem All Physikunterricht.
-@astronaut:cristoforetti#	Die erste Europäerin als Kommandantin der ISS. Dort trank sie den ersten Espresso im All.
-@astronaut:gerst#	Er verbrachte 362 Tage im All und kommandierte 2018 die ISS.
-@astronaut:peake#	Er lief den London-Marathon auf dem Laufband der ISS.
-@astronaut:pesquet#	Kein Franzose war länger im All. 2021 kommandierte er die ISS.
-@astronaut:koch#	328 Tage am Stück im All und der erste Außeneinsatz nur mit Frauen.
-@astronaut:hurley#	Er steuerte 2011 den letzten Shuttle-Flug und dann den ersten bemannten Flug von Crew Dragon.
-@astronaut:isaacman#	Er leitete die erste rein zivile Crew und dann den ersten privaten Weltraumausstieg.
 @sky:alpenglow	Alpenglühen
 @sky:alpenglow#	Bei Sonnenauf- oder -untergang leuchten die Gipfel rosa und rot.
 @sky:analemma	Analemma
@@ -3076,55 +3024,6 @@ ESA / Japon	ESA / Japan
 1,8 kg	1,8 kg
 240 kg	240 kg
 3 900 kg	3.900 kg
-1 h 48	1 h 48
-25 h 18	25 h 18
-9 jours	9 Tage
-1962	1962
-1963	1963
-3 jours	3 Tage
-1965	1965
-7 jours	7 Tage
-4 jours	4 Tage
-12 jours	12 Tage
-11 jours	11 Tage
-30 jours	30 Tage
-20 jours	20 Tage
-6 jours	6 Tage
-49 jours	49 Tage
-70 jours	70 Tage
-35 jours	35 Tage
-1972	1972
-24 jours	24 Tage
-13 jours	13 Tage
-1982	1982
-43 jours	43 Tage
-1983	1983
-14 jours	14 Tage
-29 jours	29 Tage
-50 jours	50 Tage
-53 jours	53 Tage
-1984	1984
-8 jours	8 Tage
-1988	1988
-679 jours	679 Tage
-803 jours	803 Tage
-1992	1992
-38 jours	38 Tage
-166 jours	166 Tage
-26 jours	26 Tage
-505 jours	505 Tage
-520 jours	520 Tage
-2001	2001
-695 jours	695 Tage
-21 h 22	21 h 22
-197 jours	197 Tage
-200 jours	200 Tage
-362 jours	362 Tage
-2015	2015
-186 jours	186 Tage
-396 jours	396 Tage
-329 jours	329 Tage
-92 jours	92 Tage
 365 jours	365 Tage
 42°	42°
 100 – 300 km	100 – 300 km
@@ -3225,6 +3124,7 @@ Petit Lion	Kleiner Löwe
 13,8 milliards d'années	13,8 Mrd. Jahre
 -270 °C	-270 °C
 2,5 milliards d'a.-l.	2,5 Mrd. Lj.
+1963	1963
 environ 11 000 ans	etwa 11.000 Jahre
 environ 100 000 ans	etwa 100.000 Jahre
 Loup	Wolf

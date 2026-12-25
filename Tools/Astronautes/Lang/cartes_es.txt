@@ -1,0 +1,46 @@
+astronaut:gagarin|Yuri Gagarin|El 12 de abril de 1961 fue el primer humano en el espacio: 108 minutos alrededor de la Tierra.
+astronaut:titov|Guerman Titov|Segundo hombre en órbita, fue el primero en dormir en el espacio... y en marearse en él.
+astronaut:shepard||El primer estadounidense en el espacio; más tarde jugó al golf en la Luna.
+astronaut:glenn||Primer estadounidense en órbita en 1962, volvió al espacio con 77 años.
+astronaut:tereshkova|Valentina Tereshkova|En 1963 fue la primera mujer en el espacio, sola a bordo durante tres días.
+astronaut:leonov|Alexéi Leónov|El primero en flotar en el vacío, en 1965. Su traje, hinchado, casi le impidió volver a entrar.
+astronaut:ed-white||El primer estadounidense en salir al espacio. No quería volver a entrar.
+astronaut:armstrong||«Un pequeño paso para el hombre...» El primero en caminar sobre la Luna, en julio de 1969.
+astronaut:aldrin||El segundo hombre en la Luna, unos minutos después de Neil Armstrong.
+astronaut:collins||Mientras los otros caminaban por la Luna, él giraba a su alrededor, más solo que ningún humano antes.
+astronaut:lovell||Comandante del Apolo 13: devolvió a su tripulación con vida tras la explosión de un tanque.
+astronaut:borman||Comandante del Apolo 8, el primer vuelo tripulado alrededor de la Luna.
+astronaut:anders||Tomó la foto «Salida de la Tierra» desde la órbita lunar en la Navidad de 1968.
+astronaut:conrad||Tercer hombre en la Luna, bromeó sobre su estatura al saltar de la escalerilla.
+astronaut:bean||Cuarto hombre en la Luna, se hizo pintor y ponía polvo lunar en sus cuadros.
+astronaut:young||Caminó sobre la Luna y luego comandó el primer vuelo del transbordador espacial.
+astronaut:duke||El más joven en caminar sobre la Luna, con 36 años. Dejó allí una foto de su familia.
+astronaut:cernan||El último hombre que caminó sobre la Luna, en diciembre de 1972.
+astronaut:schmitt||El único geólogo que caminó sobre la Luna. Sabía qué rocas recoger.
+astronaut:savitskaya|Svetlana Savítskaya|La primera mujer que salió al espacio exterior, en 1984.
+astronaut:chretien||El primer francés en el espacio, en 1982, a bordo de una estación soviética.
+astronaut:sally-ride||La primera estadounidense en el espacio, en 1983, a bordo del transbordador Challenger.
+astronaut:bluford||El primer afroamericano en el espacio, en 1983.
+astronaut:merbold||El primer astronauta de la Agencia Espacial Europea, en 1983.
+astronaut:musgrave||Voló en los cinco transbordadores espaciales y ayudó a reparar el Hubble.
+astronaut:mccandless||En 1984 se alejó del transbordador sin ningún cable, en un sillón a propulsión.
+astronaut:sharma||El primer indio en el espacio. Vista desde arriba, dijo que la India era «la mejor del mundo».
+astronaut:polyakov|Valeri Poliakov|El récord absoluto: 437 días seguidos en el espacio, a bordo de la estación Mir.
+astronaut:krikalev|Serguéi Krikaliov|Salió de la URSS en 1991 y volvió a la Tierra en otro país: Rusia.
+astronaut:jemison||La primera afroamericana en el espacio, en 1992. También es médica y bailarina.
+astronaut:eileen-collins||La primera mujer que pilotó, y luego comandó, un transbordador espacial.
+astronaut:hadfield||Cantó y tocó la guitarra en la ISS en un vídeo visto millones de veces.
+astronaut:haignere||La primera francesa en el espacio, en 1996. También es médica.
+astronaut:wakata||El primer japonés que comandó la Estación Espacial Internacional, en 2014.
+astronaut:scott-kelly||Casi un año en la ISS mientras su hermano gemelo se quedaba en la Tierra, para comparar.
+astronaut:tito||El primer turista espacial, en 2001. Su billete costó 20 millones de dólares.
+astronaut:whitson||Casi 700 días en el espacio en total: el récord para una persona estadounidense.
+astronaut:yang-liwei||El primer chino en el espacio, en 2003, a bordo de la Shenzhou 5.
+astronaut:wang-yaping||Dio una clase de física en directo desde el espacio a millones de alumnos.
+astronaut:cristoforetti||La primera europea que comandó la ISS. Allí bebió el primer espresso del espacio.
+astronaut:gerst||Pasó 362 días en el espacio y comandó la ISS en 2018.
+astronaut:peake||Corrió el maratón de Londres en la cinta de correr de la ISS.
+astronaut:pesquet||El francés que más tiempo ha pasado en el espacio. Comandó la ISS en 2021.
+astronaut:koch||328 días seguidos en el espacio y la primera caminata espacial solo de mujeres.
+astronaut:hurley||Pilotó el último vuelo del transbordador en 2011 y luego el primer vuelo tripulado de Crew Dragon.
+astronaut:isaacman||Dirigió la primera tripulación totalmente civil y luego la primera caminata espacial privada.

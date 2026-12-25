@@ -1,6 +1,7 @@
 using UnityEngine;
 
 // Effets spéciaux autour d'une carte Supernova en 3D (Card3DStudio/Stage3D/SupernovaFX dans la scène Main).
+// - nébuleuse : filaments de gaz doré autour de la carte (suite de ceux du dos, SupernovaBack) ;
 // - couronne solaire : 2 couches de rayons qui tournent en sens inverse et "respirent" ;
 // - halo derrière la carte ;
 // - braises qui montent derrière la carte ;
@@ -8,7 +9,7 @@ using UnityEngine;
 // - tranche qui pulse ;
 // - explosion d'étincelles à chaque retournement.
 // Hyper Supernova : tout passe en bleu-blanc, couronne plus grande, 2,5× plus de braises,
-// anneau en orbite (passe devant puis derrière la carte) et éclairs qui jaillissent du bord.
+// et anneau en orbite (passe devant puis derrière la carte).
 // hyperBlend (0 = Supernova, 1 = Hyper) permet de montrer la transformation dans le booster.
 // Tout est éteint pour les autres raretés. Piloté par Card3DStudio (jeu) ou Card3DTest (scène de test).
 public class SupernovaFX : MonoBehaviour
@@ -26,6 +27,10 @@ public class SupernovaFX : MonoBehaviour
     [SerializeField] Color coronaColorA = new Color(1f, 0.28f, 0.05f);   // rayons du fond : orange-rouge
     [SerializeField] Color coronaColorB = new Color(1f, 0.5f, 0.1f);     // rayons du dessus : orange
     [SerializeField] Color haloColor = new Color(0.9f, 0.22f, 0.04f);
+
+    [Header("Nébuleuse autour de la carte (shader CielProfond/Supernova Sky)")]
+    [SerializeField] Renderer skyRenderer;
+    [SerializeField] Color skyColor = new Color(1.4f, 0.9f, 0.38f), hyperSky = new Color(0.6f, 1.05f, 1.9f);
 
     [Header("Particules")]
     [SerializeField] ParticleSystem embers;
@@ -54,13 +59,9 @@ public class SupernovaFX : MonoBehaviour
     [SerializeField] Renderer ringRenderer;
     [SerializeField] Color ringColor = new Color(0.5f, 0.8f, 1.8f);
     [SerializeField] float ringSpin = 30f, ringTilt = 62f, ringScale = 10f;
-    [SerializeField] LineRenderer[] bolts;             // éclairs qui jaillissent du bord de la carte
-    [SerializeField] Color boltColor = new Color(0.7f, 0.9f, 3f);
-    [SerializeField] Vector2 boltInterval = new Vector2(0.15f, 0.9f);
-    [SerializeField] float boltLife = 0.14f;
 
     [System.NonSerialized] public float hyperBlend;    // 0 = Supernova, 1 = Hyper
-    [System.NonSerialized] public float charge;        // 0..1 : la couronne gonfle, les éclairs s'accélèrent (transformation)
+    [System.NonSerialized] public float charge;        // 0..1 : la couronne gonfle (transformation)
     [System.NonSerialized] public float ringGrow = 1f; // apparition de l'anneau (0..1)
 
     MaterialPropertyBlock block;
@@ -69,9 +70,6 @@ public class SupernovaFX : MonoBehaviour
     ParticleSystem.MinMaxGradient emberStart, burstStart;
     float emberRate;
     bool emberCol;
-    float[] boltTimers;
-    Vector2[] boltDir;
-    readonly Vector3[] boltPts = new Vector3[10];
 
     void Awake()
     {
@@ -86,10 +84,6 @@ public class SupernovaFX : MonoBehaviour
         var fb = flipBurst.main; burstStart = fb.startColor;
         emberRate = embers.emission.rateOverTimeMultiplier;
         emberCol = embers.colorOverLifetime.enabled;
-        if (bolts == null) bolts = new LineRenderer[0];
-        boltTimers = new float[bolts.Length];
-        boltDir = new Vector2[bolts.Length];
-        foreach (var b in bolts) b.enabled = false;
         if (ring != null) ring.gameObject.SetActive(false);
     }
 
@@ -125,6 +119,7 @@ public class SupernovaFX : MonoBehaviour
         coronaA.gameObject.SetActive(active);
         coronaB.gameObject.SetActive(active);
         haloRenderer.gameObject.SetActive(active);
+        if (skyRenderer != null) skyRenderer.gameObject.SetActive(active);
         sweepLight.enabled = active;
         charge = 0f;
         ringGrow = 1f;
@@ -135,7 +130,6 @@ public class SupernovaFX : MonoBehaviour
         {
             embers.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
             flipBurst.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
-            foreach (var b in bolts) b.enabled = false;
             if (ring != null) ring.gameObject.SetActive(false);
         }
     }
@@ -181,6 +175,8 @@ public class SupernovaFX : MonoBehaviour
         SetColor(coronaBRenderer, Color.Lerp(coronaColorB * coronaIntensity * wB, hyperCoronaB * hyperIntensity * boost * wB, h));
         SetColor(haloRenderer, Color.Lerp(haloColor * (0.9f + 0.25f * Mathf.Sin(t * 1.3f)), hyperHalo * boost * (1.1f + 0.3f * Mathf.Sin(t * 1.6f)), h));
 
+        if (skyRenderer != null) SetColor(skyRenderer, Color.Lerp(skyColor, hyperSky * boost, h));
+
         // Lumière qui tourne devant la carte
         float a = t * sweepSpeed;
         sweepLight.transform.localPosition = new Vector3(Mathf.Cos(a) * sweepRadius, Mathf.Sin(a * 1.3f) * sweepRadius * 0.8f, -3f);
@@ -199,7 +195,6 @@ public class SupernovaFX : MonoBehaviour
         }
 
         UpdateRing(t, h, boost);
-        UpdateBolts(Time.deltaTime, h);
     }
 
     // Anneau en orbite : penché, il passe devant puis derrière la carte
@@ -212,42 +207,6 @@ public class SupernovaFX : MonoBehaviour
         ring.localRotation = Quaternion.Euler(ringTilt + 6f * Mathf.Sin(t * 0.7f), 18f * Mathf.Sin(t * 0.45f), t * ringSpin);
         ring.localScale = Vector3.one * ringScale * ringGrow * (1f + 0.03f * Mathf.Sin(t * 2.2f) + charge * 0.15f);
         SetColor(ringRenderer, ringColor * boost * h * (0.8f + 0.2f * Mathf.Sin(t * 4.1f)));
-    }
-
-    // Éclairs : petits arcs électriques qui jaillissent du bord de la carte, au hasard (plus nombreux avec hyperBlend)
-    void UpdateBolts(float dt, float h)
-    {
-        for (int i = 0; i < bolts.Length; i++)
-        {
-            var b = bolts[i];
-            if (h <= 0.001f) { if (b.enabled) b.enabled = false; continue; }
-            boltTimers[i] -= dt * (1f + charge * 4f) * h;
-            if (b.enabled && boltTimers[i] < 0f) { b.enabled = false; boltTimers[i] = Random.Range(boltInterval.x, boltInterval.y); }
-            else if (!b.enabled && boltTimers[i] < 0f) { MakeBolt(i, true); b.enabled = true; boltTimers[i] = boltLife; }
-            else if (b.enabled && Random.value < 0.35f) MakeBolt(i, false);   // l'éclair crépite (même direction, autre forme)
-        }
-    }
-
-    void MakeBolt(int id, bool newDirection)
-    {
-        var b = bolts[id];
-        if (newDirection) boltDir[id] = new Vector2(Random.Range(0f, Mathf.PI * 2f), Random.Range(1.2f, 2.8f));
-        float a = boltDir[id].x, len = boltDir[id].y;
-        Vector2 dir = new Vector2(Mathf.Cos(a), Mathf.Sin(a));
-        // départ sur le bord de la carte (5 × 7)
-        Vector2 start = dir * Mathf.Min(2.4f / Mathf.Max(0.01f, Mathf.Abs(dir.x)), 3.4f / Mathf.Max(0.01f, Mathf.Abs(dir.y)));
-        Vector2 side = new Vector2(-dir.y, dir.x);
-        b.positionCount = boltPts.Length;
-        for (int p = 0; p < boltPts.Length; p++)
-        {
-            float u = p / (float)(boltPts.Length - 1);
-            float jitter = p == 0 ? 0f : Random.Range(-0.35f, 0.35f) * (1f - u * 0.5f);
-            Vector2 q = start + dir * (len * u) + side * jitter;
-            boltPts[p] = new Vector3(q.x, q.y, 0.25f);
-        }
-        b.SetPositions(boltPts);
-        b.widthMultiplier = Random.Range(0.06f, 0.12f) * (1f + charge);
-        SetColor(b, boltColor * Random.Range(0.7f, 1.3f));
     }
 
     void SetColor(Renderer r, Color c)

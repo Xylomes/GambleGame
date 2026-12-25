@@ -48,8 +48,8 @@ public class Card3DStudio : MonoBehaviour
         SetCameras(true);
     }
 
-    // Éclairs orange sur le dos d'une Supernova (vue détaillée, révélation épique ; Show les enlève)
-    public void SetSupernovaCracks(bool on, float progress = 1.05f, float light = 1f) => backView.SetSupernovaCracks(on, progress, light);
+    // Supernova qui explose sur le dos (vue détaillée, révélation épique ; Show les enlève)
+    public void SetSupernovaBack(bool on, float progress = 1.05f, float light = 1f) => backView.SetSupernovaBack(on, progress, light);
 
     // Couronne, braises… éteintes pendant l'anticipation de la révélation épique, rallumées à l'impact
     public void SetFxEnabled(bool on)

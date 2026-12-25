@@ -40,7 +40,7 @@ public class ConquestTile : MonoBehaviour
         }
         Card = c;
         border.color = selected ? Color.white : hide ? Gui.Mute : c.card.Color;
-        Crop(def.ratio, def.kind == 7 ? 0.72f : 0.5f);   // astronautes : garder le visage
+        Crop(def.ratio, 0.5f);
         bool inHand = cost >= 0;
         var p = powerBadge.rectTransform;   // à droite dans la main (le prix est à gauche), à gauche sur un lieu
         p.anchorMin = p.anchorMax = new Vector2(inHand ? 1f : 0f, 1f);

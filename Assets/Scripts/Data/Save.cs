@@ -19,7 +19,7 @@ public class SaveData
     // Les trois tableaux vont ensemble : keys[i] est l'identifiant stable de la carte (ex. "planet:mars").
     // Pendant la partie, counts[id] et prismCounts[id] suivent l'ordre de CardDatabase.All ;
     // au chargement, on les remet dans cet ordre grâce aux clés (ajouter des cartes ne décale donc rien).
-    // Après les cartes du jeu : celles que cette version ne connaît pas (astronautes dans la version publique), gardées telles quelles.
+    // Après les cartes du jeu : celles que cette version ne connaît pas (ex. les astronautes, retirés le 25/12/2026), gardées telles quelles.
     public string[] keys = new string[0];
     public int[] counts = new int[0];       // exemplaires normaux de chaque carte
     public int[] prismCounts = new int[0];  // exemplaires prismatiques
@@ -77,6 +77,7 @@ public static class Save
         if (data.zones == null) data.zones = new List<ZoneProgress>();
         if (data.titles == null) data.titles = new List<string>();
         if (data.specialPacks == null) data.specialPacks = new List<string>();
+        data.specialPacks = data.specialPacks.ConvertAll(Booster.Known);
         if (data.albumTiers == null) data.albumTiers = new List<ZoneProgress>();
 
         // Remet les exemplaires dans l'ordre actuel des cartes, grâce aux clés
@@ -191,10 +192,11 @@ public static class Save
     }
 
     // Cartes différentes d'une partie lue dans un code (ses tableaux suivent ses propres clés)
+    // (sans les cartes cachées, qui ne sont plus dans le jeu : les astronautes)
     public static int CountCards(SaveData d)
     {
         int n = 0;
-        for (int i = 0; i < d.keys.Length; i++) if (At(d.counts, i) + At(d.prismCounts, i) + At(d.hyperCounts, i) > 0) n++;
+        for (int i = 0; i < d.keys.Length; i++) if (CardDatabase.ByKey(d.keys[i]) != null && At(d.counts, i) + At(d.prismCounts, i) + At(d.hyperCounts, i) > 0) n++;
         return n;
     }
 

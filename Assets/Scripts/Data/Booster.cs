@@ -36,6 +36,10 @@ public static class Booster
         EventCard(special) != null ? Lang.F("BOOSTER ÉVÉNEMENT\nCarte garantie : {0}", EventCard(special).name) :
         special == SpecialRare ? Lang.T("BOOSTER RARE") : SpecialSet(special) != null ? Lang.F("BOOSTER {0}", CardDatabase.SetUpper(SpecialSet(special))) : special;
 
+    // Booster gagné pour un album ou une carte qui n'est plus dans le jeu : devient un booster rare
+    public static string Known(string special) =>
+        (SpecialSet(special) != null && !CardDatabase.Sets.Contains(SpecialSet(special))) || (special.StartsWith(EventPrefix) && EventCard(special) == null) ? SpecialRare : special;
+
     // Ouvre le booster spécial n° index de la réserve (et le retire de la réserve)
     public static List<Pull> OpenSpecial(int index)
     {

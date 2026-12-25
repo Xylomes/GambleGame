@@ -30,6 +30,8 @@ public static class Daily
             int fight = Array.IndexOf(d.missions, WinBattles);
             if (fight >= 0 && !d.missionTaken[fight] && !CanTake(fight)) { d.missions[fight] = GetStellar; d.missionProgress[fight] = 0; }
         }
+        for (int i = 0; i < d.missions.Length; i++)   // mission du jour sur un type qui n'a plus de carte (astronautes)
+            if (d.missions[i] >= KindBase && !d.missionTaken[i] && !CanTake(i) && !HasKind(d.missions[i] - KindBase)) { d.missions[i] = KindBase + RandomKind(); d.missionProgress[i] = 0; }
         if (!IsNewDay(d.day, today)) return;
         d.streak = NextStreak(d.day, today, d.streak);
         d.day = today;
@@ -46,11 +48,13 @@ public static class Daily
         Save.Write();
     }
 
-    // Un type de carte qui existe dans cette version du jeu (pas d'astronautes dans la version publique)
+    static bool HasKind(int kind) => CardDatabase.All.Exists(c => c.kind == kind);
+
+    // Un type qui a des cartes (le 7, astronautes, n'en a plus)
     static int RandomKind()
     {
         int k;
-        do k = UnityEngine.Random.Range(1, CardDatabase.Kinds.Length); while (!CardDatabase.All.Exists(c => c.kind == k));
+        do k = UnityEngine.Random.Range(1, CardDatabase.Kinds.Length); while (!HasKind(k));
         return k;
     }
 

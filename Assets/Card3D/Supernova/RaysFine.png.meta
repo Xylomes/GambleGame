@@ -1,0 +1,1771 @@
+fileFormatVersion: 2
+guid: 5d9e8e3ff9ab8504d9756c868de9d445
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7480096247368861990
+    second: RaysFine_0
+  - first:
+      213: -8302265311865541176
+    second: RaysFine_1
+  - first:
+      213: -124543541658610680
+    second: RaysFine_2
+  - first:
+      213: -2560237249408229962
+    second: RaysFine_3
+  - first:
+      213: 3773368592441532984
+    second: RaysFine_4
+  - first:
+      213: -6319255165817445532
+    second: RaysFine_5
+  - first:
+      213: 3111602699382080497
+    second: RaysFine_6
+  - first:
+      213: 7678465597444249468
+    second: RaysFine_7
+  - first:
+      213: 768787991368086357
+    second: RaysFine_8
+  - first:
+      213: -9042926666482819857
+    second: RaysFine_9
+  - first:
+      213: 1222922367935206410
+    second: RaysFine_10
+  - first:
+      213: -1971626139736376574
+    second: RaysFine_11
+  - first:
+      213: 8821849854647827278
+    second: RaysFine_12
+  - first:
+      213: -5438855699278152545
+    second: RaysFine_13
+  - first:
+      213: 8463065984101714379
+    second: RaysFine_14
+  - first:
+      213: 660271855313712402
+    second: RaysFine_15
+  - first:
+      213: -4389392603141689181
+    second: RaysFine_16
+  - first:
+      213: -3755370224609080776
+    second: RaysFine_17
+  - first:
+      213: 6384195280114220405
+    second: RaysFine_18
+  - first:
+      213: 2468844393890453840
+    second: RaysFine_19
+  - first:
+      213: 7494699759491266396
+    second: RaysFine_20
+  - first:
+      213: 7635028405416046088
+    second: RaysFine_21
+  - first:
+      213: -1439195398275386845
+    second: RaysFine_22
+  - first:
+      213: -7367056492882104471
+    second: RaysFine_23
+  - first:
+      213: -7044285855770560374
+    second: RaysFine_24
+  - first:
+      213: -5872145872420291829
+    second: RaysFine_25
+  - first:
+      213: -744528950992961142
+    second: RaysFine_26
+  - first:
+      213: -3110500011288791475
+    second: RaysFine_27
+  - first:
+      213: -3927845910097588593
+    second: RaysFine_28
+  - first:
+      213: 4639020371682168800
+    second: RaysFine_29
+  - first:
+      213: 4456668703742808275
+    second: RaysFine_30
+  - first:
+      213: 8441152138605035065
+    second: RaysFine_31
+  - first:
+      213: 8380174420605014903
+    second: RaysFine_32
+  - first:
+      213: 3751772791020855097
+    second: RaysFine_33
+  - first:
+      213: -5565957162911633260
+    second: RaysFine_34
+  - first:
+      213: -6334990435242391083
+    second: RaysFine_35
+  - first:
+      213: 4076785598412644584
+    second: RaysFine_36
+  - first:
+      213: -2692130136491033492
+    second: RaysFine_37
+  - first:
+      213: -272065261466524313
+    second: RaysFine_38
+  - first:
+      213: -4512230711052263695
+    second: RaysFine_39
+  - first:
+      213: 6045404788202195639
+    second: RaysFine_40
+  - first:
+      213: -5165618617493869607
+    second: RaysFine_41
+  - first:
+      213: -5099993729247743809
+    second: RaysFine_42
+  - first:
+      213: 7851542095873599598
+    second: RaysFine_43
+  - first:
+      213: 7690974467492801008
+    second: RaysFine_44
+  - first:
+      213: 3193622008532134477
+    second: RaysFine_45
+  - first:
+      213: -4378839964004398407
+    second: RaysFine_46
+  - first:
+      213: -4420559772491299947
+    second: RaysFine_47
+  - first:
+      213: 4904598308747382892
+    second: RaysFine_48
+  - first:
+      213: -8408323325742730474
+    second: RaysFine_49
+  - first:
+      213: 5495134724530627664
+    second: RaysFine_50
+  - first:
+      213: 1361974636917136250
+    second: RaysFine_51
+  - first:
+      213: 1442190802198469094
+    second: RaysFine_52
+  - first:
+      213: -3209409218069023341
+    second: RaysFine_53
+  - first:
+      213: -4766929557545004546
+    second: RaysFine_54
+  - first:
+      213: 8866682198196206607
+    second: RaysFine_55
+  - first:
+      213: 1561917513080310377
+    second: RaysFine_56
+  - first:
+      213: 5106466875920421529
+    second: RaysFine_57
+  - first:
+      213: 2685421382756391578
+    second: RaysFine_58
+  - first:
+      213: 4740158692840127880
+    second: RaysFine_59
+  - first:
+      213: 1767265156731549501
+    second: RaysFine_60
+  - first:
+      213: -8800934412034427335
+    second: RaysFine_61
+  - first:
+      213: 1700853642314563914
+    second: RaysFine_62
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RaysFine_0
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 545
+        width: 342
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad6b8d1281c513890800000000000000
+      internalID: -7480096247368861990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_1
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 551
+        width: 337
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cde437afad68cc80800000000000000
+      internalID: -8302265311865541176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_2
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 535
+        width: 235
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8049e580f48854ef0800000000000000
+      internalID: -124543541658610680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_3
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 569
+        width: 243
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bd9c4059c5387cd0800000000000000
+      internalID: -2560237249408229962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_4
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 562
+        width: 203
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 832e71f1eb2bd5430800000000000000
+      internalID: 3773368592441532984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_5
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 557
+        width: 195
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463266458ee7d48a0800000000000000
+      internalID: -6319255165817445532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_6
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 540
+        width: 146
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3c0da4b22ae2b20800000000000000
+      internalID: 3111602699382080497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_7
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 583
+        width: 119
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c77d8b357c36f8a60800000000000000
+      internalID: 7678465597444249468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_8
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 576
+        width: 101
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 553b41dda984baa00800000000000000
+      internalID: 768787991368086357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_9
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 579
+        width: 98
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fec526abb12118280800000000000000
+      internalID: -9042926666482819857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_10
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 586
+        width: 67
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0458a01a61b8f010800000000000000
+      internalID: 1222922367935206410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_11
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 590
+        width: 82
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20b7327d87063a4e0800000000000000
+      internalID: -1971626139736376574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_12
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 588
+        width: 63
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b7d10e3b18d6a70800000000000000
+      internalID: 8821849854647827278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_13
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 593
+        width: 29
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9cbaebce8d4584b0800000000000000
+      internalID: -5438855699278152545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_14
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 593
+        width: 33
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc9031d5ca9d27570800000000000000
+      internalID: 8463065984101714379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_15
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 592
+        width: 38
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 215792f01c1c92900800000000000000
+      internalID: 660271855313712402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_16
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 589
+        width: 105
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a03306feaeb513c0800000000000000
+      internalID: -4389392603141689181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_17
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 585
+        width: 107
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ac8127dae32ebc0800000000000000
+      internalID: -3755370224609080776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_18
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 580
+        width: 196
+        height: 296
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57dfee748c7399850800000000000000
+      internalID: 6384195280114220405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_19
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 574
+        width: 141
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0591e8f45e8134220800000000000000
+      internalID: 2468844393890453840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_20
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 567
+        width: 289
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57beaef8b5820860800000000000000
+      internalID: 7494699759491266396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_21
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 562
+        width: 201
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e27d2f1e115f960800000000000000
+      internalID: 7635028405416046088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_22
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 558
+        width: 115
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3223b631963f60ce0800000000000000
+      internalID: -1439195398275386845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_23
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 552
+        width: 227
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96fe68de625f2c990800000000000000
+      internalID: -7367056492882104471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_24
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 546
+        width: 200
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a88bc7e165bad3e90800000000000000
+      internalID: -7044285855770560374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_25
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 540
+        width: 212
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0bbc15e072f18ea0800000000000000
+      internalID: -5872145872420291829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_26
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 516
+        width: 390
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a81021f1dd6eaa5f0800000000000000
+      internalID: -744528950992961142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_27
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 523
+        width: 385
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d46784948b845d4d0800000000000000
+      internalID: -3110500011288791475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_28
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 534
+        width: 132
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e892494fc7d79c0800000000000000
+      internalID: -3927845910097588593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_29
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 528
+        width: 150
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef8aef037c116040800000000000000
+      internalID: 4639020371682168800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_30
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 523
+        width: 225
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0d038d29449dd30800000000000000
+      internalID: 4456668703742808275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_31
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 515
+        width: 247
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ef49c952ff42570800000000000000
+      internalID: 8441152138605035065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_32
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 508
+        width: 374
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7731af74c3c5c4470800000000000000
+      internalID: 8380174420605014903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_33
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 511
+        width: 144
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f16c6c979f01430800000000000000
+      internalID: 3751772791020855097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_34
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 381
+        width: 355
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4907c95337fb1c2b0800000000000000
+      internalID: -5565957162911633260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_35
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 444
+        width: 242
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d941eb63c79518a0800000000000000
+      internalID: -6334990435242391083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_36
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 394
+        width: 221
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e060dae6e6a39830800000000000000
+      internalID: 4076785598412644584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_37
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 479
+        width: 170
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6cf35587e1a3aad0800000000000000
+      internalID: -2692130136491033492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_38
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 400
+        width: 202
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 765609e061e693cf0800000000000000
+      internalID: -272065261466524313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_39
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 440
+        width: 155
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe1f1b33165161c0800000000000000
+      internalID: -4512230711052263695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_40
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 435
+        width: 249
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bacc3cff9795e350800000000000000
+      internalID: 6045404788202195639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_41
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 440
+        width: 353
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9db222b6c390058b0800000000000000
+      internalID: -5165618617493869607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_42
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 482
+        width: 387
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb0f77369be2939b0800000000000000
+      internalID: -5099993729247743809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_43
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 342
+        width: 205
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e68629bdfe746fc60800000000000000
+      internalID: 7851542095873599598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_44
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 273
+        width: 166
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f9e1879784dbba60800000000000000
+      internalID: 7690974467492801008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_45
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 348
+        width: 123
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a6d65db46025c20800000000000000
+      internalID: 3193622008532134477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_46
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 255
+        width: 131
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bacb39b04c3b33c0800000000000000
+      internalID: -4378839964004398407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_47
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 250
+        width: 109
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 593464cde4407a2c0800000000000000
+      internalID: -4420559772491299947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_48
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 62
+        width: 111
+        height: 372
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c609ed61d22a01440800000000000000
+      internalID: 4904598308747382892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_49
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 278
+        width: 70
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61339740c72af4b80800000000000000
+      internalID: -8408323325742730474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_50
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 172
+        width: 54
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 054ef80eae3a24c40800000000000000
+      internalID: 5495134724530627664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_51
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 90
+        width: 34
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b998a57b4b6e210800000000000000
+      internalID: 1361974636917136250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_52
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 275
+        width: 28
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e9106fb4e0b30410800000000000000
+      internalID: 1442190802198469094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_53
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 272
+        width: 41
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395b1220253e573d0800000000000000
+      internalID: -3209409218069023341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_54
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 221
+        width: 66
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef1583dd2d678ddb0800000000000000
+      internalID: -4766929557545004546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_55
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 295
+        width: 59
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0cb3c74b78cc0b70800000000000000
+      internalID: 8866682198196206607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_56
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 222
+        width: 106
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a0d97e3bb0da510800000000000000
+      internalID: 1561917513080310377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_57
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 292
+        width: 100
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99219848190ddd640800000000000000
+      internalID: 5106466875920421529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_58
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 338
+        width: 105
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ade670588844520800000000000000
+      internalID: 2685421382756391578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_59
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 214
+        width: 274
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d37b9773d68c140800000000000000
+      internalID: 4740158692840127880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_60
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 328
+        width: 213
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d37b8e2fb46968810800000000000000
+      internalID: 1767265156731549501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_61
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 396
+        width: 137
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9363d2718ccccd580800000000000000
+      internalID: -8800934412034427335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaysFine_62
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 372
+        width: 226
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41c61d4065aa9710800000000000000
+      internalID: 1700853642314563914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RaysFine_0: -7480096247368861990
+      RaysFine_1: -8302265311865541176
+      RaysFine_10: 1222922367935206410
+      RaysFine_11: -1971626139736376574
+      RaysFine_12: 8821849854647827278
+      RaysFine_13: -5438855699278152545
+      RaysFine_14: 8463065984101714379
+      RaysFine_15: 660271855313712402
+      RaysFine_16: -4389392603141689181
+      RaysFine_17: -3755370224609080776
+      RaysFine_18: 6384195280114220405
+      RaysFine_19: 2468844393890453840
+      RaysFine_2: -124543541658610680
+      RaysFine_20: 7494699759491266396
+      RaysFine_21: 7635028405416046088
+      RaysFine_22: -1439195398275386845
+      RaysFine_23: -7367056492882104471
+      RaysFine_24: -7044285855770560374
+      RaysFine_25: -5872145872420291829
+      RaysFine_26: -744528950992961142
+      RaysFine_27: -3110500011288791475
+      RaysFine_28: -3927845910097588593
+      RaysFine_29: 4639020371682168800
+      RaysFine_3: -2560237249408229962
+      RaysFine_30: 4456668703742808275
+      RaysFine_31: 8441152138605035065
+      RaysFine_32: 8380174420605014903
+      RaysFine_33: 3751772791020855097
+      RaysFine_34: -5565957162911633260
+      RaysFine_35: -6334990435242391083
+      RaysFine_36: 4076785598412644584
+      RaysFine_37: -2692130136491033492
+      RaysFine_38: -272065261466524313
+      RaysFine_39: -4512230711052263695
+      RaysFine_4: 3773368592441532984
+      RaysFine_40: 6045404788202195639
+      RaysFine_41: -5165618617493869607
+      RaysFine_42: -5099993729247743809
+      RaysFine_43: 7851542095873599598
+      RaysFine_44: 7690974467492801008
+      RaysFine_45: 3193622008532134477
+      RaysFine_46: -4378839964004398407
+      RaysFine_47: -4420559772491299947
+      RaysFine_48: 4904598308747382892
+      RaysFine_49: -8408323325742730474
+      RaysFine_5: -6319255165817445532
+      RaysFine_50: 5495134724530627664
+      RaysFine_51: 1361974636917136250
+      RaysFine_52: 1442190802198469094
+      RaysFine_53: -3209409218069023341
+      RaysFine_54: -4766929557545004546
+      RaysFine_55: 8866682198196206607
+      RaysFine_56: 1561917513080310377
+      RaysFine_57: 5106466875920421529
+      RaysFine_58: 2685421382756391578
+      RaysFine_59: 4740158692840127880
+      RaysFine_6: 3111602699382080497
+      RaysFine_60: 1767265156731549501
+      RaysFine_61: -8800934412034427335
+      RaysFine_62: 1700853642314563914
+      RaysFine_7: 7678465597444249468
+      RaysFine_8: 768787991368086357
+      RaysFine_9: -9042926666482819857
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

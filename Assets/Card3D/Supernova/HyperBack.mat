@@ -7,8 +7,8 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: SupernovaCracks
-  m_Shader: {fileID: 4800000, guid: f3d7e718cdcf0ec45bb66f89a6a98651, type: 3}
+  m_Name: HyperBack
+  m_Shader: {fileID: 4800000, guid: 469ac805dfca55d40a7e388a82d24087, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -23,6 +23,10 @@ Material:
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
+    - _GasTex:
+        m_Texture: {fileID: 2800000, guid: 0283aeb80e711da4780cf89cd1a95b66, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _MainTex:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
@@ -30,18 +34,15 @@ Material:
     m_Ints: []
     m_Floats:
     - _ColorMask: 15
-    - _Flicker: 0.25
-    - _Glow: 0.7
-    - _Head: 1.5
     - _Progress: 1.05
-    - _Pulse: 1.5
-    - _PulseSpeed: 6
     - _Stencil: 0
     - _StencilComp: 8
     - _StencilOp: 0
     - _StencilReadMask: 255
     - _StencilWriteMask: 255
     m_Colors:
-    - _Color: {r: 3, g: 1.2, b: 0.2, a: 1}
+    - _Color: {r: 0.6, g: 1.05, b: 1.9, a: 1}
+    - _Core: {r: 0.9, g: 0.97, b: 1, a: 1}
+    - _Ember: {r: 0.12, g: 0.35, b: 1, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
