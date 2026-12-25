@@ -74,6 +74,10 @@ def sparkle(ins, d, n, lo=86, start=0, g=.15):   # poussière d'étoiles, toujou
 def cristal():
     s = {}; V = lambda x, z=1.6, w=.25: verb(x, z, w, 9000)
     air = lambda d, a, b, w=.7: sweep(d, lambda k: a * (b / a) ** k, w) * bump(T(d))
+    # Révélations : un seul accord frappé + un souffle de lumière. Jamais de notes qui montent l'une après l'autre :
+    # l'ancien « ré-la » (puis « la-ré » de ding) rappelait une série à l'utilisateur (25/12/2026).
+    eclat = lambda d, a, b: sweep(d, lambda k: b * (a / b) ** k, .8) * np.exp(-T(d) * 3.5 / d) * np.minimum(1, T(d) / .008)
+    warm = lambda f, d=1.7: modal(d, f, [1, 2, 3.01, 5.4], [1, .4, .16, .05], [2.6, 4, 7, 14])
     s['click'] = V(modal(.12, 2349, [1, 2.4, 4.1], [1, .3, .1], [55, 80, 120]), .4, .12)
     s['whoosh'] = V(mix(.6, (0, air(.55, 1200, 5000, .5), .5), (.05, sparkle(glass, .5, 6, 86), .5)), 1.2, .3)
     s['ding'] = V(run(glass, [81, 86], .09, 1.4))
@@ -85,10 +89,10 @@ def cristal():
     s['riser'] = mix(2, (0, sum(np.sin(ph(m(n) * (1 + .0025 * np.sin(TAU * (4 + i) * T(2))))) for i, n in enumerate((74, 78, 81, 88))) * (T(2) / 2) ** 2.2, .25), (0, sweep(2, lambda k: 800 * 9 ** k, .5) * (T(2) / 2) ** 2.5, .5), *[(2 * (1 - (1 - i / 22) ** 1.7), glass(m([86, 90, 93, 98][i % 4]), .3), .05 + .012 * i) for i in range(22)])
     s['step'] = V(glass(m(74), 1.2), 1.4, .25)
     s['reveal0'] = V(glass(m(74), 1), 1, .2)
-    s['reveal1'] = V(run(glass, [74, 81], .1, 1.4))
-    s['reveal2'] = V(run(celesta, [74, 78, 81, 86], .075, 1.6) + chord(glass, [86, 90], 1.6, .3, .35), 1.8, .28)
-    s['reveal3'] = V(run(celesta, [74, 76, 78, 81, 83, 86, 90], .065, 2.4) + chord(glass, [81, 86, 90, 93], 2.4, .48, .4, .02) + mix(2.4, (0, sub(.7, 120, 55, 7), .8), (.45, sub(1, 98, 49, 4), .8)) + sparkle(glass, 2.4, 16, start=.5), 2.4, .3)
-    s['reveal4'] = V(run(celesta, [62, 66, 69, 74, 76, 78, 81, 86, 88, 90, 93], .055, 3.6) + chord(glass, [74, 78, 81, 86, 90, 93, 98], 3.6, .7, .42, .03) + mix(3.6, (.7, pad([62, 69, 74, 78], 2.6, .1, 1.8, 3), .5), (0, sub(.9, 120, 45, 5), 1.1), (.68, sub(1.6, 110, 37, 2.6), 1.2)) + sparkle(glass, 3.6, 40, start=.75), 3.2, .33)
+    s['reveal1'] = V(mix(1.7, (0, eclat(.32, 1500, 8000), .5), (0, chord(warm, [57, 62, 69], 1.7, 0, .5), 1), (0, sub(.35, 150, 73, 10), .5), (.05, chord(glass, [86, 93], 1.2, 0, .1), 1)), 1.6, .25)
+    s['reveal2'] = V(mix(2.2, (0, eclat(.42, 1200, 9000), .6), (0, chord(warm, [50, 57, 62, 66, 69], 2.2, 0, .45), 1), (0, sub(.5, 150, 65, 8), .7), (.02, pad([62, 66, 69], 1.9, .12, 1.4, 3), .35), (.05, chord(glass, [81, 86, 90], 1.5, 0, .12), 1), (.15, sparkle(glass, 1.6, 9, 90, g=.1), 1)), 2, .28)
+    s['reveal3'] = V(mix(2.8, (0, eclat(.6, 900, 9000), .6), (0, sat(sub(1.2, 130, 49, 4.5), 1.6), 1), (0, chord(warm, [50, 57, 62, 66, 69, 74], 2.8, 0, .4), 1), (.03, choir([62, 66, 69, 74], 2.6, .12), 1.1), (.25, sparkle(glass, 2.2, 16, 88, g=.13), 1)), 2.6, .32)
+    s['reveal4'] = V(mix(4, (0, eclat(.9, 600, 10000), .8), (0, sat(sub(2.4, 120, 37, 2.4), 2), 1.5), (0, chord(warm, [38, 50, 57, 62, 66, 69, 74], 3.6, 0, .4), 1), (.02, brass(m(50), 1.8), .3), (.02, brass(m(57), 1.8), .3), (.05, choir([57, 62, 66, 69, 74, 78], 3.8, .15), 1.5), (.35, sparkle(glass, 3.2, 40, 88, g=.14), 1)), 3.2, .35)
     s['prism'] = V(sum(run(glass, [n, n + 7], .12, 2, k * .11, .5) for k, n in enumerate((74, 78, 81, 86, 90))) + sparkle(glass, 2, 26, 93), 2.4, .35)
     s['zap'] = V(mix(.25, (0, crackle(.2, lambda k: 900 * (1 - k), 3000, 14000) * ad(T(.2), .001, 14), .8), (0, glass(3951, .2), .3)), .5, .15)
     s['hyper'] = V(mix(3.6, (0, sub(2.2, 98, 27, 1.7), 1.6), *[(rng.random() ** 2 * .6, glass(1500 + 5000 * rng.random(), .8), .3) for _ in range(40)], (.15, chord(glass, [74, 78, 81, 85, 88, 93, 98], 3.4, 0, .45, .02), 1), (.15, pad([62, 69, 73, 78, 81], 3.3, .05, 2.4, 6), .6)) + sparkle(glass, 3.6, 45, 91, .3), 3.6, .38)

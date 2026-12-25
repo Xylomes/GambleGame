@@ -4,6 +4,10 @@ Un titre par testeur et par version : date, qui, version de l'APK ou de la build
 
 Statuts : 📋 à faire · ✅ fait · ❌ refusé
 
+## 25/12/2026 — Utilisateur — APK 1.27
+- ✅ **Combat : on ne distingue pas une Hyper Supernova d'une Lunaire** (même trait bleu ciel). → Contour blanc à flammes bleu électrique et étiquette « HYPER » (1.28).
+- ✅ **Le son de révélation d'une carte (pas Poussière) rappelle une série Netflix** (titre non retrouvé). → 4 nouveaux sons, de Lunaire à Supernova, sans mélodie (1.28). À confirmer à l'écoute.
+
 ## 25/12/2026 — Utilisateur — APK 1.25
 - ✅ **Supernova : « des petits carrés avec des portions de la carte »** (capture : Halley, dos). → Corrigé dans la 1.26 : le hasard du nuage (`frac(sin(n) * 43758)`) était arrondi autrement par le téléphone. Reproduit sur PC avec un écart ajouté à la main, puis remplacé par un calcul en nombres entiers. À confirmer sur son téléphone.
 - ✅ **« Quand on retourne la carte l'arrière ne bouge pas »** : le nuage restait fixe derrière la carte. → 1.26 : il penche et se retourne avec elle.

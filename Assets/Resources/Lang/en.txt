@@ -714,6 +714,10 @@ L'anneau a pris ta couleur : tu as plus de points que l'adversaire ici.	The ring
 Ton Explosion	Your Explosion
 Une fois par partie : touche une de tes cartes posées, puis ce bouton. Ses points doublent.\n\nMais tu ne pourras plus rien poser sur ce lieu.	Once per game: tap one of your played cards, then this button. Its points double!\n\nBut you won't be able to play anything more on that place.
 Pas besoin de gagner partout : 2 lieux suffisent. Abandonne celui où tu es trop loin derrière.\n\nPour revoir les règles et les pouvoirs, touche ce « ? ».	You don't need to win everywhere: 2 places are enough. Give up the one where you're too far behind.\n\nTo see the rules and powers again, tap this “?”.
+Hyper Supernova en combat	Hyper Supernovas in battle
+Un contour de flammes bleues et une étiquette : on ne les confond plus avec les cartes Lunaires.	An outline of blue flames and a label: no more mistaking them for Lunar cards.
+Nouveaux sons	New sounds
+Les cartes Lunaires, Stellaires, Nébuleuses et Supernova ont un nouveau son quand on les retourne.	Lunar, Stellar, Nebula and Supernova cards have a new sound when you flip them.
 Une révélation pour les Supernova	A reveal for Supernovas
 Dans un booster, des cercles dorés entourent la carte, un trou noir l'avale, puis tout explose. Les Hyper Supernova ont la leur. Touche l'écran pour passer.	In a booster, golden circles surround the card, a black hole swallows it, then everything explodes. Hyper Supernovas have their own. Tap the screen to skip.
 Supernova corrigées	Supernovas fixed
