@@ -1,0 +1,432 @@
+[
+ {
+  "key": "earth:blue-marble",
+  "name": "Bille bleue",
+  "family": "Terre entière",
+  "rarity": "Supernova",
+  "nasa": "GSFC_20171208_Archive_e001788",
+  "credit": "NASA / NOAA / GSFC (Suomi NPP)"
+ },
+ {
+  "key": "earth:earthrise",
+  "name": "Lever de Terre",
+  "family": "Terre entière",
+  "rarity": "Supernova",
+  "nasa": "as11-44-6552",
+  "credit": "NASA (Apollo 11)"
+ },
+ {
+  "key": "earth:nile-night",
+  "name": "Nil la nuit",
+  "family": "Ville",
+  "rarity": "Supernova",
+  "nasa": "iss030e112823",
+  "crop": [
+   0.0,
+   0.0,
+   0.66,
+   1.0
+  ],
+  "credit": "NASA / JSC"
+ },
+ {
+  "key": "earth:pale-blue-dot",
+  "name": "Point bleu pâle",
+  "family": "Terre entière",
+  "rarity": "Nébuleuse",
+  "nasa": "PIA23645",
+  "crop": [
+   0.51,
+   0.418,
+   0.68,
+   0.658
+  ],
+  "credit": "NASA / JPL-Caltech"
+ },
+ {
+  "key": "earth:hurricane-isabel",
+  "name": "Œil de l'ouragan Isabel",
+  "family": "Orage",
+  "rarity": "Nébuleuse",
+  "nasa": "iss007e14883",
+  "crop": [
+   0.27,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "credit": "NASA / JSC"
+ },
+ {
+  "key": "earth:richat",
+  "name": "Œil du Sahara",
+  "family": "Désert",
+  "rarity": "Nébuleuse",
+  "nasa": "iss075e0274930",
+  "crop": [
+   0.0,
+   0.0,
+   0.92,
+   1.0
+  ],
+  "credit": "NASA / Luke Delaney"
+ },
+ {
+  "key": "earth:great-barrier-reef",
+  "name": "Grande Barrière de corail",
+  "family": "Mer",
+  "rarity": "Nébuleuse",
+  "nasa": "sts111-368-036",
+  "credit": "NASA / JSC"
+ },
+ {
+  "key": "earth:sarychev",
+  "name": "Volcan Sarytchev",
+  "family": "Volcan",
+  "rarity": "Stellaire",
+  "nasa": "iss020e009048",
+  "credit": "NASA / Mike Barratt"
+ },
+ {
+  "key": "earth:everest",
+  "name": "Everest",
+  "family": "Montagne",
+  "rarity": "Stellaire",
+  "nasa": "iss008e13304",
+  "credit": "NASA / JSC"
+ },
+ {
+  "key": "earth:bahamas",
+  "name": "Bancs des Bahamas",
+  "family": "Mer",
+  "rarity": "Stellaire",
+  "nasa": "iss046e009103",
+  "credit": "NASA / Scott Kelly"
+ },
+ {
+  "key": "earth:betsiboka",
+  "name": "Fleuve Betsiboka",
+  "family": "Fleuve",
+  "rarity": "Stellaire",
+  "nasa": "iss010e19333",
+  "credit": "NASA / JSC"
+ },
+ {
+  "key": "earth:manicouagan",
+  "name": "Cratère Manicouagan",
+  "family": "Lac",
+  "rarity": "Stellaire",
+  "nasa": "STS099-749-063",
+  "credit": "NASA / JSC"
+ },
+ {
+  "key": "earth:etna",
+  "name": "Etna en éruption",
+  "family": "Volcan",
+  "rarity": "Stellaire",
+  "nasa": "0203323",
+  "credit": "NASA / MSFC"
+ },
+ {
+  "key": "earth:lena-delta",
+  "name": "Delta de la Léna",
+  "family": "Fleuve",
+  "rarity": "Stellaire",
+  "nasa": "GSFC_20171208_Archive_e002160",
+  "credit": "NASA / GSFC / USGS (Landsat 7)"
+ },
+ {
+  "key": "earth:kilimanjaro",
+  "name": "Kilimandjaro",
+  "family": "Volcan",
+  "rarity": "Lunaire",
+  "nasa": "iss014e18950",
+  "credit": "NASA / JSC"
+ },
+ {
+  "key": "earth:grand-canyon",
+  "name": "Grand Canyon",
+  "family": "Montagne",
+  "rarity": "Lunaire",
+  "nasa": "iss074e0208838",
+  "credit": "NASA / JSC"
+ },
+ {
+  "key": "earth:uyuni",
+  "name": "Salar d'Uyuni",
+  "family": "Désert",
+  "rarity": "Lunaire",
+  "nasa": "iss012e06456",
+  "credit": "NASA / JSC"
+ },
+ {
+  "key": "earth:bora-bora",
+  "name": "Bora-Bora",
+  "family": "Île",
+  "rarity": "Lunaire",
+  "nasa": "iss061e025964",
+  "credit": "NASA / JSC"
+ },
+ {
+  "key": "earth:ucayali",
+  "name": "Méandres de l'Ucayali",
+  "family": "Fleuve",
+  "rarity": "Lunaire",
+  "nasa": "iss074e0492148",
+  "credit": "NASA / Jessica Meir"
+ },
+ {
+  "key": "earth:venice",
+  "name": "Venise",
+  "family": "Ville",
+  "rarity": "Lunaire",
+  "nasa": "iss014e17346",
+  "credit": "NASA / JSC"
+ },
+ {
+  "key": "earth:italy-night",
+  "name": "Italie la nuit",
+  "family": "Ville",
+  "rarity": "Lunaire",
+  "nasa": "iss040e080967",
+  "credit": "NASA / Reid Wiseman"
+ },
+ {
+  "key": "earth:namib",
+  "name": "Brouillard du Namib",
+  "family": "Désert",
+  "rarity": "Lunaire",
+  "nasa": "s44-79-046",
+  "credit": "NASA / JSC"
+ },
+ {
+  "key": "earth:baikal",
+  "name": "Cercle du lac Baïkal",
+  "family": "Lac",
+  "rarity": "Lunaire",
+  "nasa": "iss019e010556",
+  "credit": "NASA / JSC"
+ },
+ {
+  "key": "earth:moon-horizon",
+  "name": "Lune sur l'horizon",
+  "family": "Lueur du ciel",
+  "rarity": "Lunaire",
+  "nasa": "iss028e020073",
+  "credit": "NASA / Ron Garan"
+ },
+ {
+  "key": "earth:okavango",
+  "name": "Delta de l'Okavango",
+  "family": "Fleuve",
+  "rarity": "Lunaire",
+  "nasa": "iss073e0604445",
+  "credit": "NASA / JSC"
+ },
+ {
+  "key": "earth:karman",
+  "name": "Tourbillons de Kármán",
+  "family": "Nuage",
+  "rarity": "Lunaire",
+  "nasa": "GSFC_20171208_Archive_e002143",
+  "credit": "NASA / GSFC / USGS (Landsat 7)"
+ },
+ {
+  "key": "earth:cleveland",
+  "name": "Volcan Cleveland",
+  "family": "Volcan",
+  "rarity": "Poussière",
+  "nasa": "iss013e24184",
+  "credit": "NASA / JSC"
+ },
+ {
+  "key": "earth:dead-sea",
+  "name": "Mer Morte",
+  "family": "Lac",
+  "rarity": "Poussière",
+  "nasa": "iss062e078990",
+  "credit": "NASA / Drew Morgan"
+ },
+ {
+  "key": "earth:great-salt-lake",
+  "name": "Grand Lac Salé",
+  "family": "Lac",
+  "rarity": "Poussière",
+  "nasa": "iss015e17052",
+  "credit": "NASA / JSC"
+ },
+ {
+  "key": "earth:iceland",
+  "name": "Islande",
+  "family": "Île",
+  "rarity": "Poussière",
+  "nasa": "GSFC_20171208_Archive_e000775",
+  "credit": "NASA / GSFC / Jeff Schmaltz (MODIS)"
+ },
+ {
+  "key": "earth:ireland",
+  "name": "Irlande",
+  "family": "Île",
+  "rarity": "Poussière",
+  "nasa": "GSFC_20171208_Archive_e002135",
+  "credit": "NASA / GSFC / Jeff Schmaltz (MODIS)"
+ },
+ {
+  "key": "earth:greenland-lakes",
+  "name": "Lacs bleus du Groenland",
+  "family": "Glace",
+  "rarity": "Poussière",
+  "nasa": "GSFC_20171208_Archive_e000112",
+  "credit": "NASA Earth Observatory / Jesse Allen"
+ },
+ {
+  "key": "earth:patagonia-glacier",
+  "name": "Glacier de Patagonie",
+  "family": "Glace",
+  "rarity": "Poussière",
+  "nasa": "iss010e18306",
+  "credit": "NASA / JSC"
+ },
+ {
+  "key": "earth:london",
+  "name": "Londres la nuit",
+  "family": "Ville",
+  "rarity": "Poussière",
+  "nasa": "iss006e22939",
+  "credit": "NASA / JSC"
+ },
+ {
+  "key": "earth:tokyo",
+  "name": "Tokyo la nuit",
+  "family": "Ville",
+  "rarity": "Poussière",
+  "nasa": "iss036e030793",
+  "credit": "NASA / Karen Nyberg"
+ },
+ {
+  "key": "earth:new-york",
+  "name": "New York la nuit",
+  "family": "Ville",
+  "rarity": "Poussière",
+  "nasa": "iss037e001802",
+  "credit": "NASA / JSC"
+ },
+ {
+  "key": "earth:sinai",
+  "name": "Sinaï et mer Rouge",
+  "family": "Désert",
+  "rarity": "Poussière",
+  "nasa": "41g-120-180",
+  "crop": [
+   0.045,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "credit": "NASA / JSC"
+ },
+ {
+  "key": "earth:sahara-dust",
+  "name": "Poussière du Sahara",
+  "family": "Désert",
+  "rarity": "Poussière",
+  "nasa": "GSFC_20171208_Archive_e001041",
+  "credit": "NASA Earth Observatory"
+ },
+ {
+  "key": "earth:issaouane",
+  "name": "Dunes d'Issaouane",
+  "family": "Désert",
+  "rarity": "Poussière",
+  "nasa": "iss013e65526",
+  "credit": "NASA / JSC"
+ },
+ {
+  "key": "earth:ship-tracks",
+  "name": "Sillages de bateaux",
+  "family": "Nuage",
+  "rarity": "Poussière",
+  "nasa": "GSFC_20171208_Archive_e002045",
+  "credit": "NASA / GSFC / Jeff Schmaltz (MODIS)"
+ },
+ {
+  "key": "earth:round-fields",
+  "name": "Champs ronds d'Arabie",
+  "family": "Désert",
+  "rarity": "Poussière",
+  "nasa": "s32-96-032",
+  "credit": "NASA / JSC"
+ },
+ {
+  "key": "earth:dubai",
+  "name": "Îles de Dubaï",
+  "family": "Ville",
+  "rarity": "Poussière",
+  "nasa": "iss022e024940",
+  "credit": "NASA / JSC"
+ },
+ {
+  "key": "earth:gibraltar",
+  "name": "Détroit de Gibraltar",
+  "family": "Mer",
+  "rarity": "Poussière",
+  "nasa": "iss071e414110",
+  "credit": "NASA / JSC"
+ },
+ {
+  "key": "earth:galapagos",
+  "name": "Îles Galápagos",
+  "family": "Île",
+  "rarity": "Poussière",
+  "nasa": "PIA03435",
+  "credit": "NASA / GSFC / LaRC / JPL, MISR Team"
+ },
+ {
+  "key": "earth:ounianga",
+  "name": "Lacs d'Ounianga",
+  "family": "Lac",
+  "rarity": "Poussière",
+  "nasa": "iss021e026475",
+  "credit": "NASA / Jeffrey Williams"
+ },
+ {
+  "key": "earth:iceberg",
+  "name": "Iceberg A-39D",
+  "family": "Glace",
+  "rarity": "Poussière",
+  "nasa": "iss008e12555",
+  "credit": "NASA / JSC"
+ },
+ {
+  "key": "earth:storm-anvil",
+  "name": "Enclume d'orage",
+  "family": "Orage",
+  "rarity": "Poussière",
+  "nasa": "iss016e027426",
+  "credit": "NASA / JSC"
+ },
+ {
+  "key": "earth:plankton",
+  "name": "Nuage de plancton",
+  "family": "Mer",
+  "rarity": "Poussière",
+  "nasa": "GSFC_20171208_Archive_e001997",
+  "credit": "NASA / GSFC / Jeff Schmaltz (MODIS)"
+ },
+ {
+  "key": "earth:orbital-sunset",
+  "name": "Crépuscule en orbite",
+  "family": "Lueur du ciel",
+  "rarity": "Poussière",
+  "nasa": "iss023e057948",
+  "credit": "NASA / JSC"
+ },
+ {
+  "key": "earth:kamchatka-ice",
+  "name": "Glace du Kamtchatka",
+  "family": "Glace",
+  "rarity": "Poussière",
+  "nasa": "iss030e162344",
+  "credit": "NASA / JSC"
+ }
+]

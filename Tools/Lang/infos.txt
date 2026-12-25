@@ -228,3 +228,68 @@ Soucoupe ‖ Saucer ‖ Platillo ‖ Untertasse ‖ Disco volante ‖ Pires
 Poches ‖ Pouches ‖ Bolsas ‖ Beutel ‖ Sacche ‖ Bolsas
 Rayons ‖ Rays ‖ Rayos ‖ Strahlen ‖ Raggi ‖ Raios
 Croissant ‖ Crescent ‖ Creciente ‖ Sichel ‖ Falce ‖ Crescente
+
+# --- La Terre vue de l'espace
+Terre entière ‖ Whole Earth ‖ Tierra entera ‖ Ganze Erde ‖ Terra intera ‖ Terra inteira
+Volcan ‖ Volcano ‖ Volcán ‖ Vulkan ‖ Vulcano ‖ Vulcão
+Mer ‖ Sea ‖ Mar ‖ Meer ‖ Mare ‖ Mar
+Fleuve ‖ River ‖ Río ‖ Fluss ‖ Fiume ‖ Rio
+Lac ‖ Lake ‖ Lago ‖ See ‖ Lago ‖ Lago
+Île ‖ Island ‖ Isla ‖ Insel ‖ Isola ‖ Ilha
+Désert ‖ Desert ‖ Desierto ‖ Wüste ‖ Deserto ‖ Deserto
+Glace ‖ Ice ‖ Hielo ‖ Eis ‖ Ghiaccio ‖ Gelo
+Ville ‖ City ‖ Ciudad ‖ Stadt ‖ Città ‖ Cidade
+Vue depuis ‖ Seen from ‖ Vista desde ‖ Gesehen von ‖ Vista da ‖ Vista de
+Longueur ‖ Length ‖ Longitud ‖ Länge ‖ Lunghezza ‖ Comprimento
+Largeur ‖ Width ‖ Anchura ‖ Breite ‖ Larghezza ‖ Largura
+Profondeur ‖ Depth ‖ Profundidad ‖ Tiefe ‖ Profondità ‖ Profundidade
+Date ‖ Date ‖ Fecha ‖ Datum ‖ Data ‖ Data
+Îles ‖ Islands ‖ Islas ‖ Inseln ‖ Isole ‖ Ilhas
+Habitants ‖ Population ‖ Habitantes ‖ Einwohner ‖ Abitanti ‖ Habitantes
+Pluie ‖ Rain ‖ Lluvia ‖ Regen ‖ Pioggia ‖ Chuva
+Navette spatiale ‖ Space shuttle ‖ Transbordador espacial ‖ Raumfähre ‖ Navetta spaziale ‖ Ônibus espacial
+Toute la Terre ‖ All of Earth ‖ Toda la Tierra ‖ Ganze Erde ‖ Tutta la Terra ‖ Toda a Terra
+Au-dessus de la Lune ‖ Above the Moon ‖ Sobre la Luna ‖ Über dem Mond ‖ Sopra la Luna ‖ Acima da Lua
+Au-dessus de la Terre ‖ Above Earth ‖ Sobre la Tierra ‖ Über der Erde ‖ Sopra la Terra ‖ Acima da Terra
+Vue des confins ‖ Edge of the solar system ‖ Confines del sistema solar ‖ Rand des Sonnensystems ‖ Confini del sistema solare ‖ Confins do sistema solar
+Égypte ‖ Egypt ‖ Egipto ‖ Ägypten ‖ Egitto ‖ Egito
+Océan Atlantique ‖ Atlantic Ocean ‖ Océano Atlántico ‖ Atlantik ‖ Oceano Atlantico ‖ Oceano Atlântico
+Océan Pacifique ‖ Pacific Ocean ‖ Océano Pacífico ‖ Pazifik ‖ Oceano Pacifico ‖ Oceano Pacífico
+Océan Indien ‖ Indian Ocean ‖ Océano Índico ‖ Indischer Ozean ‖ Oceano Indiano ‖ Oceano Índico
+Atlantique Nord ‖ North Atlantic ‖ Atlántico Norte ‖ Nordatlantik ‖ Nord Atlantico ‖ Atlântico Norte
+Mauritanie ‖ Mauritania ‖ Mauritania ‖ Mauretanien ‖ Mauritania ‖ Mauritânia
+Australie ‖ Australia ‖ Australia ‖ Australien ‖ Australia ‖ Austrália
+Îles Kouriles ‖ Kuril Islands ‖ Islas Kuriles ‖ Kurilen ‖ Isole Curili ‖ Ilhas Curilas
+Îles Aléoutiennes ‖ Aleutian Islands ‖ Islas Aleutianas ‖ Aleuten ‖ Isole Aleutine ‖ Ilhas Aleutas
+Népal et Chine ‖ Nepal and China ‖ Nepal y China ‖ Nepal und China ‖ Nepal e Cina ‖ Nepal e China
+Tanzanie ‖ Tanzania ‖ Tanzania ‖ Tansania ‖ Tanzania ‖ Tanzânia
+Bolivie ‖ Bolivia ‖ Bolivia ‖ Bolivien ‖ Bolivia ‖ Bolívia
+Polynésie française ‖ French Polynesia ‖ Polinesia Francesa ‖ Französisch-Polynesien ‖ Polinesia francese ‖ Polinésia Francesa
+Pérou ‖ Peru ‖ Perú ‖ Peru ‖ Perù ‖ Peru
+Namibie ‖ Namibia ‖ Namibia ‖ Namibia ‖ Namibia ‖ Namíbia
+Botswana ‖ Botswana ‖ Botsuana ‖ Botsuana ‖ Botswana ‖ Botsuana
+Moyen-Orient ‖ Middle East ‖ Oriente Medio ‖ Naher Osten ‖ Medio Oriente ‖ Oriente Médio
+Europe ‖ Europe ‖ Europa ‖ Europa ‖ Europa ‖ Europa
+Afrique ‖ Africa ‖ África ‖ Afrika ‖ Africa ‖ África
+Groenland ‖ Greenland ‖ Groenlandia ‖ Grönland ‖ Groenlandia ‖ Groenlândia
+Argentine ‖ Argentina ‖ Argentina ‖ Argentinien ‖ Argentina ‖ Argentina
+Algérie ‖ Algeria ‖ Argelia ‖ Algerien ‖ Algeria ‖ Argélia
+Arabie saoudite ‖ Saudi Arabia ‖ Arabia Saudí ‖ Saudi-Arabien ‖ Arabia Saudita ‖ Arábia Saudita
+Émirats arabes unis ‖ United Arab Emirates ‖ Emiratos Árabes Unidos ‖ Ver. Arab. Emirate ‖ Emirati Arabi Uniti ‖ Emirados Árabes Unidos
+Espagne et Maroc ‖ Spain and Morocco ‖ España y Marruecos ‖ Spanien und Marokko ‖ Spagna e Marocco ‖ Espanha e Marrocos
+Équateur ‖ Ecuador ‖ Ecuador ‖ Ecuador ‖ Ecuador ‖ Equador
+Tchad ‖ Chad ‖ Chad ‖ Tschad ‖ Ciad ‖ Chade
+Géorgie du Sud ‖ South Georgia ‖ Georgia del Sur ‖ Südgeorgien ‖ Georgia del Sud ‖ Geórgia do Sul
+juin 2009 ‖ June 2009 ‖ junio de 2009 ‖ Juni 2009 ‖ giugno 2009 ‖ junho de 2009
+octobre 2002 ‖ October 2002 ‖ octubre de 2002 ‖ Oktober 2002 ‖ ottobre 2002 ‖ outubro de 2002
+quelques mètres ‖ a few meters ‖ unos metros ‖ einige Meter ‖ pochi metri ‖ alguns metros
+Spirales ‖ Spirals ‖ Espirales ‖ Spiralen ‖ Spirali ‖ Espirais
+Traits ‖ Lines ‖ Trazos ‖ Striche ‖ Linee ‖ Traços
+Juin ‖ June ‖ Junio ‖ Juni ‖ Giugno ‖ Junho
+Février ‖ February ‖ Febrero ‖ Februar ‖ Febbraio ‖ Fevereiro
+mars 2012 ‖ March 2012 ‖ marzo de 2012 ‖ März 2012 ‖ marzo 2012 ‖ março de 2012
+environ 9 millions ‖ about 9 million ‖ aprox. 9 millones ‖ etwa 9 Mio. ‖ circa 9 milioni ‖ cerca de 9 milhões
+environ 37 millions ‖ about 37 million ‖ aprox. 37 millones ‖ etwa 37 Mio. ‖ circa 37 milioni ‖ cerca de 37 milhões
+environ 20 millions ‖ about 20 million ‖ aprox. 20 millones ‖ etwa 20 Mio. ‖ circa 20 milioni ‖ cerca de 20 milhões
+1 000 km de la côte ‖ 1,000 km from the coast ‖ 1000 km de la costa ‖ 1.000 km vor der Küste ‖ 1.000 km dalla costa ‖ 1.000 km da costa
+moins de 2 mm par an ‖ under 2 mm a year ‖ menos de 2 mm al año ‖ unter 2 mm im Jahr ‖ meno di 2 mm all'anno ‖ menos de 2 mm por ano

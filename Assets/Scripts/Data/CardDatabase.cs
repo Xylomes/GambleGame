@@ -124,17 +124,20 @@ public static class CardDatabase
     // ---------- Grands types (filtre de la collection) ----------
     // 0 = tous les types ; les autres regroupent les ~50 familles des cartes.
     public static readonly string[] Kinds =
-        { "TOUS LES TYPES", "PLANÈTES ET LUNES", "PETITS CORPS", "GALAXIES", "NÉBULEUSES", "AMAS D'ÉTOILES", "ENGINS SPATIAUX", "ASTRONAUTES", "CONSTELLATIONS", "ÉTOILES", "PHÉNOMÈNES" };
+        { "TOUS LES TYPES", "PLANÈTES ET LUNES", "PETITS CORPS", "GALAXIES", "NÉBULEUSES", "AMAS D'ÉTOILES", "ENGINS SPATIAUX", "ASTRONAUTES", "CONSTELLATIONS", "ÉTOILES", "PHÉNOMÈNES", "PAYSAGES" };
 
     // Nom d'un type en minuscules, traduit : « Planètes et lunes »
     public static string KindName(int kind) => Lang.T(Kinds[kind].Substring(0, 1) + Kinds[kind].Substring(1).ToLowerInvariant());
 
     // Familles de l'album MERVEILLES DU CIEL
     static readonly string[] SkyFamilies = { "Éclipse", "Lueur du ciel", "Ciel étoilé", "Orage", "Nuage", "Rencontre céleste", "Étoiles filantes", "Clair de lune", "Lumière", "Arc", "Halo" };
+    // Familles de l'album LA TERRE VUE DE L'ESPACE (ses orages, nuages et lueurs sont des phénomènes)
+    static readonly string[] EarthFamilies = { "Terre entière", "Volcan", "Montagne", "Mer", "Île", "Fleuve", "Lac", "Désert", "Glace", "Ville" };
 
     static int KindOf(string f)
     {
         if (System.Array.IndexOf(SkyFamilies, f) >= 0) return 10;
+        if (System.Array.IndexOf(EarthFamilies, f) >= 0) return 11;
         if (f == "Lune d'astéroïde" || f == "Astéroïde" || f == "Objet de Kuiper" || f.StartsWith("Comète")) return 2;
         if (f == "Étoile" || f.StartsWith("Planète") || f.StartsWith("Lune")) return 1;   // le Soleil reste avec les planètes (son rôle de combat ne change pas)
         if (IsStarFamily(f)) return 9;
@@ -164,7 +167,8 @@ public static class CardDatabase
     public static List<CardDef> OfRarity(Rarity r) => byRarity[(int)r];
 
     // Nom d'album (ou de type) affiché, dans la langue du jeu : « Système solaire » (NGC reste en majuscules), et tout en majuscules
-    public static string SetTitle(string set) => Lang.T(set.Length <= 3 ? set : set[0] + set.Substring(1).ToLowerInvariant());
+    public static string SetTitle(string set) => Lang.T(set.Length <= 3 ? set : Lower(set));
+    static string Lower(string set) => (set[0] + set.Substring(1).ToLowerInvariant()).Replace("La terre", "La Terre");   // la planète garde sa majuscule
     public static string SetUpper(string set) => SetTitle(set).ToUpperInvariant();
 
     public static List<CardDef> InSet(string set) => set != null && bySet.TryGetValue(set, out var l) ? l : All;

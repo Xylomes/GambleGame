@@ -1159,6 +1159,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: f31d54add5eaa814c8b4e2038f36e5a7, type: 3}
   - {fileID: 21300000, guid: cd37d9f245038034c9636a866e15ffbe, type: 3}
   - {fileID: 21300000, guid: 3faf0ac2388d643419796100418adf7f, type: 3}
+  - {fileID: 21300000, guid: adba214d34d94f64d95d27027a38f418, type: 3}
   shade: {fileID: 4783115940562373986}
   explodedMark: {fileID: 5911528949626745044}
   bonusColor: {r: 0.48, g: 0.85, b: 0.64, a: 1}

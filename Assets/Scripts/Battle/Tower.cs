@@ -16,7 +16,7 @@ public static class Tower
 
     const float BossPower = 1.05f;
     // À raretés égales, certains albums sont plus forts : corrigé ici (ordre des albums), pour ne pas bloquer sur un étage plus dur que les suivants
-    static readonly float[] AlbumPower = { 1f, 1f, 0.94f, 1.18f, 1.17f, 1.04f, 0.88f, 0.98f };
+    static readonly float[] AlbumPower = { 1f, 1f, 0.94f, 1.18f, 1.17f, 1.04f, 0.88f, 0.98f, 0.95f, 0.95f };
 
     public static int Record => Save.Data.towerBest;
     public static int Next => Record + 1;
@@ -25,13 +25,14 @@ public static class Tower
     public static float Growth(int floor) => 1f + PowerPerFloor * Mathf.Max(0, floor - PowerFrom);
     public static float Power(int floor)
     {
-        int album = (floor - 1) % SkyMap.ZoneCount;
+        int album = Album(floor);
         return Growth(floor) * (IsBoss(floor) ? BossPower : 1f) * (album < AlbumPower.Length ? AlbumPower[album] : 1f);
     }
 
-    // Les albums se suivent d'un étage à l'autre
+    // Les albums se suivent d'un étage à l'autre, avec un cran de plus tous les 10 étages : sinon, avec 10 albums, tous les boss viendraient du même
+    public static int Album(int floor) => (floor - 1 + (floor - 1) / BossEvery) % SkyMap.ZoneCount;
     public static List<TeamCard> TeamFor(int floor) =>
-        BattleBots.Build((floor - 1) % SkyMap.ZoneCount, Points(floor), IsBoss(floor), 1000 + floor);
+        BattleBots.Build(Album(floor), Points(floor), IsBoss(floor), 1000 + floor);
 
     public static BattleReward Reward(int floor)
     {

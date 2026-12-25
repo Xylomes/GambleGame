@@ -24,6 +24,7 @@ public class ConquestLane : MonoBehaviour
     int place, shownMine, shownEnemy;
     float share;
     bool visible;   // faux : lieu pas encore apparu (Nuit noire)
+    ConquestPlace shown;   // lieu affiché (il change avec La Terre tourne)
     int bonus;      // bonus affiché (il s'éteint pendant la Tempête solaire)
 
     public void Setup(Conquest g, int p, System.Action<ConquestCard> touchCard)
@@ -39,7 +40,7 @@ public class ConquestLane : MonoBehaviour
 
     void ShowPlace(Conquest g)
     {
-        var info = g.places[place];
+        var info = shown = g.places[place];
         visible = g.Visible(place);
         bonus = g.BonusAt(place);
         title.text = visible ? Lang.T(info.name) : "?";
@@ -62,7 +63,7 @@ public class ConquestLane : MonoBehaviour
     // from = endroit d'où part la carte qui vient d'être posée (null : elle arrive du bord)
     public void Refresh(Conquest g, ConquestCard selected, Vector3? from)
     {
-        if (visible != g.Visible(place) || bonus != g.BonusAt(place))
+        if (visible != g.Visible(place) || bonus != g.BonusAt(place) || shown != g.places[place])
         {
             ShowPlace(g);
             Tween.Punch(disc, 0.3f, 0.5f);

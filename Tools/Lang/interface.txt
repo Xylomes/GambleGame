@@ -531,3 +531,17 @@ Rideau de lumière ‖ Curtain of Light ‖ Cortina de luz ‖ Lichtvorhang ‖ 
 Au début, + PV pour toute son équipe. ‖ At the start, + HP for its whole team. ‖ Al principio, + PV para todo su equipo. ‖ Zu Beginn + LP für das ganze Team. ‖ All'inizio, + PV per tutta la sua squadra. ‖ No início, + PV para toda a sua equipe.
 Pluie d'étoiles ‖ Rain of Stars ‖ Lluvia de estrellas ‖ Sternenregen ‖ Pioggia di stelle ‖ Chuva de estrelas
 Au début, + attaque pour toute son équipe. ‖ At the start, + attack for its whole team. ‖ Al principio, + ataque para todo su equipo. ‖ Zu Beginn + Angriff für das ganze Team. ‖ All'inizio, + attacco per tutta la sua squadra. ‖ No início, + ataque para toda a sua equipe.
+
+# --- Album La Terre vue de l'espace et type Paysages
+La Terre vue de l'espace ‖ Earth from Space ‖ La Tierra desde el espacio ‖ Die Erde aus dem All ‖ La Terra dallo spazio ‖ A Terra vista do espaço
+Paysages ‖ Landscapes ‖ Paisajes ‖ Landschaften ‖ Paesaggi ‖ Paisagens
+Veilleur de la Terre ‖ Guardian of Earth ‖ Vigía de la Tierra ‖ Wächter der Erde ‖ Custode della Terra ‖ Vigia da Terra
+Horizon ‖ Horizon ‖ Horizonte ‖ Horizont ‖ Orizzonte ‖ Horizonte
++1 par autre lieu où tu as une carte ‖ +1 per other place where you have a card ‖ +1 por cada otro lugar donde tienes una carta ‖ +1 pro anderem Ort, an dem du eine Karte hast ‖ +1 per ogni altro luogo in cui hai una carta ‖ +1 por outro lugar onde você tem uma carta
+La Terre tourne ‖ Earth Spins ‖ La Tierra gira ‖ Die Erde dreht sich ‖ La Terra gira ‖ A Terra gira
+À chaque tour, les lieux descendent d'un cran. Celui du bas remonte en haut. ‖ Each turn, the places move down one step. The bottom one goes back to the top. ‖ En cada turno, los lugares bajan un puesto. El de abajo vuelve arriba. ‖ Jede Runde rücken die Orte eins nach unten. Der unterste kommt nach oben. ‖ A ogni turno i luoghi scendono di un posto. Quello in basso torna in alto. ‖ A cada turno, os lugares descem uma posição. O de baixo volta para cima.
+La Terre tourne : les lieux descendent d'un cran ! ‖ Earth spins: the places move down one step! ‖ ¡La Tierra gira: los lugares bajan un puesto! ‖ Die Erde dreht sich: Die Orte rücken eins nach unten! ‖ La Terra gira: i luoghi scendono di un posto! ‖ A Terra gira: os lugares descem uma posição!
+Planète bleue ‖ Blue planet ‖ Planeta azul ‖ Blauer Planet ‖ Pianeta azzurro ‖ Planeta azul
+Planète vivante ‖ Living Planet ‖ Planeta vivo ‖ Lebendiger Planet ‖ Pianeta vivente ‖ Planeta vivo
+Nouveau regard ‖ A New View ‖ Nueva mirada ‖ Neuer Blick ‖ Nuovo sguardo ‖ Novo olhar
+Mille lumières ‖ A Thousand Lights ‖ Mil luces ‖ Tausend Lichter ‖ Mille luci ‖ Mil luzes

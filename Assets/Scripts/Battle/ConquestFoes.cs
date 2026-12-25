@@ -9,12 +9,12 @@ public static class ConquestFoes
     public const int FullDeck = 15;   // somme de Full - somme de Weak
 
     // À force égale, certains albums sont plus faibles (même ordre que RuleSets). Tout est réglé avec le menu Supernova TCG > Difficulté du nouveau combat.
-    static readonly int[] AlbumForce = { 0, 0, 3, 0, 0, 0, 0, 2, 5, 0 };
+    static readonly int[] AlbumForce = { 0, 0, 3, 0, 0, 0, 0, 2, 5, 0, 0 };
 
     // Règle spéciale du boss de chaque album, dans l'ordre de ConquestRule (la tour n'en a pas)
-    static readonly string[] RuleSets = { "", "SYSTÈME SOLAIRE", "CONSTELLATIONS", "ÉTOILES CÉLÈBRES", "CIEL PROFOND", "CALDWELL", "NGC", "EXPLORATION", "ASTRONAUTES", "MERVEILLES DU CIEL" };
+    static readonly string[] RuleSets = { "", "SYSTÈME SOLAIRE", "CONSTELLATIONS", "ÉTOILES CÉLÈBRES", "CIEL PROFOND", "CALDWELL", "NGC", "EXPLORATION", "ASTRONAUTES", "MERVEILLES DU CIEL", "LA TERRE VUE DE L'ESPACE" };
     // Force en plus d'un boss, dans le même ordre : certaines règles l'aident déjà beaucoup
-    static readonly int[] RuleForce = { 3, 9, 3, 3, 2, -6, 5, -4, 3, -3 };
+    static readonly int[] RuleForce = { 3, 9, 3, 3, 2, -6, 5, -4, 3, -3, 0 };
     public static ConquestRule RuleOf(int zone, int level) =>
         zone == Tower.Zone || level < SkyMap.LevelsPerZone ? ConquestRule.None : (ConquestRule)Rank(zone);
     static int Rank(int album) => Mathf.Max(0, System.Array.IndexOf(RuleSets, SkyMap.ZoneSet(album)));
@@ -28,7 +28,7 @@ public static class ConquestFoes
         return Mathf.RoundToInt(f) + AlbumForce[Rank(Album(zone, level))];
     }
 
-    static int Album(int zone, int level) => zone == Tower.Zone ? (level - 1) % SkyMap.ZoneCount : zone;
+    static int Album(int zone, int level) => zone == Tower.Zone ? Tower.Album(level) : zone;
     static bool IsBoss(int zone, int level) => zone == Tower.Zone ? Tower.IsBoss(level) : level == SkyMap.LevelsPerZone;
 
     public static List<TeamCard> Deck(int zone, int level) => Deck(zone, level, Force(zone, level));

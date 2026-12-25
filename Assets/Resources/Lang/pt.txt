@@ -219,6 +219,69 @@ Soucoupe	Pires
 Poches	Bolsas
 Rayons	Raios
 Croissant	Crescente
+Terre entière	Terra inteira
+Volcan	Vulcão
+Mer	Mar
+Fleuve	Rio
+Lac	Lago
+Île	Ilha
+Désert	Deserto
+Glace	Gelo
+Ville	Cidade
+Vue depuis	Vista de
+Longueur	Comprimento
+Largeur	Largura
+Profondeur	Profundidade
+Date	Data
+Îles	Ilhas
+Habitants	Habitantes
+Pluie	Chuva
+Navette spatiale	Ônibus espacial
+Toute la Terre	Toda a Terra
+Au-dessus de la Lune	Acima da Lua
+Au-dessus de la Terre	Acima da Terra
+Vue des confins	Confins do sistema solar
+Égypte	Egito
+Océan Atlantique	Oceano Atlântico
+Océan Pacifique	Oceano Pacífico
+Océan Indien	Oceano Índico
+Atlantique Nord	Atlântico Norte
+Mauritanie	Mauritânia
+Australie	Austrália
+Îles Kouriles	Ilhas Curilas
+Îles Aléoutiennes	Ilhas Aleutas
+Népal et Chine	Nepal e China
+Tanzanie	Tanzânia
+Bolivie	Bolívia
+Polynésie française	Polinésia Francesa
+Pérou	Peru
+Namibie	Namíbia
+Botswana	Botsuana
+Moyen-Orient	Oriente Médio
+Europe	Europa
+Afrique	África
+Groenland	Groenlândia
+Argentine	Argentina
+Algérie	Argélia
+Arabie saoudite	Arábia Saudita
+Émirats arabes unis	Emirados Árabes Unidos
+Espagne et Maroc	Espanha e Marrocos
+Équateur	Equador
+Tchad	Chade
+Géorgie du Sud	Geórgia do Sul
+juin 2009	junho de 2009
+octobre 2002	outubro de 2002
+quelques mètres	alguns metros
+Spirales	Espirais
+Traits	Traços
+Juin	Junho
+Février	Fevereiro
+mars 2012	março de 2012
+environ 9 millions	cerca de 9 milhões
+environ 37 millions	cerca de 37 milhões
+environ 20 millions	cerca de 20 milhões
+1 000 km de la côte	1.000 km da costa
+moins de 2 mm par an	menos de 2 mm por ano
 Poussière	Poeira
 Lunaire	Lunar
 Stellaire	Estelar
@@ -717,6 +780,18 @@ Rideau de lumière	Cortina de luz
 Au début, + PV pour toute son équipe.	No início, + PV para toda a sua equipe.
 Pluie d'étoiles	Chuva de estrelas
 Au début, + attaque pour toute son équipe.	No início, + ataque para toda a sua equipe.
+La Terre vue de l'espace	A Terra vista do espaço
+Paysages	Paisagens
+Veilleur de la Terre	Vigia da Terra
+Horizon	Horizonte
++1 par autre lieu où tu as une carte	+1 por outro lugar onde você tem uma carta
+La Terre tourne	A Terra gira
+À chaque tour, les lieux descendent d'un cran. Celui du bas remonte en haut.	A cada turno, os lugares descem uma posição. O de baixo volta para cima.
+La Terre tourne : les lieux descendent d'un cran !	A Terra gira: os lugares descem uma posição!
+Planète bleue	Planeta azul
+Planète vivante	Planeta vivo
+Nouveau regard	Novo olhar
+Mille lumières	Mil luzes
 @star:sun	Sol
 @star:sun#	A cada segundo, transforma 4 milhões de toneladas de matéria em luz.
 @planet:mercury	Mercúrio
@@ -1780,6 +1855,106 @@ Au début, + attaque pour toute son équipe.	No início, + ataque para toda a su
 @sky:transit-venus#	O pequeno círculo preto é Vênus. Sua última passagem diante do Sol foi em 2012.
 @sky:milky-way	Via Láctea
 @sky:milky-way#	Esta faixa leitosa é a nossa galáxia vista de dentro: bilhões de estrelas.
+@earth:bahamas	Bancos das Bahamas
+@earth:bahamas#	Não é um quadro: as correntes esculpem a areia sob uma água bem clara.
+@earth:blue-marble	Bolinha azul
+@earth:blue-marble#	Nossa casa, vista por um satélite que a fotografou faixa por faixa.
+@earth:bora-bora	Bora Bora
+@earth:bora-bora#	Um velho vulcão que afunda devagar no mar, cercado por um anel de coral.
+@earth:namib	Névoa do Namibe
+@earth:namib#	Quase nunca chove: os animais bebem a névoa que vem do oceano.
+@earth:baikal	Círculo do lago Baikal
+@earth:baikal#	Um misterioso anel de gelo fino, no lago mais profundo do mundo.
+@earth:round-fields	Campos redondos da Arábia
+@earth:round-fields#	Um longo braço de irrigação gira em torno de um poço: cada círculo é um campo.
+@earth:manicouagan	Cratera Manicouagan
+@earth:manicouagan#	Um asteroide cavou esta cratera. A água fez dela um lago em forma de anel.
+@earth:orbital-sunset	Pôr do sol em órbita
+@earth:orbital-sunset#	A bordo da Estação, dá para ver 16 pores do sol por dia!
+@earth:okavango	Delta do Okavango
+@earth:okavango#	Este rio nunca chega ao mar: ele se perde no deserto do Kalahari.
+@earth:lena-delta	Delta do Lena
+@earth:lena-delta#	Estas cores foram adicionadas. Na verdade, o delta fica congelado uns 7 meses por ano.
+@earth:gibraltar	Estreito de Gibraltar
+@earth:gibraltar#	De um lado a Europa, do outro a África: aqui, elas quase se tocam.
+@earth:issaouane	Dunas de Issaouane
+@earth:issaouane#	Um mar de areia. Estas dunas levaram centenas de milhares de anos para crescer.
+@earth:storm-anvil	Bigorna de tempestade
+@earth:storm-anvil#	A nuvem sobe tanto que se achata, como contra um teto invisível.
+@earth:etna	Etna em erupção
+@earth:etna#	Um dos vulcões mais ativos do mundo. Naquele dia, as cinzas iam para a África.
+@earth:everest	Everest
+@earth:everest#	O pico mais alto do mundo ainda cresce, alguns milímetros por ano.
+@earth:betsiboka	Rio Betsiboka
+@earth:betsiboka#	A terra vermelha levada pela chuva colore o rio inteiro, até o mar.
+@earth:kamchatka-ice	Gelo de Kamchatka
+@earth:kamchatka-ice#	As correntes fazem girar o gelo marinho, como leite em uma xícara de café.
+@earth:patagonia-glacier	Geleira da Patagônia
+@earth:patagonia-glacier#	O gelo corre como um rio bem lento e depois se quebra em icebergs no lago.
+@earth:grand-canyon	Grand Canyon
+@earth:grand-canyon#	O rio Colorado o escava há 5 ou 6 milhões de anos.
+@earth:great-salt-lake	Grande Lago Salgado
+@earth:great-salt-lake#	Uma ferrovia o corta em dois. De um lado, micróbios deixam a água rosa.
+@earth:great-barrier-reef	Grande Barreira de Coral
+@earth:great-barrier-reef#	Milhares de recifes construídos por animais minúsculos, visíveis do espaço.
+@earth:iceberg	Iceberg A-39D
+@earth:iceberg#	O azul-claro é água derretida sobre o gelo.
+@earth:dubai	Ilhas de Dubai
+@earth:dubai#	Uma palmeira e um mapa-múndi, desenhados com areia colocada no mar.
+@earth:galapagos	Ilhas Galápagos
+@earth:galapagos#	Seus animais únicos ajudaram Charles Darwin a entender a evolução.
+@earth:ireland	Irlanda
+@earth:ireland#	É chamada de ilha esmeralda: a chuva a mantém verde o ano todo.
+@earth:iceland	Islândia
+@earth:iceland#	Em pleno inverno, a ilha fica toda branca. Embaixo dormem uns trinta vulcões.
+@earth:italy-night	Itália à noite
+@earth:italy-night#	A bota se desenha sozinha: muitas cidades brilham ao longo do litoral.
+@earth:kilimanjaro	Kilimanjaro
+@earth:kilimanjaro#	O teto da África. Perdeu mais de 80% do seu gelo em um século.
+@earth:greenland-lakes	Lagos azuis da Groenlândia
+@earth:greenland-lakes#	No verão, o gelo derrete na superfície e forma lagos de um azul vivo.
+@earth:ounianga	Lagos de Ounianga
+@earth:ounianga#	Lagos em pleno Saara! A água vem do subsolo, e as dunas os recortam.
+@earth:earthrise	Nascer da Terra
+@earth:earthrise#	Em julho de 1969, a tripulação da Apollo 11 viu a Terra nascer atrás da Lua.
+@earth:london	Londres à noite
+@earth:london#	Procure o grande anel de luz em volta da cidade: é a rodovia M25.
+@earth:moon-horizon	Lua no horizonte
+@earth:moon-horizon#	Entre a Lua e nós, uma fina camada azul: é todo o ar que respiramos.
+@earth:ucayali	Meandros do Ucayali
+@earth:ucayali#	Serpenteia pela floresta e muda muito de leito. Mais adiante, vira o Amazonas.
+@earth:dead-sea	Mar Morto
+@earth:dead-sea#	A margem mais baixa do mundo. A água é tão salgada que se flutua sem nadar.
+@earth:new-york	Nova York à noite
+@earth:new-york#	A faixa de terra que avança no oceano é Long Island.
+@earth:nile-night	O Nilo à noite
+@earth:nile-night#	Uma flor de luz no deserto: quase todos os egípcios vivem perto do Nilo.
+@earth:plankton	Nuvem de plâncton
+@earth:plankton#	Estas espirais azuis são algas pequenas demais para ver uma a uma.
+@earth:pale-blue-dot	Pálido ponto azul
+@earth:pale-blue-dot#	Aquele pontinho no raio de luz somos nós, fotografados pela Voyager 1 em 1990.
+@earth:sahara-dust	Poeira do Saara
+@earth:sahara-dust#	O vento a leva até a América, onde ela alimenta a floresta amazônica.
+@earth:uyuni	Salar de Uyuni
+@earth:uyuni#	O maior deserto de sal do mundo. A montanha escura é o vulcão Tunupa.
+@earth:ship-tracks	Rastros de navios
+@earth:ship-tracks#	Cada traço é uma nuvem nascida da fumaça de um navio.
+@earth:sinai	Sinai e mar Vermelho
+@earth:sinai#	Dois braços de mar cercam este triângulo de deserto, entre a África e a Ásia.
+@earth:tokyo	Tóquio à noite
+@earth:tokyo#	Uma das maiores cidades do mundo. Daqui de cima, ela brilha como uma estrela.
+@earth:karman	Vórtices de Kármán
+@earth:karman#	O vento contorna ilhas e deixa redemoinhos. As cores foram adicionadas.
+@earth:venice	Veneza
+@earth:venice#	Uma cidade construída sobre a água: o Grande Canal desenha um S entre os telhados.
+@earth:cleveland	Vulcão Cleveland
+@earth:cleveland#	Em maio de 2006, um astronauta o viu soltar fumaça e avisou os cientistas.
+@earth:sarychev	Vulcão Sarychev
+@earth:sarychev#	Que sorte: a Estação passava bem em cima no começo da erupção!
+@earth:hurricane-isabel	Olho do furacão Isabel
+@earth:hurricane-isabel#	Em 2003, a Estação sobrevoou o olho do Isabel. No centro, quase não há vento.
+@earth:richat	Olho do Saara
+@earth:richat#	Achavam que era uma cratera de asteroide. É um domo de rocha gasto pelo tempo.
 1 392 700 km	1.392.700 km
 5 500 °C	5.500 °C
 4,6 milliards d'années	4,6 bilhões de anos
@@ -2895,3 +3070,40 @@ environ 357 000 km	cerca de 357.000 km
 2032	2032
 2117	2117
 environ 100 000 a.-l.	cerca de 100.000 a.l.
+Bahamas	Bahamas
+environ 30 km²	cerca de 30 km²
+plus de 50 millions d'années	mais de 50 milhões de anos
+4,4 km	4,4 km
+environ 1 km	cerca de 1 km
+environ 214 millions d'années	cerca de 214 milhões de anos
+environ 90 min	cerca de 90 min
+jusqu'à 15 000 km²	até 15.000 km²
+environ 30 000 km²	cerca de 30.000 km²
+environ 14 km	cerca de 14 km
+environ 38 000 km²	cerca de 38.000 km²
+environ 15 km	cerca de 15 km
+8 849 m	8.849 m
+Madagascar	Madagascar
+environ 525 km	cerca de 525 km
+environ 1 600 m	cerca de 1.600 m
+environ 120 km	cerca de 120 km
+environ 2 300 km	cerca de 2.300 km
+11 km	11 km
+environ 300	cerca de 300
+environ 84 000 km²	cerca de 84.000 km²
+103 000 km²	103.000 km²
+environ 1 200 km	cerca de 1.200 km
+5 895 m	5.895 m
+Apollo 11	Apollo 11
+environ 1 800 km	cerca de 1.800 km
+environ -430 m	cerca de -430 m
+environ 6 650 km	cerca de 6.650 km
+Voyager 1	Voyager 1
+6 milliards de km	6 bilhões de km
+plus de 5 000 km	mais de 5.000 km
+environ 10 000 km²	cerca de 10.000 km²
+environ 60 000 km²	cerca de 60.000 km²
+plus de 100	mais de 100
+Alaska	Alaska
+1 730 m	1.730 m
+jusqu'à 270 km/h	até 270 km/h

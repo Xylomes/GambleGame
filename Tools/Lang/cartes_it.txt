@@ -712,3 +712,53 @@ sky:earthshine|Luce cinerea|La parte scura della Luna è illuminata dalla Terra.
 sky:full-moon|Luna piena|Il Sole illumina tutta la faccia che vediamo, ogni 4 settimane circa.
 sky:star-trails|Scie di stelle|Una foto lunghissima: la Terra gira e le stelle diventano cerchi.
 sky:meteor|Stella cadente|Un granello di polvere che brucia nell'aria, spesso non più grande di un granello di sabbia.
+earth:blue-marble|Biglia blu|La nostra casa, vista da un satellite che l'ha fotografata striscia per striscia.
+earth:earthrise|Il sorgere della Terra|Nel luglio 1969 l'equipaggio di Apollo 11 vede la Terra sorgere dietro la Luna.
+earth:nile-night|Il Nilo di notte|Un fiore di luce nel deserto: quasi tutti gli egiziani vivono vicino al Nilo.
+earth:pale-blue-dot|Pallido puntino azzurro|Quel puntino nel raggio di luce siamo noi, fotografati dalla Voyager 1 nel 1990.
+earth:hurricane-isabel|Occhio dell'uragano Isabel|Nel 2003 la Stazione sorvola l'occhio di Isabel. Al centro il vento è quasi calmo.
+earth:richat|Occhio del Sahara|Si pensava a un cratere da asteroide. È una cupola di roccia consumata dal tempo.
+earth:great-barrier-reef|Grande barriera corallina|Migliaia di scogliere costruite da animali minuscoli, visibili dallo spazio.
+earth:sarychev|Vulcano Saryčev|Che fortuna: la Stazione passava proprio lì sopra all'inizio dell'eruzione!
+earth:everest|Everest|La cima più alta del mondo cresce ancora, di qualche millimetro all'anno.
+earth:bahamas|Banchi delle Bahamas|Non è un quadro: le correnti scolpiscono la sabbia sotto un'acqua limpidissima.
+earth:betsiboka|Fiume Betsiboka|La terra rossa strappata dalla pioggia colora tutto il fiume, fino al mare.
+earth:manicouagan|Cratere Manicouagan|Un asteroide ha scavato questo cratere. L'acqua ne ha fatto un lago ad anello.
+earth:etna|Etna in eruzione|Uno dei vulcani più attivi del mondo. Quel giorno la cenere andava verso l'Africa.
+earth:lena-delta|Delta della Lena|Questi colori sono aggiunti. In realtà il delta è ghiacciato circa 7 mesi l'anno.
+earth:kilimanjaro|Kilimangiaro|Il tetto dell'Africa. In un secolo ha perso più dell'80% del suo ghiaccio.
+earth:grand-canyon|Grand Canyon|Il fiume Colorado lo scava da 5 o 6 milioni di anni.
+earth:uyuni|Salar de Uyuni|Il più grande deserto di sale del mondo. La montagna scura è il vulcano Tunupa.
+earth:bora-bora|Bora Bora|Un vecchio vulcano che affonda piano nel mare, circondato da un anello di corallo.
+earth:ucayali|Meandri dell'Ucayali|Serpeggia nella foresta e cambia spesso letto. Più avanti diventa il Rio delle Amazzoni.
+earth:venice|Venezia|Una città costruita sull'acqua: il Canal Grande disegna una S in mezzo ai tetti.
+earth:italy-night|Italia di notte|Lo stivale si disegna da solo: molte città brillano lungo le coste.
+earth:namib|Nebbia del Namib|Non piove quasi mai: gli animali bevono la nebbia che arriva dall'oceano.
+earth:baikal|Cerchio del lago Bajkal|Un misterioso anello di ghiaccio sottile, sul lago più profondo del mondo.
+earth:moon-horizon|Luna all'orizzonte|Tra la Luna e noi, un sottile strato blu: è tutta l'aria che respiriamo.
+earth:okavango|Delta dell'Okavango|Questo fiume non arriva mai al mare: si perde nel deserto del Kalahari.
+earth:karman|Vortici di Kármán|Il vento aggira le isole e lascia dei vortici. I colori sono aggiunti.
+earth:cleveland|Vulcano Cleveland|Nel maggio 2006 un astronauta lo vede fumare e avvisa gli scienziati.
+earth:dead-sea|Mar Morto|La riva più bassa del mondo. L'acqua è così salata che si galleggia senza nuotare.
+earth:great-salt-lake|Grande Lago Salato|Una ferrovia lo taglia in due. Da un lato, dei microbi colorano l'acqua di rosa.
+earth:iceland|Islanda|In pieno inverno l'isola è tutta bianca. Sotto dormono una trentina di vulcani.
+earth:ireland|Irlanda|La chiamano l'isola di smeraldo: la pioggia la tiene verde tutto l'anno.
+earth:greenland-lakes|Laghi blu della Groenlandia|In estate il ghiaccio fonde in superficie e forma laghi di un blu brillante.
+earth:patagonia-glacier|Ghiacciaio della Patagonia|Il ghiaccio scorre come un fiume lentissimo, poi si spezza in iceberg nel lago.
+earth:london|Londra di notte|Cerca il grande anello di luce intorno alla città: è l'autostrada M25.
+earth:tokyo|Tokyo di notte|Una delle città più grandi del mondo. Da quassù brilla come una stella.
+earth:new-york|New York di notte|La striscia di terra che si allunga nell'oceano è Long Island.
+earth:sinai|Sinai e Mar Rosso|Due bracci di mare circondano questo triangolo di deserto, tra Africa e Asia.
+earth:sahara-dust|Polvere del Sahara|Il vento la porta fino in America, dove nutre la foresta amazzonica.
+earth:issaouane|Dune di Issaouane|Un mare di sabbia. Queste dune hanno impiegato centinaia di migliaia di anni a crescere.
+earth:ship-tracks|Scie di navi|Ogni linea è una nuvola nata dal fumo di una nave.
+earth:round-fields|Campi rotondi d'Arabia|Un lungo braccio irrigatore gira attorno a un pozzo: ogni cerchio è un campo.
+earth:dubai|Isole di Dubai|Una palma e una mappa del mondo, disegnate con la sabbia posata in mare.
+earth:gibraltar|Stretto di Gibilterra|Da un lato l'Europa, dall'altro l'Africa: qui quasi si toccano.
+earth:galapagos|Isole Galápagos|I loro animali unici aiutarono Charles Darwin a capire l'evoluzione.
+earth:ounianga|Laghi di Ounianga|Laghi in pieno Sahara! L'acqua viene dal sottosuolo e le dune li tagliano a fette.
+earth:iceberg|Iceberg A-39D|L'azzurro chiaro è acqua di fusione posata sul ghiaccio.
+earth:storm-anvil|Incudine temporalesca|La nuvola sale così in alto che si appiattisce, come contro un soffitto invisibile.
+earth:plankton|Nube di plancton|Queste volute blu sono alghe troppo piccole per essere viste una a una.
+earth:orbital-sunset|Tramonto in orbita|A bordo della Stazione si vedono 16 tramonti al giorno!
+earth:kamchatka-ice|Ghiaccio della Kamčatka|Le correnti fanno girare il ghiaccio marino, come il latte in una tazza di caffè.

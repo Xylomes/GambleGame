@@ -905,9 +905,85 @@ for o in sorted(skycat, key=lambda o: fold(o["name"])):   # rangées par nom fra
         "source": cr["source"] if cr else "",
     })
 
+# ---------- Set « LA TERRE VUE DE L'ESPACE » : 50 photos de la NASA choisies à la main (catalog_earth.json : nom, famille, rareté, photo) ----------
+# Photos : download_nasa.py earth (crédits dans credits_earth.json). Uniquement des photos de la NASA, dans le domaine public.
+# clé -> (où, vue depuis, 3e info, phrase)
+EARTH_SET = "LA TERRE VUE DE L'ESPACE"
+ISS, NAV, SAT = "Station spatiale", "Navette spatiale", "Satellite"
+EARTH = {
+ "blue-marble": ("Toute la Terre", SAT, ("Diamètre", "12 742 km"), "Notre maison, vue par un satellite qui l'a photographiée bande par bande."),
+ "earthrise": ("Au-dessus de la Lune", "Apollo 11", ("Distance", "384 400 km"), "En juillet 1969, l'équipage d'Apollo 11 voit la Terre se lever derrière la Lune."),
+ "nile-night": ("Égypte", ISS, ("Longueur", "environ 6 650 km"), "Une fleur de lumière dans le désert : presque tous les Égyptiens vivent près du Nil."),
+ "pale-blue-dot": ("Vue des confins", "Voyager 1", ("Distance", "6 milliards de km"), "Ce petit point dans le rayon de lumière, c'est nous, photographiés par Voyager 1 en 1990."),
+ "hurricane-isabel": ("Océan Atlantique", ISS, ("Vents", "jusqu'à 270 km/h"), "En 2003, la Station survole l'œil d'Isabel. Au centre, le vent est presque calme."),
+ "richat": ("Mauritanie", ISS, ("Diamètre", "environ 40 km"), "On croyait à un cratère d'astéroïde. C'est un dôme de roche usé par le temps."),
+ "great-barrier-reef": ("Australie", NAV, ("Longueur", "environ 2 300 km"), "Des milliers de récifs bâtis par de minuscules animaux, et visibles depuis l'espace."),
+ "sarychev": ("Îles Kouriles", ISS, ("Date", "juin 2009"), "Quel coup de chance : la Station passait juste au-dessus au début de l'éruption !"),
+ "everest": ("Népal et Chine", ISS, ("Altitude", "8 849 m"), "Le plus haut sommet du monde grandit encore, de quelques millimètres par an."),
+ "bahamas": ("Bahamas", ISS, ("Profondeur", "quelques mètres"), "Ce n'est pas un tableau : les courants sculptent le sable sous une eau très claire."),
+ "betsiboka": ("Madagascar", ISS, ("Longueur", "environ 525 km"), "La terre rouge arrachée par la pluie colore tout le fleuve, jusqu'à la mer."),
+ "manicouagan": ("Canada", NAV, ("Âge", "environ 214 millions d'années"), "Un astéroïde a creusé ce cratère. L'eau en a fait un lac en forme d'anneau."),
+ "etna": ("Italie", ISS, ("Date", "octobre 2002"), "Un des volcans les plus actifs du monde. Ce jour-là, ses cendres filaient vers l'Afrique."),
+ "lena-delta": ("Russie", SAT, ("Surface", "environ 30 000 km²"), "Ces couleurs sont ajoutées. En vrai, ce delta est gelé environ 7 mois par an."),
+ "kilimanjaro": ("Tanzanie", ISS, ("Altitude", "5 895 m"), "Le toit de l'Afrique. Il a perdu plus de 80 % de ses glaces en un siècle."),
+ "grand-canyon": ("États-Unis", ISS, ("Profondeur", "environ 1 600 m"), "Le fleuve Colorado le creuse depuis 5 ou 6 millions d'années."),
+ "uyuni": ("Bolivie", ISS, ("Surface", "environ 10 000 km²"), "Le plus grand désert de sel du monde. La montagne sombre est le volcan Tunupa."),
+ "bora-bora": ("Polynésie française", ISS, ("Surface", "environ 30 km²"), "Un vieux volcan qui s'enfonce doucement dans la mer, entouré d'un anneau de corail."),
+ "ucayali": ("Pérou", ISS, ("Longueur", "environ 1 800 km"), "Il serpente dans la forêt et change souvent de lit. Plus loin, il devient l'Amazone."),
+ "venice": ("Italie", ISS, ("Îles", "plus de 100"), "Une ville bâtie sur l'eau : le Grand Canal dessine un S au milieu des toits."),
+ "italy-night": ("Italie", ISS, ("Longueur", "environ 1 200 km"), "La botte se dessine toute seule : beaucoup de villes brillent le long des côtes."),
+ "namib": ("Namibie", NAV, ("Âge", "plus de 50 millions d'années"), "Il n'y pleut presque jamais : les animaux boivent le brouillard venu de l'océan."),
+ "baikal": ("Russie", ISS, ("Diamètre", "4,4 km"), "Un anneau mystérieux de glace fine, sur le lac le plus profond du monde."),
+ "moon-horizon": ("Au-dessus de la Terre", ISS, ("Distance", "384 400 km"), "Entre la Lune et nous, une fine couche bleue : c'est tout l'air que nous respirons."),
+ "okavango": ("Botswana", ISS, ("Surface", "jusqu'à 15 000 km²"), "Ce fleuve n'arrive jamais à la mer : il se perd dans le désert du Kalahari."),
+ "karman": ("Îles Aléoutiennes", SAT, ("Forme", "Spirales"), "Le vent contourne des îles et laisse des tourbillons. Les couleurs sont ajoutées."),
+ "cleveland": ("Alaska", ISS, ("Altitude", "1 730 m"), "En mai 2006, un astronaute le voit fumer et prévient les scientifiques."),
+ "dead-sea": ("Moyen-Orient", ISS, ("Altitude", "environ -430 m"), "Le rivage le plus bas du monde. L'eau est si salée qu'on y flotte sans nager."),
+ "great-salt-lake": ("États-Unis", ISS, ("Longueur", "environ 120 km"), "Une voie ferrée le coupe en deux. D'un côté, des microbes colorent l'eau en rose."),
+ "iceland": ("Atlantique Nord", SAT, ("Surface", "103 000 km²"), "En plein hiver, l'île est toute blanche. Dessous dorment une trentaine de volcans."),
+ "ireland": ("Europe", SAT, ("Surface", "environ 84 000 km²"), "On l'appelle l'île d'émeraude : la pluie la garde verte toute l'année."),
+ "greenland-lakes": ("Groenland", SAT, ("Mois", "Juin"), "En été, la glace fond en surface et forme des lacs d'un bleu éclatant."),
+ "patagonia-glacier": ("Argentine", ISS, ("Mois", "Février"), "La glace coule comme un fleuve très lent, puis se casse en icebergs dans le lac."),
+ "london": ("Royaume-Uni", ISS, ("Habitants", "environ 9 millions"), "Cherche le grand anneau de lumière autour de la ville : c'est l'autoroute M25."),
+ "tokyo": ("Japon", ISS, ("Habitants", "environ 37 millions"), "Une des plus grandes villes du monde. Vue d'ici, elle brille comme une étoile."),
+ "new-york": ("États-Unis", ISS, ("Habitants", "environ 20 millions"), "La bande de terre qui s'avance dans l'océan, c'est Long Island."),
+ "sinai": ("Égypte", NAV, ("Surface", "environ 60 000 km²"), "Deux bras de mer entourent ce triangle de désert, entre l'Afrique et l'Asie."),
+ "sahara-dust": ("Océan Atlantique", SAT, ("Distance", "plus de 5 000 km"), "Le vent l'emporte jusqu'en Amérique, où elle nourrit la forêt amazonienne."),
+ "issaouane": ("Algérie", ISS, ("Surface", "environ 38 000 km²"), "Une mer de sable. Ces dunes ont mis des centaines de milliers d'années à grandir."),
+ "ship-tracks": ("Océan Pacifique", SAT, ("Forme", "Traits"), "Chaque trait est un nuage né de la fumée d'un navire."),
+ "round-fields": ("Arabie saoudite", NAV, ("Diamètre", "environ 1 km"), "Un long bras d'arrosage tourne autour d'un puits : chaque rond est un champ."),
+ "dubai": ("Émirats arabes unis", ISS, ("Îles", "environ 300"), "Un palmier et une carte du monde, dessinés avec du sable posé dans la mer."),
+ "gibraltar": ("Espagne et Maroc", ISS, ("Largeur", "environ 14 km"), "D'un côté l'Europe, de l'autre l'Afrique : ici, elles se touchent presque."),
+ "galapagos": ("Équateur", SAT, ("Distance", "1 000 km de la côte"), "Leurs animaux uniques ont aidé Charles Darwin à comprendre l'évolution."),
+ "ounianga": ("Tchad", ISS, ("Pluie", "moins de 2 mm par an"), "Des lacs en plein Sahara ! Leur eau vient du sous-sol, et les dunes les découpent."),
+ "iceberg": ("Géorgie du Sud", ISS, ("Longueur", "11 km"), "Le bleu clair, c'est de l'eau de fonte posée sur la glace."),
+ "storm-anvil": ("Afrique", ISS, ("Altitude", "environ 15 km"), "Le nuage monte si haut qu'il s'aplatit, comme contre un plafond invisible."),
+ "plankton": ("Atlantique Nord", SAT, ("Mois", "Août"), "Ces volutes bleues sont faites d'algues trop petites pour être vues une par une."),
+ "orbital-sunset": ("Océan Indien", ISS, ("Cycle", "environ 90 min"), "À bord de la Station, on voit 16 couchers de soleil par jour !"),
+ "kamchatka-ice": ("Russie", ISS, ("Date", "mars 2012"), "Les courants font tourner la glace de mer, comme du lait dans une tasse de café."),
+}
+earthcat = load("catalog_earth.json")
+earthcredits = {c["key"]: c for c in load("credits_earth.json", [])}
+assert sorted(EARTH) == sorted(o["key"][6:] for o in earthcat), "EARTH et catalog_earth.json n'ont pas les mêmes cartes"
+for o in sorted(earthcat, key=lambda o: fold(o["name"])):   # rangées par nom français
+    key = o["key"]
+    assert key not in keys, "clé en double : " + key
+    keys.add(key)
+    where, seen_from, third, flavor = EARTH[key[6:]]
+    cr = photo_credit(earthcredits, key)
+    cards.append({
+        "key": key, "set": EARTH_SET, "name": o["name"], "family": o["family"], "rarity": o["rarity"], "visual": "Ocean",
+        "c1": "5FC4F0", "c2": "17406E", "size": 0.7, "flavor": flavor,
+        "stats": [{"label": l, "value": v} for l, v in [("Où", where), ("Vue depuis", seen_from), third]],
+        "photo": os.path.splitext(cr["photo"])[0] if cr else "",
+        "credit": clean(cr["artist"])[:200] if cr else "",
+        "license": cr["license"] if cr else "",
+        "source": cr["source"] if cr else "",
+    })
+
 # Ordre des albums (et des cartes dans le grand album) : du plus proche au plus lointain, puis l'exploration.
 # Un nouvel album va à la fin : les zones de combat suivent cet ordre et leur difficulté est réglée une par une.
-SET_ORDER = [SET, CONST_SET, STAR_SET, MESSIER_SET, CALDWELL_SET, NGC_SET, EXPLO_SET, ASTRO_SET, SKY_SET]
+SET_ORDER = [SET, CONST_SET, STAR_SET, MESSIER_SET, CALDWELL_SET, NGC_SET, EXPLO_SET, ASTRO_SET, SKY_SET, EARTH_SET]
 cards.sort(key=lambda c: SET_ORDER.index(c["set"]))   # tri stable : l'ordre dans chaque set ne change pas
 
 # Auteur ou licence absents de l'API de Commons : lus à la main sur la page de la photo (24/12/2026)

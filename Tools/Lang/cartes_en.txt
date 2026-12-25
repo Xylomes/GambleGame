@@ -712,3 +712,53 @@ sky:earthshine|Earthshine|The dark part of the Moon is lit by Earth. Leonardo da
 sky:full-moon|Full Moon|The Sun lights up the whole face we see, about every 4 weeks.
 sky:star-trails|Star Trails|A very long photo: Earth turns, and the stars become circles.
 sky:meteor|Shooting Star|A speck of dust burning in the air, often no bigger than a grain of sand.
+earth:blue-marble|Blue Marble|Our home, seen by a satellite that photographed it strip by strip.
+earth:earthrise|Earthrise|In July 1969, the Apollo 11 crew saw Earth rise behind the Moon.
+earth:nile-night|The Nile at Night|A flower of light in the desert: nearly all Egyptians live near the Nile.
+earth:pale-blue-dot|Pale Blue Dot|That tiny dot in the ray of light is us, photographed by Voyager 1 in 1990.
+earth:hurricane-isabel|Eye of Hurricane Isabel|In 2003, the Station flew over Isabel's eye. At the center, the wind is almost calm.
+earth:richat|Eye of the Sahara|People thought it was an asteroid crater. It is a dome of rock worn down by time.
+earth:great-barrier-reef|Great Barrier Reef|Thousands of reefs built by tiny animals, and visible from space.
+earth:sarychev|Sarychev Volcano|What luck: the Station was passing right overhead as the eruption began!
+earth:everest|Everest|The highest peak in the world is still growing, by a few millimeters a year.
+earth:bahamas|Bahama Banks|This is not a painting: currents sculpt the sand under very clear water.
+earth:betsiboka|Betsiboka River|Red soil washed away by the rain colors the whole river, all the way to the sea.
+earth:manicouagan|Manicouagan Crater|An asteroid dug this crater. Water turned it into a ring-shaped lake.
+earth:etna|Etna Erupting|One of the most active volcanoes in the world. That day, its ash drifted toward Africa.
+earth:lena-delta|Lena Delta|These colors were added. In reality, this delta is frozen about 7 months a year.
+earth:kilimanjaro|Kilimanjaro|The roof of Africa. It has lost over 80% of its ice in a century.
+earth:grand-canyon|Grand Canyon|The Colorado River has been carving it for 5 to 6 million years.
+earth:uyuni|Uyuni Salt Flat|The largest salt flat in the world. The dark mountain is the Tunupa volcano.
+earth:bora-bora|Bora Bora|An old volcano slowly sinking into the sea, surrounded by a ring of coral.
+earth:ucayali|Ucayali Meanders|It winds through the forest and often changes course. Farther on, it becomes the Amazon.
+earth:venice|Venice|A city built on water: the Grand Canal draws an S among the rooftops.
+earth:italy-night|Italy at Night|The boot draws itself: many cities shine along the coasts.
+earth:namib|Namib Fog|It almost never rains here: animals drink the fog that comes from the ocean.
+earth:baikal|Lake Baikal Circle|A mysterious ring of thin ice, on the deepest lake in the world.
+earth:moon-horizon|Moon on the Horizon|Between the Moon and us, a thin blue layer: that is all the air we breathe.
+earth:okavango|Okavango Delta|This river never reaches the sea: it vanishes into the Kalahari Desert.
+earth:karman|Kármán Vortices|Wind flows around islands and leaves swirls behind. The colors were added.
+earth:cleveland|Cleveland Volcano|In May 2006, an astronaut saw it smoking and alerted the scientists.
+earth:dead-sea|Dead Sea|The lowest shore in the world. The water is so salty that you float without swimming.
+earth:great-salt-lake|Great Salt Lake|A railroad cuts it in two. On one side, microbes turn the water pink.
+earth:iceland|Iceland|In midwinter, the island is all white. About thirty volcanoes sleep beneath.
+earth:ireland|Ireland|It is called the Emerald Isle: the rain keeps it green all year round.
+earth:greenland-lakes|Greenland's Blue Lakes|In summer, the ice melts on top and forms bright blue lakes.
+earth:patagonia-glacier|Patagonian Glacier|The ice flows like a very slow river, then breaks into icebergs in the lake.
+earth:london|London at Night|Look for the big ring of light around the city: it is the M25 motorway.
+earth:tokyo|Tokyo at Night|One of the largest cities in the world. From up here, it shines like a star.
+earth:new-york|New York at Night|The strip of land reaching out into the ocean is Long Island.
+earth:sinai|Sinai and Red Sea|Two arms of the sea surround this desert triangle, between Africa and Asia.
+earth:sahara-dust|Sahara Dust|The wind carries it all the way to America, where it feeds the Amazon rainforest.
+earth:issaouane|Issaouane Dunes|A sea of sand. These dunes took hundreds of thousands of years to grow.
+earth:ship-tracks|Ship Tracks|Each line is a cloud born from a ship's smoke.
+earth:round-fields|Round Fields of Arabia|A long sprinkler arm turns around a well: each circle is a field.
+earth:dubai|Dubai Islands|A palm tree and a world map, drawn with sand placed in the sea.
+earth:gibraltar|Strait of Gibraltar|Europe on one side, Africa on the other: here, they almost touch.
+earth:galapagos|Galápagos Islands|Their unique animals helped Charles Darwin understand evolution.
+earth:ounianga|Lakes of Ounianga|Lakes in the middle of the Sahara! Their water comes from underground; dunes slice them.
+earth:iceberg|Iceberg A-39D|The light blue is meltwater resting on top of the ice.
+earth:storm-anvil|Storm Anvil|The cloud rises so high that it flattens, as if against an invisible ceiling.
+earth:plankton|Plankton Bloom|These blue swirls are made of algae too small to be seen one by one.
+earth:orbital-sunset|Sunset in Orbit|Aboard the Station, you see 16 sunsets a day!
+earth:kamchatka-ice|Kamchatka Ice|Currents swirl the sea ice around, like milk in a cup of coffee.

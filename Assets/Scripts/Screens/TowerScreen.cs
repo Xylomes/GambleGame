@@ -15,7 +15,7 @@ public class TowerScreen : GameScreen
         int floor = Tower.Next;
         recordText.text = Tower.Record > 0 ? Lang.F("Record : étage {0}", Tower.Record) : Lang.T("Pas encore de record");
         floorText.text = Lang.F("Étage {0}", floor);
-        string set = CardDatabase.SetTitle(SkyMap.ZoneSet((floor - 1) % SkyMap.ZoneCount));
+        string set = CardDatabase.SetTitle(SkyMap.ZoneSet(Tower.Album(floor)));
         for (int i = 0; i < ladder.Length; i++)
         {
             var r = Tower.Reward(floor + i);

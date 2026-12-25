@@ -914,6 +914,8 @@ MonoBehaviour:
     texture: {fileID: 2800000, guid: 8fd71107a7bc3964180d3676d9f4e64e, type: 3}
   - set: MERVEILLES DU CIEL
     texture: {fileID: 2800000, guid: 4867dc752d7c14847828cce1f8497299, type: 3}
+  - set: LA TERRE VUE DE L'ESPACE
+    texture: {fileID: 2800000, guid: 37bf2a9e95ec0fa47add8954304f52e6, type: 3}
   normalBackInset: 5
   hyperBackInset: 22
   statLabels:
