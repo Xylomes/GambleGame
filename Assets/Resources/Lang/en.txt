@@ -690,6 +690,9 @@ De nouvelles photos	New photos
 24 cartes ont une nouvelle image : Véga, Aldébaran, Apollo 11, la comète McNaught…	24 cards have a new picture: Vega, Aldebaran, Apollo 11, Comet McNaught…
 Si tu es d'accord, le jeu envoie des statistiques. Tu peux changer d'avis dans les Réglages.	If you agree, the game sends statistics. You can change your mind in Settings.
 Aide-nous à améliorer le jeu	Help us improve the game
+Un nouvel album de 50 cartes : aurores, éclipses, arcs-en-ciel… Avec son propre booster.	A new album of 50 cards: auroras, eclipses, rainbows… With its own pack.
+Du nouveau en combat	New in battle
+Un nouveau type de carte, Phénomènes, et un nouveau boss sur la carte du ciel : l'Aurore polaire.	A new card type, Phenomena, and a new boss on the sky map: the Aurora.
 Tranche ton booster	Slice your pack
 Coupe-le en deux d'un geste, dans le sens que tu veux.	Cut it in two with one swipe, in any direction.
 De nouveaux sons	New sounds
