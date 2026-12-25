@@ -316,14 +316,14 @@ Pas de pub imposée : un bouton « +5 » sur l'accueil, on regarde une pub, on g
 **Ce que 18 et 19 changent tous les deux** : remettre la permission INTERNET (`PublicBuild`), refaire la page de confidentialité, la phrase des crédits (6 langues), le formulaire « Sécurité des données » et la fiche Google Play, qui promet aujourd'hui « sans publicité, sans achat, sans internet ». Le jeu doit rester jouable hors connexion.
 **Ordre conseillé** : 18 d'abord, test avec les 12 testeurs, puis 19 si `reserve_vide` montre que l'attente gêne.
 
-### 20. Nouvelle collection de cartes : 6 thèmes proposés — ✅ « Merveilles du ciel » et « La Terre vue de l'espace » faits (25/12/2026) ; les 4 autres restent des idées
+### 20. Nouvelle collection de cartes : 6 thèmes proposés — ✅ « Merveilles du ciel », « La Terre vue de l'espace » et « Univers extrême » faits (25/12/2026) ; les 3 autres restent des idées
 Compté sur Wikimedia Commons : photo principale de l'article Wikipédia anglais, licence libre pour un jeu vendu (pas de NC, ND ni GFDL seule), au moins 600 px. Les descriptions et les images restent à vérifier une par une (voir `Docs/Sortie.md`).
 
 | Thème | Photos libres / sujets testés | À savoir |
 |---|---|---|
 | **Merveilles du ciel** (aurores, éclipses, halos, étoiles filantes) — **conseillé** | 39 / 50 | aucun album ne ressemble à ça ; surtout CC BY-SA (crédits obligatoires) |
 | **Paysages d'ailleurs** (Olympus Mons, Grande Tache rouge, cratères) | 56 / 69 | presque tout en domaine public ; beaucoup de photos grises |
-| **Univers extrême** (trous noirs, restes de supernovas, galaxies lointaines) | 52 / 68 | retirer les doublons (M87, Persée A, Quintette de Stephan) ; proche des albums Ciel profond, Caldwell et NGC |
+| ✅ **Univers extrême** (trous noirs, restes de supernovas, galaxies lointaines), fait avec 50 photos | 52 / 68 | retirer les doublons (M87, Persée A, Quintette de Stephan) ; proche des albums Ciel profond, Caldwell et NGC |
 | ✅ **La Terre vue de l'espace** (ouragans, volcans, deltas), fait avec 50 photos de la NASA | 47 / 60, dont environ 27 prises de l'espace | les autres photos à chercher chez la NASA ou Copernicus |
 | **Météorites et cratères** | 43 / 57 | beaucoup de cailloux sur fond blanc |
 | **Observatoires** | 50 / 60 | des bâtiments ; l'ELT est une image de synthèse, à remplacer |

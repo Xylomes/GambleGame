@@ -762,3 +762,53 @@ earth:storm-anvil|Storm Anvil|The cloud rises so high that it flattens, as if ag
 earth:plankton|Plankton Bloom|These blue swirls are made of algae too small to be seen one by one.
 earth:orbital-sunset|Sunset in Orbit|Aboard the Station, you see 16 sunsets a day!
 earth:kamchatka-ice|Kamchatka Ice|Currents swirl the sea ice around, like milk in a cup of coffee.
+extreme:m87-shadow|Black Hole M87*|The very first photo of a black hole, shown in April 2019. At the center, its shadow.
+extreme:cas-a|Cassiopeia A|A star exploded here about 340 years ago. Its debris is still racing outward.
+extreme:cmb|First Light|The oldest light we can see: the Universe had only just been born.
+extreme:sgr-a|Sagittarius A*|The giant black hole at the center of our galaxy, photographed by eight observatories.
+extreme:hercules-a|Hercules A|Its black hole shoots out two huge jets. In pink, you see their radio waves.
+extreme:first-deep-field|Webb's Deep Field|A patch of sky as big as a grain of sand held at arm's length: thousands of galaxies!
+extreme:mystic-mountain|Mystic Mountain|A mountain of gas and dust. Stars are hiding inside.
+extreme:arp273|Rose of Galaxies|The small one brushed past the big one and bent it. Together they form a rose.
+extreme:cartwheel|Cartwheel Galaxy|A small galaxy went right through it. Since then, the ring has spread like a wave in water.
+extreme:crab-pulsar|Crab Pulsar|At the heart of the Crab, a dead star the size of a city spins at top speed.
+extreme:hand|Cosmic Hand|A dead star about 20 km wide blows this cloud. It looks like a hand, purely by chance.
+extreme:vela-remnant|Vela Remnant|All that is left of a giant star: veils of gas 100 light-years wide.
+extreme:boomerang|Boomerang Nebula|The coldest natural place known: just one degree above absolute zero.
+extreme:hudf|Hubble's Deep Field|Hubble stared at a patch of sky that looked empty. It was full of galaxies.
+extreme:l1527|Hourglass L1527|A baby star hides at the center. The matter it throws out lights up this hourglass.
+extreme:sn1987a|SN 1987A|In 1987, people saw this star explode with the naked eye. Its ring still glows.
+extreme:earendel|Earendel|Hidden in here, Earendel is the most distant star ever spotted.
+extreme:hoag|Hoag's Object|An almost perfect ring of blue stars. Nobody is sure how it was born.
+extreme:smiley|Cosmic Smile|Two galaxies make the eyes. Gravity bends light and draws the smile.
+extreme:egg|Egg Nebula|A dying star hidden in dust. Its light escapes like the beams of a lighthouse.
+extreme:kepler|Kepler's Supernova|The last star explosion in our galaxy seen with the naked eye. Kepler studied it.
+extreme:hh211|Jets of HH 211|A star being born spits out two jets of gas, one on each side.
+extreme:gamma-sky|Gamma-Ray Sky|The sky if our eyes could see gamma rays. The bright line is the Milky Way.
+extreme:apep|Apep|A snake of dust around giant stars. It is named after an Egyptian god.
+extreme:tadpole|Tadpole Galaxy|A small galaxy passed very close and tore out this long tail of stars.
+extreme:bullet|Bullet Cluster|Two clusters went through each other. Their crash helped prove that dark matter exists.
+extreme:3c273|Quasar 3C 273|The first quasar ever recognized: a black hole so greedy it outshines its galaxy.
+extreme:hanny|Hanny's Object|Hanny van Arkel, a teacher, spotted this green cloud while sorting photos online.
+extreme:galactic-centre|Center of the Milky Way|The heart of the Milky Way. Infrared lets us see through the dust.
+extreme:sn1006|SN 1006|A ribbon of gas left by a star so bright that people saw it in broad daylight.
+extreme:sn0509|Bubble SNR 0509|This fragile bubble is an explosion: it grows by 18 million km every hour.
+extreme:e0102|Remnant E0102|In Roman times, a star exploded here. Its debris forms this small blue cloud.
+extreme:n49|Remnant N49|Like frozen fireworks: every filament is a piece of a star.
+extreme:jellyfish-nebula|Jellyfish Nebula|The blast of an exploded star pushes nearby clouds and makes them glow.
+extreme:magnetar|Magnetar SGR 1900+14|In the middle of the ring lies a dead star with a monstrous magnetic field.
+extreme:wr140|Rings of WR 140|Every eight years, two stars come close and release a ring of dust.
+extreme:ag-carinae|AG Carinae|It shines like a million Suns and constantly fights to avoid destroying itself.
+extreme:red-rectangle|Red Rectangle|In space, almost everything is round. Not this one: its gas draws a big X.
+extreme:calabash|Calabash Nebula|Also called the Rotten Egg: it contains sulfur, which smells awful.
+extreme:ll-pegasi|Spiral of LL Pegasi|Look to the left: a dying star leaves an almost perfect spiral.
+extreme:hh46|Jets of HH 46/47|Two young stars hidden at the center throw out matter on both sides.
+extreme:hh24|Jets of HH 24|Hidden in the dust, a star has just been born. Its jets pierce the cloud.
+extreme:orion-bullets|Orion Bullets|Balls of gas shot at full speed leave these long trails behind them.
+extreme:arp148|Arp 148|The crash turned one into a ring and the other into a long streak.
+extreme:arp142|Penguin and Its Egg|It looks like a penguin guarding its egg. They are two galaxies circling each other.
+extreme:am0644|Ring AM 0644-741|A bracelet of young blue stars, born when another galaxy went through it.
+extreme:jellyfish-galaxy|Jellyfish Galaxy|It moves so fast that its gas is torn away in long blue threads.
+extreme:abell370|Cluster Abell 370|Its mass bends light: the arcs are galaxies hidden far behind it.
+extreme:macs0717|Cluster MACS J0717|Four galaxy clusters are crashing together. In purple, their scorching gas.
+extreme:horseshoe|Cosmic Horseshoe|The central galaxy bends the light of another, blue one, sitting right behind it.

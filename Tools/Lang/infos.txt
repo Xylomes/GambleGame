@@ -293,3 +293,47 @@ environ 37 millions ‖ about 37 million ‖ aprox. 37 millones ‖ etwa 37 Mio.
 environ 20 millions ‖ about 20 million ‖ aprox. 20 millones ‖ etwa 20 Mio. ‖ circa 20 milioni ‖ cerca de 20 milhões
 1 000 km de la côte ‖ 1,000 km from the coast ‖ 1000 km de la costa ‖ 1.000 km vor der Küste ‖ 1.000 km dalla costa ‖ 1.000 km da costa
 moins de 2 mm par an ‖ under 2 mm a year ‖ menos de 2 mm al año ‖ unter 2 mm im Jahr ‖ meno di 2 mm all'anno ‖ menos de 2 mm por ano
+
+# --- Univers extrême
+Trou noir ‖ Black hole ‖ Agujero negro ‖ Schwarzes Loch ‖ Buco nero ‖ Buraco negro
+Quasar ‖ Quasar ‖ Cuásar ‖ Quasar ‖ Quasar ‖ Quasar
+Vestige d'explosion ‖ Explosion remnant ‖ Resto de explosión ‖ Explosionsrest ‖ Resto di esplosione ‖ Resto de explosão
+Étoile à neutrons ‖ Neutron star ‖ Estrella de neutrones ‖ Neutronenstern ‖ Stella di neutroni ‖ Estrela de nêutrons
+Étoile mourante ‖ Dying star ‖ Estrella moribunda ‖ Sterbender Stern ‖ Stella morente ‖ Estrela moribunda
+Étoile naissante ‖ Newborn star ‖ Estrella naciente ‖ Junger Stern ‖ Stella nascente ‖ Estrela nascente
+Choc de galaxies ‖ Galaxy crash ‖ Choque de galaxias ‖ Galaxiencrash ‖ Scontro di galassie ‖ Choque de galáxias
+Galaxie étrange ‖ Strange galaxy ‖ Galaxia extraña ‖ Seltsame Galaxie ‖ Galassia strana ‖ Galáxia estranha
+Mirage gravitationnel ‖ Gravitational lens ‖ Lente gravitacional ‖ Gravitationslinse ‖ Lente gravitazionale ‖ Lente gravitacional
+Univers lointain ‖ Distant Universe ‖ Universo lejano ‖ Fernes Universum ‖ Universo lontano ‖ Universo distante
+Tout le ciel ‖ The whole sky ‖ Todo el cielo ‖ Ganzer Himmel ‖ Tutto il cielo ‖ Todo o céu
+Galaxies ‖ Galaxies ‖ Galaxias ‖ Galaxien ‖ Galassie ‖ Galáxias
+Un tour ‖ One turn ‖ Una vuelta ‖ Eine Runde ‖ Un giro ‖ Uma volta
+Anneaux ‖ Rings ‖ Anillos ‖ Ringe ‖ Anelli ‖ Anéis
+Hauteur ‖ Height ‖ Altura ‖ Höhe ‖ Altezza ‖ Altura
+6,5 milliards de Soleils ‖ 6.5 billion Suns ‖ 6500 millones de soles ‖ 6,5 Mrd. Sonnen ‖ 6,5 miliardi di Soli ‖ 6,5 bilhões de Sóis
+4 millions de Soleils ‖ 4 million Suns ‖ 4 millones de soles ‖ 4 Mio. Sonnen ‖ 4 milioni di Soli ‖ 4 milhões de Sóis
+2,5 milliards de Soleils ‖ 2.5 billion Suns ‖ 2500 millones de soles ‖ 2,5 Mrd. Sonnen ‖ 2,5 miliardi di Soli ‖ 2,5 bilhões de Sóis
+10 fois la Voie lactée ‖ 10 Milky Ways ‖ 10 veces la Vía Láctea ‖ 10-mal Milchstraße ‖ 10 volte la Via Lattea ‖ 10 vezes a Via Láctea
+30 tours par seconde ‖ 30 turns a second ‖ 30 vueltas por segundo ‖ 30-mal pro Sekunde ‖ 30 giri al secondo ‖ 30 voltas por segundo
+7 tours par seconde ‖ 7 turns a second ‖ 7 vueltas por segundo ‖ 7-mal pro Sekunde ‖ 7 giri al secondo ‖ 7 voltas por segundo
+Anneau d'Einstein ‖ Einstein ring ‖ Anillo de Einstein ‖ Einsteinring ‖ Anello di Einstein ‖ Anel de Einstein
+Faisceaux ‖ Beams ‖ Haces ‖ Strahlen ‖ Fasci ‖ Feixes
+Filaments ‖ Filaments ‖ Filamentos ‖ Fäden ‖ Filamenti ‖ Filamentos
+X ‖ X ‖ X ‖ X ‖ X ‖ X
+1 an ‖ 1 year ‖ 1 año ‖ 1 Jahr ‖ 1 anno ‖ 1 ano
+2 amas ‖ 2 clusters ‖ 2 cúmulos ‖ 2 Haufen ‖ 2 ammassi ‖ 2 aglomerados
+4 amas ‖ 4 clusters ‖ 4 cúmulos ‖ 4 Haufen ‖ 4 ammassi ‖ 4 aglomerados
+plusieurs centaines ‖ several hundred ‖ varios cientos ‖ mehrere Hundert ‖ diverse centinaia ‖ várias centenas
+Télescope Fermi ‖ Fermi telescope ‖ Telescopio Fermi ‖ Fermi-Teleskop ‖ Telescopio Fermi ‖ Telescópio Fermi
+au moins 17 ‖ at least 17 ‖ al menos 17 ‖ mindestens 17 ‖ almeno 17 ‖ pelo menos 17
+12 millions de km/h ‖ 12 million km/h ‖ 12 millones de km/h ‖ 12 Mio. km/h ‖ 12 milioni di km/h ‖ 12 milhões de km/h
+7 millions de km/h ‖ 7 million km/h ‖ 7 millones de km/h ‖ 7 Mio. km/h ‖ 7 milioni di km/h ‖ 7 milhões de km/h
+près d'un million de km/h ‖ nearly 1 million km/h ‖ casi 1 millón de km/h ‖ fast 1 Mio. km/h ‖ quasi 1 milione di km/h ‖ quase 1 milhão de km/h
+quelques milliers d'années ‖ a few thousand years ‖ unos miles de años ‖ einige Tausend Jahre ‖ qualche migliaio di anni ‖ alguns milhares de anos
+juillet 2022 ‖ July 2022 ‖ julio de 2022 ‖ Juli 2022 ‖ luglio 2022 ‖ julho de 2022
+février 1987 ‖ February 1987 ‖ febrero de 1987 ‖ Februar 1987 ‖ febbraio 1987 ‖ fevereiro de 1987
+février 2015 ‖ February 2015 ‖ febrero de 2015 ‖ Februar 2015 ‖ febbraio 2015 ‖ fevereiro de 2015
+octobre 1604 ‖ October 1604 ‖ octubre de 1604 ‖ Oktober 1604 ‖ ottobre 1604 ‖ outubro de 1604
+mai 1006 ‖ May 1006 ‖ mayo de 1006 ‖ Mai 1006 ‖ maggio 1006 ‖ maio de 1006
+Anneau ‖ Ring ‖ Anillo ‖ Ring ‖ Anello ‖ Anel
+Rotation ‖ Spin ‖ Rotación ‖ Drehung ‖ Rotazione ‖ Rotação

@@ -12,10 +12,10 @@ public class ConquestPlace
 }
 
 // Pouvoir d'une carte, selon son type : même numéro que CardDatabase.Kinds
-public enum ConquestPower { None, Gravity, Orbit, Expansion, Cradle, Cluster, Probe, Mission, Guide, Light, Flash, Horizon }
+public enum ConquestPower { None, Gravity, Orbit, Expansion, Cradle, Cluster, Probe, Mission, Guide, Light, Flash, Horizon, Hunger }
 
 // Règle spéciale d'un boss de la carte du ciel (voir ConquestFoes.RuleOf). Elle vaut pour les deux camps, sauf Nursery, Fog et Oracle, qui aident le boss.
-public enum ConquestRule { None, Double, Night, Nova, Collision, Nursery, Fog, Oracle, Weightless, Storm, Spin }
+public enum ConquestRule { None, Double, Night, Nova, Collision, Nursery, Fog, Oracle, Weightless, Storm, Spin, Hole }
 
 // Une carte pendant une partie de Conquête
 public class ConquestCard
@@ -59,24 +59,24 @@ public class Conquest
 
     // Noms et textes des pouvoirs, dans l'ordre de ConquestPower (en français : à traduire à l'affichage)
     // Réglés par simulation (menu Supernova TCG > Équilibre du nouveau combat) : à 3, déplacer ses comètes à chaque tour gagnerait 82 % des parties
-    public const int MissionBonus = 3, OrbitBonus = 2, CradleDiscount = 1, CradleBonus = 2, ProbeBonus = 1, FlashBonus = 4;
-    public static readonly string[] PowerNames = { "", "Gravité", "Orbite", "Expansion", "Berceau", "Groupe", "Sonde", "Mission", "Guide", "Lumière", "Éphémère", "Horizon" };
+    public const int MissionBonus = 3, OrbitBonus = 2, CradleDiscount = 1, CradleBonus = 2, ProbeBonus = 1, FlashBonus = 4, HungerBonus = 2, HungerCards = 2;
+    public static readonly string[] PowerNames = { "", "Gravité", "Orbite", "Expansion", "Berceau", "Groupe", "Sonde", "Mission", "Guide", "Lumière", "Éphémère", "Horizon", "Appétit" };
     public static readonly string[] PowerTexts =
     {
         "", "-1 à chaque carte adverse ici", "Peut changer de lieu à chaque tour : +2 par voyage", "+1 à chaque tour", "Ta prochaine carte coûte 1 de moins et gagne +2", "+1 par autre carte à toi ici",
         "+1 aux cartes de ta main, et 1 carte de plus", "+3 si tu perds ici quand tu la poses", "+1 sur les 2 autres lieux", "+1 à tes autres cartes ici", "+4 au tour où tu la poses, puis 1 de moins à chaque tour",
-        "+1 par autre lieu où tu as une carte",
+        "+1 par autre lieu où tu as une carte", "+2 si l'adversaire a au moins 2 cartes ici",
     };
 
     // Règles des boss, dans l'ordre de ConquestRule
-    public const int EventTurn = 3;   // Supernova et Collision : à la fin de ce tour
-    public static readonly string[] RuleNames = { "", "Terrain connu", "Nuit noire", "Supernova", "Collision", "Pouponnière", "Brouillard", "Il voit tout", "Apesanteur", "Tempête solaire", "La Terre tourne" };
+    public const int EventTurn = 3;   // Supernova, Collision et Trou noir : à la fin de ce tour
+    public static readonly string[] RuleNames = { "", "Terrain connu", "Nuit noire", "Supernova", "Collision", "Pouponnière", "Brouillard", "Il voit tout", "Apesanteur", "Tempête solaire", "La Terre tourne", "Trou noir" };
     public static readonly string[] RuleTexts =
     {
         "", "Les bonus des lieux sont doublés.", "Un seul lieu est visible au début, puis un de plus à chaque tour.", "À la fin du tour 3, le lieu du milieu explose avec ses cartes.",
         "Au tour 4, les cartes du haut et du bas échangent leur place.", "Le boss reçoit une petite carte gratuite à chaque tour.", "Les cartes du boss restent cachées jusqu'au dernier tour.",
         "Le boss voit tes cartes avant de poser les siennes.", "Toutes les cartes peuvent changer de lieu, une fois par tour.",
-        "Au dernier tour, les bonus des lieux s'éteignent.", "À chaque tour, les lieux descendent d'un cran. Celui du bas remonte en haut.",
+        "Au dernier tour, les bonus des lieux s'éteignent.", "À chaque tour, les lieux descendent d'un cran. Celui du bas remonte en haut.", "À la fin du tour 3, un trou noir avale la carte la plus forte de chaque camp.",
     };
 
     public static readonly ConquestPlace[] AllPlaces =
@@ -90,6 +90,7 @@ public class Conquest
         new ConquestPlace { name = "Disque de poussière", hint = "Cartes Poussière et Lunaire", photo = "star:fomalhaut", bonus = 2 },
         new ConquestPlace { name = "Nuit polaire", hint = "Phénomènes", photo = "sky:aurora", kinds = new[] { 10 } },
         new ConquestPlace { name = "Planète bleue", hint = "Paysages", photo = "earth:blue-marble", kinds = new[] { 11 } },
+        new ConquestPlace { name = "Bord du trou noir", hint = "Extrêmes", photo = "extreme:m87-shadow", kinds = new[] { 12 } },
     };
 
     public readonly ConquestPlace[] places = new ConquestPlace[Places];
@@ -178,7 +179,14 @@ public class Conquest
             if (c.Kind == ConquestPower.Cluster) n++;
             if (o.Kind == ConquestPower.Light) n++;
         }
-        foreach (var o in board[1 - c.side, c.place]) if (o.Kind == ConquestPower.Gravity && (hide == null || !hide(o))) n--;
+        int foes = 0;
+        foreach (var o in board[1 - c.side, c.place])
+        {
+            if (hide != null && hide(o)) continue;
+            if (o.Kind == ConquestPower.Gravity) n--;
+            foes++;
+        }
+        if (c.Kind == ConquestPower.Hunger && foes >= HungerCards) n += HungerBonus;
         return Mathf.Max(0, n) * (c.exploded ? 2 : 1);
     }
 
@@ -193,6 +201,16 @@ public class Conquest
                 else if (c.Kind == ConquestPower.Guide) n++;
             }
         return n;
+    }
+
+    // Carte posée la plus forte d'un camp : celle que le Trou noir avale (à égalité, la première posée en partant du haut)
+    public ConquestCard Strongest(int side, System.Predicate<ConquestCard> hide = null)
+    {
+        ConquestCard best = null; int most = -1;
+        for (int p = 0; p < Places; p++)
+            foreach (var c in board[side, p])
+                if ((hide == null || !hide(c)) && Points(c, hide) > most) { most = Points(c, hide); best = c; }
+        return best;
     }
 
     // Cartes posées ce tour-ci par l'autre camp : on joue sans les voir
@@ -331,7 +349,9 @@ public class Conquest
     {
         var unseen = HiddenFrom(side);
         bool nova = rule == ConquestRule.Nova && turn <= EventTurn, swap = rule == ConquestRule.Collision && turn <= EventTurn;
-        System.Predicate<ConquestCard> hide = c => unseen(c) || side == 0 && Hidden(c) || nova && c.place == 1;   // Supernova : ce qui est au milieu va disparaître
+        bool hole = rule == ConquestRule.Hole && turn <= EventTurn;   // Trou noir : la plus forte carte de chaque camp va disparaître
+        ConquestCard lost = hole ? Strongest(side) : null, foeLost = hole ? Strongest(1 - side, unseen) : null;
+        System.Predicate<ConquestCard> hide = c => unseen(c) || side == 0 && Hidden(c) || nova && c.place == 1 || hole && (c == lost || c == foeLost);   // Supernova : ce qui est au milieu va disparaître
         planning = true;
         if (swap) Collide();   // Collision : on juge la partie comme elle sera après l'échange
         double n = 0;
@@ -366,6 +386,12 @@ public class Conquest
         bool last = turn >= Turns;
         if (turn == EventTurn && rule == ConquestRule.Collision) Collide();
         if (turn == EventTurn && rule == ConquestRule.Nova) for (int s = 0; s < 2; s++) board[s, 1].Clear();
+        if (turn == EventTurn && rule == ConquestRule.Hole)
+        {
+            ConquestCard a = Strongest(0), b = Strongest(1);   // choisies ensemble : avaler l'une peut changer les points de l'autre
+            if (a != null) board[0, a.place].Remove(a);
+            if (b != null) board[1, b.place].Remove(b);
+        }
         for (int s = 0; s < 2 && !last; s++)
         {
             Draw(s);

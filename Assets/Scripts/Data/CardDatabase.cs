@@ -124,7 +124,7 @@ public static class CardDatabase
     // ---------- Grands types (filtre de la collection) ----------
     // 0 = tous les types ; les autres regroupent les ~50 familles des cartes.
     public static readonly string[] Kinds =
-        { "TOUS LES TYPES", "PLANÈTES ET LUNES", "PETITS CORPS", "GALAXIES", "NÉBULEUSES", "AMAS D'ÉTOILES", "ENGINS SPATIAUX", "ASTRONAUTES", "CONSTELLATIONS", "ÉTOILES", "PHÉNOMÈNES", "PAYSAGES" };
+        { "TOUS LES TYPES", "PLANÈTES ET LUNES", "PETITS CORPS", "GALAXIES", "NÉBULEUSES", "AMAS D'ÉTOILES", "ENGINS SPATIAUX", "ASTRONAUTES", "CONSTELLATIONS", "ÉTOILES", "PHÉNOMÈNES", "PAYSAGES", "EXTRÊMES" };
 
     // Nom d'un type en minuscules, traduit : « Planètes et lunes »
     public static string KindName(int kind) => Lang.T(Kinds[kind].Substring(0, 1) + Kinds[kind].Substring(1).ToLowerInvariant());
@@ -133,11 +133,14 @@ public static class CardDatabase
     static readonly string[] SkyFamilies = { "Éclipse", "Lueur du ciel", "Ciel étoilé", "Orage", "Nuage", "Rencontre céleste", "Étoiles filantes", "Clair de lune", "Lumière", "Arc", "Halo" };
     // Familles de l'album LA TERRE VUE DE L'ESPACE (ses orages, nuages et lueurs sont des phénomènes)
     static readonly string[] EarthFamilies = { "Terre entière", "Volcan", "Montagne", "Mer", "Île", "Fleuve", "Lac", "Désert", "Glace", "Ville" };
+    // Familles de l'album UNIVERS EXTRÊME (noms à lui : « Reste de supernova » ou « Galaxies en collision » sont déjà pris par d'autres types)
+    static readonly string[] ExtremeFamilies = { "Trou noir", "Quasar", "Vestige d'explosion", "Étoile à neutrons", "Étoile mourante", "Étoile naissante", "Choc de galaxies", "Galaxie étrange", "Mirage gravitationnel", "Univers lointain" };
 
     static int KindOf(string f)
     {
         if (System.Array.IndexOf(SkyFamilies, f) >= 0) return 10;
         if (System.Array.IndexOf(EarthFamilies, f) >= 0) return 11;
+        if (System.Array.IndexOf(ExtremeFamilies, f) >= 0) return 12;
         if (f == "Lune d'astéroïde" || f == "Astéroïde" || f == "Objet de Kuiper" || f.StartsWith("Comète")) return 2;
         if (f == "Étoile" || f.StartsWith("Planète") || f.StartsWith("Lune")) return 1;   // le Soleil reste avec les planètes (son rôle de combat ne change pas)
         if (IsStarFamily(f)) return 9;

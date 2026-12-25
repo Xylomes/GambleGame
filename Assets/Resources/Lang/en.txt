@@ -282,6 +282,48 @@ environ 37 millions	about 37 million
 environ 20 millions	about 20 million
 1 000 km de la côte	1,000 km from the coast
 moins de 2 mm par an	under 2 mm a year
+Trou noir	Black hole
+Quasar	Quasar
+Vestige d'explosion	Explosion remnant
+Étoile à neutrons	Neutron star
+Étoile mourante	Dying star
+Étoile naissante	Newborn star
+Choc de galaxies	Galaxy crash
+Galaxie étrange	Strange galaxy
+Mirage gravitationnel	Gravitational lens
+Univers lointain	Distant Universe
+Tout le ciel	The whole sky
+Galaxies	Galaxies
+Un tour	One turn
+Anneaux	Rings
+Hauteur	Height
+6,5 milliards de Soleils	6.5 billion Suns
+4 millions de Soleils	4 million Suns
+2,5 milliards de Soleils	2.5 billion Suns
+10 fois la Voie lactée	10 Milky Ways
+30 tours par seconde	30 turns a second
+7 tours par seconde	7 turns a second
+Anneau d'Einstein	Einstein ring
+Faisceaux	Beams
+Filaments	Filaments
+X	X
+1 an	1 year
+2 amas	2 clusters
+4 amas	4 clusters
+plusieurs centaines	several hundred
+Télescope Fermi	Fermi telescope
+au moins 17	at least 17
+12 millions de km/h	12 million km/h
+7 millions de km/h	7 million km/h
+près d'un million de km/h	nearly 1 million km/h
+quelques milliers d'années	a few thousand years
+juillet 2022	July 2022
+février 1987	February 1987
+février 2015	February 2015
+octobre 1604	October 1604
+mai 1006	May 1006
+Anneau	Ring
+Rotation	Spin
 Poussière	Dust
 Lunaire	Lunar
 Stellaire	Stellar
@@ -309,7 +351,6 @@ Astronautes	Astronauts
 Tous les types	All types
 Planètes et lunes	Planets and moons
 Petits corps	Small bodies
-Galaxies	Galaxies
 Nébuleuses	Nebulae
 Amas d'étoiles	Star clusters
 Engins spatiaux	Spacecraft
@@ -792,6 +833,20 @@ Planète bleue	Blue planet
 Planète vivante	Living Planet
 Nouveau regard	A New View
 Mille lumières	A Thousand Lights
+Univers extrême	Extreme Universe
+Extrêmes	Extremes
+Dompteur de trous noirs	Black Hole Tamer
+Appétit	Hunger
++2 si l'adversaire a au moins 2 cartes ici	+2 if the opponent has 2 or more cards here
+À la fin du tour 3, un trou noir avale la carte la plus forte de chaque camp.	At the end of turn 3, a black hole swallows each side's strongest card.
+Le trou noir avale la carte la plus forte de chaque camp !	The black hole swallows each side's strongest card!
+Bord du trou noir	Black hole's edge
+Point de non-retour	Point of No Return
+Onde de choc	Shock Wave
+Aube de l'Univers	Dawn of the Universe
+50 cartes : volcans, déserts, îles et villes la nuit, photographiés par la NASA. Avec son propre booster.	50 cards: volcanoes, deserts, islands and cities at night, photographed by NASA. With its own pack.
+50 cartes : trous noirs, étoiles explosées et galaxies en choc. Avec son propre booster.	50 cards: black holes, exploded stars and colliding galaxies. With its own pack.
+Deux nouveaux types de cartes, Paysages et Extrêmes, et deux nouveaux boss sur la carte du ciel.	Two new card types, Landscapes and Extremes, and two new bosses on the sky map.
 @star:sun	Sun
 @star:sun#	Every second, it turns 4 million tons of matter into light.
 @planet:mercury	Mercury
@@ -1932,6 +1987,106 @@ Mille lumières	A Thousand Lights
 @earth:hurricane-isabel#	In 2003, the Station flew over Isabel's eye. At the center, the wind is almost calm.
 @earth:richat	Eye of the Sahara
 @earth:richat#	People thought it was an asteroid crater. It is a dome of rock worn down by time.
+@extreme:ag-carinae	AG Carinae
+@extreme:ag-carinae#	It shines like a million Suns and constantly fights to avoid destroying itself.
+@extreme:abell370	Cluster Abell 370
+@extreme:abell370#	Its mass bends light: the arcs are galaxies hidden far behind it.
+@extreme:bullet	Bullet Cluster
+@extreme:bullet#	Two clusters went through each other. Their crash helped prove that dark matter exists.
+@extreme:macs0717	Cluster MACS J0717
+@extreme:macs0717#	Four galaxy clusters are crashing together. In purple, their scorching gas.
+@extreme:am0644	Ring AM 0644-741
+@extreme:am0644#	A bracelet of young blue stars, born when another galaxy went through it.
+@extreme:wr140	Rings of WR 140
+@extreme:wr140#	Every eight years, two stars come close and release a ring of dust.
+@extreme:apep	Apep
+@extreme:apep#	A snake of dust around giant stars. It is named after an Egyptian god.
+@extreme:arp148	Arp 148
+@extreme:arp148#	The crash turned one into a ring and the other into a long streak.
+@extreme:orion-bullets	Orion Bullets
+@extreme:orion-bullets#	Balls of gas shot at full speed leave these long trails behind them.
+@extreme:sn0509	Bubble SNR 0509
+@extreme:sn0509#	This fragile bubble is an explosion: it grows by 18 million km every hour.
+@extreme:cas-a	Cassiopeia A
+@extreme:cas-a#	A star exploded here about 340 years ago. Its debris is still racing outward.
+@extreme:galactic-centre	Center of the Milky Way
+@extreme:galactic-centre#	The heart of the Milky Way. Infrared lets us see through the dust.
+@extreme:hudf	Hubble's Deep Field
+@extreme:hudf#	Hubble stared at a patch of sky that looked empty. It was full of galaxies.
+@extreme:first-deep-field	Webb's Deep Field
+@extreme:first-deep-field#	A patch of sky as big as a grain of sand held at arm's length: thousands of galaxies!
+@extreme:gamma-sky	Gamma-Ray Sky
+@extreme:gamma-sky#	The sky if our eyes could see gamma rays. The bright line is the Milky Way.
+@extreme:earendel	Earendel
+@extreme:earendel#	Hidden in here, Earendel is the most distant star ever spotted.
+@extreme:horseshoe	Cosmic Horseshoe
+@extreme:horseshoe#	The central galaxy bends the light of another, blue one, sitting right behind it.
+@extreme:tadpole	Tadpole Galaxy
+@extreme:tadpole#	A small galaxy passed very close and tore out this long tail of stars.
+@extreme:jellyfish-galaxy	Jellyfish Galaxy
+@extreme:jellyfish-galaxy#	It moves so fast that its gas is torn away in long blue threads.
+@extreme:hercules-a	Hercules A
+@extreme:hercules-a#	Its black hole shoots out two huge jets. In pink, you see their radio waves.
+@extreme:hh211	Jets of HH 211
+@extreme:hh211#	A star being born spits out two jets of gas, one on each side.
+@extreme:hh24	Jets of HH 24
+@extreme:hh24#	Hidden in the dust, a star has just been born. Its jets pierce the cloud.
+@extreme:hh46	Jets of HH 46/47
+@extreme:hh46#	Two young stars hidden at the center throw out matter on both sides.
+@extreme:magnetar	Magnetar SGR 1900+14
+@extreme:magnetar#	In the middle of the ring lies a dead star with a monstrous magnetic field.
+@extreme:hand	Cosmic Hand
+@extreme:hand#	A dead star about 20 km wide blows this cloud. It looks like a hand, purely by chance.
+@extreme:mystic-mountain	Mystic Mountain
+@extreme:mystic-mountain#	A mountain of gas and dust. Stars are hiding inside.
+@extreme:egg	Egg Nebula
+@extreme:egg#	A dying star hidden in dust. Its light escapes like the beams of a lighthouse.
+@extreme:calabash	Calabash Nebula
+@extreme:calabash#	Also called the Rotten Egg: it contains sulfur, which smells awful.
+@extreme:jellyfish-nebula	Jellyfish Nebula
+@extreme:jellyfish-nebula#	The blast of an exploded star pushes nearby clouds and makes them glow.
+@extreme:boomerang	Boomerang Nebula
+@extreme:boomerang#	The coldest natural place known: just one degree above absolute zero.
+@extreme:hanny	Hanny's Object
+@extreme:hanny#	Hanny van Arkel, a teacher, spotted this green cloud while sorting photos online.
+@extreme:hoag	Hoag's Object
+@extreme:hoag#	An almost perfect ring of blue stars. Nobody is sure how it was born.
+@extreme:arp142	Penguin and Its Egg
+@extreme:arp142#	It looks like a penguin guarding its egg. They are two galaxies circling each other.
+@extreme:cmb	First Light
+@extreme:cmb#	The oldest light we can see: the Universe had only just been born.
+@extreme:crab-pulsar	Crab Pulsar
+@extreme:crab-pulsar#	At the heart of the Crab, a dead star the size of a city spins at top speed.
+@extreme:3c273	Quasar 3C 273
+@extreme:3c273#	The first quasar ever recognized: a black hole so greedy it outshines its galaxy.
+@extreme:red-rectangle	Red Rectangle
+@extreme:red-rectangle#	In space, almost everything is round. Not this one: its gas draws a big X.
+@extreme:vela-remnant	Vela Remnant
+@extreme:vela-remnant#	All that is left of a giant star: veils of gas 100 light-years wide.
+@extreme:arp273	Rose of Galaxies
+@extreme:arp273#	The small one brushed past the big one and bent it. Together they form a rose.
+@extreme:cartwheel	Cartwheel Galaxy
+@extreme:cartwheel#	A small galaxy went right through it. Since then, the ring has spread like a wave in water.
+@extreme:l1527	Hourglass L1527
+@extreme:l1527#	A baby star hides at the center. The matter it throws out lights up this hourglass.
+@extreme:sgr-a	Sagittarius A*
+@extreme:sgr-a#	The giant black hole at the center of our galaxy, photographed by eight observatories.
+@extreme:sn1006	SN 1006
+@extreme:sn1006#	A ribbon of gas left by a star so bright that people saw it in broad daylight.
+@extreme:sn1987a	SN 1987A
+@extreme:sn1987a#	In 1987, people saw this star explode with the naked eye. Its ring still glows.
+@extreme:smiley	Cosmic Smile
+@extreme:smiley#	Two galaxies make the eyes. Gravity bends light and draws the smile.
+@extreme:ll-pegasi	Spiral of LL Pegasi
+@extreme:ll-pegasi#	Look to the left: a dying star leaves an almost perfect spiral.
+@extreme:kepler	Kepler's Supernova
+@extreme:kepler#	The last star explosion in our galaxy seen with the naked eye. Kepler studied it.
+@extreme:m87-shadow	Black Hole M87*
+@extreme:m87-shadow#	The very first photo of a black hole, shown in April 2019. At the center, its shadow.
+@extreme:e0102	Remnant E0102
+@extreme:e0102#	In Roman times, a star exploded here. Its debris forms this small blue cloud.
+@extreme:n49	Remnant N49
+@extreme:n49#	Like frozen fireworks: every filament is a piece of a star.
 1 392 700 km	1,392,700 km
 5 500 °C	5,500 °C
 4,6 milliards d'années	4.6 billion years
@@ -3084,3 +3239,49 @@ plus de 100	over 100
 Alaska	Alaska
 1 730 m	1,730 m
 jusqu'à 270 km/h	up to 270 km/h
+20 000 a.-l.	20,000 ly
+5 a.-l.	5 ly
+5 milliards d'a.-l.	5 billion ly
+3,8 milliards d'a.-l.	3.8 billion ly
+5,4 milliards d'a.-l.	5.4 billion ly
+300 millions d'a.-l.	300 million ly
+150 000 a.-l.	150,000 ly
+environ 8 000 a.-l.	about 8,000 ly
+500 millions d'a.-l.	500 million ly
+400 km/s	400 km/s
+23 a.-l.	23 ly
+11 000 a.-l.	11,000 ly
+environ 10 a.-l.	about 10 ly
+plus de 500 000	over 500,000
+environ 10 000	about 10,000
+environ 11 jours	about 11 days
+4,6 milliards d'a.-l.	4.6 billion ly
+28 milliards d'a.-l.	28 billion ly
+12,9 milliards d'années	12.9 billion years
+420 millions d'a.-l.	420 million ly
+280 000 a.-l.	280,000 ly
+220 millions d'a.-l.	220 million ly
+2 milliards d'a.-l.	2 billion ly
+environ 300 000 km/h	about 300,000 km/h
+1 350 a.-l.	1,350 ly
+7 a.-l.	7 ly
+17 000 a.-l.	17,000 ly
+3 a.-l.	3 ly
+environ 3 000 a.-l.	about 3,000 ly
+environ 70 a.-l.	about 70 ly
+-272 °C	-272 °C
+Petit Lion	Leo Minor
+650 millions d'a.-l.	650 million ly
+600 millions d'a.-l.	600 million ly
+120 000 a.-l.	120,000 ly
+326 millions d'a.-l.	326 million ly
+13,8 milliards d'années	13.8 billion years
+-270 °C	-270 °C
+2,5 milliards d'a.-l.	2.5 billion ly
+environ 11 000 ans	about 11,000 years
+environ 100 000 ans	about 100,000 years
+Loup	Lupus
+168 000 a.-l.	168,000 ly
+environ 800 ans	about 800 years
+environ 17 000 a.-l.	about 17,000 ly
+environ 1 700 ans	about 1,700 years

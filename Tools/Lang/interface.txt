@@ -545,3 +545,21 @@ Planète bleue ‖ Blue planet ‖ Planeta azul ‖ Blauer Planet ‖ Pianeta az
 Planète vivante ‖ Living Planet ‖ Planeta vivo ‖ Lebendiger Planet ‖ Pianeta vivente ‖ Planeta vivo
 Nouveau regard ‖ A New View ‖ Nueva mirada ‖ Neuer Blick ‖ Nuovo sguardo ‖ Novo olhar
 Mille lumières ‖ A Thousand Lights ‖ Mil luces ‖ Tausend Lichter ‖ Mille luci ‖ Mil luzes
+
+# --- Album Univers extrême et type Extrêmes
+Univers extrême ‖ Extreme Universe ‖ Universo extremo ‖ Extremes Universum ‖ Universo estremo ‖ Universo extremo
+Extrêmes ‖ Extremes ‖ Extremos ‖ Extreme ‖ Estremi ‖ Extremos
+Dompteur de trous noirs ‖ Black Hole Tamer ‖ Domador de agujeros negros ‖ Bändiger der Schwarzen Löcher ‖ Domatore di buchi neri ‖ Domador de buracos negros
+Appétit ‖ Hunger ‖ Apetito ‖ Appetit ‖ Appetito ‖ Apetite
++2 si l'adversaire a au moins 2 cartes ici ‖ +2 if the opponent has 2 or more cards here ‖ +2 si el rival tiene al menos 2 cartas aquí ‖ +2, wenn der Gegner hier mindestens 2 Karten hat ‖ +2 se l'avversario ha almeno 2 carte qui ‖ +2 se o adversário tiver pelo menos 2 cartas aqui
+À la fin du tour 3, un trou noir avale la carte la plus forte de chaque camp. ‖ At the end of turn 3, a black hole swallows each side's strongest card. ‖ Al final del turno 3, un agujero negro se traga la carta más fuerte de cada bando. ‖ Am Ende von Runde 3 verschluckt ein Schwarzes Loch die stärkste Karte jeder Seite. ‖ Alla fine del turno 3, un buco nero inghiotte la carta più forte di ogni squadra. ‖ No fim do turno 3, um buraco negro engole a carta mais forte de cada lado.
+Le trou noir avale la carte la plus forte de chaque camp ! ‖ The black hole swallows each side's strongest card! ‖ ¡El agujero negro se traga la carta más fuerte de cada bando! ‖ Das Schwarze Loch verschluckt die stärkste Karte jeder Seite! ‖ Il buco nero inghiotte la carta più forte di ogni squadra! ‖ O buraco negro engole a carta mais forte de cada lado!
+Bord du trou noir ‖ Black hole's edge ‖ Borde del agujero negro ‖ Rand des Schwarzen Lochs ‖ Bordo del buco nero ‖ Borda do buraco negro
+Point de non-retour ‖ Point of No Return ‖ Punto sin retorno ‖ Punkt ohne Wiederkehr ‖ Punto di non ritorno ‖ Ponto sem volta
+Onde de choc ‖ Shock Wave ‖ Onda de choque ‖ Schockwelle ‖ Onda d'urto ‖ Onda de choque
+Aube de l'Univers ‖ Dawn of the Universe ‖ Amanecer del Universo ‖ Morgen des Universums ‖ Alba dell'Universo ‖ Aurora do Universo
+
+# --- Nouveautés de la 1.23
+50 cartes : volcans, déserts, îles et villes la nuit, photographiés par la NASA. Avec son propre booster. ‖ 50 cards: volcanoes, deserts, islands and cities at night, photographed by NASA. With its own pack. ‖ 50 cartas: volcanes, desiertos, islas y ciudades de noche, fotografiados por la NASA. Con su propio sobre. ‖ 50 Karten: Vulkane, Wüsten, Inseln und Städte bei Nacht, fotografiert von der NASA. Mit eigenem Booster. ‖ 50 carte: vulcani, deserti, isole e città di notte, fotografati dalla NASA. Con la sua bustina. ‖ 50 cartas: vulcões, desertos, ilhas e cidades à noite, fotografados pela NASA. Com seu próprio pacote.
+50 cartes : trous noirs, étoiles explosées et galaxies en choc. Avec son propre booster. ‖ 50 cards: black holes, exploded stars and colliding galaxies. With its own pack. ‖ 50 cartas: agujeros negros, estrellas que explotaron y choques de galaxias. Con su propio sobre. ‖ 50 Karten: Schwarze Löcher, explodierte Sterne und kollidierende Galaxien. Mit eigenem Booster. ‖ 50 carte: buchi neri, stelle esplose e galassie in collisione. Con la sua bustina. ‖ 50 cartas: buracos negros, estrelas que explodiram e galáxias em colisão. Com seu próprio pacote.
+Deux nouveaux types de cartes, Paysages et Extrêmes, et deux nouveaux boss sur la carte du ciel. ‖ Two new card types, Landscapes and Extremes, and two new bosses on the sky map. ‖ Dos nuevos tipos de cartas, Paisajes y Extremos, y dos nuevos jefes en el mapa del cielo. ‖ Zwei neue Kartentypen, Landschaften und Extreme, und zwei neue Bosse auf der Himmelskarte. ‖ Due nuovi tipi di carte, Paesaggi ed Estremi, e due nuovi boss sulla mappa del cielo. ‖ Dois novos tipos de cartas, Paisagens e Extremos, e dois novos chefes no mapa do céu.

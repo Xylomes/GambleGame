@@ -57,6 +57,7 @@ public static class BattleStats
             case 9: return Role.Brasier;      // étoiles
             case 10: return Role.Eclair;      // phénomènes : brefs et rapides
             case 11: return Role.Colosse;     // paysages : solides comme la Terre
+            case 12: return Role.Colosse;     // extrêmes : trous noirs et amas géants
             default: return Role.Colosse;
         }
     }

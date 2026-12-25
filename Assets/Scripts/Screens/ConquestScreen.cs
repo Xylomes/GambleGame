@@ -237,6 +237,7 @@ public class ConquestScreen : GameScreen
         bool eventNow = game.turn == Conquest.EventTurn;
         string news = eventNow && game.rule == ConquestRule.Nova ? "Le lieu du milieu explose !"
             : eventNow && game.rule == ConquestRule.Collision ? "Les cartes du haut et du bas échangent leur place !"
+            : eventNow && game.rule == ConquestRule.Hole ? "Le trou noir avale la carte la plus forte de chaque camp !"
             : game.rule == ConquestRule.Night && game.turn < Conquest.Places ? "Un nouveau lieu apparaît !"
             : game.rule == ConquestRule.Fog && game.turn == Conquest.Turns - 1 ? "Le brouillard se lève : voici les cartes du boss !"
             : game.rule == ConquestRule.Storm && game.turn == Conquest.Turns - 1 ? "La tempête solaire frappe : les bonus des lieux s'éteignent !"

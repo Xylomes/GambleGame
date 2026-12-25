@@ -23052,6 +23052,1556 @@
    "license": "Public domain",
    "source": "https://images.nasa.gov/details/iss075e0274930",
    "ratio": 1.3793
+  },
+  {
+   "key": "extreme:ag-carinae",
+   "set": "UNIVERS EXTRÊME",
+   "name": "AG Carinae",
+   "family": "Étoile mourante",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Elle brille comme un million de Soleils et lutte sans cesse pour ne pas se détruire.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Carène"
+    },
+    {
+     "label": "Distance",
+     "value": "20 000 a.-l."
+    },
+    {
+     "label": "Diamètre",
+     "value": "5 a.-l."
+    }
+   ],
+   "photo": "extreme_ag-carinae",
+   "credit": "NASA, ESA and STScI",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/heic2105a/",
+   "ratio": 0.9727
+  },
+  {
+   "key": "extreme:abell370",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Amas Abell 370",
+   "family": "Mirage gravitationnel",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Sa masse courbe la lumière : les arcs sont des galaxies cachées loin derrière.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Baleine"
+    },
+    {
+     "label": "Distance",
+     "value": "5 milliards d'a.-l."
+    },
+    {
+     "label": "Galaxies",
+     "value": "plusieurs centaines"
+    }
+   ],
+   "photo": "extreme_abell370",
+   "credit": "NASA, ESA/Hubble, HST Frontier Fields",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/heic1711a/",
+   "ratio": 0.8984
+  },
+  {
+   "key": "extreme:bullet",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Amas de la Balle",
+   "family": "Mirage gravitationnel",
+   "rarity": "Lunaire",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Deux amas se sont traversés. Leur choc a aidé à prouver que la matière noire existe.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Carène"
+    },
+    {
+     "label": "Distance",
+     "value": "3,8 milliards d'a.-l."
+    },
+    {
+     "label": "Galaxies",
+     "value": "2 amas"
+    }
+   ],
+   "photo": "extreme_bullet",
+   "credit": "NASA, ESA, CSA, STScI, J. Jee (Yonsei University, UC Davis), S. Cha (Yonsei University), K. Finner (Caltech/IPAC)",
+   "license": "CC BY 4.0",
+   "source": "https://esawebb.org/images/bullet-cluster/",
+   "ratio": 1.8105
+  },
+  {
+   "key": "extreme:macs0717",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Amas MACS J0717",
+   "family": "Mirage gravitationnel",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Quatre amas de galaxies se rentrent dedans. En violet, leur gaz brûlant.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Cocher"
+    },
+    {
+     "label": "Distance",
+     "value": "5,4 milliards d'a.-l."
+    },
+    {
+     "label": "Galaxies",
+     "value": "4 amas"
+    }
+   ],
+   "photo": "extreme_macs0717",
+   "credit": "NASA, ESA, CXC, C. Ma, H. Ebeling and E. Barrett (University of Hawaii/IfA), et al. and STScI",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/opo0917a/",
+   "ratio": 1.0306
+  },
+  {
+   "key": "extreme:am0644",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Anneau AM 0644-741",
+   "family": "Galaxie étrange",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Un bracelet de jeunes étoiles bleues, né quand une autre galaxie l'a traversée.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Poisson volant"
+    },
+    {
+     "label": "Distance",
+     "value": "300 millions d'a.-l."
+    },
+    {
+     "label": "Diamètre",
+     "value": "150 000 a.-l."
+    }
+   ],
+   "photo": "extreme_am0644",
+   "credit": "NASA, ESA, and The Hubble Heritage Team (AURA / STScI)",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/opo0415a/",
+   "ratio": 1.5385
+  },
+  {
+   "key": "extreme:wr140",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Anneaux de WR 140",
+   "family": "Étoile mourante",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Tous les huit ans, deux étoiles se rapprochent et lâchent un anneau de poussière.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Cygne"
+    },
+    {
+     "label": "Distance",
+     "value": "5 000 a.-l."
+    },
+    {
+     "label": "Anneaux",
+     "value": "au moins 17"
+    }
+   ],
+   "photo": "extreme_wr140",
+   "credit": "NASA, ESA, CSA, STScI, JPL-Caltech",
+   "license": "CC BY 4.0",
+   "source": "https://esawebb.org/images/WR140a/",
+   "ratio": 1.4496
+  },
+  {
+   "key": "extreme:apep",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Apep",
+   "family": "Étoile mourante",
+   "rarity": "Lunaire",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Un serpent de poussière autour d'étoiles géantes. Son nom vient d'un dieu égyptien.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Règle"
+    },
+    {
+     "label": "Distance",
+     "value": "environ 8 000 a.-l."
+    },
+    {
+     "label": "Vitesse",
+     "value": "12 millions de km/h"
+    }
+   ],
+   "photo": "extreme_apep",
+   "credit": "ESO/Callingham et al.",
+   "license": "CC BY 4.0",
+   "source": "https://www.eso.org/public/images/eso1838a/",
+   "ratio": 1.0
+  },
+  {
+   "key": "extreme:arp148",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Arp 148",
+   "family": "Choc de galaxies",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Le choc a changé l'une en anneau et l'autre en longue traînée.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Grande Ourse"
+    },
+    {
+     "label": "Distance",
+     "value": "500 millions d'a.-l."
+    },
+    {
+     "label": "Galaxies",
+     "value": "2"
+    }
+   ],
+   "photo": "extreme_arp148",
+   "credit": "NASA, ESA, the Hubble Heritage Team (STScI/AURA)-ESA/Hubble Collaboration and A. Evans (University of Virginia, Charlottesville/NRAO/Stony Brook University), K. Noll (STScI), and J. Westphal (Caltech)",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/heic0810ae/",
+   "ratio": 1.0
+  },
+  {
+   "key": "extreme:orion-bullets",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Boulets d'Orion",
+   "family": "Étoile naissante",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Des boules de gaz lancées à toute allure laissent ces longues traînées derrière elles.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Orion"
+    },
+    {
+     "label": "Distance",
+     "value": "1 500 a.-l."
+    },
+    {
+     "label": "Vitesse",
+     "value": "400 km/s"
+    }
+   ],
+   "photo": "extreme_orion-bullets",
+   "credit": "International Gemini Observatory",
+   "license": "CC BY 4.0",
+   "source": "https://noirlab.edu/public/images/gemini0703a/",
+   "ratio": 1.0
+  },
+  {
+   "key": "extreme:sn0509",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Bulle SNR 0509",
+   "family": "Vestige d'explosion",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Cette bulle fragile est une explosion : elle grandit de 18 millions de km par heure.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Dorade"
+    },
+    {
+     "label": "Distance",
+     "value": "160 000 a.-l."
+    },
+    {
+     "label": "Diamètre",
+     "value": "23 a.-l."
+    }
+   ],
+   "photo": "extreme_sn0509",
+   "credit": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA). Acknowledgement: J. Hughes (Rutgers University)",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/heic1018a/",
+   "ratio": 0.8852
+  },
+  {
+   "key": "extreme:cas-a",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Cassiopée A",
+   "family": "Vestige d'explosion",
+   "rarity": "Supernova",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Une étoile a explosé ici il y a environ 340 ans. Ses débris filent toujours.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Cassiopée"
+    },
+    {
+     "label": "Distance",
+     "value": "11 000 a.-l."
+    },
+    {
+     "label": "Diamètre",
+     "value": "environ 10 a.-l."
+    }
+   ],
+   "photo": "extreme_cas-a",
+   "credit": "NASA, ESA, CSA, STScI, D. Milisavljevic (Purdue University), T. Temim (Princeton University), I. De Looze (University of Gent)",
+   "license": "CC BY 4.0",
+   "source": "https://esawebb.org/images/weic2330a/",
+   "ratio": 0.8734
+  },
+  {
+   "key": "extreme:galactic-centre",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Centre de la Voie lactée",
+   "family": "Trou noir",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Le cœur de la Voie lactée. L'infrarouge permet de voir à travers la poussière.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Sagittaire"
+    },
+    {
+     "label": "Distance",
+     "value": "27 000 a.-l."
+    },
+    {
+     "label": "Étoiles",
+     "value": "plus de 500 000"
+    }
+   ],
+   "photo": "extreme_galactic-centre",
+   "credit": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA) Acknowledgment: NASA, ESA, T. Do and A. Ghez (UCLA), and V. Bajaj (STScI)",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/heic1606a/",
+   "ratio": 1.1573
+  },
+  {
+   "key": "extreme:hudf",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Champ profond de Hubble",
+   "family": "Univers lointain",
+   "rarity": "Stellaire",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Hubble a fixé un coin de ciel qui semblait vide. Il était rempli de galaxies.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Fourneau"
+    },
+    {
+     "label": "Galaxies",
+     "value": "environ 10 000"
+    },
+    {
+     "label": "Durée",
+     "value": "environ 11 jours"
+    }
+   ],
+   "photo": "extreme_hudf",
+   "credit": "NASA, ESA, and S. Beckwith (STScI) and the HUDF Team",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/heic0406a/",
+   "ratio": 1.0
+  },
+  {
+   "key": "extreme:first-deep-field",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Champ profond de Webb",
+   "family": "Univers lointain",
+   "rarity": "Nébuleuse",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Un bout de ciel grand comme un grain de sable à bout de bras : des milliers de galaxies !",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Poisson volant"
+    },
+    {
+     "label": "Distance",
+     "value": "4,6 milliards d'a.-l."
+    },
+    {
+     "label": "Date",
+     "value": "juillet 2022"
+    }
+   ],
+   "photo": "extreme_first-deep-field",
+   "credit": "NASA, ESA, CSA, and STScI",
+   "license": "CC BY 4.0",
+   "source": "https://esawebb.org/images/weic2209a/",
+   "ratio": 0.9797
+  },
+  {
+   "key": "extreme:gamma-sky",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Ciel en rayons gamma",
+   "family": "Univers lointain",
+   "rarity": "Lunaire",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Le ciel si nos yeux voyaient les rayons gamma. La ligne brillante est la Voie lactée.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Tout le ciel"
+    },
+    {
+     "label": "Durée",
+     "value": "1 an"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Télescope Fermi"
+    }
+   ],
+   "photo": "extreme_gamma-sky",
+   "credit": "NASA / DOE / Fermi LAT Collaboration",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002215",
+   "ratio": 1.6776
+  },
+  {
+   "key": "extreme:earendel",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Earendel",
+   "family": "Mirage gravitationnel",
+   "rarity": "Lunaire",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Cachée ici, Earendel est l'étoile la plus lointaine jamais repérée.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Baleine"
+    },
+    {
+     "label": "Distance",
+     "value": "28 milliards d'a.-l."
+    },
+    {
+     "label": "Lumière",
+     "value": "12,9 milliards d'années"
+    }
+   ],
+   "photo": "extreme_earendel",
+   "credit": "NASA, ESA, CSA, D. Coe (AURA/STScI for ESA), Z. Levay",
+   "license": "CC BY 4.0",
+   "source": "https://esawebb.org/images/sunrisearc1/",
+   "ratio": 0.9844
+  },
+  {
+   "key": "extreme:horseshoe",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Fer à cheval cosmique",
+   "family": "Mirage gravitationnel",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "La galaxie du centre plie la lumière d'une autre, bleue, placée juste derrière elle.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Lion"
+    },
+    {
+     "label": "Masse",
+     "value": "10 fois la Voie lactée"
+    },
+    {
+     "label": "Découverte",
+     "value": "2007"
+    }
+   ],
+   "photo": "extreme_horseshoe",
+   "credit": "ESA/Hubble & NASA",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/potw1151a/",
+   "ratio": 0.9446
+  },
+  {
+   "key": "extreme:tadpole",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Galaxie du Têtard",
+   "family": "Galaxie étrange",
+   "rarity": "Lunaire",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Une petite galaxie est passée tout près et lui a arraché cette longue queue d'étoiles.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Dragon"
+    },
+    {
+     "label": "Distance",
+     "value": "420 millions d'a.-l."
+    },
+    {
+     "label": "Queue",
+     "value": "280 000 a.-l."
+    }
+   ],
+   "photo": "extreme_tadpole",
+   "credit": "NASA, Holland Ford (JHU), the ACS Science Team and ESA",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/heic0206a/",
+   "ratio": 1.148
+  },
+  {
+   "key": "extreme:jellyfish-galaxy",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Galaxie Méduse",
+   "family": "Galaxie étrange",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Elle file si vite que son gaz est arraché en longs filaments bleus.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Triangle austral"
+    },
+    {
+     "label": "Distance",
+     "value": "220 millions d'a.-l."
+    },
+    {
+     "label": "Vitesse",
+     "value": "7 millions de km/h"
+    }
+   ],
+   "photo": "extreme_jellyfish-galaxy",
+   "credit": "NASA, ESA Acknowledgements: Ming Sun (UAH), and Serge Meunier",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/heic1404a/",
+   "ratio": 0.9797
+  },
+  {
+   "key": "extreme:hercules-a",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Hercule A",
+   "family": "Trou noir",
+   "rarity": "Nébuleuse",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Son trou noir lance deux jets immenses. En rose, ce sont leurs ondes radio.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Hercule"
+    },
+    {
+     "label": "Distance",
+     "value": "2 milliards d'a.-l."
+    },
+    {
+     "label": "Masse",
+     "value": "2,5 milliards de Soleils"
+    }
+   ],
+   "photo": "extreme_hercules-a",
+   "credit": "NASA, ESA, S. Baum and C. O'Dea (RIT), R. Perley and W. Cotton (NRAO/AUI/NSF), and the Hubble Heritage Team (STScI / AURA)",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/opo1247a/",
+   "ratio": 1.4081
+  },
+  {
+   "key": "extreme:hh211",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Jets de HH 211",
+   "family": "Étoile naissante",
+   "rarity": "Lunaire",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Une étoile en train de naître crache deux jets de gaz, un de chaque côté.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Persée"
+    },
+    {
+     "label": "Distance",
+     "value": "1 000 a.-l."
+    },
+    {
+     "label": "Vitesse",
+     "value": "environ 300 000 km/h"
+    }
+   ],
+   "photo": "extreme_hh211",
+   "credit": "ESA/Webb, NASA, CSA, T. Ray (Dublin Institute for Advanced Studies)",
+   "license": "CC BY 4.0",
+   "source": "https://esawebb.org/images/weic2322a/",
+   "ratio": 1.2249
+  },
+  {
+   "key": "extreme:hh24",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Jets de HH 24",
+   "family": "Étoile naissante",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Cachée dans la poussière, une étoile vient de naître. Ses jets transpercent le nuage.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Orion"
+    },
+    {
+     "label": "Distance",
+     "value": "1 350 a.-l."
+    },
+    {
+     "label": "Âge",
+     "value": "quelques milliers d'années"
+    }
+   ],
+   "photo": "extreme_hh24",
+   "credit": "ESA/Hubble & NASA, D. Padgett (GSFC), T. Megeath (University of Toledo), and B. Reipurth (University of Hawaii)",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/heic1526a/",
+   "ratio": 0.844
+  },
+  {
+   "key": "extreme:hh46",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Jets de HH 46/47",
+   "family": "Étoile naissante",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Deux jeunes étoiles cachées au centre rejettent de la matière des deux côtés.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Voiles"
+    },
+    {
+     "label": "Distance",
+     "value": "1 470 a.-l."
+    },
+    {
+     "label": "Âge",
+     "value": "quelques milliers d'années"
+    }
+   ],
+   "photo": "extreme_hh46",
+   "credit": "NASA, ESA, CSA, J. DePasquale (STScI)",
+   "license": "CC BY 4.0",
+   "source": "https://esawebb.org/images/weic2319a/",
+   "ratio": 0.9617
+  },
+  {
+   "key": "extreme:magnetar",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Magnétar SGR 1900+14",
+   "family": "Étoile à neutrons",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Au milieu de l'anneau, une étoile morte au champ magnétique monstrueux.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Aigle"
+    },
+    {
+     "label": "Distance",
+     "value": "20 000 a.-l."
+    },
+    {
+     "label": "Anneau",
+     "value": "7 a.-l."
+    }
+   ],
+   "photo": "extreme_magnetar",
+   "credit": "NASA / JPL-Caltech",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/PIA10711",
+   "ratio": 1.0
+  },
+  {
+   "key": "extreme:hand",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Main cosmique",
+   "family": "Étoile à neutrons",
+   "rarity": "Stellaire",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Une étoile morte d'environ 20 km souffle ce nuage. On dirait une main, c'est un hasard.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Compas"
+    },
+    {
+     "label": "Distance",
+     "value": "17 000 a.-l."
+    },
+    {
+     "label": "Rotation",
+     "value": "7 tours par seconde"
+    }
+   ],
+   "photo": "extreme_hand",
+   "credit": "NASA / JPL-Caltech / McGill",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/PIA17566",
+   "ratio": 1.0
+  },
+  {
+   "key": "extreme:mystic-mountain",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Montagne mystique",
+   "family": "Étoile naissante",
+   "rarity": "Nébuleuse",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Une montagne de gaz et de poussière. Des étoiles se cachent à l'intérieur.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Carène"
+    },
+    {
+     "label": "Distance",
+     "value": "7 500 a.-l."
+    },
+    {
+     "label": "Hauteur",
+     "value": "3 a.-l."
+    }
+   ],
+   "photo": "extreme_mystic-mountain",
+   "credit": "NASA, ESA, M. Livio and the Hubble 20th Anniversary Team (STScI)",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/heic1007a/",
+   "ratio": 1.0866
+  },
+  {
+   "key": "extreme:egg",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Nébuleuse de l'Œuf",
+   "family": "Étoile mourante",
+   "rarity": "Lunaire",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Une étoile mourante cachée dans la poussière. Sa lumière en sort comme d'un phare.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Cygne"
+    },
+    {
+     "label": "Distance",
+     "value": "environ 3 000 a.-l."
+    },
+    {
+     "label": "Forme",
+     "value": "Faisceaux"
+    }
+   ],
+   "photo": "extreme_egg",
+   "credit": "ESA/Hubble & NASA, B. Balick (University of Washington)",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/heic2604a/",
+   "ratio": 1.0747
+  },
+  {
+   "key": "extreme:calabash",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Nébuleuse de la Calebasse",
+   "family": "Étoile mourante",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "On l'appelle aussi l'œuf pourri : elle contient du soufre, qui sent très mauvais.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Poupe"
+    },
+    {
+     "label": "Distance",
+     "value": "5 000 a.-l."
+    },
+    {
+     "label": "Vitesse",
+     "value": "près d'un million de km/h"
+    }
+   ],
+   "photo": "extreme_calabash",
+   "credit": "ESA/Hubble & NASA Acknowledgement: Judy Schmidt",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/potw1705a/",
+   "ratio": 1.0891
+  },
+  {
+   "key": "extreme:jellyfish-nebula",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Nébuleuse de la Méduse",
+   "family": "Vestige d'explosion",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Le souffle d'une étoile explosée pousse les nuages voisins et les fait briller.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Gémeaux"
+    },
+    {
+     "label": "Distance",
+     "value": "5 000 a.-l."
+    },
+    {
+     "label": "Diamètre",
+     "value": "environ 70 a.-l."
+    }
+   ],
+   "photo": "extreme_jellyfish-nebula",
+   "credit": "NASA / JPL-Caltech / UCLA",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/PIA13449",
+   "ratio": 0.9031
+  },
+  {
+   "key": "extreme:boomerang",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Nébuleuse du Boomerang",
+   "family": "Étoile mourante",
+   "rarity": "Stellaire",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "L'endroit naturel le plus froid connu : un degré au-dessus du froid absolu.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Centaure"
+    },
+    {
+     "label": "Distance",
+     "value": "5 000 a.-l."
+    },
+    {
+     "label": "Température",
+     "value": "-272 °C"
+    }
+   ],
+   "photo": "extreme_boomerang",
+   "credit": "European Space Agency, NASA",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/heic0301a/",
+   "ratio": 1.0
+  },
+  {
+   "key": "extreme:hanny",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Objet de Hanny",
+   "family": "Quasar",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Une enseignante, Hanny van Arkel, a repéré ce nuage vert en triant des photos en ligne.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Petit Lion"
+    },
+    {
+     "label": "Distance",
+     "value": "650 millions d'a.-l."
+    },
+    {
+     "label": "Découverte",
+     "value": "2007"
+    }
+   ],
+   "photo": "extreme_hanny",
+   "credit": "NASA, ESA, William Keel (University of Alabama, Tuscaloosa), and the Galaxy Zoo team",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/heic1102a/",
+   "ratio": 0.7133
+  },
+  {
+   "key": "extreme:hoag",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Objet de Hoag",
+   "family": "Galaxie étrange",
+   "rarity": "Lunaire",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Un anneau d'étoiles bleues presque parfait. Personne ne sait bien comment il est né.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Serpent"
+    },
+    {
+     "label": "Distance",
+     "value": "600 millions d'a.-l."
+    },
+    {
+     "label": "Diamètre",
+     "value": "120 000 a.-l."
+    }
+   ],
+   "photo": "extreme_hoag",
+   "credit": "NASA / ESA and The Hubble Heritage Team (STScI / AURA)",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/opo0221a/",
+   "ratio": 1.0215
+  },
+  {
+   "key": "extreme:arp142",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Pingouin et son œuf",
+   "family": "Choc de galaxies",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "On dirait un pingouin qui garde son œuf. Ce sont deux galaxies qui se tournent autour.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Hydre"
+    },
+    {
+     "label": "Distance",
+     "value": "326 millions d'a.-l."
+    },
+    {
+     "label": "Galaxies",
+     "value": "2"
+    }
+   ],
+   "photo": "extreme_arp142",
+   "credit": "NASA, ESA, CSA, STScI",
+   "license": "CC BY 4.0",
+   "source": "https://esawebb.org/images/weic2420a/",
+   "ratio": 0.7156
+  },
+  {
+   "key": "extreme:cmb",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Première lumière",
+   "family": "Univers lointain",
+   "rarity": "Supernova",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "La plus vieille lumière qu'on puisse voir : l'Univers venait à peine de naître.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Tout le ciel"
+    },
+    {
+     "label": "Âge",
+     "value": "13,8 milliards d'années"
+    },
+    {
+     "label": "Température",
+     "value": "-270 °C"
+    }
+   ],
+   "photo": "extreme_cmb",
+   "credit": "NASA / WMAP Science Team",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:WMAP_2012.png",
+   "ratio": 2.0
+  },
+  {
+   "key": "extreme:crab-pulsar",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Pulsar du Crabe",
+   "family": "Étoile à neutrons",
+   "rarity": "Stellaire",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Au cœur du Crabe, une étoile morte grande comme une ville tourne à toute vitesse.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Taureau"
+    },
+    {
+     "label": "Distance",
+     "value": "6 500 a.-l."
+    },
+    {
+     "label": "Rotation",
+     "value": "30 tours par seconde"
+    }
+   ],
+   "photo": "extreme_crab-pulsar",
+   "credit": "ESA/Hubble & NASA Acknowledgement: Mahdi Zamani",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/heic1614a/",
+   "ratio": 1.0232
+  },
+  {
+   "key": "extreme:3c273",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Quasar 3C 273",
+   "family": "Quasar",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Le premier quasar reconnu : un trou noir si glouton qu'il éclipse sa galaxie.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Vierge"
+    },
+    {
+     "label": "Distance",
+     "value": "2,5 milliards d'a.-l."
+    },
+    {
+     "label": "Découverte",
+     "value": "1963"
+    }
+   ],
+   "photo": "extreme_3c273",
+   "credit": "ESA/Hubble & NASA",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/potw1346a/",
+   "ratio": 1.0129
+  },
+  {
+   "key": "extreme:red-rectangle",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Rectangle rouge",
+   "family": "Étoile mourante",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Dans l'espace, presque tout est rond. Pas elle : ses gaz dessinent un grand X.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Licorne"
+    },
+    {
+     "label": "Distance",
+     "value": "2 300 a.-l."
+    },
+    {
+     "label": "Forme",
+     "value": "X"
+    }
+   ],
+   "photo": "extreme_red-rectangle",
+   "credit": "NASA/ ESA, Hans Van Winckel (Catholic University of Leuven, Belgium) and Martin Cohen (University of California, USA)",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/heic0408a/",
+   "ratio": 1.3118
+  },
+  {
+   "key": "extreme:vela-remnant",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Rémanent des Voiles",
+   "family": "Vestige d'explosion",
+   "rarity": "Stellaire",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Tout ce qui reste d'une étoile géante : des voiles de gaz larges de 100 années-lumière.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Voiles"
+    },
+    {
+     "label": "Distance",
+     "value": "800 a.-l."
+    },
+    {
+     "label": "Âge",
+     "value": "environ 11 000 ans"
+    }
+   ],
+   "photo": "extreme_vela-remnant",
+   "credit": "CTIO/NOIRLab/DOE/NSF/AURA Image Processing: T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), M. Zamani & D. de Martin (NSF NOIRLab)",
+   "license": "CC BY 4.0",
+   "source": "https://noirlab.edu/public/images/noirlab2406a/",
+   "ratio": 0.9969
+  },
+  {
+   "key": "extreme:arp273",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Rose de galaxies",
+   "family": "Choc de galaxies",
+   "rarity": "Stellaire",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "La petite a frôlé la grande et l'a déformée. Ensemble, elles dessinent une rose.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Andromède"
+    },
+    {
+     "label": "Distance",
+     "value": "300 millions d'a.-l."
+    },
+    {
+     "label": "Galaxies",
+     "value": "2"
+    }
+   ],
+   "photo": "extreme_arp273",
+   "credit": "NASA, ESA and the Hubble Heritage Team (STScI/AURA)",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/heic1107a/",
+   "ratio": 0.9867
+  },
+  {
+   "key": "extreme:cartwheel",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Roue de charrette",
+   "family": "Choc de galaxies",
+   "rarity": "Stellaire",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Une petite galaxie l'a traversée. Depuis, l'anneau grandit comme une vague dans l'eau.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Sculpteur"
+    },
+    {
+     "label": "Distance",
+     "value": "500 millions d'a.-l."
+    },
+    {
+     "label": "Forme",
+     "value": "Anneau"
+    }
+   ],
+   "photo": "extreme_cartwheel",
+   "credit": "NASA, ESA, CSA, STScI",
+   "license": "CC BY 4.0",
+   "source": "https://esawebb.org/images/weic2211a/",
+   "ratio": 1.0866
+  },
+  {
+   "key": "extreme:l1527",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Sablier L1527",
+   "family": "Étoile naissante",
+   "rarity": "Lunaire",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Une étoile bébé se cache au centre. La matière qu'elle rejette éclaire ce sablier.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Taureau"
+    },
+    {
+     "label": "Distance",
+     "value": "460 a.-l."
+    },
+    {
+     "label": "Âge",
+     "value": "environ 100 000 ans"
+    }
+   ],
+   "photo": "extreme_l1527",
+   "credit": "NASA, ESA, CSA, and STScI, J. DePasquale (STScI)",
+   "license": "CC BY 4.0",
+   "source": "https://esawebb.org/images/weic2219a/",
+   "ratio": 0.9797
+  },
+  {
+   "key": "extreme:sgr-a",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Sagittarius A*",
+   "family": "Trou noir",
+   "rarity": "Nébuleuse",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Le trou noir géant au centre de notre galaxie, photographié par huit observatoires.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Sagittaire"
+    },
+    {
+     "label": "Distance",
+     "value": "27 000 a.-l."
+    },
+    {
+     "label": "Masse",
+     "value": "4 millions de Soleils"
+    }
+   ],
+   "photo": "extreme_sgr-a",
+   "credit": "ESO / EHT Collaboration",
+   "license": "CC BY 4.0",
+   "source": "https://www.eso.org/public/images/eso2208-eht-mwa/",
+   "ratio": 1.0
+  },
+  {
+   "key": "extreme:sn1006",
+   "set": "UNIVERS EXTRÊME",
+   "name": "SN 1006",
+   "family": "Vestige d'explosion",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Un ruban de gaz laissé par une étoile si brillante qu'on la voyait en plein jour.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Loup"
+    },
+    {
+     "label": "Distance",
+     "value": "7 000 a.-l."
+    },
+    {
+     "label": "Date",
+     "value": "mai 1006"
+    }
+   ],
+   "photo": "extreme_sn1006",
+   "credit": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA) Acknowledgment: W. Blair (Johns Hopkins University)",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/opo0822a/",
+   "ratio": 1.0774
+  },
+  {
+   "key": "extreme:sn1987a",
+   "set": "UNIVERS EXTRÊME",
+   "name": "SN 1987A",
+   "family": "Vestige d'explosion",
+   "rarity": "Lunaire",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "En 1987, on a vu cette étoile exploser à l'œil nu. Son anneau brille encore.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Dorade"
+    },
+    {
+     "label": "Distance",
+     "value": "168 000 a.-l."
+    },
+    {
+     "label": "Date",
+     "value": "février 1987"
+    }
+   ],
+   "photo": "extreme_sn1987a",
+   "credit": "NASA, ESA, CSA, M. Matsuura (Cardiff University), R. Arendt (NASA’s Goddard Spaceflight Center & University of Maryland, Baltimore County), C. Fransson (Stockholm University), J. Larsson (KTH Royal Institute of Technology), A. Pagan (STScI)",
+   "license": "CC BY 4.0",
+   "source": "https://esawebb.org/images/SN1987a-1/",
+   "ratio": 1.0257
+  },
+  {
+   "key": "extreme:smiley",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Sourire cosmique",
+   "family": "Mirage gravitationnel",
+   "rarity": "Lunaire",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Deux galaxies font les yeux. La gravité courbe la lumière et dessine le sourire.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Grande Ourse"
+    },
+    {
+     "label": "Forme",
+     "value": "Anneau d'Einstein"
+    },
+    {
+     "label": "Date",
+     "value": "février 2015"
+    }
+   ],
+   "photo": "extreme_smiley",
+   "credit": "NASA & ESA Acknowledgement: Judy Schmidt",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/potw1506a/",
+   "ratio": 1.0134
+  },
+  {
+   "key": "extreme:ll-pegasi",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Spirale de LL Pegasi",
+   "family": "Étoile mourante",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Regarde à gauche : une étoile mourante laisse une spirale presque parfaite.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Pégase"
+    },
+    {
+     "label": "Distance",
+     "value": "3 000 a.-l."
+    },
+    {
+     "label": "Un tour",
+     "value": "environ 800 ans"
+    }
+   ],
+   "photo": "extreme_ll-pegasi",
+   "credit": "ESA/NASA & R. Sahai",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/potw1020a/",
+   "ratio": 1.1659
+  },
+  {
+   "key": "extreme:kepler",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Supernova de Kepler",
+   "family": "Vestige d'explosion",
+   "rarity": "Lunaire",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "La dernière explosion d'étoile de notre galaxie vue à l'œil nu. Kepler l'a étudiée.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Ophiuchus"
+    },
+    {
+     "label": "Distance",
+     "value": "environ 17 000 a.-l."
+    },
+    {
+     "label": "Date",
+     "value": "octobre 1604"
+    }
+   ],
+   "photo": "extreme_kepler",
+   "credit": "NASA / ESA / Johns Hopkins University",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/PIA06907",
+   "ratio": 1.0
+  },
+  {
+   "key": "extreme:m87-shadow",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Trou noir M87*",
+   "family": "Trou noir",
+   "rarity": "Supernova",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "La toute première photo d'un trou noir, montrée en avril 2019. Au centre, son ombre.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Vierge"
+    },
+    {
+     "label": "Distance",
+     "value": "55 millions d'a.-l."
+    },
+    {
+     "label": "Masse",
+     "value": "6,5 milliards de Soleils"
+    }
+   ],
+   "photo": "extreme_m87-shadow",
+   "credit": "ESO / EHT Collaboration",
+   "license": "CC BY 4.0",
+   "source": "https://www.eso.org/public/images/eso1907a/",
+   "ratio": 0.8586
+  },
+  {
+   "key": "extreme:e0102",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Vestige E0102",
+   "family": "Vestige d'explosion",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Au temps des Romains, une étoile a explosé ici. Ses débris forment ce petit nuage bleu.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Toucan"
+    },
+    {
+     "label": "Distance",
+     "value": "200 000 a.-l."
+    },
+    {
+     "label": "Âge",
+     "value": "environ 1 700 ans"
+    }
+   ],
+   "photo": "extreme_e0102",
+   "credit": "NASA, ESA and the Hubble Heritage Team (STScI/AURA)",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/heic2102c/",
+   "ratio": 1.2121
+  },
+  {
+   "key": "extreme:n49",
+   "set": "UNIVERS EXTRÊME",
+   "name": "Vestige N49",
+   "family": "Vestige d'explosion",
+   "rarity": "Poussière",
+   "visual": "Nebula",
+   "c1": "FF9A5C",
+   "c2": "3A1450",
+   "size": 0.7,
+   "flavor": "Comme un feu d'artifice figé : chaque filament est un débris d'étoile.",
+   "stats": [
+    {
+     "label": "Constellation",
+     "value": "Dorade"
+    },
+    {
+     "label": "Distance",
+     "value": "160 000 a.-l."
+    },
+    {
+     "label": "Forme",
+     "value": "Filaments"
+    }
+   ],
+   "photo": "extreme_n49",
+   "credit": "NASA / ESA and The Hubble Heritage Team (STScI / AURA)",
+   "license": "CC BY 4.0",
+   "source": "https://esahubble.org/images/opo0320a/",
+   "ratio": 0.9352
   }
  ]
 }

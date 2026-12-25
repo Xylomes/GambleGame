@@ -1,4 +1,4 @@
-# Icônes des 11 types de cartes pour le combat (Assets/Art/UI/Type_1.png … Type_11.png, ordre de CardDatabase.Kinds).
+# Icônes des 12 types de cartes pour le combat (Assets/Art/UI/Type_1.png … Type_12.png, ordre de CardDatabase.Kinds).
 # Dessin blanc sur fond transparent, teinté dans Unity. Lancer : python Tools/UI/make_type_icons.py
 import math, random
 from PIL import Image, ImageDraw, ImageFilter
@@ -69,7 +69,11 @@ def mountains():
     im, d = new(); d.ellipse((C + 90, 130, C + 330, 370), fill=W)
     d.polygon([(40, 830), (400, 230), (600, 565), (690, 430), (984, 830)], fill=W); d.line([(560, 830), (690, 560)], fill=(0, 0, 0, 0), width=34)
     d.polygon([(400, 330), (318, 470), (368, 445), (412, 500), (450, 445), (490, 480)], fill=(0, 0, 0, 0)); return im
-ALL = [planet, comet, galaxy, nebula, cluster, probe, helmet, constellation, sun, rainbow, mountains]
+def blackhole():   # anneau de lumière entier, et le disque de gaz qui passe devant en pointe
+    im, d = new(); disc(d, C, C, 350); disc(d, C, C, 262, NO); disc(d, C, C, 205); disc(d, C, C, 165, NO)
+    lens = lambda h: [(C + q * (C - 10), C + s * h * (1 - abs(q)) ** 1.35) for s, r in ((-1, range(-50, 51)), (1, range(50, -51, -1))) for q in (k / 50 for k in r)]
+    d.polygon(lens(150), fill=NO); d.polygon(lens(92), fill=W); return im.rotate(-18, Image.BICUBIC)
+ALL = [planet, comet, galaxy, nebula, cluster, probe, helmet, constellation, sun, rainbow, mountains, blackhole]
 if __name__ == '__main__':
     for i, f in enumerate(ALL, 1):
         a = f().getchannel('A').resize((128, 128), Image.LANCZOS); im = Image.new('RGBA', (128, 128), (255, 255, 255, 0)); im.putalpha(a); im.save(f'Assets/Art/UI/Type_{i}.png')

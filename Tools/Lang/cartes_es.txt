@@ -762,3 +762,53 @@ earth:storm-anvil|Yunque de tormenta|La nube sube tanto que se aplana, como cont
 earth:plankton|Nube de plancton|Estas volutas azules son algas demasiado pequeñas para verlas una a una.
 earth:orbital-sunset|Atardecer en órbita|¡A bordo de la Estación se ven 16 puestas de sol al día!
 earth:kamchatka-ice|Hielo de Kamchatka|Las corrientes hacen girar el hielo marino, como la leche en una taza de café.
+extreme:m87-shadow|Agujero negro M87*|La primera foto de un agujero negro, mostrada en abril de 2019. En el centro, su sombra.
+extreme:cas-a|Casiopea A|Una estrella explotó aquí hace unos 340 años. Sus restos siguen volando.
+extreme:cmb|Primera luz|La luz más antigua que podemos ver: el Universo acababa de nacer.
+extreme:sgr-a|Sagitario A*|El agujero negro gigante del centro de nuestra galaxia, fotografiado por ocho observatorios.
+extreme:hercules-a|Hércules A|Su agujero negro lanza dos chorros inmensos. En rosa, sus ondas de radio.
+extreme:first-deep-field|Campo profundo de Webb|Un trozo de cielo como un grano de arena visto a un brazo: ¡miles de galaxias!
+extreme:mystic-mountain|Montaña Mística|Una montaña de gas y polvo. Dentro se esconden estrellas.
+extreme:arp273|Rosa de galaxias|La pequeña rozó a la grande y la deformó. Juntas dibujan una rosa.
+extreme:cartwheel|Rueda de Carro|Una galaxia pequeña la atravesó. Desde entonces, el anillo crece como una ola en el agua.
+extreme:crab-pulsar|Púlsar del Cangrejo|En el corazón del Cangrejo, una estrella muerta del tamaño de una ciudad gira sin parar.
+extreme:hand|Mano cósmica|Una estrella muerta de unos 20 km sopla esta nube. Parece una mano, por pura casualidad.
+extreme:vela-remnant|Remanente de la Vela|Lo que queda de una estrella gigante: velos de gas de 100 años luz de ancho.
+extreme:boomerang|Nebulosa Boomerang|El lugar natural más frío conocido: un grado por encima del frío absoluto.
+extreme:hudf|Campo profundo de Hubble|Hubble miró un rincón de cielo que parecía vacío. Estaba lleno de galaxias.
+extreme:l1527|Reloj de arena L1527|Una estrella bebé se esconde en el centro. La materia que expulsa ilumina este reloj.
+extreme:sn1987a|SN 1987A|En 1987 se vio explotar esta estrella a simple vista. Su anillo aún brilla.
+extreme:earendel|Eärendel|Escondida aquí, Eärendel es la estrella más lejana jamás detectada.
+extreme:hoag|Objeto de Hoag|Un anillo de estrellas azules casi perfecto. Nadie sabe bien cómo nació.
+extreme:smiley|Sonrisa cósmica|Dos galaxias son los ojos. La gravedad curva la luz y dibuja la sonrisa.
+extreme:egg|Nebulosa del Huevo|Una estrella moribunda oculta en el polvo. Su luz escapa como la de un faro.
+extreme:kepler|Supernova de Kepler|La última explosión de una estrella de nuestra galaxia vista a simple vista. Kepler la estudió.
+extreme:hh211|Chorros de HH 211|Una estrella que está naciendo lanza dos chorros de gas, uno a cada lado.
+extreme:gamma-sky|Cielo en rayos gamma|El cielo si viéramos los rayos gamma. La línea brillante es la Vía Láctea.
+extreme:apep|Apep|Una serpiente de polvo alrededor de estrellas gigantes. Lleva el nombre de un dios egipcio.
+extreme:tadpole|Galaxia del Renacuajo|Una galaxia pequeña pasó muy cerca y le arrancó esta larga cola de estrellas.
+extreme:bullet|Cúmulo Bala|Dos cúmulos se atravesaron. Su choque ayudó a probar que la materia oscura existe.
+extreme:3c273|Cuásar 3C 273|El primer cuásar reconocido: un agujero negro tan glotón que eclipsa a su galaxia.
+extreme:hanny|Objeto de Hanny|Hanny van Arkel, docente, descubrió esta nube verde clasificando fotos en Internet.
+extreme:galactic-centre|Centro de la Vía Láctea|El corazón de la Vía Láctea. El infrarrojo permite ver a través del polvo.
+extreme:sn1006|SN 1006|Una cinta de gas que dejó una estrella tan brillante que se veía en pleno día.
+extreme:sn0509|Burbuja SNR 0509|Esta frágil burbuja es una explosión: crece 18 millones de km cada hora.
+extreme:e0102|Resto E0102|En tiempos de los romanos, una estrella explotó aquí. Sus restos forman esta nube azul.
+extreme:n49|Resto N49|Como fuegos artificiales congelados: cada filamento es un trozo de estrella.
+extreme:jellyfish-nebula|Nebulosa de la Medusa|El soplo de una estrella que explotó empuja las nubes vecinas y las hace brillar.
+extreme:magnetar|Magnetar SGR 1900+14|En medio del anillo hay una estrella muerta con un campo magnético monstruoso.
+extreme:wr140|Anillos de WR 140|Cada ocho años, dos estrellas se acercan y sueltan un anillo de polvo.
+extreme:ag-carinae|AG Carinae|Brilla como un millón de soles y lucha sin parar para no destruirse.
+extreme:red-rectangle|Rectángulo Rojo|En el espacio casi todo es redondo. Ella no: sus gases dibujan una gran X.
+extreme:calabash|Nebulosa de la Calabaza|También la llaman Huevo Podrido: contiene azufre, que huele muy mal.
+extreme:ll-pegasi|Espiral de LL Pegasi|Mira a la izquierda: una estrella moribunda deja una espiral casi perfecta.
+extreme:hh46|Chorros de HH 46/47|Dos estrellas jóvenes ocultas en el centro expulsan materia por ambos lados.
+extreme:hh24|Chorros de HH 24|Oculta en el polvo, acaba de nacer una estrella. Sus chorros atraviesan la nube.
+extreme:orion-bullets|Balas de Orión|Bolas de gas lanzadas a toda velocidad dejan estas largas estelas.
+extreme:arp148|Arp 148|El choque convirtió a una en anillo y a la otra en una larga estela.
+extreme:arp142|Pingüino y su huevo|Parece un pingüino que cuida su huevo. Son dos galaxias que giran una en torno a otra.
+extreme:am0644|Anillo AM 0644-741|Una pulsera de jóvenes estrellas azules, nacida cuando otra galaxia la atravesó.
+extreme:jellyfish-galaxy|Galaxia Medusa|Va tan rápido que su gas se desprende en largos filamentos azules.
+extreme:abell370|Cúmulo Abell 370|Su masa curva la luz: los arcos son galaxias ocultas muy por detrás.
+extreme:macs0717|Cúmulo MACS J0717|Cuatro cúmulos de galaxias chocan entre sí. En violeta, su gas ardiente.
+extreme:horseshoe|Herradura cósmica|La galaxia del centro dobla la luz de otra, azul, situada justo detrás.
