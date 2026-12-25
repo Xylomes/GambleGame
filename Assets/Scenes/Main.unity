@@ -91759,6 +91759,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewsPanel
   releases:
+  - version: 1.22
+    friendOnly: 0
+    items:
+    - title: Merveilles du ciel
+      text: "Un nouvel album de 50 cartes : aurores, \xE9clipses, arcs-en-ciel\u2026 Avec son propre booster."
+    - title: Du nouveau en combat
+      text: "Un nouveau type de carte, Ph\xE9nom\xE8nes, et un nouveau boss sur la carte du ciel : l'Aurore polaire."
   - version: 1.21
     friendOnly: 0
     items:

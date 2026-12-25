@@ -690,6 +690,9 @@ De nouvelles photos	Neue Fotos
 24 cartes ont une nouvelle image : Véga, Aldébaran, Apollo 11, la comète McNaught…	24 Karten haben ein neues Bild: Wega, Aldebaran, Apollo 11, der Komet McNaught…
 Si tu es d'accord, le jeu envoie des statistiques. Tu peux changer d'avis dans les Réglages.	Wenn du zustimmst, sendet das Spiel Statistiken. Du kannst deine Meinung in den Einstellungen ändern.
 Aide-nous à améliorer le jeu	Hilf uns, das Spiel zu verbessern
+Un nouvel album de 50 cartes : aurores, éclipses, arcs-en-ciel… Avec son propre booster.	Ein neues Album mit 50 Karten: Polarlichter, Finsternisse, Regenbögen… Mit eigenem Booster.
+Du nouveau en combat	Neues im Kampf
+Un nouveau type de carte, Phénomènes, et un nouveau boss sur la carte du ciel : l'Aurore polaire.	Ein neuer Kartentyp, Phänomene, und ein neuer Boss auf der Himmelskarte: das Polarlicht.
 Tranche ton booster	Schneide dein Booster auf
 Coupe-le en deux d'un geste, dans le sens que tu veux.	Schneide es mit einem Wisch durch, in jede Richtung.
 De nouveaux sons	Neue Sounds

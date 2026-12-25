@@ -102,7 +102,7 @@ Le jeu à publier (demande de l'utilisateur, 24/12/2026) : `SkyMap.PublicBuild`.
 - **Sauvegarde** : les cartes inconnues d'une version sont gardées à la fin des tableaux (`Save.Load`). Passer par la version publique ne fait donc pas perdre ses astronautes.
 
 ## Version Windows
-Rangée sur le bureau de l'utilisateur, dans `Build Windows/<version>` (sa demande, 24/12/2026) : `1.16` normale, `1.21` publique. Pas dans git.
+Rangée sur le bureau de l'utilisateur, pas dans git. **Depuis la 1.22** (sa demande, 25/12/2026) : `Build Supernova TCG/<version>/Publique` et `/Privé`, avec `Android` et `Windows` dans chacun (4 versions ; privée = normale). Avant : `Build Windows/1.16` (normale) et `1.21` (publique).
 - **Version publique** : `PublicBuild.Build(chemin, BuildTarget.StandaloneWindows64)`, avec les mêmes réglages de fenêtre avant et après.
 - **Fabriquer** : `BuildPipeline.BuildPlayer` avec `BuildTarget.StandaloneWindows64` et `BuildOptions.CompressWithLz4HC` (0,7 Go au lieu de 1,1). Avant : `fullScreenMode` Windowed, 540×960, `defaultIsNativeResolution` faux, `resizableWindow` vrai (jeu en hauteur) ; remettre les valeurs après.
 - **Après** : revenir sur Android avec `EditorUserBuildSettings.SwitchActiveBuildTarget`, lancé depuis `EditorApplication.update` (`delayCall` ne part pas si Unity est en arrière-plan), et remettre `InputSystem_Actions` dans Preloaded Assets (la fabrication le vide).
