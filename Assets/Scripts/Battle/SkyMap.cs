@@ -25,7 +25,7 @@ public static class SkyMap
 #else
     public static readonly bool FriendBuild = false;
 #endif
-    // Version publique (24/12/2026, voir Docs/Sortie.md) : pas de cheat mode, pas d'astronautes (droit à l'image).
+    // Version publique (24/12/2026, voir Docs/Sortie.md) : pas de cheat mode.
     // VERSION_PUBLIQUE est ajouté seulement par Assets/Editor/PublicBuild.cs : le jeu normal ne change pas.
 #if VERSION_PUBLIQUE
     public static readonly bool PublicBuild = true;
@@ -48,7 +48,6 @@ public static class SkyMap
         { "CALDWELL", "Chasseur du ciel austral" },
         { "NGC", "Cartographe des galaxies" },
         { "EXPLORATION", "Commandant de mission" },
-        { "ASTRONAUTES", "Légende de l'espace" },
         { "MERVEILLES DU CIEL", "Chasseur d'aurores" },
         { "LA TERRE VUE DE L'ESPACE", "Veilleur de la Terre" },
         { "UNIVERS EXTRÊME", "Dompteur de trous noirs" },

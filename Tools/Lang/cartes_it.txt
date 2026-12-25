@@ -616,52 +616,6 @@ explo:perseverance||Raccoglie rocce marziane che speriamo di riportare un giorno
 explo:ingenuity||Il primo elicottero ad aver volato su un altro pianeta.
 explo:zhurong||Il primo rover cinese su Marte, nel 2021.
 explo:chandrayaan-3||Nel 2023 l'India si è posata vicino al polo sud della Luna: una prima assoluta.
-astronaut:gagarin|Jurij Gagarin|Il 12 aprile 1961 fu il primo essere umano nello spazio: 108 minuti intorno alla Terra.
-astronaut:titov|German Titov|Secondo uomo in orbita, fu il primo a dormire nello spazio... e ad avere il mal di spazio.
-astronaut:shepard||Il primo americano nello spazio; più tardi giocò a golf sulla Luna.
-astronaut:glenn||Primo americano in orbita nel 1962, tornò nello spazio a 77 anni.
-astronaut:tereshkova|Valentina Tereškova|Nel 1963 fu la prima donna nello spazio, sola a bordo per tre giorni.
-astronaut:leonov|Aleksej Leonov|Il primo a fluttuare nel vuoto, nel 1965. La tuta gonfia quasi gli impedì di rientrare.
-astronaut:ed-white||Il primo americano a uscire nello spazio. Non voleva più rientrare.
-astronaut:armstrong||«Un piccolo passo per un uomo...» Il primo a camminare sulla Luna, nel luglio 1969.
-astronaut:aldrin||Il secondo uomo sulla Luna, qualche minuto dopo Neil Armstrong.
-astronaut:collins||Mentre gli altri camminavano sulla Luna, lui le girava intorno, più solo di ogni umano prima di lui.
-astronaut:lovell||Comandante di Apollo 13: riportò vivo l'equipaggio dopo l'esplosione di un serbatoio.
-astronaut:borman||Comandante di Apollo 8, il primo volo con equipaggio intorno alla Luna.
-astronaut:anders||Scattò la foto «Il sorgere della Terra» dall'orbita lunare, a Natale del 1968.
-astronaut:conrad||Terzo uomo sulla Luna, saltando dalla scaletta scherzò sulla propria statura.
-astronaut:bean||Quarto uomo sulla Luna, divenne pittore e metteva polvere lunare nei suoi quadri.
-astronaut:young||Camminò sulla Luna, poi comandò il primissimo volo dello Space Shuttle.
-astronaut:duke||Il più giovane ad aver camminato sulla Luna, a 36 anni. Vi lasciò una foto della famiglia.
-astronaut:cernan||L'ultimo uomo ad aver camminato sulla Luna, nel dicembre 1972.
-astronaut:schmitt||L'unico geologo ad aver camminato sulla Luna. Sapeva quali rocce raccogliere.
-astronaut:savitskaya|Svetlana Savickaja|La prima donna a uscire nello spazio, nel 1984.
-astronaut:chretien||Il primo francese nello spazio, nel 1982, a bordo di una stazione sovietica.
-astronaut:sally-ride||La prima americana nello spazio, nel 1983, a bordo dello shuttle Challenger.
-astronaut:bluford||Il primo afroamericano nello spazio, nel 1983.
-astronaut:merbold||Il primo astronauta dell'Agenzia Spaziale Europea, nel 1983.
-astronaut:musgrave||Volò su tutti e cinque gli shuttle e aiutò a riparare Hubble.
-astronaut:mccandless||Nel 1984 si allontanò dallo shuttle senza alcun cavo, su una poltrona a propulsione.
-astronaut:sharma||Il primo indiano nello spazio. Vista dall'alto, disse che l'India era «la migliore del mondo».
-astronaut:polyakov|Valerij Poljakov|Il record assoluto: 437 giorni di fila nello spazio, a bordo della stazione Mir.
-astronaut:krikalev|Sergej Krikalëv|Partì dall'URSS nel 1991 e tornò sulla Terra in un altro Paese: la Russia.
-astronaut:jemison||La prima afroamericana nello spazio, nel 1992. È anche medico e ballerina.
-astronaut:eileen-collins||La prima donna a pilotare, poi a comandare, uno Space Shuttle.
-astronaut:hadfield||Cantò e suonò la chitarra sulla ISS in un video visto milioni di volte.
-astronaut:haignere||La prima francese nello spazio, nel 1996. È anche medico.
-astronaut:wakata||Il primo giapponese a comandare la Stazione Spaziale Internazionale, nel 2014.
-astronaut:scott-kelly||Quasi un anno sulla ISS mentre il gemello restava sulla Terra, per fare il confronto.
-astronaut:tito||Il primo turista spaziale, nel 2001. Il suo biglietto costò 20 milioni di dollari.
-astronaut:whitson||Quasi 700 giorni nello spazio in totale: il record americano.
-astronaut:yang-liwei||Il primo cinese nello spazio, nel 2003, a bordo di Shenzhou 5.
-astronaut:wang-yaping||Ha tenuto una lezione di fisica in diretta dallo spazio per milioni di studenti.
-astronaut:cristoforetti||La prima europea a comandare la ISS. Lassù bevve il primo espresso dello spazio.
-astronaut:gerst||Ha passato 362 giorni nello spazio e ha comandato la ISS nel 2018.
-astronaut:peake||Ha corso la maratona di Londra sul tapis roulant della ISS.
-astronaut:pesquet||Il francese che ha passato più tempo nello spazio. Ha comandato la ISS nel 2021.
-astronaut:koch||328 giorni di fila nello spazio e la prima passeggiata spaziale tutta al femminile.
-astronaut:hurley||Pilotò l'ultimo volo dello shuttle nel 2011, poi il primo volo con equipaggio di Crew Dragon.
-astronaut:isaacman||Ha guidato il primo equipaggio tutto civile, poi la prima passeggiata spaziale privata.
 sky:total-solar-eclipse|Eclissi totale di Sole|In pieno giorno la Luna copre il Sole: per qualche minuto è notte e appare la sua corona.
 sky:aurora|Aurora polare|Particelle arrivate dal Sole fanno brillare l'aria vicino ai poli, come una tenda di luce.
 sky:milky-way|Via Lattea|Questa fascia lattiginosa è la nostra galassia vista dall'interno: miliardi di stelle.

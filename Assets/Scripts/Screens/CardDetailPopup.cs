@@ -84,7 +84,7 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
         {
             card3D.AttachTo(cv, owned && dir != 0);   // à l'ouverture : face cachée, se retourne juste après si on la possède
             card3D.tapToFlip = owned && dir != 0;
-            card3D.Studio.SetSupernovaCracks(true);   // Supernova : éclairs orange sur le dos
+            card3D.Studio.SetSupernovaBack(true);   // Supernova : l'étoile explose derrière la gravure du dos
         }
 
         craftBtn.gameObject.SetActive(!owned && !hyperAlbum);   // une Hyper ne se fabrique pas
@@ -121,7 +121,7 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
     void UpdateLook()
     {
         Color rc = showHyper ? RarityInfo.HyperColor : RarityInfo.GetColor(card.rarity);
-        halo.color = new Color(rc.r, rc.g, rc.b, 0.25f + 0.09f * (int)card.rarity);
+        halo.color = new Color(rc.r, rc.g, rc.b, card.rarity == Rarity.Supernova ? 0.3f : 0.25f + 0.09f * (int)card.rarity);   // Supernova : sa nébuleuse éclaire déjà, le fond reste noir
         rarityText.text = showHyper ? "Hyper Supernova" : RarityInfo.Name(card.rarity);
         rarityText.color = rc;
         int n = (int)card.rarity + 1;

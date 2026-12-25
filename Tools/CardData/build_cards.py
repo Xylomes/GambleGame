@@ -1056,6 +1056,10 @@ for o in sorted(extcat, key=lambda o: fold(o["name"])):   # rangées par nom fra
         "source": cr["source"] if cr else "",
     })
 
+# Astronautes retirés du jeu (demande de l'utilisateur, 25/12/2026 ; droit à l'image). Pour les remettre : Tools/Astronautes/LISEZMOI.md
+WITH_ASTRONAUTS = False
+if not WITH_ASTRONAUTS: cards = [c for c in cards if c["set"] != ASTRO_SET]
+
 # Ordre des albums (et des cartes dans le grand album) : du plus proche au plus lointain, puis l'exploration.
 # Un nouvel album va à la fin : les zones de combat suivent cet ordre et leur difficulté est réglée une par une.
 SET_ORDER = [SET, CONST_SET, STAR_SET, MESSIER_SET, CALDWELL_SET, NGC_SET, EXPLO_SET, ASTRO_SET, SKY_SET, EARTH_SET, EXTREME_SET]

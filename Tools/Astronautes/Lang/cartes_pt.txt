@@ -1,0 +1,46 @@
+astronaut:gagarin|Yuri Gagarin|Em 12 de abril de 1961, foi o primeiro humano no espaço: 108 minutos em volta da Terra.
+astronaut:titov|Gherman Titov|Segundo homem em órbita, foi o primeiro a dormir no espaço... e a passar mal lá.
+astronaut:shepard||O primeiro americano no espaço; mais tarde, jogou golfe na Lua.
+astronaut:glenn||Primeiro americano em órbita em 1962, voltou ao espaço aos 77 anos.
+astronaut:tereshkova|Valentina Tereshkova|Em 1963, foi a primeira mulher no espaço, sozinha a bordo por três dias.
+astronaut:leonov|Alexei Leonov|O primeiro a flutuar no vazio, em 1965. O traje inchado quase o impediu de voltar.
+astronaut:ed-white||O primeiro americano a sair no espaço. Ele não queria mais entrar.
+astronaut:armstrong||“Um pequeno passo para o homem...” O primeiro a andar na Lua, em julho de 1969.
+astronaut:aldrin||O segundo homem na Lua, alguns minutos depois de Neil Armstrong.
+astronaut:collins||Enquanto os outros andavam na Lua, ele a contornava, mais sozinho que qualquer humano antes dele.
+astronaut:lovell||Comandante da Apollo 13: trouxe a tripulação de volta viva após a explosão de um tanque.
+astronaut:borman||Comandante da Apollo 8, o primeiro voo tripulado em volta da Lua.
+astronaut:anders||Tirou a foto “Nascer da Terra” da órbita lunar, no Natal de 1968.
+astronaut:conrad||Terceiro homem na Lua, brincou com a própria altura ao pular da escada.
+astronaut:bean||Quarto homem na Lua, virou pintor e colocava poeira lunar em seus quadros.
+astronaut:young||Andou na Lua, depois comandou o primeiro voo do ônibus espacial.
+astronaut:duke||O mais jovem a andar na Lua, aos 36 anos. Deixou lá uma foto da família.
+astronaut:cernan||O último homem a andar na Lua, em dezembro de 1972.
+astronaut:schmitt||O único geólogo a andar na Lua. Sabia quais rochas recolher.
+astronaut:savitskaya|Svetlana Savitskaya|A primeira mulher a sair no espaço, em 1984.
+astronaut:chretien||O primeiro francês no espaço, em 1982, a bordo de uma estação soviética.
+astronaut:sally-ride||A primeira americana no espaço, em 1983, a bordo do ônibus Challenger.
+astronaut:bluford||O primeiro afro-americano no espaço, em 1983.
+astronaut:merbold||O primeiro astronauta da Agência Espacial Europeia, em 1983.
+astronaut:musgrave||Voou nos cinco ônibus espaciais e ajudou a consertar o Hubble.
+astronaut:mccandless||Em 1984, afastou-se do ônibus espacial sem nenhum cabo, em uma poltrona a jato.
+astronaut:sharma||O primeiro indiano no espaço. Vista de cima, disse que a Índia era “a melhor do mundo”.
+astronaut:polyakov|Valeri Polyakov|O recorde absoluto: 437 dias seguidos no espaço, a bordo da estação Mir.
+astronaut:krikalev|Sergei Krikalev|Saiu da URSS em 1991 e voltou à Terra em outro país: a Rússia.
+astronaut:jemison||A primeira afro-americana no espaço, em 1992. Também é médica e dançarina.
+astronaut:eileen-collins||A primeira mulher a pilotar, depois a comandar, um ônibus espacial.
+astronaut:hadfield||Cantou e tocou violão na ISS em um vídeo visto milhões de vezes.
+astronaut:haignere||A primeira francesa no espaço, em 1996. Também é médica.
+astronaut:wakata||O primeiro japonês a comandar a Estação Espacial Internacional, em 2014.
+astronaut:scott-kelly||Quase um ano na ISS enquanto o irmão gêmeo ficava na Terra, para comparar.
+astronaut:tito||O primeiro turista espacial, em 2001. Sua passagem custou 20 milhões de dólares.
+astronaut:whitson||Quase 700 dias no espaço no total: o recorde americano.
+astronaut:yang-liwei||O primeiro chinês no espaço, em 2003, a bordo da Shenzhou 5.
+astronaut:wang-yaping||Deu uma aula de física ao vivo do espaço para milhões de alunos.
+astronaut:cristoforetti||A primeira europeia a comandar a ISS. Lá bebeu o primeiro espresso do espaço.
+astronaut:gerst||Passou 362 dias no espaço e comandou a ISS em 2018.
+astronaut:peake||Correu a maratona de Londres na esteira da ISS.
+astronaut:pesquet||O francês que passou mais tempo no espaço. Comandou a ISS em 2021.
+astronaut:koch||328 dias seguidos no espaço e a primeira caminhada espacial só de mulheres.
+astronaut:hurley||Pilotou o último voo do ônibus espacial em 2011, depois o primeiro voo tripulado da Crew Dragon.
+astronaut:isaacman||Liderou a primeira tripulação toda civil, depois a primeira caminhada espacial privada.

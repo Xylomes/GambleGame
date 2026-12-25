@@ -128,10 +128,10 @@ public class Juice : MonoBehaviour
     }
 
     // Onde circulaire qui s'agrandit
-    public static void Ring(Vector3 worldPos, Color color, float size, float duration, float delay = 0f)
+    public static void Ring(Vector3 worldPos, Color color, float size, float duration, float delay = 0f, Sprite sprite = null)
     {
         if (!I) return;
-        var img = Gui.Img("Ring", I.fx, Proc.Ring, new Color(color.r, color.g, color.b, 0f));
+        var img = Gui.Img("Ring", I.fx, sprite != null ? sprite : Proc.Ring, new Color(color.r, color.g, color.b, 0f));
         img.material = Proc.Hdr(2.5f);
         var rt = img.rectTransform;
         rt.sizeDelta = Vector2.one * size;

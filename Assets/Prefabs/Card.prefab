@@ -331,7 +331,7 @@ GameObject:
   - component: {fileID: 1623665879563876910}
   - component: {fileID: 2641284465485246210}
   m_Layer: 5
-  m_Name: HyperCracks
+  m_Name: Supernova
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -377,15 +377,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1344c3c82d62a2a41a3576d8abb8e3ea, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.RawImage
-  m_Material: {fileID: 2100000, guid: 409f89b0ebea3e64eab5584b5571f005, type: 2}
-  m_Color: {r: 1, g: 1, b: 1, a: 0.6}
+  m_Material: {fileID: 2100000, guid: 4f594fa454f40504a979d1fac0e1b7ba, type: 2}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: e2e16f6eca2824c4ca2671c2ec72ed14, type: 3}
+  m_Texture: {fileID: 2800000, guid: 9a70adb869f28494f9904326278e59f3, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -891,8 +891,8 @@ MonoBehaviour:
   hyperLineColor: {r: 0.75, g: 0.92, b: 1.3, a: 1}
   hyperStarColor: {r: 0.85, g: 0.95, b: 1, a: 1}
   backPlasma: {fileID: 4280888665485033860}
-  backCracks: {fileID: 2641284465485246210}
-  supernovaCracksMaterial: {fileID: 2100000, guid: 33f0c9c08e9701d4e9603ffd1a4ff980, type: 2}
+  backStar: {fileID: 2641284465485246210}
+  supernovaBackMaterial: {fileID: 2100000, guid: 2d36f51d238505c408d83cae8cf98313, type: 2}
   backPattern: {fileID: 8431615014097958715}
   emblemGlow: {fileID: 2471221176975663682}
   backLooks:
@@ -910,8 +910,6 @@ MonoBehaviour:
     texture: {fileID: 2800000, guid: 6a27829fdefa79e4c959df2266c42c59, type: 3}
   - set: EXPLORATION
     texture: {fileID: 2800000, guid: 564fc416dc2080445bbb4aefe5e98cb7, type: 3}
-  - set: ASTRONAUTES
-    texture: {fileID: 2800000, guid: 8fd71107a7bc3964180d3676d9f4e64e, type: 3}
   - set: MERVEILLES DU CIEL
     texture: {fileID: 2800000, guid: 4867dc752d7c14847828cce1f8497299, type: 3}
   - set: LA TERRE VUE DE L'ESPACE

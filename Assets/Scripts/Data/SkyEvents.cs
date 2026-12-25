@@ -27,11 +27,9 @@ public static class SkyEvents
         New(1, 2, 4, "Quadrantides", "constellation:boo", Meteors),
         New(2, 18, 3, "PLUTON", "dwarf:pluto", "18 février 1930 : découverte de Pluton"),
         New(3, 13, 3, "URANUS", "planet:uranus", "13 mars 1781 : découverte d'Uranus"),
-        New(4, 12, 3, "GAGARINE", "astronaut:gagarin", "12 avril 1961 : premier humain dans l'espace"),
         New(4, 20, 4, "Lyrides", "constellation:lyr", Meteors),
         New(4, 24, 3, "HUBBLE", "explo:hubble", "24 avril 1990 : lancement du télescope Hubble"),
         New(5, 4, 4, "Êta aquarides", "comet:halley", Meteors),
-        New(6, 16, 3, "TERECHKOVA", "astronaut:tereshkova", "16 juin 1963 : première femme dans l'espace"),
         New(7, 20, 3, "APOLLO 11", "explo:apollo-11", "20 juillet 1969 : premiers pas sur la Lune"),
         New(8, 11, 4, "Perséides", "constellation:per", Meteors),
         New(9, 5, 3, "VOYAGER 1", "explo:voyager-1", "5 septembre 1977 : lancement de Voyager 1"),
@@ -47,7 +45,7 @@ public static class SkyEvents
     static SkyEvent New(int month, int day, int days, string name, string card, string text) =>
         new SkyEvent { month = month, day = day, days = days, name = name, card = card, text = text };
 
-    public static SkyEvent At(DateTime date) => Array.Find(All, e => e.IsOn(date) && CardDatabase.ByKey(e.card) != null);   // carte absente de la version publique : pas d'événement
+    public static SkyEvent At(DateTime date) => Array.Find(All, e => e.IsOn(date));
 
     static string Id(SkyEvent e) => DateTime.Now.Year + ":" + e.card;
 

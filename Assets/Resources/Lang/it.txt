@@ -523,14 +523,10 @@ PLUTON	PLUTONE
 18 février 1930 : découverte de Pluton	18 febbraio 1930: scoperta di Plutone
 URANUS	URANO
 13 mars 1781 : découverte d'Uranus	13 marzo 1781: scoperta di Urano
-GAGARINE	GAGARIN
-12 avril 1961 : premier humain dans l'espace	12 aprile 1961: primo essere umano nello spazio
 Lyrides	Liridi
 HUBBLE	HUBBLE
 24 avril 1990 : lancement du télescope Hubble	24 aprile 1990: lancio del telescopio Hubble
 Êta aquarides	Eta Aquaridi
-TERECHKOVA	TERESHKOVA
-16 juin 1963 : première femme dans l'espace	16 giugno 1963: prima donna nello spazio
 APOLLO 11	APOLLO 11
 20 juillet 1969 : premiers pas sur la Lune	20 luglio 1969: primi passi sulla Luna
 Perséides	Perseidi
@@ -638,7 +634,6 @@ Amas de la Vierge	Ammasso della Vergine
 Nuage d'Orion	Nube di Orione
 Halo galactique	Alone galattico
 Disque de poussière	Disco di polvere
-Engins et astronautes	Veicoli spaziali e astronauti
 Planètes, lunes, astéroïdes et comètes	Pianeti, lune, asteroidi e comete
 Nébuleuses et étoiles	Nebulose e stelle
 Constellations et étoiles	Costellazioni e stelle
@@ -719,6 +714,12 @@ L'anneau a pris ta couleur : tu as plus de points que l'adversaire ici.	L'anello
 Ton Explosion	La tua Esplosione
 Une fois par partie : touche une de tes cartes posées, puis ce bouton. Ses points doublent.\n\nMais tu ne pourras plus rien poser sur ce lieu.	Una volta a partita: tocca una tua carta giocata, poi questo pulsante. I suoi punti raddoppiano!\n\nMa non potrai più giocare nulla in quel luogo.
 Pas besoin de gagner partout : 2 lieux suffisent. Abandonne celui où tu es trop loin derrière.\n\nPour revoir les règles et les pouvoirs, touche ce « ? ».	Non serve vincere ovunque: bastano 2 luoghi. Abbandona quello dove sei troppo indietro.\n\nPer rivedere regole e poteri, tocca questo «?».
+Nouvelles Supernova	Nuove Supernove
+Leurs éclairs sont remplacés par un nuage de gaz doré, comme les restes d'une vraie étoile explosée. En bleu pour les Hyper.	I fulmini lasciano il posto a una nube di gas dorato, come i resti di una vera stella esplosa. In blu per le Hyper.
+Astronautes retirés	Astronauti rimossi
+L'album et son booster ne sont plus dans le jeu. Tes cartes restent gardées dans ta partie, mais elles sont cachées.	L'album e la sua bustina non sono più nel gioco. Le tue carte restano salvate nella tua partita, ma nascoste.
+Aide du combat	Aiuto per il combattimento
+Le bouton « ? » explique maintenant tous les pouvoirs, avec Éphémère, Horizon et Appétit.	Il pulsante «?» ora spiega tutti i poteri, con Effimero, Orizzonte e Appetito.
 Le combat a été refait	I combattimenti sono stati rifatti
 Un nouvel écran, un pouvoir pour chaque type de carte, et une Explosion par partie. Le tuto t'explique tout.	Una nuova schermata, un potere per ogni tipo di carta e un'Esplosione a partita. Il tutorial ti spiega tutto.
 Couleurs	Colori
@@ -1694,59 +1695,6 @@ Il suffit de 10 cartes différentes pour jouer, au lieu de 50. Tes niveaux déj�
 @explo:ingenuity#	Il primo elicottero ad aver volato su un altro pianeta.
 @explo:zhurong#	Il primo rover cinese su Marte, nel 2021.
 @explo:chandrayaan-3#	Nel 2023 l'India si è posata vicino al polo sud della Luna: una prima assoluta.
-@astronaut:gagarin	Jurij Gagarin
-@astronaut:gagarin#	Il 12 aprile 1961 fu il primo essere umano nello spazio: 108 minuti intorno alla Terra.
-@astronaut:titov	German Titov
-@astronaut:titov#	Secondo uomo in orbita, fu il primo a dormire nello spazio... e ad avere il mal di spazio.
-@astronaut:shepard#	Il primo americano nello spazio; più tardi giocò a golf sulla Luna.
-@astronaut:glenn#	Primo americano in orbita nel 1962, tornò nello spazio a 77 anni.
-@astronaut:tereshkova	Valentina Tereškova
-@astronaut:tereshkova#	Nel 1963 fu la prima donna nello spazio, sola a bordo per tre giorni.
-@astronaut:leonov	Aleksej Leonov
-@astronaut:leonov#	Il primo a fluttuare nel vuoto, nel 1965. La tuta gonfia quasi gli impedì di rientrare.
-@astronaut:ed-white#	Il primo americano a uscire nello spazio. Non voleva più rientrare.
-@astronaut:armstrong#	«Un piccolo passo per un uomo...» Il primo a camminare sulla Luna, nel luglio 1969.
-@astronaut:aldrin#	Il secondo uomo sulla Luna, qualche minuto dopo Neil Armstrong.
-@astronaut:collins#	Mentre gli altri camminavano sulla Luna, lui le girava intorno, più solo di ogni umano prima di lui.
-@astronaut:lovell#	Comandante di Apollo 13: riportò vivo l'equipaggio dopo l'esplosione di un serbatoio.
-@astronaut:borman#	Comandante di Apollo 8, il primo volo con equipaggio intorno alla Luna.
-@astronaut:anders#	Scattò la foto «Il sorgere della Terra» dall'orbita lunare, a Natale del 1968.
-@astronaut:conrad#	Terzo uomo sulla Luna, saltando dalla scaletta scherzò sulla propria statura.
-@astronaut:bean#	Quarto uomo sulla Luna, divenne pittore e metteva polvere lunare nei suoi quadri.
-@astronaut:young#	Camminò sulla Luna, poi comandò il primissimo volo dello Space Shuttle.
-@astronaut:duke#	Il più giovane ad aver camminato sulla Luna, a 36 anni. Vi lasciò una foto della famiglia.
-@astronaut:cernan#	L'ultimo uomo ad aver camminato sulla Luna, nel dicembre 1972.
-@astronaut:schmitt#	L'unico geologo ad aver camminato sulla Luna. Sapeva quali rocce raccogliere.
-@astronaut:savitskaya	Svetlana Savickaja
-@astronaut:savitskaya#	La prima donna a uscire nello spazio, nel 1984.
-@astronaut:chretien#	Il primo francese nello spazio, nel 1982, a bordo di una stazione sovietica.
-@astronaut:sally-ride#	La prima americana nello spazio, nel 1983, a bordo dello shuttle Challenger.
-@astronaut:bluford#	Il primo afroamericano nello spazio, nel 1983.
-@astronaut:merbold#	Il primo astronauta dell'Agenzia Spaziale Europea, nel 1983.
-@astronaut:musgrave#	Volò su tutti e cinque gli shuttle e aiutò a riparare Hubble.
-@astronaut:mccandless#	Nel 1984 si allontanò dallo shuttle senza alcun cavo, su una poltrona a propulsione.
-@astronaut:sharma#	Il primo indiano nello spazio. Vista dall'alto, disse che l'India era «la migliore del mondo».
-@astronaut:polyakov	Valerij Poljakov
-@astronaut:polyakov#	Il record assoluto: 437 giorni di fila nello spazio, a bordo della stazione Mir.
-@astronaut:krikalev	Sergej Krikalëv
-@astronaut:krikalev#	Partì dall'URSS nel 1991 e tornò sulla Terra in un altro Paese: la Russia.
-@astronaut:jemison#	La prima afroamericana nello spazio, nel 1992. È anche medico e ballerina.
-@astronaut:eileen-collins#	La prima donna a pilotare, poi a comandare, uno Space Shuttle.
-@astronaut:hadfield#	Cantò e suonò la chitarra sulla ISS in un video visto milioni di volte.
-@astronaut:haignere#	La prima francese nello spazio, nel 1996. È anche medico.
-@astronaut:wakata#	Il primo giapponese a comandare la Stazione Spaziale Internazionale, nel 2014.
-@astronaut:scott-kelly#	Quasi un anno sulla ISS mentre il gemello restava sulla Terra, per fare il confronto.
-@astronaut:tito#	Il primo turista spaziale, nel 2001. Il suo biglietto costò 20 milioni di dollari.
-@astronaut:whitson#	Quasi 700 giorni nello spazio in totale: il record americano.
-@astronaut:yang-liwei#	Il primo cinese nello spazio, nel 2003, a bordo di Shenzhou 5.
-@astronaut:wang-yaping#	Ha tenuto una lezione di fisica in diretta dallo spazio per milioni di studenti.
-@astronaut:cristoforetti#	La prima europea a comandare la ISS. Lassù bevve il primo espresso dello spazio.
-@astronaut:gerst#	Ha passato 362 giorni nello spazio e ha comandato la ISS nel 2018.
-@astronaut:peake#	Ha corso la maratona di Londra sul tapis roulant della ISS.
-@astronaut:pesquet#	Il francese che ha passato più tempo nello spazio. Ha comandato la ISS nel 2021.
-@astronaut:koch#	328 giorni di fila nello spazio e la prima passeggiata spaziale tutta al femminile.
-@astronaut:hurley#	Pilotò l'ultimo volo dello shuttle nel 2011, poi il primo volo con equipaggio di Crew Dragon.
-@astronaut:isaacman#	Ha guidato il primo equipaggio tutto civile, poi la prima passeggiata spaziale privata.
 @sky:alpenglow	Enrosadira
 @sky:alpenglow#	All'alba o al tramonto, le cime si accendono di rosa e di rosso.
 @sky:analemma	Analemma
@@ -3087,55 +3035,6 @@ ESA / Japon	ESA / Giappone
 1,8 kg	1,8 kg
 240 kg	240 kg
 3 900 kg	3.900 kg
-1 h 48	1 h 48
-25 h 18	25 h 18
-9 jours	9 giorni
-1962	1962
-1963	1963
-3 jours	3 giorni
-1965	1965
-7 jours	7 giorni
-4 jours	4 giorni
-12 jours	12 giorni
-11 jours	11 giorni
-30 jours	30 giorni
-20 jours	20 giorni
-6 jours	6 giorni
-49 jours	49 giorni
-70 jours	70 giorni
-35 jours	35 giorni
-1972	1972
-24 jours	24 giorni
-13 jours	13 giorni
-1982	1982
-43 jours	43 giorni
-1983	1983
-14 jours	14 giorni
-29 jours	29 giorni
-50 jours	50 giorni
-53 jours	53 giorni
-1984	1984
-8 jours	8 giorni
-1988	1988
-679 jours	679 giorni
-803 jours	803 giorni
-1992	1992
-38 jours	38 giorni
-166 jours	166 giorni
-26 jours	26 giorni
-505 jours	505 giorni
-520 jours	520 giorni
-2001	2001
-695 jours	695 giorni
-21 h 22	21 h 22
-197 jours	197 giorni
-200 jours	200 giorni
-362 jours	362 giorni
-2015	2015
-186 jours	186 giorni
-396 jours	396 giorni
-329 jours	329 giorni
-92 jours	92 giorni
 365 jours	365 giorni
 42°	42°
 100 – 300 km	100 – 300 km
@@ -3236,6 +3135,7 @@ Petit Lion	Leone Minore
 13,8 milliards d'années	13,8 miliardi di anni
 -270 °C	-270 °C
 2,5 milliards d'a.-l.	2,5 miliardi di a.l.
+1963	1963
 environ 11 000 ans	circa 11.000 anni
 environ 100 000 ans	circa 100.000 anni
 Loup	Lupo

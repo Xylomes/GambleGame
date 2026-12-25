@@ -125,7 +125,7 @@ Des boosters « tous sets » et des boosters de set précis (ex. booster *Systè
 **8. Points juridiques à vérifier avant une sortie publique**
 - Respecter la licence de chaque photo, avec les crédits dans le jeu.
 - Ne pas utiliser les logos NASA/ESA. Ne pas laisser croire que le jeu est officiel ou soutenu par une agence spatiale.
-- **Astronautes** (choix fait : vrais noms et photos) : ce sont de vraies personnes. Utiliser leur nom et leur visage dans un jeu commercial peut demander leur accord (droit à l'image), surtout pour les personnes vivantes. À vérifier avant la sortie ; options de repli si besoin :
+- **Astronautes** (✖ retirés de toutes les versions le 25/12/2026, demande de l'utilisateur ; gardés dans `Tools/Astronautes/`) : ce sont de vraies personnes. Utiliser leur nom et leur visage dans un jeu commercial peut demander leur accord (droit à l'image), surtout pour les personnes vivantes. À vérifier avant la sortie ; options de repli si besoin :
   - se limiter aux missions et aux engins ;
   - faire des cartes « hommage » sans photo de visage ;
   - créer des astronautes fictifs ;

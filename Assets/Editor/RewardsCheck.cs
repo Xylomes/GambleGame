@@ -127,7 +127,7 @@ public static class RewardsCheck
             Foe(z, l, z, l == SkyMap.LevelsPerZone);
             Is(l == 1 || l == SkyMap.LevelsPerZone || ConquestFoes.Force(z, l) >= ConquestFoes.Force(z, l - 1), "conquête : force de la zone " + z + " niveau " + l);
         }
-        for (int z = 0; z < SkyMap.ZoneCount; z++) Is((int)ConquestFoes.RuleOf(z, SkyMap.LevelsPerZone) == z + 1 && ConquestFoes.RuleOf(z, 9) == ConquestRule.None, "conquête : règle du boss de la zone " + z);
+        for (int z = 0; z < SkyMap.ZoneCount; z++) Is(ConquestFoes.RuleOf(z, SkyMap.LevelsPerZone) != ConquestRule.None && (z == 0 || ConquestFoes.RuleOf(z, SkyMap.LevelsPerZone) > ConquestFoes.RuleOf(z - 1, SkyMap.LevelsPerZone)) && ConquestFoes.RuleOf(z, 9) == ConquestRule.None, "conquête : règle du boss de la zone " + z);
         for (int f = 1; f <= 100; f++) Foe(Tower.Zone, f, Tower.Album(f), Tower.IsBoss(f));
         Is(JsonUtility.FromJson<SaveData>("{\"dust\":5}").deck.Count == 0, "conquête : paquet d'une ancienne sauvegarde");
         foreach (var p in Conquest.AllPlaces) Is(CardDatabase.ByKey(p.photo) != null, "conquête : photo inconnue " + p.photo);

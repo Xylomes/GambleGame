@@ -44,7 +44,6 @@ public class CardDef
 public static class CardDatabase
 {
     public const string GameName = "SUPERNOVA TCG";
-    public const string Astronauts = "ASTRONAUTES";      // album absent de la version publique
     public const string JsonPath = "Cards/cards";          // dans Resources
     public const string PhotoFolder = "Cards/Photos/";     // dans Resources
 
@@ -72,7 +71,7 @@ public static class CardDatabase
             var file = JsonUtility.FromJson<JsonFile>(asset.text);
             // Chaque carte peut avoir son set ; sinon elle prend le set général du fichier
             foreach (var j in file.cards)
-                if (!SkyMap.PublicBuild || j.set != Astronauts) AddFromJson(j, string.IsNullOrEmpty(j.set) ? (file.set ?? GameName) : j.set);
+                AddFromJson(j, string.IsNullOrEmpty(j.set) ? (file.set ?? GameName) : j.set);
         }
 
         Translate();
@@ -123,6 +122,7 @@ public static class CardDatabase
 
     // ---------- Grands types (filtre de la collection) ----------
     // 0 = tous les types ; les autres regroupent les ~50 familles des cartes.
+    // Le 7 (astronautes) n'a plus de carte depuis le 25/12/2026 : garder sa place, les numéros servent aux pouvoirs, aux logos et aux missions.
     public static readonly string[] Kinds =
         { "TOUS LES TYPES", "PLANÈTES ET LUNES", "PETITS CORPS", "GALAXIES", "NÉBULEUSES", "AMAS D'ÉTOILES", "ENGINS SPATIAUX", "ASTRONAUTES", "CONSTELLATIONS", "ÉTOILES", "PHÉNOMÈNES", "PAYSAGES", "EXTRÊMES" };
 
@@ -148,7 +148,6 @@ public static class CardDatabase
         if (f.StartsWith("Nébuleuse") || f == "Reste de supernova") return 4;
         if (f.StartsWith("Amas") || f == "Nuage d'étoiles" || f == "Étoile double" || f == "Astérisme") return 5;
         if (f.StartsWith("Constellation")) return 8;
-        if (f.EndsWith("naute") || f == "Touriste spatial" || f == "Astronaute privé") return 7;
         return 6;   // tout le reste : sondes, fusées, télescopes, stations, rovers...
     }
 

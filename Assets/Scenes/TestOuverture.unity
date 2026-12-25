@@ -4234,8 +4234,6 @@ MonoBehaviour:
     front: {fileID: 2100000, guid: a8ae87f2d30e4914cb6b204ced64c679, type: 2}
   - set: EXPLORATION
     front: {fileID: 2100000, guid: e28a42a24fdef834bbfc7e15aa751a9b, type: 2}
-  - set: ASTRONAUTES
-    front: {fileID: 2100000, guid: e60d6aaed1a5403448902717d52f7ab6, type: 2}
   calm: 0
 --- !u!4 &1482128432
 Transform:
