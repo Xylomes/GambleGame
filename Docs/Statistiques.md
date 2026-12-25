@@ -29,4 +29,4 @@ Ajoutées le 24/12/2026 (idée 18). Module `com.unity.services.analytics` 6.3.0.
 
 Types : entiers pour `etape`, `total`, `secondes`, `niveau`, `tour` ; booléen pour `special` ; texte pour les autres.
 `zone` : nom de l'album de la zone, ou `tour` pour la Tour sans fin. Boss = niveau 10 hors de la tour.
-L'ancien combat (version normale) n'est pas mesuré.
+`tuto_etape` et `tuto_passe` : depuis la 1.24, les étapes du combat vont de 13 à 31 (avant : 17 à 35).

@@ -39,7 +39,7 @@ public class NavBar : MonoBehaviour
         nextRefresh = Time.unscaledTime + 0.5f;
         for (int i = 0; i < tabs.Length; i++)
         {
-            var c = tabs[i].screen == current ? Gui.Gold : i == Combat && !SkyMap.Unlocked && !SkyMap.ConquestOpen ? locked : off;
+            var c = tabs[i].screen == current ? Gui.Gold : i == Combat && !SkyMap.Unlocked ? locked : off;
             tabs[i].icon.color = tabs[i].label.color = c;
         }
         cockpitLine.color = Color.Lerp(Color.black, Gui.Gold, current == home ? 1f : 0.8f);
@@ -70,7 +70,7 @@ public class NavBar : MonoBehaviour
             Tween.Scale(wipBubble, 1f, 0.3f, Ease.OutBack);
             return;
         }
-        if (i == Combat && !SkyMap.Unlocked && !SkyMap.ConquestOpen)
+        if (i == Combat && !SkyMap.Unlocked)
         {
             tabs[i].button.Wiggle();
             if (current != home) GameManager.I.Show(home);

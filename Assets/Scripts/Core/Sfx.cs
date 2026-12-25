@@ -20,7 +20,7 @@ public class Sfx : MonoBehaviour
     [SerializeField] AudioClip[] reveals = new AudioClip[RarityInfo.Count];   // un par rareté
     [Header("Combats (ambiance Cinéma)")]
     [SerializeField] AudioClip thud;
-    [SerializeField] AudioClip power, ko, victory, defeat, round, swing, hit, dodge, heal, revive, combatWhoosh, combatDing, combatFlip, combatStep;
+    [SerializeField] AudioClip power, ko, victory, defeat, combatWhoosh, combatDing, combatFlip, combatStep;
 
     // Volume des effets sonores (0..1), réglé dans l'écran Réglages. Appliqué à chaque son joué.
     public static float Volume
@@ -141,14 +141,8 @@ public class Sfx : MonoBehaviour
     public static void CombatDing() { if (I) Play(I.combatDing, 1f, 1f, 0f); }
     public static void CombatFlip() { if (I) Play(I.combatFlip); }
     public static void CombatStep(int i) { if (I) Play(I.combatStep, 1f, StepPitch(i), 0f); }   // les lieux annoncent leur gagnant un par un
-    public static void Hit(bool enemy) { if (I) Play(I.hit, 1f, enemy ? 1.15f : 0.95f, 0.12f); }   // un coup (plus aigu sur l'adversaire)
-    public static void Swing(bool enemy) { if (I) Play(I.swing, 1f, enemy ? 0.9f : 1.1f, 0.1f); }  // la carte fonce
-    public static void Dodge() { if (I) Play(I.dodge, 1f, 1f, 0.1f); }
-    public static void Heal() { if (I) Play(I.heal, 1f, 1f, 0f); }
     public static void KO() { if (I) Play(I.ko); }
-    public static void Revive() { if (I) Play(I.revive, 1f, 1f, 0f); }
     public static void Power() { if (I) Play(I.power, 1f, 1f, 0f); }      // Supernova posée ou pouvoir, boss annoncé
-    public static void Round() { if (I) Play(I.round, 1f, 1f, 0f); }      // « MANCHE n »
     public static void Victory() { if (I) Play(I.victory, 1f, 1f, 0f); }
     public static void Defeat() { if (I) Play(I.defeat, 1f, 1f, 0f); }
 

@@ -18,28 +18,23 @@ public struct BattleReward
 public static class SkyMap
 {
     public const int LevelsPerZone = 10;
-    // APK pour un ami (demande de l'utilisateur, 23/12/2026) : pas de cheat mode, et Conquête à la place de l'ancien combat.
+    // APK pour un ami (demande de l'utilisateur, 23/12/2026) : pas de cheat mode.
     // VERSION_AMI est ajouté seulement pendant la fabrication de cette APK (voir Docs/Architecture.md) : le jeu normal ne change pas.
 #if VERSION_AMI
     public static readonly bool FriendBuild = true;
 #else
     public static readonly bool FriendBuild = false;
 #endif
-    // Version publique (24/12/2026, voir Docs/Sortie.md) : pas de cheat mode, pas d'astronautes (droit à l'image), et Conquête à la place de l'ancien combat.
+    // Version publique (24/12/2026, voir Docs/Sortie.md) : pas de cheat mode, pas d'astronautes (droit à l'image).
     // VERSION_PUBLIQUE est ajouté seulement par Assets/Editor/PublicBuild.cs : le jeu normal ne change pas.
 #if VERSION_PUBLIQUE
     public static readonly bool PublicBuild = true;
 #else
     public static readonly bool PublicBuild = false;
 #endif
-    public static bool NewCombat => FriendBuild || PublicBuild;
-    public static int CardsToUnlock => NewCombat ? Conquest.DeckSize : 50;   // cartes différentes à posséder pour pouvoir jouer au combat (demande de l'utilisateur)
-    public static bool InProgress => false;   // true = combats fermés (« Work in progress ») ; rouverts le 23/12/2026 en attendant la refonte
-    public static bool Unlocked => !InProgress && !NewCombat && Save.UniqueOwned >= CardsToUnlock;
-    // Essai de refonte « Conquête », caché : en cheat mode, la commande /combat <mot de passe> met ce combat à la place de l'ancien (et inversement)
-    const string ConquestPref = "conquest_on";
-    public static bool ConquestOpen => (NewCombat || SettingsScreen.CheatMode && PlayerPrefs.GetInt(ConquestPref, 0) == 1) && Save.UniqueOwned >= Conquest.DeckSize;
-    public static bool ToggleConquest() { bool on = PlayerPrefs.GetInt(ConquestPref, 0) == 0; PlayerPrefs.SetInt(ConquestPref, on ? 1 : 0); PlayerPrefs.Save(); return on; }
+    public const int CardsToUnlock = Conquest.DeckSize;   // cartes différentes à posséder pour pouvoir jouer au combat
+    public static bool InProgress => false;   // true = combats fermés (« Work in progress »)
+    public static bool Unlocked => !InProgress && Save.UniqueOwned >= CardsToUnlock;
     static readonly int[] PackLevels = { 3, 6, 9 };   // 1er passage : un booster normal
 
     // En français, comme dans la sauvegarde : à traduire (Lang.T) seulement à l'affichage.
@@ -63,21 +58,6 @@ public static class SkyMap
     public static string ZoneSet(int zone) => CardDatabase.Sets[zone];
     public static string Title(int zone) => Titles.TryGetValue(ZoneSet(zone), out var t) ? t : "Champion : " + ZoneSet(zone);
 
-    // Force des ennemis (PV et attaque), pour que la difficulté monte sans à-coups : certains albums sont plus forts que d'autres à raretés égales.
-    // Par zone : niveau 1, niveau 9, boss (entre les deux : progressif). Réglé avec BattleBalance le 23/12/2026.
-    static readonly float[][] ZonePower =
-    {
-        new[] { 1.00f, 1.00f, 0.96f }, new[] { 1.00f, 0.95f, 1.00f }, new[] { 0.95f, 1.00f, 0.97f }, new[] { 1.16f, 1.12f, 1.21f },
-        new[] { 1.16f, 1.07f, 1.25f }, new[] { 0.88f, 0.93f, 1.10f }, new[] { 0.88f, 0.88f, 1.02f }, new[] { 0.87f, 0.92f, 1.20f }, new[] { 0.84f, 0.89f, 1.08f },
-        new[] { 0.84f, 0.84f, 1.10f }, new[] { 0.84f, 0.84f, 1.10f },
-    };
-    public static float Power(int zone, int level)
-    {
-        if (zone >= ZonePower.Length) return 1f;   // nouvel album : à régler
-        var p = ZonePower[zone];
-        return level >= LevelsPerZone ? p[2] : Mathf.Lerp(p[0], p[1], (level - 1) / (LevelsPerZone - 2f));
-    }
-
     // Boss de la zone : une Supernova de l'album (toujours la même), sinon la carte la plus rare
     public static CardDef Boss(int zone)
     {
@@ -86,7 +66,7 @@ public static class SkyMap
         var album = CardDatabase.InSet(ZoneSet(zone));
         var novas = album.FindAll(c => c.rarity == Rarity.Supernova);
         if (novas.Count == 0) { novas = new List<CardDef>(album); novas.Sort((a, b) => b.rarity.CompareTo(a.rarity)); novas = novas.GetRange(0, 1); }
-        return novas[(int)(BattleStats.StableHash(ZoneSet(zone)) % (uint)novas.Count)];
+        return novas[(int)(ConquestFoes.StableHash(ZoneSet(zone)) % (uint)novas.Count)];
     }
 
     // ---------- Progression ----------
@@ -152,8 +132,8 @@ public static class SkyMap
     // Va préparer un combat de la carte du ciel, ou de la tour (zone = Tower.Zone)
     public static void Enter(int zone, int level)
     {
-        if (ConquestOpen) { ConquestScreen.Prepare(zone, level); GameManager.I.Show<DeckScreen>(); }
-        else { TeamScreen.Prepare(zone, level); GameManager.I.Show<TeamScreen>(); }
+        ConquestScreen.Prepare(zone, level);
+        GameManager.I.Show<DeckScreen>();
     }
 
     // Donne les récompenses d'une victoire et enregistre (carte du ciel et tour sans fin)

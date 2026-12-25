@@ -58,7 +58,7 @@ public class Conquest
     public const int DeckSize = 10;
 
     // Noms et textes des pouvoirs, dans l'ordre de ConquestPower (en français : à traduire à l'affichage)
-    // Réglés par simulation (menu Supernova TCG > Équilibre du nouveau combat) : à 3, déplacer ses comètes à chaque tour gagnerait 82 % des parties
+    // Réglés par simulation (menu Supernova TCG > Équilibre du combat) : à 3, déplacer ses comètes à chaque tour gagnerait 82 % des parties
     public const int MissionBonus = 3, OrbitBonus = 2, CradleDiscount = 1, CradleBonus = 2, ProbeBonus = 1, FlashBonus = 4, HungerBonus = 2, HungerCards = 2;
     public static readonly string[] PowerNames = { "", "Gravité", "Orbite", "Expansion", "Berceau", "Groupe", "Sonde", "Mission", "Guide", "Lumière", "Éphémère", "Horizon", "Appétit" };
     public static readonly string[] PowerTexts =

@@ -163,7 +163,7 @@ Utiliser les cartes de sa collection pour se battre contre des bots (IA).
   - Carte du ciel : zones = albums (Système solaire, Constellations, Ciel profond…), ~10 niveaux par zone, boss = une Supernova de l'album. Les bots utilisent les cartes de l'album de leur zone.
 - ✅ **Moteur écrit et équilibré une 1re fois (15/12/2026)** : `Assets/Scripts/Battle/` (voir « Comment ça marche »).
 - ✅ **Bots, carte du ciel, récompenses et boosters spéciaux écrits (15/12/2026)**, sans écran.
-- ✅ **Écrans faits (15/12/2026)** : carte du ciel, préparation de l'équipe, combat animé, récompenses, boosters spéciaux depuis l'accueil. Combat débloqué à 50 cartes différentes.
+- ✅ **Écrans faits (15/12/2026)** : carte du ciel, préparation de l'équipe, combat animé, récompenses, boosters spéciaux depuis l'accueil. Combat débloqué à 50 cartes différentes. **Remplacé le 25/12/2026 par le nouveau combat (idée 16), dès 10 cartes.**
 - ✅ Titres : fenêtre TITRES sur la carte du ciel (16/12/2026).
 - Limite de combats par jour : **non** (décidé le 18/12/2026). Reste : équilibrage fin en jouant.
 
@@ -242,7 +242,9 @@ Album favori sur l'accueil : environ 1 carte sur 2 en vient.
 - Choix de l'utilisateur parmi 3 : la nébuleuse du Crabe dans le hublot doré, avec l'étoile du jeu. Non retenus : étoile avec orbite, carte noire et or.
 - Le titre « SUPERNOVA TCG » de l'accueil est resté violet et blanc.
 
-### 16. Refonte des combats — 🔨 en cours (demandée par l'utilisateur le 23/12/2026)
+### 16. Refonte des combats — ✅ (demandée par l'utilisateur le 23/12/2026, dans toutes les versions depuis la 1.24)
+**25/12/2026 : l'utilisateur a fait enlever l'ancien combat ; Conquête est le seul combat, pour tout le monde.** Ce qui suit raconte les étapes.
+
 Après essai sur téléphone, il n'aime ni les animations ni le déroulement. Combats fermés (« Work in progress ») en attendant ; 3 façons de jouer à essayer dans `Tools/Combat/index.html` (page jouable) : **Conquête** (3 lieux, 5 tours, énergie ; conseillée), **Duel** (1 contre 1 avec énergie et triangle de types), **Défi** (comparer les vrais chiffres des cartes). **Choix de l'utilisateur (23/12/2026) : Conquête.** Essai jouable, caché derrière `/combat 1234` (cheat mode) ; l'ancien combat est rouvert pour tout le monde en attendant (23/12/2026).
 
 **Suite de Conquête : choix de l'utilisateur (24/12/2026)**, maquettes dans `Tools/Combat/da/index.html?s=1|2|3` :
@@ -274,7 +276,7 @@ Après essai sur téléphone, il n'aime ni les animations ni le déroulement. Co
 - **24/12/2026 : 5 ambiances proposées ; choix de l'utilisateur : Cristal pour les menus et les boosters, Cinéma pour les combats. C'est dans le jeu.** Page d'écoute : `Tools/Sons/index.html` (29 sons par ambiance + les sons actuels) : 1 Cristal, 2 Cockpit, 3 Cinéma, 4 Matière, 5 Rétro. La musique actuelle reste.
 - Sons fabriqués par `Tools/Sons/make.py` (Python + numpy), accordés à la musique (ré majeur ; les sons actuels sont en do). Refaire la page : `make.py <dossier>`, `page.py bandes <dossier>`, `mp3.ps1 <dossier>`, `page.py page <dossier>` (les sons actuels demandent les `.f32` extraits de Unity).
 - Vrais sons enregistrés possibles à la place : Kenney (CC0 : Casino Audio, Interface Sounds, Sci-fi Sounds), OpenGameArt (papier, CC0). Demander avant de télécharger.
-- Les sons de combat sont dans les propositions ; ceux de l'ancien combat (manche, élan, coup, esquive, soin, retour) partiront avec lui.
+- Les sons de combat sont dans les propositions ; ceux de l'ancien combat (manche, élan, coup, esquive, soin, retour) sont partis avec lui le 25/12/2026.
 
 ### 18. Statistiques de jeu (Unity Analytics) — ✅ (24/12/2026 ; liste exacte des événements : `Docs/Statistiques.md`)
 But : voir où les joueurs s'arrêtent. Les chiffres sont pour l'utilisateur seulement.

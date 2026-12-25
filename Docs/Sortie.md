@@ -51,7 +51,7 @@ Autorisé dans un jeu vendu si les crédits sont complets. Les photos recadrées
 
 ## Fait le 24/12/2026
 - Écran Crédits : auteur, licence et fichier d'origine pour les 814 photos (`CREDIT_FIX` dans `build_cards.py` complète ce que Commons ne donne pas ; le script s'arrête si une photo n'a pas de crédit), police, musique, liens des licences, 6 langues.
-- **Version publique** : menu Unity « Supernova TCG > Fabriquer l'APK publique » (`Assets/Editor/PublicBuild.cs`, voir Architecture). Sans triche, sans astronautes (768 cartes, 10 albums depuis « Univers extrême »), avec Conquête à la place de l'ancien combat.
+- **Version publique** : menu Unity « Supernova TCG > Fabriquer l'APK publique » (`Assets/Editor/PublicBuild.cs`, voir Architecture). Sans triche, sans astronautes (768 cartes, 10 albums depuis « Univers extrême »).
 - **Identifiant public** : `com.xylomes.supernovatcg` (accord de l'utilisateur), mis par `PublicBuild` pendant la fabrication seulement ; les autres versions gardent `com.DefaultCompany.SupernovaTCG`. Les deux s'installent côte à côte : passer sa partie avec « Sauvegarder ma partie ».
 - **Internet** : la permission INTERNET est de nouveau dans les APK depuis les statistiques (`Docs/Statistiques.md`). Rien n'est envoyé sans l'accord du joueur ; crédits, page de confidentialité et fiche corrigés.
 - **Page de confidentialité** (français et anglais) : `Docs/Boutique/confidentialite.html`, pas encore en ligne. Phrase aussi dans les crédits du jeu, 6 langues.

@@ -15,15 +15,6 @@ public static class Gui
     static Font font;
     public static Font Font { get { if (font == null) font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf"); return font; } }
 
-    // Photo coupée au carré, sans déformation (pastilles rondes)
-    public static void CropSquare(this RawImage img, Texture t)
-    {
-        img.texture = t;
-        if (t == null) return;
-        float a = t.width / (float)t.height;
-        img.uvRect = a > 1f ? new Rect((1f - 1f / a) / 2f, 0f, 1f / a, 1f) : new Rect(0f, (1f - a) / 2f, 1f, a);
-    }
-
     public static RectTransform Rect(string name, Transform parent)
     {
         var go = new GameObject(name, typeof(RectTransform));

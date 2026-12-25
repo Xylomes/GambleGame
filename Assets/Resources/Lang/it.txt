@@ -333,13 +333,8 @@ PRISMATIQUE	PRISMATICA
 prismatique	prismatica
 Gardien	Guardiano
 Éclair	Lampo
-Colosse	Colosso
 Pouponnière	Culla
-Essaim	Sciame
 Guide	Guida
-Tireur	Tiratore
-Pilote	Pilota
-Brasier	Rogo
 Système solaire	Sistema solare
 Constellations	Costellazioni
 Étoiles célèbres	Stelle famose
@@ -363,38 +358,11 @@ Chasseur du ciel austral	Cacciatore del cielo australe
 Cartographe des galaxies	Cartografo delle galassie
 Commandant de mission	Comandante di missione
 Légende de l'espace	Leggenda dello spazio
-MÉTÉORE !	METEORA!
-SOIN !	CURA!
-BOUCLIER !	SCUDO!
-GUIDES : + ATTAQUE	GUIDE: + ATTACCO
-PILOTES : ENGINS BOOSTÉS	PILOTI: VEICOLI POTENZIATI
-Explosion solaire	Esplosione solare
-Berceau de la vie	Culla della vita
-Marées	Maree
 Retour	Ritorno
-Boussole céleste	Bussola celeste
-Le Chasseur	Il Cacciatore
 Collision	Collisione
 Sept Sœurs	Sette Sorelle
-Œil cosmique	Occhio cosmico
-Renaissance	Rinascita
-Galaxie voisine	Galassia vicina
-Pouponnière d'étoiles	Culla di stelle
-Éblouissante	Abbagliante
-Supernova imminente	Supernova imminente
-Étoile du Nord	Stella del Nord
 Un petit pas	Un piccolo passo
-Équipage	Equipaggio
-Œil de l'espace	Occhio dello spazio
-Poyekhali !	Poekhali!
-Commandant de l'ISS	Comandante della ISS
-Premier pas	Primo passo
-ÉTAGE {0}\nTOUR SANS FIN	PIANO {0}\nTORRE INFINITA
 BOSS	BOSS
-NIVEAU {0}	LIVELLO {0}
-MANCHE {0}	ROUND {0}
-ESQUIVE	SCHIVATA
-RETOUR !	RITORNO!
 SUIVANT	AVANTI
 REJOUER	RIGIOCA
 VICTOIRE !	VITTORIA!
@@ -404,13 +372,6 @@ DÉFAITE	SCONFITTA
 Nouveau record : étage {0} !	Nuovo record: piano {0}!
 Nouveau titre :\n<color=#FFD24D>« {0} »</color>	Nuovo titolo:\n<color=#FFD24D>«{0}»</color>
 Nouvelle zone : {0} !	Nuova zona: {0}!
-Essaie une autre équipe, ou un autre ordre :\nle Gardien devant, la Pouponnière derrière.\nOuvre des boosters pour trouver des cartes plus fortes.	Prova un'altra squadra o un altro ordine:\nil Guardiano davanti, la Culla dietro.\nApri bustine per trovare carte più forti.
-{0} / {1} PV	{0} / {1} PV
-{0} PV · {1} ATQ	{0} PV · {1} ATT
-Bouclier\n<size=30>dégâts ÷ 2</size>	Scudo\n<size=30>danni ÷ 2</size>
-Soin\n<size=30>+20 % de PV</size>	Cura\n<size=30>+20% PV</size>
-Météore\n<size=30>-12 % de PV</size>	Meteora\n<size=30>-12% PV</size>
-K.O.	K.O.
 PASSER	SALTA
 CONTINUER	CONTINUA
 Tour sans fin	Torre infinita
@@ -429,24 +390,14 @@ Bats {0} (niveau 10 de « {1} »)	Batti {0} (livello 10 di «{1}»)
 Boss	Boss
 Boss {0}	Boss {0}
 Niveau {0}	Livello {0}
-Choisis jusqu'à 5 cartes : la 1re est devant et prend les coups.	Scegli fino a 5 carte: la 1ª sta davanti e prende i colpi.
-Synergies : {0}	Sinergie: {0}
-Pas de synergie (mets des cartes du même type ou du même album)	Nessuna sinergia (usa carte dello stesso tipo o album)
 Record : étage {0}	Record: piano {0}
 Pas encore de record	Ancora nessun record
 Booster rare	Bustina rara
 {0} booster	{0} bustina
 {0} poussière	{0} polvere
 À gagner : {0}	In palio: {0}
-ennemis +{0} %	nemici +{0}%
-ÉQUIPE	SQUADRA
-Ton équipe   <size=28><color=#B3B5BF>la carte de gauche est devant</color></size>	La tua squadra   <size=28><color=#B3B5BF>la carta a sinistra è davanti</color></size>
-Adversaires	Avversari
 Tes cartes	Le tue carte
-Équipe conseillée	Squadra consigliata
-Ranger l'équipe	Svuota squadra
 Combattre	Combatti
-Tu n'as pas encore de carte :\nouvre des boosters !	Non hai ancora carte:\napri delle bustine!
 Tous les albums	Tutti gli album
 {0} cartes sur {1}	{0} carte su {1}
 {0} carte sur {1}	{0} carta su {1}
@@ -617,22 +568,14 @@ Un cadeau et 3 missions t'attendent tous les jours.	Ogni giorno ti aspettano un 
 Ton premier cadeau	Il tuo primo regalo
 Il grossit chaque jour où tu reviens. Les missions, elles, te donnent des boosters.	Cresce ogni giorno in cui torni. Le missioni, invece, ti danno bustine.
 Ton objectif	Il tuo obiettivo
-Combat débloqué !	Lotta sbloccata!
-Bravo, tu as 50 cartes ! Tu peux maintenant te battre avec elles.	Bravo, hai 50 carte! Ora puoi usarle per combattere.
 La carte du ciel	La mappa del cielo
 Chaque album est une zone de 10 niveaux, avec un boss à la fin.\n\nCommence par le niveau 1.	Ogni album è una zona di 10 livelli, con un boss alla fine.\n\nInizia dal livello 1.
-Ton équipe	La tua squadra
-Il te faut 5 cartes. La première est devant et prend les coups.\n\nCe bouton choisit une bonne équipe pour toi.	Ti servono 5 carte. La prima sta davanti e prende i colpi.\n\nQuesto pulsante sceglie una buona squadra per te.
-À l'attaque !	All'attacco!
-Tes cartes se battent toutes seules, mais tu as un pouvoir à utiliser une seule fois : météore, soin ou bouclier.\n\nChoisis le bon moment !	Le tue carte lottano da sole, ma hai un potere da usare una sola volta: meteora, cura o scudo.\n\nScegli il momento giusto!
 Quoi de neuf ?	Che c'è di nuovo?
 Version {0}	Versione {0}
 Un jeu plus léger	Un gioco più leggero
 L'application pèse environ 40 % de moins à télécharger.	L'app pesa circa il 40% in meno da scaricare.
 Plus rapide	Più veloce
 Le jeu se lance plus vite, et les photos des cartes ne bloquent plus l'écran pendant leur chargement.	Il gioco si avvia più in fretta e le foto delle carte non bloccano più lo schermo durante il caricamento.
-Équipe plus fluide	Squadra più fluida
-Changer une carte de ton équipe est maintenant presque instantané.	Cambiare una carta della squadra ora è quasi istantaneo.
 Les nouveautés ici	Le novità qui
 Cette fenêtre te montre tout ce qui a changé après chaque mise à jour.	Questa finestra ti mostra tutto ciò che è cambiato dopo ogni aggiornamento.
 Nouveau logo	Nuovo logo
@@ -815,12 +758,6 @@ Tempête solaire	Tempesta solare
 Au dernier tour, les bonus des lieux s'éteignent.	All'ultimo turno i bonus dei luoghi si spengono.
 La tempête solaire frappe : les bonus des lieux s'éteignent !	Arriva la tempesta solare: i bonus dei luoghi si spengono!
 Nuit polaire	Notte polare
-Nuit en plein jour	Notte in pieno giorno
-Au début, - vitesse et - attaque pour toute l'équipe adverse.	All'inizio, - velocità e - attacco per tutta la squadra avversaria.
-Rideau de lumière	Tenda di luce
-Au début, + PV pour toute son équipe.	All'inizio, + PV per tutta la sua squadra.
-Pluie d'étoiles	Pioggia di stelle
-Au début, + attaque pour toute son équipe.	All'inizio, + attacco per tutta la sua squadra.
 La Terre vue de l'espace	La Terra dallo spazio
 Paysages	Paesaggi
 Veilleur de la Terre	Custode della Terra
@@ -830,9 +767,6 @@ La Terre tourne	La Terra gira
 À chaque tour, les lieux descendent d'un cran. Celui du bas remonte en haut.	A ogni turno i luoghi scendono di un posto. Quello in basso torna in alto.
 La Terre tourne : les lieux descendent d'un cran !	La Terra gira: i luoghi scendono di un posto!
 Planète bleue	Pianeta azzurro
-Planète vivante	Pianeta vivente
-Nouveau regard	Nuovo sguardo
-Mille lumières	Mille luci
 Univers extrême	Universo estremo
 Extrêmes	Estremi
 Dompteur de trous noirs	Domatore di buchi neri
@@ -841,12 +775,11 @@ Appétit	Appetito
 À la fin du tour 3, un trou noir avale la carte la plus forte de chaque camp.	Alla fine del turno 3, un buco nero inghiotte la carta più forte di ogni squadra.
 Le trou noir avale la carte la plus forte de chaque camp !	Il buco nero inghiotte la carta più forte di ogni squadra!
 Bord du trou noir	Bordo del buco nero
-Point de non-retour	Punto di non ritorno
-Onde de choc	Onda d'urto
-Aube de l'Univers	Alba dell'Universo
 50 cartes : volcans, déserts, îles et villes la nuit, photographiés par la NASA. Avec son propre booster.	50 carte: vulcani, deserti, isole e città di notte, fotografati dalla NASA. Con la sua bustina.
 50 cartes : trous noirs, étoiles explosées et galaxies en choc. Avec son propre booster.	50 carte: buchi neri, stelle esplose e galassie in collisione. Con la sua bustina.
 Deux nouveaux types de cartes, Paysages et Extrêmes, et deux nouveaux boss sur la carte du ciel.	Due nuovi tipi di carte, Paesaggi ed Estremi, e due nuovi boss sulla mappa del cielo.
+Combats plus tôt	Battaglie prima
+Il suffit de 10 cartes différentes pour jouer, au lieu de 50. Tes niveaux déjà gagnés sont gardés.	Bastano 10 carte diverse per giocare, invece di 50. I livelli già vinti restano tuoi.
 @star:sun	Sole
 @star:sun#	Ogni secondo trasforma 4 milioni di tonnellate di materia in luce.
 @planet:mercury	Mercurio

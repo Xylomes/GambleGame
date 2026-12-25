@@ -333,13 +333,8 @@ PRISMATIQUE	PRISMÁTICA
 prismatique	prismática
 Gardien	Guardião
 Éclair	Relâmpago
-Colosse	Colosso
 Pouponnière	Berçário
-Essaim	Enxame
 Guide	Guia
-Tireur	Atirador
-Pilote	Piloto
-Brasier	Brasa
 Système solaire	Sistema solar
 Constellations	Constelações
 Étoiles célèbres	Estrelas famosas
@@ -363,38 +358,11 @@ Chasseur du ciel austral	Caçador do céu austral
 Cartographe des galaxies	Cartógrafo das galáxias
 Commandant de mission	Comandante de missão
 Légende de l'espace	Lenda do espaço
-MÉTÉORE !	METEORO!
-SOIN !	CURA!
-BOUCLIER !	ESCUDO!
-GUIDES : + ATTAQUE	GUIAS: + ATAQUE
-PILOTES : ENGINS BOOSTÉS	PILOTOS: NAVES FORTALECIDAS
-Explosion solaire	Explosão solar
-Berceau de la vie	Berço da vida
-Marées	Marés
 Retour	Retorno
-Boussole céleste	Bússola celeste
-Le Chasseur	O Caçador
 Collision	Colisão
 Sept Sœurs	Sete Irmãs
-Œil cosmique	Olho cósmico
-Renaissance	Renascimento
-Galaxie voisine	Galáxia vizinha
-Pouponnière d'étoiles	Berçário de estrelas
-Éblouissante	Ofuscante
-Supernova imminente	Supernova iminente
-Étoile du Nord	Estrela do Norte
 Un petit pas	Um pequeno passo
-Équipage	Tripulação
-Œil de l'espace	Olho do espaço
-Poyekhali !	Poyekhali!
-Commandant de l'ISS	Comandante da ISS
-Premier pas	Primeiro passo
-ÉTAGE {0}\nTOUR SANS FIN	ANDAR {0}\nTORRE INFINITA
 BOSS	CHEFE
-NIVEAU {0}	NÍVEL {0}
-MANCHE {0}	RODADA {0}
-ESQUIVE	ESQUIVA
-RETOUR !	VOLTOU!
 SUIVANT	PRÓXIMO
 REJOUER	JOGAR DE NOVO
 VICTOIRE !	VITÓRIA!
@@ -404,13 +372,6 @@ DÉFAITE	DERROTA
 Nouveau record : étage {0} !	Novo recorde: andar {0}!
 Nouveau titre :\n<color=#FFD24D>« {0} »</color>	Novo título:\n<color=#FFD24D>“{0}”</color>
 Nouvelle zone : {0} !	Nova zona: {0}!
-Essaie une autre équipe, ou un autre ordre :\nle Gardien devant, la Pouponnière derrière.\nOuvre des boosters pour trouver des cartes plus fortes.	Tente outra equipe ou outra ordem:\no Guardião na frente, o Berçário atrás.\nAbra pacotes para achar cartas mais fortes.
-{0} / {1} PV	{0} / {1} PV
-{0} PV · {1} ATQ	{0} PV · {1} ATQ
-Bouclier\n<size=30>dégâts ÷ 2</size>	Escudo\n<size=30>dano ÷ 2</size>
-Soin\n<size=30>+20 % de PV</size>	Cura\n<size=30>+20% de PV</size>
-Météore\n<size=30>-12 % de PV</size>	Meteoro\n<size=30>-12% de PV</size>
-K.O.	K.O.
 PASSER	PULAR
 CONTINUER	CONTINUAR
 Tour sans fin	Torre infinita
@@ -429,24 +390,14 @@ Bats {0} (niveau 10 de « {1} »)	Vença {0} (nível 10 de “{1}”)
 Boss	Chefe
 Boss {0}	Chefe {0}
 Niveau {0}	Nível {0}
-Choisis jusqu'à 5 cartes : la 1re est devant et prend les coups.	Escolha até 5 cartas: a 1ª fica na frente e recebe os golpes.
-Synergies : {0}	Sinergias: {0}
-Pas de synergie (mets des cartes du même type ou du même album)	Sem sinergia (use cartas do mesmo tipo ou álbum)
 Record : étage {0}	Recorde: andar {0}
 Pas encore de record	Ainda sem recorde
 Booster rare	Pacote raro
 {0} booster	{0} pacote
 {0} poussière	{0} de poeira
 À gagner : {0}	Prêmio: {0}
-ennemis +{0} %	inimigos +{0}%
-ÉQUIPE	EQUIPE
-Ton équipe   <size=28><color=#B3B5BF>la carte de gauche est devant</color></size>	Sua equipe   <size=28><color=#B3B5BF>a carta da esquerda fica na frente</color></size>
-Adversaires	Adversários
 Tes cartes	Suas cartas
-Équipe conseillée	Equipe sugerida
-Ranger l'équipe	Limpar equipe
 Combattre	Combater
-Tu n'as pas encore de carte :\nouvre des boosters !	Você ainda não tem cartas:\nabra pacotes!
 Tous les albums	Todos os álbuns
 {0} cartes sur {1}	{0} de {1} cartas
 {0} carte sur {1}	{0} de {1} cartas
@@ -617,22 +568,14 @@ Un cadeau et 3 missions t'attendent tous les jours.	Um presente e 3 missões esp
 Ton premier cadeau	Seu primeiro presente
 Il grossit chaque jour où tu reviens. Les missions, elles, te donnent des boosters.	Ele cresce a cada dia que você volta. Já as missões dão pacotes.
 Ton objectif	Seu objetivo
-Combat débloqué !	Combate liberado!
-Bravo, tu as 50 cartes ! Tu peux maintenant te battre avec elles.	Parabéns, você tem 50 cartas! Agora pode combater com elas.
 La carte du ciel	O mapa do céu
 Chaque album est une zone de 10 niveaux, avec un boss à la fin.\n\nCommence par le niveau 1.	Cada álbum é uma zona de 10 níveis, com um chefe no final.\n\nComece pelo nível 1.
-Ton équipe	Sua equipe
-Il te faut 5 cartes. La première est devant et prend les coups.\n\nCe bouton choisit une bonne équipe pour toi.	Você precisa de 5 cartas. A primeira fica na frente e recebe os golpes.\n\nEste botão escolhe uma boa equipe para você.
-À l'attaque !	Ao ataque!
-Tes cartes se battent toutes seules, mais tu as un pouvoir à utiliser une seule fois : météore, soin ou bouclier.\n\nChoisis le bon moment !	Suas cartas combatem sozinhas, mas você tem um poder para usar uma única vez: meteoro, cura ou escudo.\n\nEscolha o momento certo!
 Quoi de neuf ?	O que há de novo?
 Version {0}	Versão {0}
 Un jeu plus léger	Um jogo mais leve
 L'application pèse environ 40 % de moins à télécharger.	O aplicativo está cerca de 40% menor para baixar.
 Plus rapide	Mais rápido
 Le jeu se lance plus vite, et les photos des cartes ne bloquent plus l'écran pendant leur chargement.	O jogo abre mais rápido, e as fotos das cartas não travam mais a tela enquanto carregam.
-Équipe plus fluide	Equipe mais fluida
-Changer une carte de ton équipe est maintenant presque instantané.	Trocar uma carta da sua equipe agora é quase instantâneo.
 Les nouveautés ici	As novidades aqui
 Cette fenêtre te montre tout ce qui a changé après chaque mise à jour.	Esta janela mostra tudo o que mudou depois de cada atualização.
 Nouveau logo	Novo logo
@@ -815,12 +758,6 @@ Tempête solaire	Tempestade solar
 Au dernier tour, les bonus des lieux s'éteignent.	No último turno, os bônus dos lugares se apagam.
 La tempête solaire frappe : les bonus des lieux s'éteignent !	A tempestade solar chega: os bônus dos lugares se apagam!
 Nuit polaire	Noite polar
-Nuit en plein jour	Noite em pleno dia
-Au début, - vitesse et - attaque pour toute l'équipe adverse.	No início, - velocidade e - ataque para toda a equipe adversária.
-Rideau de lumière	Cortina de luz
-Au début, + PV pour toute son équipe.	No início, + PV para toda a sua equipe.
-Pluie d'étoiles	Chuva de estrelas
-Au début, + attaque pour toute son équipe.	No início, + ataque para toda a sua equipe.
 La Terre vue de l'espace	A Terra vista do espaço
 Paysages	Paisagens
 Veilleur de la Terre	Vigia da Terra
@@ -830,9 +767,6 @@ La Terre tourne	A Terra gira
 À chaque tour, les lieux descendent d'un cran. Celui du bas remonte en haut.	A cada turno, os lugares descem uma posição. O de baixo volta para cima.
 La Terre tourne : les lieux descendent d'un cran !	A Terra gira: os lugares descem uma posição!
 Planète bleue	Planeta azul
-Planète vivante	Planeta vivo
-Nouveau regard	Novo olhar
-Mille lumières	Mil luzes
 Univers extrême	Universo extremo
 Extrêmes	Extremos
 Dompteur de trous noirs	Domador de buracos negros
@@ -841,12 +775,11 @@ Appétit	Apetite
 À la fin du tour 3, un trou noir avale la carte la plus forte de chaque camp.	No fim do turno 3, um buraco negro engole a carta mais forte de cada lado.
 Le trou noir avale la carte la plus forte de chaque camp !	O buraco negro engole a carta mais forte de cada lado!
 Bord du trou noir	Borda do buraco negro
-Point de non-retour	Ponto sem volta
-Onde de choc	Onda de choque
-Aube de l'Univers	Aurora do Universo
 50 cartes : volcans, déserts, îles et villes la nuit, photographiés par la NASA. Avec son propre booster.	50 cartas: vulcões, desertos, ilhas e cidades à noite, fotografados pela NASA. Com seu próprio pacote.
 50 cartes : trous noirs, étoiles explosées et galaxies en choc. Avec son propre booster.	50 cartas: buracos negros, estrelas que explodiram e galáxias em colisão. Com seu próprio pacote.
 Deux nouveaux types de cartes, Paysages et Extrêmes, et deux nouveaux boss sur la carte du ciel.	Dois novos tipos de cartas, Paisagens e Extremos, e dois novos chefes no mapa do céu.
+Combats plus tôt	Batalhas mais cedo
+Il suffit de 10 cartes différentes pour jouer, au lieu de 50. Tes niveaux déjà gagnés sont gardés.	Bastam 10 cartas diferentes para jogar, em vez de 50. Os níveis que você já venceu continuam salvos.
 @star:sun	Sol
 @star:sun#	A cada segundo, transforma 4 milhões de toneladas de matéria em luz.
 @planet:mercury	Mercúrio

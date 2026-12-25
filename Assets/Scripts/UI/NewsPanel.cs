@@ -9,7 +9,7 @@ public class NewsPanel : MonoBehaviour
     [System.Serializable]
     class Item { public string title; [TextArea(1, 4)] public string text; }
     [System.Serializable]
-    class Release { public string version; [Tooltip("Seulement dans les APK ami et publique (nouveau combat)")] public bool friendOnly; public Item[] items; }
+    class Release { public string version; public Item[] items; }
 
     const string SeenKey = "news_seen";   // dernière version dont les nouveautés ont été vues
 
@@ -33,7 +33,7 @@ public class NewsPanel : MonoBehaviour
         if (PlayerPrefs.GetString(SeenKey, "") == Application.version) return;
         if (Save.Data.packsOpened == 0) { MarkSeen(); return; }   // nouveau joueur : tout est nouveau, le tuto suffit
         string news = Since(PlayerPrefs.GetString(SeenKey, ""));
-        if (news == "") MarkSeen(); else Open(news);   // rien pour cette version du jeu (nouveautés réservées aux amis)
+        if (news == "") MarkSeen(); else Open(news);   // rien pour cette version du jeu
     }
 
     void Open(string news)
@@ -56,7 +56,7 @@ public class NewsPanel : MonoBehaviour
         if (count < 0) count = releases.Length;
         var s = new System.Text.StringBuilder();
         for (int i = 0; i < count; i++)
-            if (!releases[i].friendOnly || SkyMap.NewCombat) foreach (var item in releases[i].items)
+            foreach (var item in releases[i].items)
                 s.Append(s.Length > 0 ? "\n\n" : "").Append("<color=" + Gui.GoldHex + "><b>").Append(Lang.T(item.title)).Append("</b></color>\n").Append(Lang.T(item.text));
         return s.ToString();
     }

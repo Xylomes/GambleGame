@@ -11,13 +11,8 @@ PRISMATIQUE ‖ PRISMATIC ‖ PRISMÁTICA ‖ PRISMATISCH ‖ PRISMATICA ‖ PRI
 prismatique ‖ prismatic ‖ prismática ‖ prismatisch ‖ prismatica ‖ prismática
 Gardien ‖ Guardian ‖ Guardián ‖ Wächter ‖ Guardiano ‖ Guardião
 Éclair ‖ Flash ‖ Relámpago ‖ Blitz ‖ Lampo ‖ Relâmpago
-Colosse ‖ Colossus ‖ Coloso ‖ Koloss ‖ Colosso ‖ Colosso
 Pouponnière ‖ Nursery ‖ Cuna ‖ Wiege ‖ Culla ‖ Berçário
-Essaim ‖ Swarm ‖ Enjambre ‖ Schwarm ‖ Sciame ‖ Enxame
 Guide ‖ Guide ‖ Guía ‖ Lotse ‖ Guida ‖ Guia
-Tireur ‖ Shooter ‖ Tirador ‖ Schütze ‖ Tiratore ‖ Atirador
-Pilote ‖ Pilot ‖ Piloto ‖ Pilot ‖ Pilota ‖ Piloto
-Brasier ‖ Blaze ‖ Hoguera ‖ Glut ‖ Rogo ‖ Brasa
 Système solaire ‖ Solar System ‖ Sistema solar ‖ Sonnensystem ‖ Sistema solare ‖ Sistema solar
 Constellations ‖ Constellations ‖ Constelaciones ‖ Sternbilder ‖ Costellazioni ‖ Constelações
 Étoiles célèbres ‖ Famous Stars ‖ Estrellas famosas ‖ Berühmte Sterne ‖ Stelle famose ‖ Estrelas famosas
@@ -46,38 +41,11 @@ Commandant de mission ‖ Mission Commander ‖ Comandante de misión ‖ Missio
 Légende de l'espace ‖ Space Legend ‖ Leyenda del espacio ‖ Legende des Weltraums ‖ Leggenda dello spazio ‖ Lenda do espaço
 
 # --- Combat
-MÉTÉORE ! ‖ METEOR! ‖ ¡METEORO! ‖ METEOR! ‖ METEORA! ‖ METEORO!
-SOIN ! ‖ HEAL! ‖ ¡CURACIÓN! ‖ HEILUNG! ‖ CURA! ‖ CURA!
-BOUCLIER ! ‖ SHIELD! ‖ ¡ESCUDO! ‖ SCHILD! ‖ SCUDO! ‖ ESCUDO!
-GUIDES : + ATTAQUE ‖ GUIDES: + ATTACK ‖ GUÍAS: + ATAQUE ‖ LOTSEN: + ANGRIFF ‖ GUIDE: + ATTACCO ‖ GUIAS: + ATAQUE
-PILOTES : ENGINS BOOSTÉS ‖ PILOTS: SPACECRAFT BOOSTED ‖ PILOTOS: NAVES POTENCIADAS ‖ PILOTEN: RAUMFAHRZEUGE STÄRKER ‖ PILOTI: VEICOLI POTENZIATI ‖ PILOTOS: NAVES FORTALECIDAS
-Explosion solaire ‖ Solar Explosion ‖ Explosión solar ‖ Sonnenexplosion ‖ Esplosione solare ‖ Explosão solar
-Berceau de la vie ‖ Cradle of Life ‖ Cuna de la vida ‖ Wiege des Lebens ‖ Culla della vita ‖ Berço da vida
-Marées ‖ Tides ‖ Mareas ‖ Gezeiten ‖ Maree ‖ Marés
 Retour ‖ Return ‖ Regreso ‖ Rückkehr ‖ Ritorno ‖ Retorno
-Boussole céleste ‖ Celestial Compass ‖ Brújula celeste ‖ Himmelskompass ‖ Bussola celeste ‖ Bússola celeste
-Le Chasseur ‖ The Hunter ‖ El Cazador ‖ Der Jäger ‖ Il Cacciatore ‖ O Caçador
 Collision ‖ Collision ‖ Colisión ‖ Kollision ‖ Collisione ‖ Colisão
 Sept Sœurs ‖ Seven Sisters ‖ Siete Hermanas ‖ Sieben Schwestern ‖ Sette Sorelle ‖ Sete Irmãs
-Œil cosmique ‖ Cosmic Eye ‖ Ojo cósmico ‖ Kosmisches Auge ‖ Occhio cosmico ‖ Olho cósmico
-Renaissance ‖ Rebirth ‖ Renacimiento ‖ Wiedergeburt ‖ Rinascita ‖ Renascimento
-Galaxie voisine ‖ Neighbor Galaxy ‖ Galaxia vecina ‖ Nachbargalaxie ‖ Galassia vicina ‖ Galáxia vizinha
-Pouponnière d'étoiles ‖ Stellar Nursery ‖ Cuna de estrellas ‖ Sternenwiege ‖ Culla di stelle ‖ Berçário de estrelas
-Éblouissante ‖ Dazzling ‖ Deslumbrante ‖ Blendend ‖ Abbagliante ‖ Ofuscante
-Supernova imminente ‖ Imminent Supernova ‖ Supernova inminente ‖ Nahende Supernova ‖ Supernova imminente ‖ Supernova iminente
-Étoile du Nord ‖ North Star ‖ Estrella del Norte ‖ Nordstern ‖ Stella del Nord ‖ Estrela do Norte
 Un petit pas ‖ One Small Step ‖ Un pequeño paso ‖ Ein kleiner Schritt ‖ Un piccolo passo ‖ Um pequeno passo
-Équipage ‖ Crew ‖ Tripulación ‖ Besatzung ‖ Equipaggio ‖ Tripulação
-Œil de l'espace ‖ Eye in Space ‖ Ojo del espacio ‖ Auge im All ‖ Occhio dello spazio ‖ Olho do espaço
-Poyekhali ! ‖ Poyekhali! ‖ ¡Poyéjali! ‖ Pojechali! ‖ Poekhali! ‖ Poyekhali!
-Commandant de l'ISS ‖ ISS Commander ‖ Comandante de la ISS ‖ ISS-Kommandant ‖ Comandante della ISS ‖ Comandante da ISS
-Premier pas ‖ First Step ‖ Primer paso ‖ Erster Schritt ‖ Primo passo ‖ Primeiro passo
-ÉTAGE {0}\nTOUR SANS FIN ‖ FLOOR {0}\nENDLESS TOWER ‖ PISO {0}\nTORRE INFINITA ‖ ETAGE {0}\nENDLOSER TURM ‖ PIANO {0}\nTORRE INFINITA ‖ ANDAR {0}\nTORRE INFINITA
 BOSS ‖ BOSS ‖ JEFE ‖ BOSS ‖ BOSS ‖ CHEFE
-NIVEAU {0} ‖ LEVEL {0} ‖ NIVEL {0} ‖ LEVEL {0} ‖ LIVELLO {0} ‖ NÍVEL {0}
-MANCHE {0} ‖ ROUND {0} ‖ RONDA {0} ‖ RUNDE {0} ‖ ROUND {0} ‖ RODADA {0}
-ESQUIVE ‖ DODGE ‖ ESQUIVA ‖ AUSGEWICHEN ‖ SCHIVATA ‖ ESQUIVA
-RETOUR ! ‖ REVIVED! ‖ ¡REGRESO! ‖ ZURÜCK! ‖ RITORNO! ‖ VOLTOU!
 SUIVANT ‖ NEXT ‖ SIGUIENTE ‖ NÄCHSTER ‖ AVANTI ‖ PRÓXIMO
 REJOUER ‖ REPLAY ‖ REPETIR ‖ NOCHMAL ‖ RIGIOCA ‖ JOGAR DE NOVO
 VICTOIRE ! ‖ VICTORY! ‖ ¡VICTORIA! ‖ SIEG! ‖ VITTORIA! ‖ VITÓRIA!
@@ -87,13 +55,6 @@ DÉFAITE ‖ DEFEAT ‖ DERROTA ‖ NIEDERLAGE ‖ SCONFITTA ‖ DERROTA
 Nouveau record : étage {0} ! ‖ New record: floor {0}! ‖ ¡Nuevo récord: piso {0}! ‖ Neuer Rekord: Etage {0}! ‖ Nuovo record: piano {0}! ‖ Novo recorde: andar {0}!
 Nouveau titre :\n<color=#FFD24D>« {0} »</color> ‖ New title:\n<color=#FFD24D>“{0}”</color> ‖ Nuevo título:\n<color=#FFD24D>«{0}»</color> ‖ Neuer Titel:\n<color=#FFD24D>„{0}“</color> ‖ Nuovo titolo:\n<color=#FFD24D>«{0}»</color> ‖ Novo título:\n<color=#FFD24D>“{0}”</color>
 Nouvelle zone : {0} ! ‖ New zone: {0}! ‖ ¡Nueva zona: {0}! ‖ Neue Zone: {0}! ‖ Nuova zona: {0}! ‖ Nova zona: {0}!
-Essaie une autre équipe, ou un autre ordre :\nle Gardien devant, la Pouponnière derrière.\nOuvre des boosters pour trouver des cartes plus fortes. ‖ Try another team, or another order:\nthe Guardian in front, the Nursery behind.\nOpen packs to find stronger cards. ‖ Prueba otro equipo u otro orden:\nel Guardián delante, la Cuna detrás.\nAbre sobres para encontrar cartas más fuertes. ‖ Versuch ein anderes Team oder eine andere Reihenfolge:\nWächter vorne, Wiege hinten.\nÖffne Booster, um stärkere Karten zu finden. ‖ Prova un'altra squadra o un altro ordine:\nil Guardiano davanti, la Culla dietro.\nApri bustine per trovare carte più forti. ‖ Tente outra equipe ou outra ordem:\no Guardião na frente, o Berçário atrás.\nAbra pacotes para achar cartas mais fortes.
-{0} / {1} PV ‖ {0} / {1} HP ‖ {0} / {1} PV ‖ {0} / {1} LP ‖ {0} / {1} PV ‖ {0} / {1} PV
-{0} PV · {1} ATQ ‖ {0} HP · {1} ATK ‖ {0} PV · {1} ATQ ‖ {0} LP · {1} ANG ‖ {0} PV · {1} ATT ‖ {0} PV · {1} ATQ
-Bouclier\n<size=30>dégâts ÷ 2</size> ‖ Shield\n<size=30>damage ÷ 2</size> ‖ Escudo\n<size=30>daño ÷ 2</size> ‖ Schild\n<size=30>Schaden ÷ 2</size> ‖ Scudo\n<size=30>danni ÷ 2</size> ‖ Escudo\n<size=30>dano ÷ 2</size>
-Soin\n<size=30>+20 % de PV</size> ‖ Heal\n<size=30>+20% HP</size> ‖ Curación\n<size=30>+20 % de PV</size> ‖ Heilung\n<size=30>+20 % LP</size> ‖ Cura\n<size=30>+20% PV</size> ‖ Cura\n<size=30>+20% de PV</size>
-Météore\n<size=30>-12 % de PV</size> ‖ Meteor\n<size=30>-12% HP</size> ‖ Meteoro\n<size=30>-12 % de PV</size> ‖ Meteor\n<size=30>-12 % LP</size> ‖ Meteora\n<size=30>-12% PV</size> ‖ Meteoro\n<size=30>-12% de PV</size>
-K.O. ‖ K.O. ‖ K.O. ‖ K.O. ‖ K.O. ‖ K.O.
 PASSER ‖ SKIP ‖ SALTAR ‖ ZUM ENDE ‖ SALTA ‖ PULAR
 CONTINUER ‖ CONTINUE ‖ CONTINUAR ‖ WEITER ‖ CONTINUA ‖ CONTINUAR
 
@@ -114,24 +75,14 @@ Bats {0} (niveau 10 de « {1} ») ‖ Beat {0} (level 10 of “{1}”) ‖ Vence
 Boss ‖ Boss ‖ Jefe ‖ Boss ‖ Boss ‖ Chefe
 Boss {0} ‖ Boss {0} ‖ Jefe {0} ‖ Boss {0} ‖ Boss {0} ‖ Chefe {0}
 Niveau {0} ‖ Level {0} ‖ Nivel {0} ‖ Level {0} ‖ Livello {0} ‖ Nível {0}
-Choisis jusqu'à 5 cartes : la 1re est devant et prend les coups. ‖ Choose up to 5 cards: the 1st is in front and takes the hits. ‖ Elige hasta 5 cartas: la 1.ª va delante y recibe los golpes. ‖ Wähle bis zu 5 Karten: Die 1. steht vorne und steckt die Treffer ein. ‖ Scegli fino a 5 carte: la 1ª sta davanti e prende i colpi. ‖ Escolha até 5 cartas: a 1ª fica na frente e recebe os golpes.
-Synergies : {0} ‖ Synergy: {0} ‖ Sinergias: {0} ‖ Synergien: {0} ‖ Sinergie: {0} ‖ Sinergias: {0}
-Pas de synergie (mets des cartes du même type ou du même album) ‖ No synergy (use cards of the same type or album) ‖ Sin sinergia (usa cartas del mismo tipo o álbum) ‖ Keine Synergie (nimm Karten vom selben Typ oder Album) ‖ Nessuna sinergia (usa carte dello stesso tipo o album) ‖ Sem sinergia (use cartas do mesmo tipo ou álbum)
 Record : étage {0} ‖ Record: floor {0} ‖ Récord: piso {0} ‖ Rekord: Etage {0} ‖ Record: piano {0} ‖ Recorde: andar {0}
 Pas encore de record ‖ No record yet ‖ Aún sin récord ‖ Noch kein Rekord ‖ Ancora nessun record ‖ Ainda sem recorde
 Booster rare ‖ Rare pack ‖ Sobre raro ‖ Seltener Booster ‖ Bustina rara ‖ Pacote raro
 {0} booster ‖ {0} pack ‖ {0} sobre ‖ {0} Booster ‖ {0} bustina ‖ {0} pacote
 {0} poussière ‖ {0} dust ‖ {0} de polvo ‖ {0} Staub ‖ {0} polvere ‖ {0} de poeira
 À gagner : {0} ‖ Reward: {0} ‖ Premio: {0} ‖ Belohnung: {0} ‖ In palio: {0} ‖ Prêmio: {0}
-ennemis +{0} % ‖ enemies +{0}% ‖ enemigos +{0} % ‖ Gegner +{0} % ‖ nemici +{0}% ‖ inimigos +{0}%
-ÉQUIPE ‖ TEAM ‖ EQUIPO ‖ TEAM ‖ SQUADRA ‖ EQUIPE
-Ton équipe   <size=28><color=#B3B5BF>la carte de gauche est devant</color></size> ‖ Your team   <size=28><color=#B3B5BF>the card on the left is in front</color></size> ‖ Tu equipo   <size=28><color=#B3B5BF>la carta de la izquierda va delante</color></size> ‖ Dein Team   <size=28><color=#B3B5BF>die linke Karte steht vorne</color></size> ‖ La tua squadra   <size=28><color=#B3B5BF>la carta a sinistra è davanti</color></size> ‖ Sua equipe   <size=28><color=#B3B5BF>a carta da esquerda fica na frente</color></size>
-Adversaires ‖ Opponents ‖ Rivales ‖ Gegner ‖ Avversari ‖ Adversários
 Tes cartes ‖ Your cards ‖ Tus cartas ‖ Deine Karten ‖ Le tue carte ‖ Suas cartas
-Équipe conseillée ‖ Suggested team ‖ Equipo sugerido ‖ Team-Vorschlag ‖ Squadra consigliata ‖ Equipe sugerida
-Ranger l'équipe ‖ Clear team ‖ Vaciar equipo ‖ Team leeren ‖ Svuota squadra ‖ Limpar equipe
 Combattre ‖ Fight ‖ Combatir ‖ Kämpfen ‖ Combatti ‖ Combater
-Tu n'as pas encore de carte :\nouvre des boosters ! ‖ You have no cards yet:\nopen some packs! ‖ Aún no tienes cartas:\n¡abre sobres! ‖ Du hast noch keine Karten:\nÖffne Booster! ‖ Non hai ancora carte:\napri delle bustine! ‖ Você ainda não tem cartas:\nabra pacotes!
 
 # --- Accueil, boosters, missions
 Tous les albums ‖ All albums ‖ Todos los álbumes ‖ Alle Alben ‖ Tutti gli album ‖ Todos os álbuns
@@ -316,14 +267,8 @@ Un cadeau et 3 missions t'attendent tous les jours. ‖ A gift and 3 missions ar
 Ton premier cadeau ‖ Your first gift ‖ Tu primer regalo ‖ Dein erstes Geschenk ‖ Il tuo primo regalo ‖ Seu primeiro presente
 Il grossit chaque jour où tu reviens. Les missions, elles, te donnent des boosters. ‖ It grows every day you come back. Missions give you packs. ‖ Crece cada día que vuelves. Las misiones, en cambio, te dan sobres. ‖ Es wird mit jedem Tag größer, an dem du wiederkommst. Missionen bringen dir Booster. ‖ Cresce ogni giorno in cui torni. Le missioni, invece, ti danno bustine. ‖ Ele cresce a cada dia que você volta. Já as missões dão pacotes.
 Ton objectif ‖ Your goal ‖ Tu objetivo ‖ Dein Ziel ‖ Il tuo obiettivo ‖ Seu objetivo
-Combat débloqué ! ‖ Battles unlocked! ‖ ¡Combate desbloqueado! ‖ Kampf freigeschaltet! ‖ Lotta sbloccata! ‖ Combate liberado!
-Bravo, tu as 50 cartes ! Tu peux maintenant te battre avec elles. ‖ Well done, you have 50 cards! You can now fight with them. ‖ ¡Bravo, tienes 50 cartas! Ahora puedes combatir con ellas. ‖ Super, du hast 50 Karten! Jetzt kannst du mit ihnen kämpfen. ‖ Bravo, hai 50 carte! Ora puoi usarle per combattere. ‖ Parabéns, você tem 50 cartas! Agora pode combater com elas.
 La carte du ciel ‖ The sky map ‖ El mapa del cielo ‖ Die Himmelskarte ‖ La mappa del cielo ‖ O mapa do céu
 Chaque album est une zone de 10 niveaux, avec un boss à la fin.\n\nCommence par le niveau 1. ‖ Each album is a zone of 10 levels, with a boss at the end.\n\nStart with level 1. ‖ Cada álbum es una zona de 10 niveles, con un jefe al final.\n\nEmpieza por el nivel 1. ‖ Jedes Album ist eine Zone mit 10 Leveln und einem Boss am Ende.\n\nBeginne mit Level 1. ‖ Ogni album è una zona di 10 livelli, con un boss alla fine.\n\nInizia dal livello 1. ‖ Cada álbum é uma zona de 10 níveis, com um chefe no final.\n\nComece pelo nível 1.
-Ton équipe ‖ Your team ‖ Tu equipo ‖ Dein Team ‖ La tua squadra ‖ Sua equipe
-Il te faut 5 cartes. La première est devant et prend les coups.\n\nCe bouton choisit une bonne équipe pour toi. ‖ You need 5 cards. The first one is in front and takes the hits.\n\nThis button picks a good team for you. ‖ Necesitas 5 cartas. La primera va delante y recibe los golpes.\n\nEste botón elige un buen equipo por ti. ‖ Du brauchst 5 Karten. Die erste steht vorne und steckt die Treffer ein.\n\nDieser Knopf wählt ein gutes Team für dich. ‖ Ti servono 5 carte. La prima sta davanti e prende i colpi.\n\nQuesto pulsante sceglie una buona squadra per te. ‖ Você precisa de 5 cartas. A primeira fica na frente e recebe os golpes.\n\nEste botão escolhe uma boa equipe para você.
-À l'attaque ! ‖ Attack! ‖ ¡Al ataque! ‖ Zum Angriff! ‖ All'attacco! ‖ Ao ataque!
-Tes cartes se battent toutes seules, mais tu as un pouvoir à utiliser une seule fois : météore, soin ou bouclier.\n\nChoisis le bon moment ! ‖ Your cards fight on their own, but you have one power to use a single time: meteor, heal or shield.\n\nPick the right moment! ‖ Tus cartas combaten solas, pero tienes un poder que puedes usar una sola vez: meteoro, curación o escudo.\n\n¡Elige el buen momento! ‖ Deine Karten kämpfen von allein, aber du hast eine Kraft, die du nur einmal einsetzen kannst: Meteor, Heilung oder Schild.\n\nWähle den richtigen Moment! ‖ Le tue carte lottano da sole, ma hai un potere da usare una sola volta: meteora, cura o scudo.\n\nScegli il momento giusto! ‖ Suas cartas combatem sozinhas, mas você tem um poder para usar uma única vez: meteoro, cura ou escudo.\n\nEscolha o momento certo!
 
 # --- Fenêtre « Quoi de neuf ? » (NewsPanel) ---
 Quoi de neuf ? ‖ What's new? ‖ ¿Qué hay de nuevo? ‖ Was ist neu? ‖ Che c'è di nuovo? ‖ O que há de novo?
@@ -332,8 +277,6 @@ Un jeu plus léger ‖ A lighter game ‖ Un juego más ligero ‖ Ein leichtere
 L'application pèse environ 40 % de moins à télécharger. ‖ The app is about 40% smaller to download. ‖ La aplicación pesa cerca de un 40 % menos al descargarla. ‖ Die App ist beim Herunterladen etwa 40 % kleiner. ‖ L'app pesa circa il 40% in meno da scaricare. ‖ O aplicativo está cerca de 40% menor para baixar.
 Plus rapide ‖ Faster ‖ Más rápido ‖ Schneller ‖ Più veloce ‖ Mais rápido
 Le jeu se lance plus vite, et les photos des cartes ne bloquent plus l'écran pendant leur chargement. ‖ The game starts faster, and card photos no longer freeze the screen while they load. ‖ El juego arranca más rápido y las fotos de las cartas ya no bloquean la pantalla mientras se cargan. ‖ Das Spiel startet schneller, und die Kartenfotos blockieren beim Laden nicht mehr den Bildschirm. ‖ Il gioco si avvia più in fretta e le foto delle carte non bloccano più lo schermo durante il caricamento. ‖ O jogo abre mais rápido, e as fotos das cartas não travam mais a tela enquanto carregam.
-Équipe plus fluide ‖ Smoother team screen ‖ Equipo más fluido ‖ Flüssigeres Team ‖ Squadra più fluida ‖ Equipe mais fluida
-Changer une carte de ton équipe est maintenant presque instantané. ‖ Changing a card in your team is now almost instant. ‖ Cambiar una carta de tu equipo ahora es casi instantáneo. ‖ Eine Karte im Team zu wechseln geht jetzt fast sofort. ‖ Cambiare una carta della squadra ora è quasi istantaneo. ‖ Trocar uma carta da sua equipe agora é quase instantâneo.
 Les nouveautés ici ‖ News right here ‖ Las novedades, aquí ‖ Neuigkeiten hier ‖ Le novità qui ‖ As novidades aqui
 Cette fenêtre te montre tout ce qui a changé après chaque mise à jour. ‖ This window shows you everything that changed after each update. ‖ Esta ventana te muestra todo lo que ha cambiado después de cada actualización. ‖ Dieses Fenster zeigt dir nach jedem Update alles, was sich geändert hat. ‖ Questa finestra ti mostra tutto ciò che è cambiato dopo ogni aggiornamento. ‖ Esta janela mostra tudo o que mudou depois de cada atualização.
 Nouveau logo ‖ New logo ‖ Nuevo logo ‖ Neues Logo ‖ Nuovo logo ‖ Novo logo
@@ -525,12 +468,6 @@ Tempête solaire ‖ Solar Storm ‖ Tormenta solar ‖ Sonnensturm ‖ Tempesta
 Au dernier tour, les bonus des lieux s'éteignent. ‖ On the last turn, the place bonuses go out. ‖ En el último turno, las bonificaciones de los lugares se apagan. ‖ In der letzten Runde erlöschen die Boni der Orte. ‖ All'ultimo turno i bonus dei luoghi si spengono. ‖ No último turno, os bônus dos lugares se apagam.
 La tempête solaire frappe : les bonus des lieux s'éteignent ! ‖ The solar storm hits: the place bonuses go out! ‖ ¡Llega la tormenta solar: las bonificaciones de los lugares se apagan! ‖ Der Sonnensturm schlägt zu: Die Boni der Orte erlöschen! ‖ Arriva la tempesta solare: i bonus dei luoghi si spengono! ‖ A tempestade solar chega: os bônus dos lugares se apagam!
 Nuit polaire ‖ Polar night ‖ Noche polar ‖ Polarnacht ‖ Notte polare ‖ Noite polar
-Nuit en plein jour ‖ Night in Daytime ‖ Noche en pleno día ‖ Nacht am Tag ‖ Notte in pieno giorno ‖ Noite em pleno dia
-Au début, - vitesse et - attaque pour toute l'équipe adverse. ‖ At the start, - speed and - attack for the whole enemy team. ‖ Al principio, - velocidad y - ataque para todo el equipo rival. ‖ Zu Beginn - Tempo und - Angriff für das ganze gegnerische Team. ‖ All'inizio, - velocità e - attacco per tutta la squadra avversaria. ‖ No início, - velocidade e - ataque para toda a equipe adversária.
-Rideau de lumière ‖ Curtain of Light ‖ Cortina de luz ‖ Lichtvorhang ‖ Tenda di luce ‖ Cortina de luz
-Au début, + PV pour toute son équipe. ‖ At the start, + HP for its whole team. ‖ Al principio, + PV para todo su equipo. ‖ Zu Beginn + LP für das ganze Team. ‖ All'inizio, + PV per tutta la sua squadra. ‖ No início, + PV para toda a sua equipe.
-Pluie d'étoiles ‖ Rain of Stars ‖ Lluvia de estrellas ‖ Sternenregen ‖ Pioggia di stelle ‖ Chuva de estrelas
-Au début, + attaque pour toute son équipe. ‖ At the start, + attack for its whole team. ‖ Al principio, + ataque para todo su equipo. ‖ Zu Beginn + Angriff für das ganze Team. ‖ All'inizio, + attacco per tutta la sua squadra. ‖ No início, + ataque para toda a sua equipe.
 
 # --- Album La Terre vue de l'espace et type Paysages
 La Terre vue de l'espace ‖ Earth from Space ‖ La Tierra desde el espacio ‖ Die Erde aus dem All ‖ La Terra dallo spazio ‖ A Terra vista do espaço
@@ -542,9 +479,6 @@ La Terre tourne ‖ Earth Spins ‖ La Tierra gira ‖ Die Erde dreht sich ‖ L
 À chaque tour, les lieux descendent d'un cran. Celui du bas remonte en haut. ‖ Each turn, the places move down one step. The bottom one goes back to the top. ‖ En cada turno, los lugares bajan un puesto. El de abajo vuelve arriba. ‖ Jede Runde rücken die Orte eins nach unten. Der unterste kommt nach oben. ‖ A ogni turno i luoghi scendono di un posto. Quello in basso torna in alto. ‖ A cada turno, os lugares descem uma posição. O de baixo volta para cima.
 La Terre tourne : les lieux descendent d'un cran ! ‖ Earth spins: the places move down one step! ‖ ¡La Tierra gira: los lugares bajan un puesto! ‖ Die Erde dreht sich: Die Orte rücken eins nach unten! ‖ La Terra gira: i luoghi scendono di un posto! ‖ A Terra gira: os lugares descem uma posição!
 Planète bleue ‖ Blue planet ‖ Planeta azul ‖ Blauer Planet ‖ Pianeta azzurro ‖ Planeta azul
-Planète vivante ‖ Living Planet ‖ Planeta vivo ‖ Lebendiger Planet ‖ Pianeta vivente ‖ Planeta vivo
-Nouveau regard ‖ A New View ‖ Nueva mirada ‖ Neuer Blick ‖ Nuovo sguardo ‖ Novo olhar
-Mille lumières ‖ A Thousand Lights ‖ Mil luces ‖ Tausend Lichter ‖ Mille luci ‖ Mil luzes
 
 # --- Album Univers extrême et type Extrêmes
 Univers extrême ‖ Extreme Universe ‖ Universo extremo ‖ Extremes Universum ‖ Universo estremo ‖ Universo extremo
@@ -555,11 +489,10 @@ Appétit ‖ Hunger ‖ Apetito ‖ Appetit ‖ Appetito ‖ Apetite
 À la fin du tour 3, un trou noir avale la carte la plus forte de chaque camp. ‖ At the end of turn 3, a black hole swallows each side's strongest card. ‖ Al final del turno 3, un agujero negro se traga la carta más fuerte de cada bando. ‖ Am Ende von Runde 3 verschluckt ein Schwarzes Loch die stärkste Karte jeder Seite. ‖ Alla fine del turno 3, un buco nero inghiotte la carta più forte di ogni squadra. ‖ No fim do turno 3, um buraco negro engole a carta mais forte de cada lado.
 Le trou noir avale la carte la plus forte de chaque camp ! ‖ The black hole swallows each side's strongest card! ‖ ¡El agujero negro se traga la carta más fuerte de cada bando! ‖ Das Schwarze Loch verschluckt die stärkste Karte jeder Seite! ‖ Il buco nero inghiotte la carta più forte di ogni squadra! ‖ O buraco negro engole a carta mais forte de cada lado!
 Bord du trou noir ‖ Black hole's edge ‖ Borde del agujero negro ‖ Rand des Schwarzen Lochs ‖ Bordo del buco nero ‖ Borda do buraco negro
-Point de non-retour ‖ Point of No Return ‖ Punto sin retorno ‖ Punkt ohne Wiederkehr ‖ Punto di non ritorno ‖ Ponto sem volta
-Onde de choc ‖ Shock Wave ‖ Onda de choque ‖ Schockwelle ‖ Onda d'urto ‖ Onda de choque
-Aube de l'Univers ‖ Dawn of the Universe ‖ Amanecer del Universo ‖ Morgen des Universums ‖ Alba dell'Universo ‖ Aurora do Universo
 
 # --- Nouveautés de la 1.23
 50 cartes : volcans, déserts, îles et villes la nuit, photographiés par la NASA. Avec son propre booster. ‖ 50 cards: volcanoes, deserts, islands and cities at night, photographed by NASA. With its own pack. ‖ 50 cartas: volcanes, desiertos, islas y ciudades de noche, fotografiados por la NASA. Con su propio sobre. ‖ 50 Karten: Vulkane, Wüsten, Inseln und Städte bei Nacht, fotografiert von der NASA. Mit eigenem Booster. ‖ 50 carte: vulcani, deserti, isole e città di notte, fotografati dalla NASA. Con la sua bustina. ‖ 50 cartas: vulcões, desertos, ilhas e cidades à noite, fotografados pela NASA. Com seu próprio pacote.
 50 cartes : trous noirs, étoiles explosées et galaxies en choc. Avec son propre booster. ‖ 50 cards: black holes, exploded stars and colliding galaxies. With its own pack. ‖ 50 cartas: agujeros negros, estrellas que explotaron y choques de galaxias. Con su propio sobre. ‖ 50 Karten: Schwarze Löcher, explodierte Sterne und kollidierende Galaxien. Mit eigenem Booster. ‖ 50 carte: buchi neri, stelle esplose e galassie in collisione. Con la sua bustina. ‖ 50 cartas: buracos negros, estrelas que explodiram e galáxias em colisão. Com seu próprio pacote.
 Deux nouveaux types de cartes, Paysages et Extrêmes, et deux nouveaux boss sur la carte du ciel. ‖ Two new card types, Landscapes and Extremes, and two new bosses on the sky map. ‖ Dos nuevos tipos de cartas, Paisajes y Extremos, y dos nuevos jefes en el mapa del cielo. ‖ Zwei neue Kartentypen, Landschaften und Extreme, und zwei neue Bosse auf der Himmelskarte. ‖ Due nuovi tipi di carte, Paesaggi ed Estremi, e due nuovi boss sulla mappa del cielo. ‖ Dois novos tipos de cartas, Paisagens e Extremos, e dois novos chefes no mapa do céu.
+Combats plus tôt ‖ Battles sooner ‖ Combates antes ‖ Früher kämpfen ‖ Battaglie prima ‖ Batalhas mais cedo
+Il suffit de 10 cartes différentes pour jouer, au lieu de 50. Tes niveaux déjà gagnés sont gardés. ‖ You only need 10 different cards to play, instead of 50. Levels you already won are kept. ‖ Bastan 10 cartas diferentes para jugar, en lugar de 50. Conservas los niveles que ya ganaste. ‖ Zum Spielen genügen 10 verschiedene Karten statt 50. Bereits gewonnene Level bleiben erhalten. ‖ Bastano 10 carte diverse per giocare, invece di 50. I livelli già vinti restano tuoi. ‖ Bastam 10 cartas diferentes para jogar, em vez de 50. Os níveis que você já venceu continuam salvos.

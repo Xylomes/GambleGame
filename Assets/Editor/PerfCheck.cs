@@ -43,13 +43,11 @@ public static class PerfCheck
 
         game.Show<SkyMapScreen>();
         yield return Measure("carte du ciel", 60);
-        TeamScreen.Prepare(0, 1);
-        game.Show<TeamScreen>();
-        yield return Measure("équipe", 60);
-        ((TeamScreen)game.Current).BestTeam();
-        yield return Measure("changer l'équipe", 30);
-        BattleScreen.Prepare(0, 1, BattleBots.BestTeam(BattleBots.OwnedCards()), BattleBots.TeamFor(0, 1));
-        game.Show<BattleScreen>();
+        ConquestScreen.Prepare(0, 1);
+        game.Show<DeckScreen>();
+        yield return Measure("choix du paquet", 60);
+        ConquestScreen.deck = null;   // paquet au hasard
+        game.Show<ConquestScreen>();
         yield return Measure("combat", 400);
         game.Show<HomeScreen>();
         yield return null;

@@ -5,7 +5,7 @@ using UnityEngine.UI;
 
 // Conquête, style « Face à face » : toi à gauche, l'adversaire à droite, 3 lieux l'un sous l'autre.
 // Touche une carte de ta main puis un lieu. Toucher une carte posée montre son pouvoir, et permet de la faire exploser, de la déplacer ou de l'annuler.
-// Ouvert seulement en cheat mode avec la commande /combat, ou dans l'APK ami (SkyMap.ConquestOpen). Niveaux de la carte du ciel et étages de la tour, comme l'ancien combat.
+// Sert aux niveaux de la carte du ciel et aux étages de la tour.
 // Mise en page : objet Canvas/World/SafeArea/Screens/ConquestScreen de la scène.
 public class ConquestScreen : GameScreen
 {
@@ -47,9 +47,9 @@ public class ConquestScreen : GameScreen
         StopAllCoroutines();
         Stats.Log("combat_debut", ("zone", StatZone), ("niveau", level));
         var rng = new System.Random();
-        var mine = deck ?? Conquest.RandomDeck(BattleBots.OwnedCards(), rng);
+        var mine = deck ?? Conquest.RandomDeck(TeamCard.Owned(), rng);
         game = new Conquest(mine, ConquestFoes.Deck(zone, level), rng.Next(),
-            Save.Data.tutorial == Tutorial.ConquestStep ? Conquest.AllPlaces[0] : null, ConquestFoes.Boost(ConquestFoes.Force(zone, level)), Rule);
+            Save.Data.tutorial == Tutorial.CombatStep ? Conquest.AllPlaces[0] : null, ConquestFoes.Boost(ConquestFoes.Force(zone, level)), Rule);
         foePlan = game.Plan(1);
         selected = null;
         busy = false;

@@ -333,13 +333,8 @@ PRISMATIQUE	PRISMATIC
 prismatique	prismatic
 Gardien	Guardian
 Éclair	Flash
-Colosse	Colossus
 Pouponnière	Nursery
-Essaim	Swarm
 Guide	Guide
-Tireur	Shooter
-Pilote	Pilot
-Brasier	Blaze
 Système solaire	Solar System
 Constellations	Constellations
 Étoiles célèbres	Famous Stars
@@ -363,38 +358,11 @@ Chasseur du ciel austral	Hunter of the Southern Sky
 Cartographe des galaxies	Cartographer of Galaxies
 Commandant de mission	Mission Commander
 Légende de l'espace	Space Legend
-MÉTÉORE !	METEOR!
-SOIN !	HEAL!
-BOUCLIER !	SHIELD!
-GUIDES : + ATTAQUE	GUIDES: + ATTACK
-PILOTES : ENGINS BOOSTÉS	PILOTS: SPACECRAFT BOOSTED
-Explosion solaire	Solar Explosion
-Berceau de la vie	Cradle of Life
-Marées	Tides
 Retour	Return
-Boussole céleste	Celestial Compass
-Le Chasseur	The Hunter
 Collision	Collision
 Sept Sœurs	Seven Sisters
-Œil cosmique	Cosmic Eye
-Renaissance	Rebirth
-Galaxie voisine	Neighbor Galaxy
-Pouponnière d'étoiles	Stellar Nursery
-Éblouissante	Dazzling
-Supernova imminente	Imminent Supernova
-Étoile du Nord	North Star
 Un petit pas	One Small Step
-Équipage	Crew
-Œil de l'espace	Eye in Space
-Poyekhali !	Poyekhali!
-Commandant de l'ISS	ISS Commander
-Premier pas	First Step
-ÉTAGE {0}\nTOUR SANS FIN	FLOOR {0}\nENDLESS TOWER
 BOSS	BOSS
-NIVEAU {0}	LEVEL {0}
-MANCHE {0}	ROUND {0}
-ESQUIVE	DODGE
-RETOUR !	REVIVED!
 SUIVANT	NEXT
 REJOUER	REPLAY
 VICTOIRE !	VICTORY!
@@ -404,13 +372,6 @@ DÉFAITE	DEFEAT
 Nouveau record : étage {0} !	New record: floor {0}!
 Nouveau titre :\n<color=#FFD24D>« {0} »</color>	New title:\n<color=#FFD24D>“{0}”</color>
 Nouvelle zone : {0} !	New zone: {0}!
-Essaie une autre équipe, ou un autre ordre :\nle Gardien devant, la Pouponnière derrière.\nOuvre des boosters pour trouver des cartes plus fortes.	Try another team, or another order:\nthe Guardian in front, the Nursery behind.\nOpen packs to find stronger cards.
-{0} / {1} PV	{0} / {1} HP
-{0} PV · {1} ATQ	{0} HP · {1} ATK
-Bouclier\n<size=30>dégâts ÷ 2</size>	Shield\n<size=30>damage ÷ 2</size>
-Soin\n<size=30>+20 % de PV</size>	Heal\n<size=30>+20% HP</size>
-Météore\n<size=30>-12 % de PV</size>	Meteor\n<size=30>-12% HP</size>
-K.O.	K.O.
 PASSER	SKIP
 CONTINUER	CONTINUE
 Tour sans fin	Endless Tower
@@ -429,24 +390,14 @@ Bats {0} (niveau 10 de « {1} »)	Beat {0} (level 10 of “{1}”)
 Boss	Boss
 Boss {0}	Boss {0}
 Niveau {0}	Level {0}
-Choisis jusqu'à 5 cartes : la 1re est devant et prend les coups.	Choose up to 5 cards: the 1st is in front and takes the hits.
-Synergies : {0}	Synergy: {0}
-Pas de synergie (mets des cartes du même type ou du même album)	No synergy (use cards of the same type or album)
 Record : étage {0}	Record: floor {0}
 Pas encore de record	No record yet
 Booster rare	Rare pack
 {0} booster	{0} pack
 {0} poussière	{0} dust
 À gagner : {0}	Reward: {0}
-ennemis +{0} %	enemies +{0}%
-ÉQUIPE	TEAM
-Ton équipe   <size=28><color=#B3B5BF>la carte de gauche est devant</color></size>	Your team   <size=28><color=#B3B5BF>the card on the left is in front</color></size>
-Adversaires	Opponents
 Tes cartes	Your cards
-Équipe conseillée	Suggested team
-Ranger l'équipe	Clear team
 Combattre	Fight
-Tu n'as pas encore de carte :\nouvre des boosters !	You have no cards yet:\nopen some packs!
 Tous les albums	All albums
 {0} cartes sur {1}	{0} of {1} cards
 {0} carte sur {1}	{0} of {1} cards
@@ -617,22 +568,14 @@ Un cadeau et 3 missions t'attendent tous les jours.	A gift and 3 missions are wa
 Ton premier cadeau	Your first gift
 Il grossit chaque jour où tu reviens. Les missions, elles, te donnent des boosters.	It grows every day you come back. Missions give you packs.
 Ton objectif	Your goal
-Combat débloqué !	Battles unlocked!
-Bravo, tu as 50 cartes ! Tu peux maintenant te battre avec elles.	Well done, you have 50 cards! You can now fight with them.
 La carte du ciel	The sky map
 Chaque album est une zone de 10 niveaux, avec un boss à la fin.\n\nCommence par le niveau 1.	Each album is a zone of 10 levels, with a boss at the end.\n\nStart with level 1.
-Ton équipe	Your team
-Il te faut 5 cartes. La première est devant et prend les coups.\n\nCe bouton choisit une bonne équipe pour toi.	You need 5 cards. The first one is in front and takes the hits.\n\nThis button picks a good team for you.
-À l'attaque !	Attack!
-Tes cartes se battent toutes seules, mais tu as un pouvoir à utiliser une seule fois : météore, soin ou bouclier.\n\nChoisis le bon moment !	Your cards fight on their own, but you have one power to use a single time: meteor, heal or shield.\n\nPick the right moment!
 Quoi de neuf ?	What's new?
 Version {0}	Version {0}
 Un jeu plus léger	A lighter game
 L'application pèse environ 40 % de moins à télécharger.	The app is about 40% smaller to download.
 Plus rapide	Faster
 Le jeu se lance plus vite, et les photos des cartes ne bloquent plus l'écran pendant leur chargement.	The game starts faster, and card photos no longer freeze the screen while they load.
-Équipe plus fluide	Smoother team screen
-Changer une carte de ton équipe est maintenant presque instantané.	Changing a card in your team is now almost instant.
 Les nouveautés ici	News right here
 Cette fenêtre te montre tout ce qui a changé après chaque mise à jour.	This window shows you everything that changed after each update.
 Nouveau logo	New logo
@@ -815,12 +758,6 @@ Tempête solaire	Solar Storm
 Au dernier tour, les bonus des lieux s'éteignent.	On the last turn, the place bonuses go out.
 La tempête solaire frappe : les bonus des lieux s'éteignent !	The solar storm hits: the place bonuses go out!
 Nuit polaire	Polar night
-Nuit en plein jour	Night in Daytime
-Au début, - vitesse et - attaque pour toute l'équipe adverse.	At the start, - speed and - attack for the whole enemy team.
-Rideau de lumière	Curtain of Light
-Au début, + PV pour toute son équipe.	At the start, + HP for its whole team.
-Pluie d'étoiles	Rain of Stars
-Au début, + attaque pour toute son équipe.	At the start, + attack for its whole team.
 La Terre vue de l'espace	Earth from Space
 Paysages	Landscapes
 Veilleur de la Terre	Guardian of Earth
@@ -830,9 +767,6 @@ La Terre tourne	Earth Spins
 À chaque tour, les lieux descendent d'un cran. Celui du bas remonte en haut.	Each turn, the places move down one step. The bottom one goes back to the top.
 La Terre tourne : les lieux descendent d'un cran !	Earth spins: the places move down one step!
 Planète bleue	Blue planet
-Planète vivante	Living Planet
-Nouveau regard	A New View
-Mille lumières	A Thousand Lights
 Univers extrême	Extreme Universe
 Extrêmes	Extremes
 Dompteur de trous noirs	Black Hole Tamer
@@ -841,12 +775,11 @@ Appétit	Hunger
 À la fin du tour 3, un trou noir avale la carte la plus forte de chaque camp.	At the end of turn 3, a black hole swallows each side's strongest card.
 Le trou noir avale la carte la plus forte de chaque camp !	The black hole swallows each side's strongest card!
 Bord du trou noir	Black hole's edge
-Point de non-retour	Point of No Return
-Onde de choc	Shock Wave
-Aube de l'Univers	Dawn of the Universe
 50 cartes : volcans, déserts, îles et villes la nuit, photographiés par la NASA. Avec son propre booster.	50 cards: volcanoes, deserts, islands and cities at night, photographed by NASA. With its own pack.
 50 cartes : trous noirs, étoiles explosées et galaxies en choc. Avec son propre booster.	50 cards: black holes, exploded stars and colliding galaxies. With its own pack.
 Deux nouveaux types de cartes, Paysages et Extrêmes, et deux nouveaux boss sur la carte du ciel.	Two new card types, Landscapes and Extremes, and two new bosses on the sky map.
+Combats plus tôt	Battles sooner
+Il suffit de 10 cartes différentes pour jouer, au lieu de 50. Tes niveaux déjà gagnés sont gardés.	You only need 10 different cards to play, instead of 50. Levels you already won are kept.
 @star:sun	Sun
 @star:sun#	Every second, it turns 4 million tons of matter into light.
 @planet:mercury	Mercury

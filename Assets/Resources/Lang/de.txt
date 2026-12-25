@@ -333,13 +333,8 @@ PRISMATIQUE	PRISMATISCH
 prismatique	prismatisch
 Gardien	Wächter
 Éclair	Blitz
-Colosse	Koloss
 Pouponnière	Wiege
-Essaim	Schwarm
 Guide	Lotse
-Tireur	Schütze
-Pilote	Pilot
-Brasier	Glut
 Système solaire	Sonnensystem
 Constellations	Sternbilder
 Étoiles célèbres	Berühmte Sterne
@@ -363,38 +358,11 @@ Chasseur du ciel austral	Jäger des Südhimmels
 Cartographe des galaxies	Kartograf der Galaxien
 Commandant de mission	Missionskommandant
 Légende de l'espace	Legende des Weltraums
-MÉTÉORE !	METEOR!
-SOIN !	HEILUNG!
-BOUCLIER !	SCHILD!
-GUIDES : + ATTAQUE	LOTSEN: + ANGRIFF
-PILOTES : ENGINS BOOSTÉS	PILOTEN: RAUMFAHRZEUGE STÄRKER
-Explosion solaire	Sonnenexplosion
-Berceau de la vie	Wiege des Lebens
-Marées	Gezeiten
 Retour	Rückkehr
-Boussole céleste	Himmelskompass
-Le Chasseur	Der Jäger
 Collision	Kollision
 Sept Sœurs	Sieben Schwestern
-Œil cosmique	Kosmisches Auge
-Renaissance	Wiedergeburt
-Galaxie voisine	Nachbargalaxie
-Pouponnière d'étoiles	Sternenwiege
-Éblouissante	Blendend
-Supernova imminente	Nahende Supernova
-Étoile du Nord	Nordstern
 Un petit pas	Ein kleiner Schritt
-Équipage	Besatzung
-Œil de l'espace	Auge im All
-Poyekhali !	Pojechali!
-Commandant de l'ISS	ISS-Kommandant
-Premier pas	Erster Schritt
-ÉTAGE {0}\nTOUR SANS FIN	ETAGE {0}\nENDLOSER TURM
 BOSS	BOSS
-NIVEAU {0}	LEVEL {0}
-MANCHE {0}	RUNDE {0}
-ESQUIVE	AUSGEWICHEN
-RETOUR !	ZURÜCK!
 SUIVANT	NÄCHSTER
 REJOUER	NOCHMAL
 VICTOIRE !	SIEG!
@@ -404,13 +372,6 @@ DÉFAITE	NIEDERLAGE
 Nouveau record : étage {0} !	Neuer Rekord: Etage {0}!
 Nouveau titre :\n<color=#FFD24D>« {0} »</color>	Neuer Titel:\n<color=#FFD24D>„{0}“</color>
 Nouvelle zone : {0} !	Neue Zone: {0}!
-Essaie une autre équipe, ou un autre ordre :\nle Gardien devant, la Pouponnière derrière.\nOuvre des boosters pour trouver des cartes plus fortes.	Versuch ein anderes Team oder eine andere Reihenfolge:\nWächter vorne, Wiege hinten.\nÖffne Booster, um stärkere Karten zu finden.
-{0} / {1} PV	{0} / {1} LP
-{0} PV · {1} ATQ	{0} LP · {1} ANG
-Bouclier\n<size=30>dégâts ÷ 2</size>	Schild\n<size=30>Schaden ÷ 2</size>
-Soin\n<size=30>+20 % de PV</size>	Heilung\n<size=30>+20 % LP</size>
-Météore\n<size=30>-12 % de PV</size>	Meteor\n<size=30>-12 % LP</size>
-K.O.	K.O.
 PASSER	ZUM ENDE
 CONTINUER	WEITER
 Tour sans fin	Endloser Turm
@@ -429,24 +390,14 @@ Bats {0} (niveau 10 de « {1} »)	Besiege {0} (Level 10 von „{1}“)
 Boss	Boss
 Boss {0}	Boss {0}
 Niveau {0}	Level {0}
-Choisis jusqu'à 5 cartes : la 1re est devant et prend les coups.	Wähle bis zu 5 Karten: Die 1. steht vorne und steckt die Treffer ein.
-Synergies : {0}	Synergien: {0}
-Pas de synergie (mets des cartes du même type ou du même album)	Keine Synergie (nimm Karten vom selben Typ oder Album)
 Record : étage {0}	Rekord: Etage {0}
 Pas encore de record	Noch kein Rekord
 Booster rare	Seltener Booster
 {0} booster	{0} Booster
 {0} poussière	{0} Staub
 À gagner : {0}	Belohnung: {0}
-ennemis +{0} %	Gegner +{0} %
-ÉQUIPE	TEAM
-Ton équipe   <size=28><color=#B3B5BF>la carte de gauche est devant</color></size>	Dein Team   <size=28><color=#B3B5BF>die linke Karte steht vorne</color></size>
-Adversaires	Gegner
 Tes cartes	Deine Karten
-Équipe conseillée	Team-Vorschlag
-Ranger l'équipe	Team leeren
 Combattre	Kämpfen
-Tu n'as pas encore de carte :\nouvre des boosters !	Du hast noch keine Karten:\nÖffne Booster!
 Tous les albums	Alle Alben
 {0} cartes sur {1}	{0} von {1} Karten
 {0} carte sur {1}	{0} von {1} Karten
@@ -617,22 +568,14 @@ Un cadeau et 3 missions t'attendent tous les jours.	Jeden Tag warten ein Geschen
 Ton premier cadeau	Dein erstes Geschenk
 Il grossit chaque jour où tu reviens. Les missions, elles, te donnent des boosters.	Es wird mit jedem Tag größer, an dem du wiederkommst. Missionen bringen dir Booster.
 Ton objectif	Dein Ziel
-Combat débloqué !	Kampf freigeschaltet!
-Bravo, tu as 50 cartes ! Tu peux maintenant te battre avec elles.	Super, du hast 50 Karten! Jetzt kannst du mit ihnen kämpfen.
 La carte du ciel	Die Himmelskarte
 Chaque album est une zone de 10 niveaux, avec un boss à la fin.\n\nCommence par le niveau 1.	Jedes Album ist eine Zone mit 10 Leveln und einem Boss am Ende.\n\nBeginne mit Level 1.
-Ton équipe	Dein Team
-Il te faut 5 cartes. La première est devant et prend les coups.\n\nCe bouton choisit une bonne équipe pour toi.	Du brauchst 5 Karten. Die erste steht vorne und steckt die Treffer ein.\n\nDieser Knopf wählt ein gutes Team für dich.
-À l'attaque !	Zum Angriff!
-Tes cartes se battent toutes seules, mais tu as un pouvoir à utiliser une seule fois : météore, soin ou bouclier.\n\nChoisis le bon moment !	Deine Karten kämpfen von allein, aber du hast eine Kraft, die du nur einmal einsetzen kannst: Meteor, Heilung oder Schild.\n\nWähle den richtigen Moment!
 Quoi de neuf ?	Was ist neu?
 Version {0}	Version {0}
 Un jeu plus léger	Ein leichteres Spiel
 L'application pèse environ 40 % de moins à télécharger.	Die App ist beim Herunterladen etwa 40 % kleiner.
 Plus rapide	Schneller
 Le jeu se lance plus vite, et les photos des cartes ne bloquent plus l'écran pendant leur chargement.	Das Spiel startet schneller, und die Kartenfotos blockieren beim Laden nicht mehr den Bildschirm.
-Équipe plus fluide	Flüssigeres Team
-Changer une carte de ton équipe est maintenant presque instantané.	Eine Karte im Team zu wechseln geht jetzt fast sofort.
 Les nouveautés ici	Neuigkeiten hier
 Cette fenêtre te montre tout ce qui a changé après chaque mise à jour.	Dieses Fenster zeigt dir nach jedem Update alles, was sich geändert hat.
 Nouveau logo	Neues Logo
@@ -815,12 +758,6 @@ Tempête solaire	Sonnensturm
 Au dernier tour, les bonus des lieux s'éteignent.	In der letzten Runde erlöschen die Boni der Orte.
 La tempête solaire frappe : les bonus des lieux s'éteignent !	Der Sonnensturm schlägt zu: Die Boni der Orte erlöschen!
 Nuit polaire	Polarnacht
-Nuit en plein jour	Nacht am Tag
-Au début, - vitesse et - attaque pour toute l'équipe adverse.	Zu Beginn - Tempo und - Angriff für das ganze gegnerische Team.
-Rideau de lumière	Lichtvorhang
-Au début, + PV pour toute son équipe.	Zu Beginn + LP für das ganze Team.
-Pluie d'étoiles	Sternenregen
-Au début, + attaque pour toute son équipe.	Zu Beginn + Angriff für das ganze Team.
 La Terre vue de l'espace	Die Erde aus dem All
 Paysages	Landschaften
 Veilleur de la Terre	Wächter der Erde
@@ -830,9 +767,6 @@ La Terre tourne	Die Erde dreht sich
 À chaque tour, les lieux descendent d'un cran. Celui du bas remonte en haut.	Jede Runde rücken die Orte eins nach unten. Der unterste kommt nach oben.
 La Terre tourne : les lieux descendent d'un cran !	Die Erde dreht sich: Die Orte rücken eins nach unten!
 Planète bleue	Blauer Planet
-Planète vivante	Lebendiger Planet
-Nouveau regard	Neuer Blick
-Mille lumières	Tausend Lichter
 Univers extrême	Extremes Universum
 Extrêmes	Extreme
 Dompteur de trous noirs	Bändiger der Schwarzen Löcher
@@ -841,12 +775,11 @@ Appétit	Appetit
 À la fin du tour 3, un trou noir avale la carte la plus forte de chaque camp.	Am Ende von Runde 3 verschluckt ein Schwarzes Loch die stärkste Karte jeder Seite.
 Le trou noir avale la carte la plus forte de chaque camp !	Das Schwarze Loch verschluckt die stärkste Karte jeder Seite!
 Bord du trou noir	Rand des Schwarzen Lochs
-Point de non-retour	Punkt ohne Wiederkehr
-Onde de choc	Schockwelle
-Aube de l'Univers	Morgen des Universums
 50 cartes : volcans, déserts, îles et villes la nuit, photographiés par la NASA. Avec son propre booster.	50 Karten: Vulkane, Wüsten, Inseln und Städte bei Nacht, fotografiert von der NASA. Mit eigenem Booster.
 50 cartes : trous noirs, étoiles explosées et galaxies en choc. Avec son propre booster.	50 Karten: Schwarze Löcher, explodierte Sterne und kollidierende Galaxien. Mit eigenem Booster.
 Deux nouveaux types de cartes, Paysages et Extrêmes, et deux nouveaux boss sur la carte du ciel.	Zwei neue Kartentypen, Landschaften und Extreme, und zwei neue Bosse auf der Himmelskarte.
+Combats plus tôt	Früher kämpfen
+Il suffit de 10 cartes différentes pour jouer, au lieu de 50. Tes niveaux déjà gagnés sont gardés.	Zum Spielen genügen 10 verschiedene Karten statt 50. Bereits gewonnene Level bleiben erhalten.
 @star:sun	Sonne
 @star:sun#	Jede Sekunde verwandelt sie 4 Millionen Tonnen Materie in Licht.
 @planet:mercury	Merkur

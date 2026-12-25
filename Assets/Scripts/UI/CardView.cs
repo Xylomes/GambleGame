@@ -95,14 +95,6 @@ public class CardView : MonoBehaviour
         return cv;
     }
 
-    // Reconfigure la carte de cette case, ou la crée la première fois (créer une carte coûte bien plus cher)
-    public static CardView Reuse(ref CardView cv, CardView prefab, Transform parent, TeamCard t)
-    {
-        if (cv == null) return cv = Spawn(prefab, parent, t.card, t.prismatic, true, t.hyper);
-        cv.Setup(t.card, t.prismatic, true, t.hyper);
-        return cv;
-    }
-
     public void Setup(CardDef c, bool prism, bool up, bool hyperVersion = false)
     {
         SaveDefaults();
