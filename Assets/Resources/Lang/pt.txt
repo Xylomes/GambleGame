@@ -714,6 +714,8 @@ L'anneau a pris ta couleur : tu as plus de points que l'adversaire ici.	O anel f
 Ton Explosion	Sua Explosão
 Une fois par partie : touche une de tes cartes posées, puis ce bouton. Ses points doublent.\n\nMais tu ne pourras plus rien poser sur ce lieu.	Uma vez por partida: toque em uma carta sua já jogada e depois neste botão. Os pontos dela dobram!\n\nMas você não poderá jogar mais nada nesse local.
 Pas besoin de gagner partout : 2 lieux suffisent. Abandonne celui où tu es trop loin derrière.\n\nPour revoir les règles et les pouvoirs, touche ce « ? ».	Não precisa ganhar em todos: 2 locais bastam. Abandone aquele em que você está muito atrás.\n\nPara rever as regras e os poderes, toque neste “?”.
+Une révélation pour les Supernova	Uma revelação para as Supernovas
+Dans un booster, des cercles dorés entourent la carte, un trou noir l'avale, puis tout explose. Les Hyper Supernova ont la leur. Touche l'écran pour passer.	Em um booster, círculos dourados cercam a carta, um buraco negro a engole e tudo explode. As Hyper Supernovas têm a delas. Toque na tela para pular.
 Supernova corrigées	Supernovas corrigidas
 Plus de petits carrés dans le nuage de gaz, et il tourne maintenant avec la carte.	Sem mais quadradinhos na nuvem de gás, e agora ela gira com a carta.
 Nouvelles Supernova	Novas Supernovas

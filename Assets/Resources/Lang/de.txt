@@ -714,6 +714,8 @@ L'anneau a pris ta couleur : tu as plus de points que l'adversaire ici.	Der Ring
 Ton Explosion	Deine Explosion
 Une fois par partie : touche une de tes cartes posées, puis ce bouton. Ses points doublent.\n\nMais tu ne pourras plus rien poser sur ce lieu.	Einmal pro Partie: Tippe auf eine deiner gelegten Karten, dann auf diesen Knopf. Ihre Punkte verdoppeln sich!\n\nAber du kannst an diesem Ort nichts mehr ablegen.
 Pas besoin de gagner partout : 2 lieux suffisent. Abandonne celui où tu es trop loin derrière.\n\nPour revoir les règles et les pouvoirs, touche ce « ? ».	Du musst nicht überall gewinnen: 2 Orte reichen. Gib den auf, an dem du zu weit zurückliegst.\n\nUm Regeln und Kräfte noch einmal zu sehen, tippe auf dieses „?“.
+Une révélation pour les Supernova	Eine Enthüllung für Supernovas
+Dans un booster, des cercles dorés entourent la carte, un trou noir l'avale, puis tout explose. Les Hyper Supernova ont la leur. Touche l'écran pour passer.	In einem Booster umkreisen goldene Ringe die Karte, ein Schwarzes Loch verschluckt sie, dann explodiert alles. Hyper Supernovas haben ihre eigene. Tippe auf den Bildschirm, um sie zu überspringen.
 Supernova corrigées	Supernovas repariert
 Plus de petits carrés dans le nuage de gaz, et il tourne maintenant avec la carte.	Keine kleinen Quadrate mehr in der Gaswolke, und sie dreht sich jetzt mit der Karte.
 Nouvelles Supernova	Neue Supernovas

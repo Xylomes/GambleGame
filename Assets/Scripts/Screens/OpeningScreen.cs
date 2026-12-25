@@ -67,13 +67,13 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IInitializePotent
         state = State.Busy;
         StopAllCoroutines();   // révélation en cours
         if (card3D != null) card3D.Detach();   // avant de détruire les cartes (elle peut être accrochée à l'une d'elles)
+        if (epic != null) epic.ResetAll();     // avant aussi : elle range ses calques, posés parmi les cartes
         foreach (Transform child in stage) if (child != rays.transform) Destroy(child.gameObject);
         cards.Clear();
         index = 0;
         rays.gameObject.SetActive(false);
         var dc = dim.color; dc.a = dimAlpha; dim.color = dc;
         Juice.SetVignette(0f);
-        if (epic != null) epic.ResetAll();
         ResetText(label, labelPos);
         ResetText(sublabel, sublabelPos);
         continueBtn.gameObject.SetActive(false);
@@ -259,26 +259,29 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IInitializePotent
         Shown(cv, p);
     }
 
-    // Cartes rares : « Suspense » (EpicReveal), puis retournement et explosion
+    // Cartes rares : « Suspense » (EpicReveal), puis retournement et explosion.
+    // Supernova et Hyper : la grande scène (cercles, trou noir) juste avant ; l'explosion ramène la carte.
     IEnumerator EpicRevealRoutine(CardView cv, Pull p)
     {
         var studio = card3D.Studio;
         studio.SetFxEnabled(false);        // la couronne ne s'allume qu'à l'impact
         card3D.onTap = epic.Hurry;         // toucher la carte : on passe le suspense
-        yield return epic.Suspense(cv, studio, p);
+        yield return epic.Suspense(cv, p);
+        bool scene = epic.HasScene(p);
+        if (scene) { yield return epic.Scene(cv, studio, p); Impact(cv, p); }
         card3D.onTap = () => { };
-        card3D.Flip(0.6f, () =>
+        card3D.Flip(scene ? 0.75f : 0.6f, () =>
         {
+            studio.SetSupernovaBack(false);
             studio.SetFxEnabled(true);
             if (p.hyper)
             {
                 studio.BecomeHyper();
                 cv.SetHyper(true);         // la petite carte 2D (rangée ensuite en bas) devient Hyper elle aussi
                 Tween.Run(studio, Tween.ChOther, 0.8f, Ease.OutBack, k => studio.SetRingGrow(k), null, 0.15f);
-                Sfx.Hyper();
             }
             else studio.Burst();
-            Impact(cv, p);
+            if (!scene) Impact(cv, p);
         }, () => Shown(cv, p));
     }
 

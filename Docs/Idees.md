@@ -168,6 +168,7 @@ Utiliser les cartes de sa collection pour se battre contre des bots (IA).
 - Limite de combats par jour : **non** (décidé le 18/12/2026). Reste : équilibrage fin en jouant.
 
 ### 5. Version alternative ultra-rare des cartes les plus rares — ✅ (Hyper Supernova, 15/12/2026)
+- ✅ **Révélation spéciale des Supernova et des Hyper (25/12/2026)** : cercles gravés + trou noir, choisie par l'utilisateur parmi 5 propositions animées.
 *Ajoutée le 10/12/2026*
 Pour les cartes les plus rares, une **chance infime** de l'obtenir dans une **autre version** (ex. autre photo, autre style ou effet spécial).
 - À définir : quelles raretés (Supernova seulement ? Nébuleuse aussi ?), la chance exacte, à quoi ressemble l'« autre version », si elle compte à part dans la collection.
