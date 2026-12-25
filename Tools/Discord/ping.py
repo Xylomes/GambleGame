@@ -6,9 +6,13 @@
 Pings voulus par l'utilisateur, et rien d'autre : Claude a fini, Claude est bloqué (question, autorisation),
 APK ou build envoyée (à la main), et un rappel toutes les 2 minutes jusqu'à la réponse (1 heure au plus).
 
+Chaque ping finit par le lien de la conversation (claude.ai), qui s'ouvre aussi sur le téléphone. Il n'existe
+que si Remote Control est allumé dans cette conversation ; sinon le ping part sans lien.
+
 L'adresse du webhook est secrète : elle reste dans ~/.claude/discord_webhook.txt, jamais dans le projet.
 """
 import json
+import os
 import re
 import subprocess
 import sys
@@ -77,6 +81,15 @@ def send(text):
     urllib.request.urlopen(urllib.request.Request(url, json.dumps(body).encode(), headers), timeout=10).close()
 
 
+def link(session_id, projects=Path.home() / ".claude" / "projects"):
+    """Adresse web de la conversation, à mettre à la fin du ping, ou "" si elle n'en a pas."""
+    found = []
+    for file in projects.glob(f"*/{session_id}.jsonl") if session_id else []:
+        with file.open(encoding="utf-8", errors="replace") as lines:
+            found += [m[1] for m in (re.match(r'\{"type":"bridge-session".*"bridgeSessionId":"cse_(\w+)"', l) for l in lines) if m]
+    return f"\nhttps://claude.ai/code/session_{found[-1]}" if found else ""
+
+
 def wait_file(event):
     """Existe tant que Claude attend une réponse dans cette conversation."""
     return URL_FILE.with_name(f"discord_wait_{event['session_id']}.json")
@@ -107,6 +120,8 @@ def on_hook(event):
     file, message = wait_file(event), None
     if event["hook_event_name"] in ("Stop", "PreToolUse", "PermissionRequest"):
         message = hook_message(event)
+        if message:
+            message += link(event["session_id"])
         if message and message.startswith("🔴"):
             token = uuid.uuid4().hex
             file.write_text(json.dumps({"token": token, "tool": event.get("tool_name")}))
@@ -142,6 +157,13 @@ def self_test():
     asked = hook_message({**stop, "last_assistant_message": "Fait ?\n\n**Je mets [ça](x.md) ?**"})
     assert asked == "🔴 J'ai une question pour toi : Je mets ça ?"
     assert len(shorten("a" * 999)) == 300
+
+    with tempfile.TemporaryDirectory() as d:
+        (Path(d) / "p").mkdir()
+        (Path(d) / "p" / "a.jsonl").write_text('{"type":"user"}\n{"type":"bridge-session","sessionId":"a","bridgeSessionId":"cse_01Ab"}\n')
+        (Path(d) / "p" / "b.jsonl").write_text('{"type":"user"}\n')
+        assert link("a", Path(d)) == "\nhttps://claude.ai/code/session_01Ab"
+        assert link("b", Path(d)) == link("c", Path(d)) == link(None, Path(d)) == ""
 
     # Rappels : ils continuent sans réponse, et s'arrêtent dès la réponse ou une demande plus récente.
     global send
@@ -179,7 +201,7 @@ if __name__ == "__main__":
         self_test()
         print("ok")
         sys.exit()
-    message = on_hook(json.loads(sys.stdin.buffer.read())) if arg == "--hook" else arg
+    message = on_hook(json.loads(sys.stdin.buffer.read())) if arg == "--hook" else arg + link(os.environ.get("CLAUDE_CODE_SESSION_ID"))
     try:
         if message:
             send(message)
