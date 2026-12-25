@@ -714,6 +714,8 @@ L'anneau a pris ta couleur : tu as plus de points que l'adversaire ici.	The ring
 Ton Explosion	Your Explosion
 Une fois par partie : touche une de tes cartes posées, puis ce bouton. Ses points doublent.\n\nMais tu ne pourras plus rien poser sur ce lieu.	Once per game: tap one of your played cards, then this button. Its points double!\n\nBut you won't be able to play anything more on that place.
 Pas besoin de gagner partout : 2 lieux suffisent. Abandonne celui où tu es trop loin derrière.\n\nPour revoir les règles et les pouvoirs, touche ce « ? ».	You don't need to win everywhere: 2 places are enough. Give up the one where you're too far behind.\n\nTo see the rules and powers again, tap this “?”.
+Supernova corrigées	Supernovas fixed
+Plus de petits carrés dans le nuage de gaz, et il tourne maintenant avec la carte.	No more little squares in the gas cloud, and it now turns with the card.
 Nouvelles Supernova	New Supernovas
 Leurs éclairs sont remplacés par un nuage de gaz doré, comme les restes d'une vraie étoile explosée. En bleu pour les Hyper.	Their lightning is replaced by a cloud of golden gas, like the remains of a real exploded star. In blue for Hypers.
 Astronautes retirés	Astronauts removed

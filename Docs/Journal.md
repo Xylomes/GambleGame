@@ -462,3 +462,8 @@
   - Testé dans Unity (partie remise, identique) : vue détaillée recto et dos, Hyper, ouverture d'un booster (Supernova et Hyper), accueil, collection, carte du ciel, aide du combat, aucune erreur. Pas testé : téléphone (fluidité).
   - `Save.CountCards` (message « Remplacer ma partie ? » des Réglages) ne compte plus les cartes cachées.
 - **APK 1.25, normale, Android seulement (25/12/2026)** : `APK/SupernovaTCG_v1.25_2026-12-25_supernova-nebuleuse.apk` (171 Mo). Vérifié : version, même clé que la 1.24, permissions, 768 photos dont 0 astronaute, `RewardsCheck` bon. Pas essayée sur téléphone. Pas de version publique ni Windows.
+- **Supernova corrigées (25/12/2026, retour sur l'APK 1.25)** :
+  - Petits carrés, seulement sur téléphone : `Hash` de `SupernovaGas.cginc` faisait `frac(sin(n * 12.9898) * 43758)` ; le même coin de case, calculé depuis deux cases voisines, était arrondi autrement. Maintenant en nombres entiers (`uint`, `#pragma target 3.5`). Pour revoir le défaut sur PC : ajouter 0.003 dans le `sin` des coins `n + 1`, `n + 57` et `n + 58`.
+  - Nuage fixe derrière la carte : `SupernovaFX.LateUpdate` lui donne la position et la rotation de la carte 3D (+ demi-tour, pour prolonger le gaz du dos).
+  - Testé dans Unity (partie remise, identique) : retournement, dos en grand, Hyper penchée, aucune erreur.
+  - **APK 1.26**, normale, Android seulement : `APK/SupernovaTCG_v1.26_2026-12-25_supernova-corrigees.apk` (171 Mo). Vérifié : version, même clé que la 1.25, 768 photos dont 0 astronaute, aucune erreur de shader à la fabrication. Pas essayée sur téléphone.

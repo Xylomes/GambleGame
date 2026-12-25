@@ -19,7 +19,7 @@ Shader "CielProfond/Supernova Sky"
             CGPROGRAM
             #pragma vertex vert
             #pragma fragment frag
-            #pragma target 3.0
+            #pragma target 3.5
             #include "UnityCG.cginc"
             #include "SupernovaGas.cginc"
 

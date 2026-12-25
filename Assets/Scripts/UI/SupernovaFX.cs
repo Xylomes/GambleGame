@@ -197,6 +197,15 @@ public class SupernovaFX : MonoBehaviour
         UpdateRing(t, h, boost);
     }
 
+    // Le nuage est attaché à la carte : il penche et se retourne avec elle (après SetPose, d'où LateUpdate).
+    // Demi-tour : vu de dos, il prolonge le gaz dessiné sur le dos.
+    void LateUpdate()
+    {
+        if (!active || skyRenderer == null || cardRenderer == null) return;
+        Transform c = cardRenderer.transform;
+        skyRenderer.transform.SetPositionAndRotation(c.position, c.rotation * Quaternion.Euler(0f, 180f, 0f));
+    }
+
     // Anneau en orbite : penché, il passe devant puis derrière la carte
     void UpdateRing(float t, float h, float boost)
     {

@@ -714,6 +714,8 @@ L'anneau a pris ta couleur : tu as plus de points que l'adversaire ici.	O anel f
 Ton Explosion	Sua Explosão
 Une fois par partie : touche une de tes cartes posées, puis ce bouton. Ses points doublent.\n\nMais tu ne pourras plus rien poser sur ce lieu.	Uma vez por partida: toque em uma carta sua já jogada e depois neste botão. Os pontos dela dobram!\n\nMas você não poderá jogar mais nada nesse local.
 Pas besoin de gagner partout : 2 lieux suffisent. Abandonne celui où tu es trop loin derrière.\n\nPour revoir les règles et les pouvoirs, touche ce « ? ».	Não precisa ganhar em todos: 2 locais bastam. Abandone aquele em que você está muito atrás.\n\nPara rever as regras e os poderes, toque neste “?”.
+Supernova corrigées	Supernovas corrigidas
+Plus de petits carrés dans le nuage de gaz, et il tourne maintenant avec la carte.	Sem mais quadradinhos na nuvem de gás, e agora ela gira com a carta.
 Nouvelles Supernova	Novas Supernovas
 Leurs éclairs sont remplacés par un nuage de gaz doré, comme les restes d'une vraie étoile explosée. En bleu pour les Hyper.	Os raios dão lugar a uma nuvem de gás dourado, como os restos de uma verdadeira estrela que explodiu. Em azul para as Hyper.
 Astronautes retirés	Astronautas removidos
