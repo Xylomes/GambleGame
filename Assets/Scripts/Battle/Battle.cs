@@ -109,6 +109,9 @@ public static class Battle
         { "sky:total-solar-eclipse", new[] { "Nuit en plein jour", "Au début, - vitesse et - attaque pour toute l'équipe adverse." } },
         { "sky:aurora",          new[] { "Rideau de lumière", "Au début, + PV pour toute son équipe." } },
         { "sky:milky-way",       new[] { "Pluie d'étoiles", "Au début, + attaque pour toute son équipe." } },
+        { "earth:blue-marble",   new[] { "Planète vivante", "Au début, + PV pour toute son équipe." } },
+        { "earth:earthrise",     new[] { "Nouveau regard", "Au début, + vitesse et + attaque pour toute son équipe." } },
+        { "earth:nile-night",    new[] { "Mille lumières", "Au début, - vitesse et - attaque pour toute l'équipe adverse." } },
     };
 
     // ---------- Combat ----------
@@ -296,14 +299,19 @@ public static class Battle
                 foreach (var f in team) f.atk *= p.P(1.1f, 1.2f);
                 Power(p);
             }
-            if ((p = Find(side, "sky:total-solar-eclipse")) != null)
+            foreach (var key in new[] { "sky:total-solar-eclipse", "earth:nile-night" }) if ((p = Find(side, key)) != null)
             {
                 foreach (var f in Team(1 - side)) { f.spd *= p.P(0.9f, 0.8f); f.atk *= p.P(0.93f, 0.87f); }
                 Power(p);
             }
-            if ((p = Find(side, "sky:aurora")) != null)
+            foreach (var key in new[] { "sky:aurora", "earth:blue-marble" }) if ((p = Find(side, key)) != null)
             {
                 foreach (var f in team) { f.maxHp = Mathf.RoundToInt(f.maxHp * p.P(1.15f, 1.25f)); f.hp = f.maxHp; }
+                Power(p);
+            }
+            if ((p = Find(side, "earth:earthrise")) != null)
+            {
+                foreach (var f in team) { f.spd *= p.P(1.1f, 1.2f); f.atk *= p.P(1.1f, 1.2f); }
                 Power(p);
             }
             if ((p = Find(side, "sky:milky-way")) != null)

@@ -313,6 +313,11 @@ def art_sky():
     return img, bright(img, .45, 110)
 
 
+def art_earth():
+    img = full("earth_blue-marble", .5, .5)
+    return img, bright(img, .45, 110)
+
+
 # nom court -> album, sous-titre (une ligne au dos), couleur principale, couleur des soudures, illustration, crédit photo
 SETS = {
     "solar":    ("SYSTÈME SOLAIRE",   ["Planètes · Lunes", "Astéroïdes · Comètes"],            (255, 184, 92),  (236, 178, 120), art_solar,    "NASA / JPL-Caltech / SSI, SDO, LRO"),
@@ -324,6 +329,7 @@ SETS = {
     "explo":    ("EXPLORATION",       ["Sondes · Fusées · Télescopes", "Stations · Rovers"],   (110, 232, 224), (120, 205, 205), art_explo,    "NASA (Hubble, Apollo 17)"),
     "astro":    ("ASTRONAUTES",       ["Pionniers et héros", "de la conquête spatiale"],       (255, 112, 84),  (222, 226, 238), art_astro,    "NASA (LRO, Apollo 17)"),
     "sky":      ("MERVEILLES DU CIEL", ["Aurores · Éclipses", "Halos · Arcs-en-ciel"],       (130, 240, 190), (120, 200, 190), art_sky,      "U.S. Air Force (aurore)"),
+    "earth":    ("LA TERRE VUE DE L'ESPACE", ["Volcans · Déserts · Océans", "Fleuves · Glaces · Villes"], (110, 200, 255), (110, 175, 215), art_earth,   "NASA / NOAA / GSFC (Suomi NPP)"),
 }
 
 

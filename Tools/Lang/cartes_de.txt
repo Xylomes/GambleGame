@@ -712,3 +712,53 @@ sky:earthshine|Erdschein|Die dunkle Seite der Mondsichel wird von der Erde beleu
 sky:full-moon|Vollmond|Etwa alle 4 Wochen beleuchtet die Sonne die ganze Seite, die wir sehen.
 sky:star-trails|Sternspuren|Ein sehr lange belichtetes Foto: Die Erde dreht sich, und die Sterne werden zu Kreisen.
 sky:meteor|Sternschnuppe|Ein Staubkorn, das in der Luft verglüht, oft nicht größer als ein Sandkorn.
+earth:blue-marble|Blaue Murmel|Unser Zuhause, von einem Satelliten Streifen für Streifen fotografiert.
+earth:earthrise|Erdaufgang|Im Juli 1969 sah die Besatzung von Apollo 11 die Erde hinter dem Mond aufgehen.
+earth:nile-night|Der Nil bei Nacht|Eine Blume aus Licht in der Wüste: Fast alle Ägypter leben nahe am Nil.
+earth:pale-blue-dot|Blassblauer Punkt|Der winzige Punkt im Lichtstrahl sind wir, 1990 von Voyager 1 fotografiert.
+earth:hurricane-isabel|Auge des Hurrikans Isabel|2003 flog die Station über Isabels Auge. In der Mitte ist es fast windstill.
+earth:richat|Auge der Sahara|Man hielt es für einen Asteroidenkrater. Es ist eine vom Wetter abgetragene Felskuppel.
+earth:great-barrier-reef|Großes Barriereriff|Tausende Riffe, von winzigen Tieren gebaut und aus dem All zu sehen.
+earth:sarychev|Vulkan Sarytschew|Was für ein Glück: Die Station flog genau zu Beginn des Ausbruchs darüber!
+earth:everest|Mount Everest|Der höchste Gipfel der Welt wächst noch immer, ein paar Millimeter im Jahr.
+earth:bahamas|Bahamabänke|Das ist kein Gemälde: Strömungen formen den Sand unter glasklarem Wasser.
+earth:betsiboka|Fluss Betsiboka|Rote Erde, vom Regen fortgespült, färbt den ganzen Fluss bis zum Meer.
+earth:manicouagan|Manicouagan-Krater|Ein Asteroid schlug diesen Krater. Das Wasser machte daraus einen ringförmigen See.
+earth:etna|Ausbruch des Ätna|Einer der aktivsten Vulkane der Welt. An diesem Tag zog seine Asche Richtung Afrika.
+earth:lena-delta|Lenadelta|Farben nachträglich gesetzt. In Wahrheit ist das Delta etwa 7 Monate im Jahr gefroren.
+earth:kilimanjaro|Kilimandscharo|Das Dach Afrikas. In einem Jahrhundert verlor er über 80 % seines Eises.
+earth:grand-canyon|Grand Canyon|Der Colorado gräbt ihn seit 5 bis 6 Millionen Jahren.
+earth:uyuni|Salar de Uyuni|Die größte Salzwüste der Welt. Der dunkle Berg ist der Vulkan Tunupa.
+earth:bora-bora|Bora Bora|Ein alter Vulkan, der langsam im Meer versinkt, umgeben von einem Korallenring.
+earth:ucayali|Mäander des Ucayali|Er schlängelt sich durch den Wald und ändert oft sein Bett. Später wird er zum Amazonas.
+earth:venice|Venedig|Eine Stadt auf dem Wasser: Der Canal Grande zeichnet ein S zwischen die Dächer.
+earth:italy-night|Italien bei Nacht|Der Stiefel zeichnet sich von selbst: Viele Städte leuchten entlang der Küsten.
+earth:namib|Nebel der Namib|Hier regnet es fast nie: Die Tiere trinken den Nebel, der vom Ozean kommt.
+earth:baikal|Kreis im Baikalsee|Ein rätselhafter Ring aus dünnem Eis, auf dem tiefsten See der Welt.
+earth:moon-horizon|Mond am Horizont|Zwischen dem Mond und uns eine dünne blaue Schicht: die ganze Luft, die wir atmen.
+earth:okavango|Okavangodelta|Dieser Fluss erreicht nie das Meer: Er versickert in der Kalahari-Wüste.
+earth:karman|Kármánsche Wirbel|Der Wind umströmt Inseln und hinterlässt Wirbel. Die Farben sind nachträglich.
+earth:cleveland|Vulkan Cleveland|Im Mai 2006 sah ein Astronaut ihn rauchen und alarmierte die Forscher.
+earth:dead-sea|Totes Meer|Das tiefste Ufer der Welt. Das Wasser ist so salzig, dass man ohne Schwimmen treibt.
+earth:great-salt-lake|Großer Salzsee|Eine Bahnlinie teilt ihn in zwei. Auf einer Seite färben Mikroben das Wasser rosa.
+earth:iceland|Island|Mitten im Winter ist die Insel ganz weiß. Darunter schlafen rund dreißig Vulkane.
+earth:ireland|Irland|Man nennt sie die Grüne Insel: Der Regen hält sie das ganze Jahr grün.
+earth:greenland-lakes|Grönlands blaue Seen|Im Sommer schmilzt das Eis an der Oberfläche und bildet leuchtend blaue Seen.
+earth:patagonia-glacier|Gletscher in Patagonien|Das Eis fließt wie ein sehr langsamer Fluss und zerbricht im See zu Eisbergen.
+earth:london|London bei Nacht|Such den großen Lichtring um die Stadt: Das ist die Autobahn M25.
+earth:tokyo|Tokio bei Nacht|Eine der größten Städte der Welt. Von hier oben leuchtet sie wie ein Stern.
+earth:new-york|New York bei Nacht|Der Landstreifen, der in den Ozean ragt, ist Long Island.
+earth:sinai|Sinai und Rotes Meer|Zwei Meeresarme umgeben dieses Wüstendreieck zwischen Afrika und Asien.
+earth:sahara-dust|Saharastaub|Der Wind trägt ihn bis nach Amerika, wo er den Amazonas-Regenwald düngt.
+earth:issaouane|Dünen von Issaouane|Ein Meer aus Sand. Diese Dünen brauchten Hunderttausende Jahre, um zu wachsen.
+earth:ship-tracks|Schiffsspuren|Jeder Strich ist eine Wolke, die aus dem Rauch eines Schiffs entstand.
+earth:round-fields|Runde Felder in Arabien|Ein langer Bewässerungsarm dreht sich um einen Brunnen: Jeder Kreis ist ein Feld.
+earth:dubai|Inseln von Dubai|Eine Palme und eine Weltkarte, gezeichnet mit Sand im Meer.
+earth:gibraltar|Straße von Gibraltar|Auf der einen Seite Europa, auf der anderen Afrika: Hier berühren sie sich fast.
+earth:galapagos|Galápagos-Inseln|Ihre einzigartigen Tiere halfen Charles Darwin, die Evolution zu verstehen.
+earth:ounianga|Seen von Ounianga|Seen mitten in der Sahara! Ihr Wasser kommt aus dem Boden, Dünen zerschneiden sie.
+earth:iceberg|Eisberg A-39D|Das Hellblau ist Schmelzwasser, das auf dem Eis steht.
+earth:storm-anvil|Gewitteramboss|Die Wolke steigt so hoch, dass sie sich abflacht, wie an einer unsichtbaren Decke.
+earth:plankton|Planktonblüte|Diese blauen Schleier bestehen aus Algen, die einzeln zu klein zum Sehen sind.
+earth:orbital-sunset|Sonnenuntergang im Orbit|An Bord der Station sieht man 16 Sonnenuntergänge am Tag!
+earth:kamchatka-ice|Eis vor Kamtschatka|Strömungen lassen das Meereis kreisen, wie Milch in einer Tasse Kaffee.

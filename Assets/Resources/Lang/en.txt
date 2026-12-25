@@ -219,6 +219,69 @@ Soucoupe	Saucer
 Poches	Pouches
 Rayons	Rays
 Croissant	Crescent
+Terre entière	Whole Earth
+Volcan	Volcano
+Mer	Sea
+Fleuve	River
+Lac	Lake
+Île	Island
+Désert	Desert
+Glace	Ice
+Ville	City
+Vue depuis	Seen from
+Longueur	Length
+Largeur	Width
+Profondeur	Depth
+Date	Date
+Îles	Islands
+Habitants	Population
+Pluie	Rain
+Navette spatiale	Space shuttle
+Toute la Terre	All of Earth
+Au-dessus de la Lune	Above the Moon
+Au-dessus de la Terre	Above Earth
+Vue des confins	Edge of the solar system
+Égypte	Egypt
+Océan Atlantique	Atlantic Ocean
+Océan Pacifique	Pacific Ocean
+Océan Indien	Indian Ocean
+Atlantique Nord	North Atlantic
+Mauritanie	Mauritania
+Australie	Australia
+Îles Kouriles	Kuril Islands
+Îles Aléoutiennes	Aleutian Islands
+Népal et Chine	Nepal and China
+Tanzanie	Tanzania
+Bolivie	Bolivia
+Polynésie française	French Polynesia
+Pérou	Peru
+Namibie	Namibia
+Botswana	Botswana
+Moyen-Orient	Middle East
+Europe	Europe
+Afrique	Africa
+Groenland	Greenland
+Argentine	Argentina
+Algérie	Algeria
+Arabie saoudite	Saudi Arabia
+Émirats arabes unis	United Arab Emirates
+Espagne et Maroc	Spain and Morocco
+Équateur	Ecuador
+Tchad	Chad
+Géorgie du Sud	South Georgia
+juin 2009	June 2009
+octobre 2002	October 2002
+quelques mètres	a few meters
+Spirales	Spirals
+Traits	Lines
+Juin	June
+Février	February
+mars 2012	March 2012
+environ 9 millions	about 9 million
+environ 37 millions	about 37 million
+environ 20 millions	about 20 million
+1 000 km de la côte	1,000 km from the coast
+moins de 2 mm par an	under 2 mm a year
 Poussière	Dust
 Lunaire	Lunar
 Stellaire	Stellar
@@ -717,6 +780,18 @@ Rideau de lumière	Curtain of Light
 Au début, + PV pour toute son équipe.	At the start, + HP for its whole team.
 Pluie d'étoiles	Rain of Stars
 Au début, + attaque pour toute son équipe.	At the start, + attack for its whole team.
+La Terre vue de l'espace	Earth from Space
+Paysages	Landscapes
+Veilleur de la Terre	Guardian of Earth
+Horizon	Horizon
++1 par autre lieu où tu as une carte	+1 per other place where you have a card
+La Terre tourne	Earth Spins
+À chaque tour, les lieux descendent d'un cran. Celui du bas remonte en haut.	Each turn, the places move down one step. The bottom one goes back to the top.
+La Terre tourne : les lieux descendent d'un cran !	Earth spins: the places move down one step!
+Planète bleue	Blue planet
+Planète vivante	Living Planet
+Nouveau regard	A New View
+Mille lumières	A Thousand Lights
 @star:sun	Sun
 @star:sun#	Every second, it turns 4 million tons of matter into light.
 @planet:mercury	Mercury
@@ -1757,6 +1832,106 @@ Au début, + attaque pour toute son équipe.	At the start, + attack for its whol
 @sky:transit-venus#	The small black dot is Venus. It last crossed the Sun in 2012.
 @sky:milky-way	Milky Way
 @sky:milky-way#	This milky band is our galaxy seen from the inside: billions of stars.
+@earth:bahamas	Bahama Banks
+@earth:bahamas#	This is not a painting: currents sculpt the sand under very clear water.
+@earth:blue-marble	Blue Marble
+@earth:blue-marble#	Our home, seen by a satellite that photographed it strip by strip.
+@earth:bora-bora	Bora Bora
+@earth:bora-bora#	An old volcano slowly sinking into the sea, surrounded by a ring of coral.
+@earth:namib	Namib Fog
+@earth:namib#	It almost never rains here: animals drink the fog that comes from the ocean.
+@earth:baikal	Lake Baikal Circle
+@earth:baikal#	A mysterious ring of thin ice, on the deepest lake in the world.
+@earth:round-fields	Round Fields of Arabia
+@earth:round-fields#	A long sprinkler arm turns around a well: each circle is a field.
+@earth:manicouagan	Manicouagan Crater
+@earth:manicouagan#	An asteroid dug this crater. Water turned it into a ring-shaped lake.
+@earth:orbital-sunset	Sunset in Orbit
+@earth:orbital-sunset#	Aboard the Station, you see 16 sunsets a day!
+@earth:okavango	Okavango Delta
+@earth:okavango#	This river never reaches the sea: it vanishes into the Kalahari Desert.
+@earth:lena-delta	Lena Delta
+@earth:lena-delta#	These colors were added. In reality, this delta is frozen about 7 months a year.
+@earth:gibraltar	Strait of Gibraltar
+@earth:gibraltar#	Europe on one side, Africa on the other: here, they almost touch.
+@earth:issaouane	Issaouane Dunes
+@earth:issaouane#	A sea of sand. These dunes took hundreds of thousands of years to grow.
+@earth:storm-anvil	Storm Anvil
+@earth:storm-anvil#	The cloud rises so high that it flattens, as if against an invisible ceiling.
+@earth:etna	Etna Erupting
+@earth:etna#	One of the most active volcanoes in the world. That day, its ash drifted toward Africa.
+@earth:everest	Everest
+@earth:everest#	The highest peak in the world is still growing, by a few millimeters a year.
+@earth:betsiboka	Betsiboka River
+@earth:betsiboka#	Red soil washed away by the rain colors the whole river, all the way to the sea.
+@earth:kamchatka-ice	Kamchatka Ice
+@earth:kamchatka-ice#	Currents swirl the sea ice around, like milk in a cup of coffee.
+@earth:patagonia-glacier	Patagonian Glacier
+@earth:patagonia-glacier#	The ice flows like a very slow river, then breaks into icebergs in the lake.
+@earth:grand-canyon	Grand Canyon
+@earth:grand-canyon#	The Colorado River has been carving it for 5 to 6 million years.
+@earth:great-salt-lake	Great Salt Lake
+@earth:great-salt-lake#	A railroad cuts it in two. On one side, microbes turn the water pink.
+@earth:great-barrier-reef	Great Barrier Reef
+@earth:great-barrier-reef#	Thousands of reefs built by tiny animals, and visible from space.
+@earth:iceberg	Iceberg A-39D
+@earth:iceberg#	The light blue is meltwater resting on top of the ice.
+@earth:dubai	Dubai Islands
+@earth:dubai#	A palm tree and a world map, drawn with sand placed in the sea.
+@earth:galapagos	Galápagos Islands
+@earth:galapagos#	Their unique animals helped Charles Darwin understand evolution.
+@earth:ireland	Ireland
+@earth:ireland#	It is called the Emerald Isle: the rain keeps it green all year round.
+@earth:iceland	Iceland
+@earth:iceland#	In midwinter, the island is all white. About thirty volcanoes sleep beneath.
+@earth:italy-night	Italy at Night
+@earth:italy-night#	The boot draws itself: many cities shine along the coasts.
+@earth:kilimanjaro	Kilimanjaro
+@earth:kilimanjaro#	The roof of Africa. It has lost over 80% of its ice in a century.
+@earth:greenland-lakes	Greenland's Blue Lakes
+@earth:greenland-lakes#	In summer, the ice melts on top and forms bright blue lakes.
+@earth:ounianga	Lakes of Ounianga
+@earth:ounianga#	Lakes in the middle of the Sahara! Their water comes from underground; dunes slice them.
+@earth:earthrise	Earthrise
+@earth:earthrise#	In July 1969, the Apollo 11 crew saw Earth rise behind the Moon.
+@earth:london	London at Night
+@earth:london#	Look for the big ring of light around the city: it is the M25 motorway.
+@earth:moon-horizon	Moon on the Horizon
+@earth:moon-horizon#	Between the Moon and us, a thin blue layer: that is all the air we breathe.
+@earth:ucayali	Ucayali Meanders
+@earth:ucayali#	It winds through the forest and often changes course. Farther on, it becomes the Amazon.
+@earth:dead-sea	Dead Sea
+@earth:dead-sea#	The lowest shore in the world. The water is so salty that you float without swimming.
+@earth:new-york	New York at Night
+@earth:new-york#	The strip of land reaching out into the ocean is Long Island.
+@earth:nile-night	The Nile at Night
+@earth:nile-night#	A flower of light in the desert: nearly all Egyptians live near the Nile.
+@earth:plankton	Plankton Bloom
+@earth:plankton#	These blue swirls are made of algae too small to be seen one by one.
+@earth:pale-blue-dot	Pale Blue Dot
+@earth:pale-blue-dot#	That tiny dot in the ray of light is us, photographed by Voyager 1 in 1990.
+@earth:sahara-dust	Sahara Dust
+@earth:sahara-dust#	The wind carries it all the way to America, where it feeds the Amazon rainforest.
+@earth:uyuni	Uyuni Salt Flat
+@earth:uyuni#	The largest salt flat in the world. The dark mountain is the Tunupa volcano.
+@earth:ship-tracks	Ship Tracks
+@earth:ship-tracks#	Each line is a cloud born from a ship's smoke.
+@earth:sinai	Sinai and Red Sea
+@earth:sinai#	Two arms of the sea surround this desert triangle, between Africa and Asia.
+@earth:tokyo	Tokyo at Night
+@earth:tokyo#	One of the largest cities in the world. From up here, it shines like a star.
+@earth:karman	Kármán Vortices
+@earth:karman#	Wind flows around islands and leaves swirls behind. The colors were added.
+@earth:venice	Venice
+@earth:venice#	A city built on water: the Grand Canal draws an S among the rooftops.
+@earth:cleveland	Cleveland Volcano
+@earth:cleveland#	In May 2006, an astronaut saw it smoking and alerted the scientists.
+@earth:sarychev	Sarychev Volcano
+@earth:sarychev#	What luck: the Station was passing right overhead as the eruption began!
+@earth:hurricane-isabel	Eye of Hurricane Isabel
+@earth:hurricane-isabel#	In 2003, the Station flew over Isabel's eye. At the center, the wind is almost calm.
+@earth:richat	Eye of the Sahara
+@earth:richat#	People thought it was an asteroid crater. It is a dome of rock worn down by time.
 1 392 700 km	1,392,700 km
 5 500 °C	5,500 °C
 4,6 milliards d'années	4.6 billion years
@@ -2872,3 +3047,40 @@ environ 357 000 km	about 357,000 km
 2032	2032
 2117	2117
 environ 100 000 a.-l.	about 100,000 ly
+Bahamas	Bahamas
+environ 30 km²	about 30 km²
+plus de 50 millions d'années	over 50 million years
+4,4 km	4.4 km
+environ 1 km	about 1 km
+environ 214 millions d'années	about 214 million years
+environ 90 min	about 90 min
+jusqu'à 15 000 km²	up to 15,000 km²
+environ 30 000 km²	about 30,000 km²
+environ 14 km	about 14 km
+environ 38 000 km²	about 38,000 km²
+environ 15 km	about 15 km
+8 849 m	8,849 m
+Madagascar	Madagascar
+environ 525 km	about 525 km
+environ 1 600 m	about 1,600 m
+environ 120 km	about 120 km
+environ 2 300 km	about 2,300 km
+11 km	11 km
+environ 300	about 300
+environ 84 000 km²	about 84,000 km²
+103 000 km²	103,000 km²
+environ 1 200 km	about 1,200 km
+5 895 m	5,895 m
+Apollo 11	Apollo 11
+environ 1 800 km	about 1,800 km
+environ -430 m	about -430 m
+environ 6 650 km	about 6,650 km
+Voyager 1	Voyager 1
+6 milliards de km	6 billion km
+plus de 5 000 km	over 5,000 km
+environ 10 000 km²	about 10,000 km²
+environ 60 000 km²	about 60,000 km²
+plus de 100	over 100
+Alaska	Alaska
+1 730 m	1,730 m
+jusqu'à 270 km/h	up to 270 km/h

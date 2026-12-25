@@ -21502,6 +21502,1556 @@
    "license": "CC BY 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:ESO-VLT-Laser-phot-33a-07.jpg",
    "ratio": 1.5059
+  },
+  {
+   "key": "earth:bahamas",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Bancs des Bahamas",
+   "family": "Mer",
+   "rarity": "Stellaire",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Ce n'est pas un tableau : les courants sculptent le sable sous une eau très claire.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Bahamas"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Profondeur",
+     "value": "quelques mètres"
+    }
+   ],
+   "photo": "earth_bahamas",
+   "credit": "NASA / Scott Kelly",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss046e009103",
+   "ratio": 1.5041
+  },
+  {
+   "key": "earth:blue-marble",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Bille bleue",
+   "family": "Terre entière",
+   "rarity": "Supernova",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Notre maison, vue par un satellite qui l'a photographiée bande par bande.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Toute la Terre"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Satellite"
+    },
+    {
+     "label": "Diamètre",
+     "value": "12 742 km"
+    }
+   ],
+   "photo": "earth_blue-marble",
+   "credit": "NASA / NOAA / GSFC (Suomi NPP)",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001788",
+   "ratio": 1.0
+  },
+  {
+   "key": "earth:bora-bora",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Bora-Bora",
+   "family": "Île",
+   "rarity": "Lunaire",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Un vieux volcan qui s'enfonce doucement dans la mer, entouré d'un anneau de corail.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Polynésie française"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Surface",
+     "value": "environ 30 km²"
+    }
+   ],
+   "photo": "earth_bora-bora",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss061e025964",
+   "ratio": 1.5006
+  },
+  {
+   "key": "earth:namib",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Brouillard du Namib",
+   "family": "Désert",
+   "rarity": "Lunaire",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Il n'y pleut presque jamais : les animaux boivent le brouillard venu de l'océan.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Namibie"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Navette spatiale"
+    },
+    {
+     "label": "Âge",
+     "value": "plus de 50 millions d'années"
+    }
+   ],
+   "photo": "earth_namib",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/s44-79-046",
+   "ratio": 1.0103
+  },
+  {
+   "key": "earth:baikal",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Cercle du lac Baïkal",
+   "family": "Lac",
+   "rarity": "Lunaire",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Un anneau mystérieux de glace fine, sur le lac le plus profond du monde.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Russie"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Diamètre",
+     "value": "4,4 km"
+    }
+   ],
+   "photo": "earth_baikal",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss019e010556",
+   "ratio": 1.5059
+  },
+  {
+   "key": "earth:round-fields",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Champs ronds d'Arabie",
+   "family": "Désert",
+   "rarity": "Poussière",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Un long bras d'arrosage tourne autour d'un puits : chaque rond est un champ.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Arabie saoudite"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Navette spatiale"
+    },
+    {
+     "label": "Diamètre",
+     "value": "environ 1 km"
+    }
+   ],
+   "photo": "earth_round-fields",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/s32-96-032",
+   "ratio": 1.0
+  },
+  {
+   "key": "earth:manicouagan",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Cratère Manicouagan",
+   "family": "Lac",
+   "rarity": "Stellaire",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Un astéroïde a creusé ce cratère. L'eau en a fait un lac en forme d'anneau.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Canada"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Navette spatiale"
+    },
+    {
+     "label": "Âge",
+     "value": "environ 214 millions d'années"
+    }
+   ],
+   "photo": "earth_manicouagan",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/STS099-749-063",
+   "ratio": 1.0151
+  },
+  {
+   "key": "earth:orbital-sunset",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Crépuscule en orbite",
+   "family": "Lueur du ciel",
+   "rarity": "Poussière",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "À bord de la Station, on voit 16 couchers de soleil par jour !",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Océan Indien"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Cycle",
+     "value": "environ 90 min"
+    }
+   ],
+   "photo": "earth_orbital-sunset",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss023e057948",
+   "ratio": 1.5059
+  },
+  {
+   "key": "earth:okavango",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Delta de l'Okavango",
+   "family": "Fleuve",
+   "rarity": "Lunaire",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Ce fleuve n'arrive jamais à la mer : il se perd dans le désert du Kalahari.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Botswana"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Surface",
+     "value": "jusqu'à 15 000 km²"
+    }
+   ],
+   "photo": "earth_okavango",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss073e0604445",
+   "ratio": 1.7803
+  },
+  {
+   "key": "earth:lena-delta",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Delta de la Léna",
+   "family": "Fleuve",
+   "rarity": "Stellaire",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Ces couleurs sont ajoutées. En vrai, ce delta est gelé environ 7 mois par an.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Russie"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Satellite"
+    },
+    {
+     "label": "Surface",
+     "value": "environ 30 000 km²"
+    }
+   ],
+   "photo": "earth_lena-delta",
+   "credit": "NASA / GSFC / USGS (Landsat 7)",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002160",
+   "ratio": 1.0
+  },
+  {
+   "key": "earth:gibraltar",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Détroit de Gibraltar",
+   "family": "Mer",
+   "rarity": "Poussière",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "D'un côté l'Europe, de l'autre l'Afrique : ici, elles se touchent presque.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Espagne et Maroc"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Largeur",
+     "value": "environ 14 km"
+    }
+   ],
+   "photo": "earth_gibraltar",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss071e414110",
+   "ratio": 1.5006
+  },
+  {
+   "key": "earth:issaouane",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Dunes d'Issaouane",
+   "family": "Désert",
+   "rarity": "Poussière",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Une mer de sable. Ces dunes ont mis des centaines de milliers d'années à grandir.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Algérie"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Surface",
+     "value": "environ 38 000 km²"
+    }
+   ],
+   "photo": "earth_issaouane",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss013e65526",
+   "ratio": 1.513
+  },
+  {
+   "key": "earth:storm-anvil",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Enclume d'orage",
+   "family": "Orage",
+   "rarity": "Poussière",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Le nuage monte si haut qu'il s'aplatit, comme contre un plafond invisible.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Afrique"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Altitude",
+     "value": "environ 15 km"
+    }
+   ],
+   "photo": "earth_storm-anvil",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss016e027426",
+   "ratio": 1.5112
+  },
+  {
+   "key": "earth:etna",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Etna en éruption",
+   "family": "Volcan",
+   "rarity": "Stellaire",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Un des volcans les plus actifs du monde. Ce jour-là, ses cendres filaient vers l'Afrique.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Italie"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Date",
+     "value": "octobre 2002"
+    }
+   ],
+   "photo": "earth_etna",
+   "credit": "NASA / MSFC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/0203323",
+   "ratio": 1.5148
+  },
+  {
+   "key": "earth:everest",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Everest",
+   "family": "Montagne",
+   "rarity": "Stellaire",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Le plus haut sommet du monde grandit encore, de quelques millimètres par an.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Népal et Chine"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Altitude",
+     "value": "8 849 m"
+    }
+   ],
+   "photo": "earth_everest",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss008e13304",
+   "ratio": 1.5112
+  },
+  {
+   "key": "earth:betsiboka",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Fleuve Betsiboka",
+   "family": "Fleuve",
+   "rarity": "Stellaire",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "La terre rouge arrachée par la pluie colore tout le fleuve, jusqu'à la mer.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Madagascar"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Longueur",
+     "value": "environ 525 km"
+    }
+   ],
+   "photo": "earth_betsiboka",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss010e19333",
+   "ratio": 1.5112
+  },
+  {
+   "key": "earth:kamchatka-ice",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Glace du Kamtchatka",
+   "family": "Glace",
+   "rarity": "Poussière",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Les courants font tourner la glace de mer, comme du lait dans une tasse de café.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Russie"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Date",
+     "value": "mars 2012"
+    }
+   ],
+   "photo": "earth_kamchatka-ice",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss030e162344",
+   "ratio": 1.5059
+  },
+  {
+   "key": "earth:patagonia-glacier",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Glacier de Patagonie",
+   "family": "Glace",
+   "rarity": "Poussière",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "La glace coule comme un fleuve très lent, puis se casse en icebergs dans le lac.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Argentine"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Mois",
+     "value": "Février"
+    }
+   ],
+   "photo": "earth_patagonia-glacier",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss010e18306",
+   "ratio": 1.5112
+  },
+  {
+   "key": "earth:grand-canyon",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Grand Canyon",
+   "family": "Montagne",
+   "rarity": "Lunaire",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Le fleuve Colorado le creuse depuis 5 ou 6 millions d'années.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "États-Unis"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Profondeur",
+     "value": "environ 1 600 m"
+    }
+   ],
+   "photo": "earth_grand-canyon",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss074e0208838",
+   "ratio": 1.5006
+  },
+  {
+   "key": "earth:great-salt-lake",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Grand Lac Salé",
+   "family": "Lac",
+   "rarity": "Poussière",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Une voie ferrée le coupe en deux. D'un côté, des microbes colorent l'eau en rose.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "États-Unis"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Longueur",
+     "value": "environ 120 km"
+    }
+   ],
+   "photo": "earth_great-salt-lake",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss015e17052",
+   "ratio": 1.513
+  },
+  {
+   "key": "earth:great-barrier-reef",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Grande Barrière de corail",
+   "family": "Mer",
+   "rarity": "Nébuleuse",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Des milliers de récifs bâtis par de minuscules animaux, et visibles depuis l'espace.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Australie"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Navette spatiale"
+    },
+    {
+     "label": "Longueur",
+     "value": "environ 2 300 km"
+    }
+   ],
+   "photo": "earth_great-barrier-reef",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/sts111-368-036",
+   "ratio": 1.5023
+  },
+  {
+   "key": "earth:iceberg",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Iceberg A-39D",
+   "family": "Glace",
+   "rarity": "Poussière",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Le bleu clair, c'est de l'eau de fonte posée sur la glace.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Géorgie du Sud"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Longueur",
+     "value": "11 km"
+    }
+   ],
+   "photo": "earth_iceberg",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss008e12555",
+   "ratio": 1.5112
+  },
+  {
+   "key": "earth:dubai",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Îles de Dubaï",
+   "family": "Ville",
+   "rarity": "Poussière",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Un palmier et une carte du monde, dessinés avec du sable posé dans la mer.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Émirats arabes unis"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Îles",
+     "value": "environ 300"
+    }
+   ],
+   "photo": "earth_dubai",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss022e024940",
+   "ratio": 1.5094
+  },
+  {
+   "key": "earth:galapagos",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Îles Galápagos",
+   "family": "Île",
+   "rarity": "Poussière",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Leurs animaux uniques ont aidé Charles Darwin à comprendre l'évolution.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Équateur"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Satellite"
+    },
+    {
+     "label": "Distance",
+     "value": "1 000 km de la côte"
+    }
+   ],
+   "photo": "earth_galapagos",
+   "credit": "NASA / GSFC / LaRC / JPL, MISR Team",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/PIA03435",
+   "ratio": 1.2351
+  },
+  {
+   "key": "earth:ireland",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Irlande",
+   "family": "Île",
+   "rarity": "Poussière",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "On l'appelle l'île d'émeraude : la pluie la garde verte toute l'année.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Europe"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Satellite"
+    },
+    {
+     "label": "Surface",
+     "value": "environ 84 000 km²"
+    }
+   ],
+   "photo": "earth_ireland",
+   "credit": "NASA / GSFC / Jeff Schmaltz (MODIS)",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002135",
+   "ratio": 0.7273
+  },
+  {
+   "key": "earth:iceland",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Islande",
+   "family": "Île",
+   "rarity": "Poussière",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "En plein hiver, l'île est toute blanche. Dessous dorment une trentaine de volcans.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Atlantique Nord"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Satellite"
+    },
+    {
+     "label": "Surface",
+     "value": "103 000 km²"
+    }
+   ],
+   "photo": "earth_iceland",
+   "credit": "NASA / GSFC / Jeff Schmaltz (MODIS)",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000775",
+   "ratio": 1.3333
+  },
+  {
+   "key": "earth:italy-night",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Italie la nuit",
+   "family": "Ville",
+   "rarity": "Lunaire",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "La botte se dessine toute seule : beaucoup de villes brillent le long des côtes.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Italie"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Longueur",
+     "value": "environ 1 200 km"
+    }
+   ],
+   "photo": "earth_italy-night",
+   "credit": "NASA / Reid Wiseman",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss040e080967",
+   "ratio": 1.5041
+  },
+  {
+   "key": "earth:kilimanjaro",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Kilimandjaro",
+   "family": "Volcan",
+   "rarity": "Lunaire",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Le toit de l'Afrique. Il a perdu plus de 80 % de ses glaces en un siècle.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Tanzanie"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Altitude",
+     "value": "5 895 m"
+    }
+   ],
+   "photo": "earth_kilimanjaro",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss014e18950",
+   "ratio": 1.5112
+  },
+  {
+   "key": "earth:greenland-lakes",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Lacs bleus du Groenland",
+   "family": "Glace",
+   "rarity": "Poussière",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "En été, la glace fond en surface et forme des lacs d'un bleu éclatant.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Groenland"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Satellite"
+    },
+    {
+     "label": "Mois",
+     "value": "Juin"
+    }
+   ],
+   "photo": "earth_greenland-lakes",
+   "credit": "NASA Earth Observatory / Jesse Allen",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000112",
+   "ratio": 1.5006
+  },
+  {
+   "key": "earth:ounianga",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Lacs d'Ounianga",
+   "family": "Lac",
+   "rarity": "Poussière",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Des lacs en plein Sahara ! Leur eau vient du sous-sol, et les dunes les découpent.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Tchad"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Pluie",
+     "value": "moins de 2 mm par an"
+    }
+   ],
+   "photo": "earth_ounianga",
+   "credit": "NASA / Jeffrey Williams",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss021e026475",
+   "ratio": 1.5094
+  },
+  {
+   "key": "earth:earthrise",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Lever de Terre",
+   "family": "Terre entière",
+   "rarity": "Supernova",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "En juillet 1969, l'équipage d'Apollo 11 voit la Terre se lever derrière la Lune.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Au-dessus de la Lune"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Apollo 11"
+    },
+    {
+     "label": "Distance",
+     "value": "384 400 km"
+    }
+   ],
+   "photo": "earth_earthrise",
+   "credit": "NASA (Apollo 11)",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/as11-44-6552",
+   "ratio": 1.0
+  },
+  {
+   "key": "earth:london",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Londres la nuit",
+   "family": "Ville",
+   "rarity": "Poussière",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Cherche le grand anneau de lumière autour de la ville : c'est l'autoroute M25.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Royaume-Uni"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Habitants",
+     "value": "environ 9 millions"
+    }
+   ],
+   "photo": "earth_london",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss006e22939",
+   "ratio": 1.513
+  },
+  {
+   "key": "earth:moon-horizon",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Lune sur l'horizon",
+   "family": "Lueur du ciel",
+   "rarity": "Lunaire",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Entre la Lune et nous, une fine couche bleue : c'est tout l'air que nous respirons.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Au-dessus de la Terre"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Distance",
+     "value": "384 400 km"
+    }
+   ],
+   "photo": "earth_moon-horizon",
+   "credit": "NASA / Ron Garan",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss028e020073",
+   "ratio": 1.5041
+  },
+  {
+   "key": "earth:ucayali",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Méandres de l'Ucayali",
+   "family": "Fleuve",
+   "rarity": "Lunaire",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Il serpente dans la forêt et change souvent de lit. Plus loin, il devient l'Amazone.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Pérou"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Longueur",
+     "value": "environ 1 800 km"
+    }
+   ],
+   "photo": "earth_ucayali",
+   "credit": "NASA / Jessica Meir",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss074e0492148",
+   "ratio": 1.5006
+  },
+  {
+   "key": "earth:dead-sea",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Mer Morte",
+   "family": "Lac",
+   "rarity": "Poussière",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Le rivage le plus bas du monde. L'eau est si salée qu'on y flotte sans nager.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Moyen-Orient"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Altitude",
+     "value": "environ -430 m"
+    }
+   ],
+   "photo": "earth_dead-sea",
+   "credit": "NASA / Drew Morgan",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss062e078990",
+   "ratio": 1.5006
+  },
+  {
+   "key": "earth:new-york",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "New York la nuit",
+   "family": "Ville",
+   "rarity": "Poussière",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "La bande de terre qui s'avance dans l'océan, c'est Long Island.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "États-Unis"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Habitants",
+     "value": "environ 20 millions"
+    }
+   ],
+   "photo": "earth_new-york",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss037e001802",
+   "ratio": 1.5041
+  },
+  {
+   "key": "earth:nile-night",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Nil la nuit",
+   "family": "Ville",
+   "rarity": "Supernova",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Une fleur de lumière dans le désert : presque tous les Égyptiens vivent près du Nil.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Égypte"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Longueur",
+     "value": "environ 6 650 km"
+    }
+   ],
+   "photo": "earth_nile-night",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss030e112823",
+   "ratio": 0.9922
+  },
+  {
+   "key": "earth:plankton",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Nuage de plancton",
+   "family": "Mer",
+   "rarity": "Poussière",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Ces volutes bleues sont faites d'algues trop petites pour être vues une par une.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Atlantique Nord"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Satellite"
+    },
+    {
+     "label": "Mois",
+     "value": "Août"
+    }
+   ],
+   "photo": "earth_plankton",
+   "credit": "NASA / GSFC / Jeff Schmaltz (MODIS)",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001997",
+   "ratio": 1.3333
+  },
+  {
+   "key": "earth:pale-blue-dot",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Point bleu pâle",
+   "family": "Terre entière",
+   "rarity": "Nébuleuse",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Ce petit point dans le rayon de lumière, c'est nous, photographiés par Voyager 1 en 1990.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Vue des confins"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Voyager 1"
+    },
+    {
+     "label": "Distance",
+     "value": "6 milliards de km"
+    }
+   ],
+   "photo": "earth_pale-blue-dot",
+   "credit": "NASA / JPL-Caltech",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/PIA23645",
+   "ratio": 0.7171
+  },
+  {
+   "key": "earth:sahara-dust",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Poussière du Sahara",
+   "family": "Désert",
+   "rarity": "Poussière",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Le vent l'emporte jusqu'en Amérique, où elle nourrit la forêt amazonienne.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Océan Atlantique"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Satellite"
+    },
+    {
+     "label": "Distance",
+     "value": "plus de 5 000 km"
+    }
+   ],
+   "photo": "earth_sahara-dust",
+   "credit": "NASA Earth Observatory",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001041",
+   "ratio": 1.1439
+  },
+  {
+   "key": "earth:uyuni",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Salar d'Uyuni",
+   "family": "Désert",
+   "rarity": "Lunaire",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Le plus grand désert de sel du monde. La montagne sombre est le volcan Tunupa.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Bolivie"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Surface",
+     "value": "environ 10 000 km²"
+    }
+   ],
+   "photo": "earth_uyuni",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss012e06456",
+   "ratio": 1.5112
+  },
+  {
+   "key": "earth:ship-tracks",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Sillages de bateaux",
+   "family": "Nuage",
+   "rarity": "Poussière",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Chaque trait est un nuage né de la fumée d'un navire.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Océan Pacifique"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Satellite"
+    },
+    {
+     "label": "Forme",
+     "value": "Traits"
+    }
+   ],
+   "photo": "earth_ship-tracks",
+   "credit": "NASA / GSFC / Jeff Schmaltz (MODIS)",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002045",
+   "ratio": 1.2864
+  },
+  {
+   "key": "earth:sinai",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Sinaï et mer Rouge",
+   "family": "Désert",
+   "rarity": "Poussière",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Deux bras de mer entourent ce triangle de désert, entre l'Afrique et l'Asie.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Égypte"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Navette spatiale"
+    },
+    {
+     "label": "Surface",
+     "value": "environ 60 000 km²"
+    }
+   ],
+   "photo": "earth_sinai",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/41g-120-180",
+   "ratio": 1.2144
+  },
+  {
+   "key": "earth:tokyo",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Tokyo la nuit",
+   "family": "Ville",
+   "rarity": "Poussière",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Une des plus grandes villes du monde. Vue d'ici, elle brille comme une étoile.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Japon"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Habitants",
+     "value": "environ 37 millions"
+    }
+   ],
+   "photo": "earth_tokyo",
+   "credit": "NASA / Karen Nyberg",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss036e030793",
+   "ratio": 1.5041
+  },
+  {
+   "key": "earth:karman",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Tourbillons de Kármán",
+   "family": "Nuage",
+   "rarity": "Lunaire",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Le vent contourne des îles et laisse des tourbillons. Les couleurs sont ajoutées.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Îles Aléoutiennes"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Satellite"
+    },
+    {
+     "label": "Forme",
+     "value": "Spirales"
+    }
+   ],
+   "photo": "earth_karman",
+   "credit": "NASA / GSFC / USGS (Landsat 7)",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002143",
+   "ratio": 0.9992
+  },
+  {
+   "key": "earth:venice",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Venise",
+   "family": "Ville",
+   "rarity": "Lunaire",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Une ville bâtie sur l'eau : le Grand Canal dessine un S au milieu des toits.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Italie"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Îles",
+     "value": "plus de 100"
+    }
+   ],
+   "photo": "earth_venice",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss014e17346",
+   "ratio": 1.513
+  },
+  {
+   "key": "earth:cleveland",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Volcan Cleveland",
+   "family": "Volcan",
+   "rarity": "Poussière",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "En mai 2006, un astronaute le voit fumer et prévient les scientifiques.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Alaska"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Altitude",
+     "value": "1 730 m"
+    }
+   ],
+   "photo": "earth_cleveland",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss013e24184",
+   "ratio": 1.513
+  },
+  {
+   "key": "earth:sarychev",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Volcan Sarytchev",
+   "family": "Volcan",
+   "rarity": "Stellaire",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "Quel coup de chance : la Station passait juste au-dessus au début de l'éruption !",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Îles Kouriles"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Date",
+     "value": "juin 2009"
+    }
+   ],
+   "photo": "earth_sarychev",
+   "credit": "NASA / Mike Barratt",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss020e009048",
+   "ratio": 1.5094
+  },
+  {
+   "key": "earth:hurricane-isabel",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Œil de l'ouragan Isabel",
+   "family": "Orage",
+   "rarity": "Nébuleuse",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "En 2003, la Station survole l'œil d'Isabel. Au centre, le vent est presque calme.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Océan Atlantique"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Vents",
+     "value": "jusqu'à 270 km/h"
+    }
+   ],
+   "photo": "earth_hurricane-isabel",
+   "credit": "NASA / JSC",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss007e14883",
+   "ratio": 1.1044
+  },
+  {
+   "key": "earth:richat",
+   "set": "LA TERRE VUE DE L'ESPACE",
+   "name": "Œil du Sahara",
+   "family": "Désert",
+   "rarity": "Nébuleuse",
+   "visual": "Ocean",
+   "c1": "5FC4F0",
+   "c2": "17406E",
+   "size": 0.7,
+   "flavor": "On croyait à un cratère d'astéroïde. C'est un dôme de roche usé par le temps.",
+   "stats": [
+    {
+     "label": "Où",
+     "value": "Mauritanie"
+    },
+    {
+     "label": "Vue depuis",
+     "value": "Station spatiale"
+    },
+    {
+     "label": "Diamètre",
+     "value": "environ 40 km"
+    }
+   ],
+   "photo": "earth_richat",
+   "credit": "NASA / Luke Delaney",
+   "license": "Public domain",
+   "source": "https://images.nasa.gov/details/iss075e0274930",
+   "ratio": 1.3793
   }
  ]
 }

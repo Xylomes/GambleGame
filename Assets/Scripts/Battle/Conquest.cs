@@ -12,10 +12,10 @@ public class ConquestPlace
 }
 
 // Pouvoir d'une carte, selon son type : même numéro que CardDatabase.Kinds
-public enum ConquestPower { None, Gravity, Orbit, Expansion, Cradle, Cluster, Probe, Mission, Guide, Light, Flash }
+public enum ConquestPower { None, Gravity, Orbit, Expansion, Cradle, Cluster, Probe, Mission, Guide, Light, Flash, Horizon }
 
 // Règle spéciale d'un boss de la carte du ciel (voir ConquestFoes.RuleOf). Elle vaut pour les deux camps, sauf Nursery, Fog et Oracle, qui aident le boss.
-public enum ConquestRule { None, Double, Night, Nova, Collision, Nursery, Fog, Oracle, Weightless, Storm }
+public enum ConquestRule { None, Double, Night, Nova, Collision, Nursery, Fog, Oracle, Weightless, Storm, Spin }
 
 // Une carte pendant une partie de Conquête
 public class ConquestCard
@@ -60,22 +60,23 @@ public class Conquest
     // Noms et textes des pouvoirs, dans l'ordre de ConquestPower (en français : à traduire à l'affichage)
     // Réglés par simulation (menu Supernova TCG > Équilibre du nouveau combat) : à 3, déplacer ses comètes à chaque tour gagnerait 82 % des parties
     public const int MissionBonus = 3, OrbitBonus = 2, CradleDiscount = 1, CradleBonus = 2, ProbeBonus = 1, FlashBonus = 4;
-    public static readonly string[] PowerNames = { "", "Gravité", "Orbite", "Expansion", "Berceau", "Groupe", "Sonde", "Mission", "Guide", "Lumière", "Éphémère" };
+    public static readonly string[] PowerNames = { "", "Gravité", "Orbite", "Expansion", "Berceau", "Groupe", "Sonde", "Mission", "Guide", "Lumière", "Éphémère", "Horizon" };
     public static readonly string[] PowerTexts =
     {
         "", "-1 à chaque carte adverse ici", "Peut changer de lieu à chaque tour : +2 par voyage", "+1 à chaque tour", "Ta prochaine carte coûte 1 de moins et gagne +2", "+1 par autre carte à toi ici",
         "+1 aux cartes de ta main, et 1 carte de plus", "+3 si tu perds ici quand tu la poses", "+1 sur les 2 autres lieux", "+1 à tes autres cartes ici", "+4 au tour où tu la poses, puis 1 de moins à chaque tour",
+        "+1 par autre lieu où tu as une carte",
     };
 
     // Règles des boss, dans l'ordre de ConquestRule
     public const int EventTurn = 3;   // Supernova et Collision : à la fin de ce tour
-    public static readonly string[] RuleNames = { "", "Terrain connu", "Nuit noire", "Supernova", "Collision", "Pouponnière", "Brouillard", "Il voit tout", "Apesanteur", "Tempête solaire" };
+    public static readonly string[] RuleNames = { "", "Terrain connu", "Nuit noire", "Supernova", "Collision", "Pouponnière", "Brouillard", "Il voit tout", "Apesanteur", "Tempête solaire", "La Terre tourne" };
     public static readonly string[] RuleTexts =
     {
         "", "Les bonus des lieux sont doublés.", "Un seul lieu est visible au début, puis un de plus à chaque tour.", "À la fin du tour 3, le lieu du milieu explose avec ses cartes.",
         "Au tour 4, les cartes du haut et du bas échangent leur place.", "Le boss reçoit une petite carte gratuite à chaque tour.", "Les cartes du boss restent cachées jusqu'au dernier tour.",
         "Le boss voit tes cartes avant de poser les siennes.", "Toutes les cartes peuvent changer de lieu, une fois par tour.",
-        "Au dernier tour, les bonus des lieux s'éteignent.",
+        "Au dernier tour, les bonus des lieux s'éteignent.", "À chaque tour, les lieux descendent d'un cran. Celui du bas remonte en haut.",
     };
 
     public static readonly ConquestPlace[] AllPlaces =
@@ -88,6 +89,7 @@ public class Conquest
         new ConquestPlace { name = "Ciel étoilé", hint = "Constellations et étoiles", photo = "messier:m45", kinds = new[] { 8, 9 } },
         new ConquestPlace { name = "Disque de poussière", hint = "Cartes Poussière et Lunaire", photo = "star:fomalhaut", bonus = 2 },
         new ConquestPlace { name = "Nuit polaire", hint = "Phénomènes", photo = "sky:aurora", kinds = new[] { 10 } },
+        new ConquestPlace { name = "Planète bleue", hint = "Paysages", photo = "earth:blue-marble", kinds = new[] { 11 } },
     };
 
     public readonly ConquestPlace[] places = new ConquestPlace[Places];
@@ -152,9 +154,10 @@ public class Conquest
 
     public List<ConquestCard> Cards(int side, int place) => board[side, place];
     public bool Visible(int place) => rule != ConquestRule.Night || turn > place;   // Nuit noire : le bonus d'un lieu ne compte (et ne se voit) que quand il apparaît
-    bool planning;   // Tempête solaire : l'ordinateur choisit en pensant déjà au dernier tour
-    public int BonusAt(int place) => !Visible(place) || rule == ConquestRule.Storm && (planning || turn >= Turns) ? 0 : places[place].bonus * (rule == ConquestRule.Double ? 2 : 1);
-    public int Bonus(ConquestCard c, int place) => places[place].Likes(c.card.card) ? BonusAt(place) : 0;
+    bool planning;   // Tempête solaire et La Terre tourne : l'ordinateur choisit en pensant déjà au dernier tour
+    ConquestPlace PlaceAt(int place) => places[planning && rule == ConquestRule.Spin ? (place + (Places - 1) * (Turns - turn)) % Places : place];
+    public int BonusAt(int place) => !Visible(place) || rule == ConquestRule.Storm && (planning || turn >= Turns) ? 0 : PlaceAt(place).bonus * (rule == ConquestRule.Double ? 2 : 1);
+    public int Bonus(ConquestCard c, int place) => PlaceAt(place).Likes(c.card.card) ? BonusAt(place) : 0;
     // Brouillard : le joueur ne voit pas les cartes du boss avant le dernier tour
     public bool Foggy => rule == ConquestRule.Fog && turn < Turns;
     public bool Hidden(ConquestCard c) => Foggy && c.side == 1;
@@ -167,6 +170,8 @@ public class Conquest
         int n = c.Power + Bonus(c, c.place);
         if (c.Kind == ConquestPower.Expansion) n += turn - c.turn;
         if (c.Kind == ConquestPower.Flash) n += FlashLeft(c);
+        if (c.Kind == ConquestPower.Horizon)
+            for (int p = 0; p < Places; p++) if (p != c.place) foreach (var o in board[c.side, p]) if (hide == null || !hide(o)) { n++; break; }
         foreach (var o in board[c.side, c.place])
         {
             if (o == c || hide != null && hide(o)) continue;
@@ -368,6 +373,7 @@ public class Conquest
         }
         log[0].Clear(); log[1].Clear();
         if (last) { over = true; return; }
+        if (rule == ConquestRule.Spin) (places[0], places[1], places[2]) = (places[2], places[0], places[1]);   // ce qui était en haut passe au milieu
         turn++;
         energy[0] = energy[1] = EnergyAt(turn);
         Gift();
