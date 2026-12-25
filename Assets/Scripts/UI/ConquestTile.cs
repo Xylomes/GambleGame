@@ -15,6 +15,9 @@ public class ConquestTile : MonoBehaviour
     [SerializeField] GameObject explodedMark;
     [SerializeField] Color bonusColor = new Color(0.48f, 0.85f, 0.64f), malusColor = new Color(1f, 0.48f, 0.38f);   // points augmentés ou baissés
     [SerializeField] Color costColor = new Color(0.18f, 0.48f, 0.88f);
+    [Header("Hyper Supernova : contour blanc à flammes bleues et étiquette (sinon on la confond avec une Lunaire, bleu ciel)")]
+    [SerializeField] GameObject hyperMark;
+    [SerializeField] Image hyperHalo;
     public JuicyButton button;
 
     public RectTransform rt => (RectTransform)transform;
@@ -39,6 +42,7 @@ public class ConquestTile : MonoBehaviour
             hidden = hide;
         }
         Card = c;
+        hyperMark.SetActive(c.card.hyper && !hide);   // cachée par le brouillard : ne rien trahir
         border.color = selected ? Color.white : hide ? Gui.Mute : c.card.Color;
         Crop(def.ratio, 0.5f);
         bool inHand = cost >= 0;
@@ -52,6 +56,11 @@ public class ConquestTile : MonoBehaviour
         costImage.color = cost < c.Cost ? bonusColor : costColor;   // moins chère grâce au Berceau
         explodedMark.SetActive(c.exploded);
         shade.SetActive(!playable);
+    }
+
+    void Update()
+    {
+        if (hyperMark.activeSelf) hyperHalo.canvasRenderer.SetAlpha(0.8f + 0.2f * Mathf.Sin(Time.unscaledTime * 4f));   // les flammes respirent
     }
 
     // Remplit la case sans déformer la photo

@@ -85663,6 +85663,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewsPanel
   releases:
+  - version: 1.28
+    items:
+    - title: Hyper Supernova en combat
+      text: "Un contour de flammes bleues et une \xE9tiquette : on ne les confond plus avec les cartes Lunaires."
+    - title: Nouveaux sons
+      text: "Les cartes Lunaires, Stellaires, N\xE9buleuses et Supernova ont un nouveau son quand on les retourne."
   - version: 1.27
     items:
     - title: "Une r\xE9v\xE9lation pour les Supernova"
