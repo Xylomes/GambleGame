@@ -4,6 +4,9 @@ Un titre par testeur et par version : date, qui, version de l'APK ou de la build
 
 Statuts : 📋 à faire · ✅ fait · ❌ refusé
 
+## 25/12/2026 — Utilisateur — APK 1.28
+- ✅ **Collection : une Hyper qu'on avait déjà en Supernova affiche « x2 »** (capture : Halley). → Deux comptes séparés : les Supernova partout, les Hyper seulement dans le filtre « Hyper » (1.29).
+
 ## 25/12/2026 — Utilisateur — APK 1.27
 - ✅ **Combat : on ne distingue pas une Hyper Supernova d'une Lunaire** (même trait bleu ciel). → Contour blanc à flammes bleu électrique et étiquette « HYPER » (1.28).
 - ✅ **Le son de révélation d'une carte (pas Poussière) rappelle une série Netflix** (titre non retrouvé). → 4 nouveaux sons, de Lunaire à Supernova, sans mélodie (1.28). À confirmer à l'écoute.

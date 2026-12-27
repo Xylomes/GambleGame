@@ -714,6 +714,8 @@ L'anneau a pris ta couleur : tu as plus de points que l'adversaire ici.	L'anello
 Ton Explosion	La tua Esplosione
 Une fois par partie : touche une de tes cartes posées, puis ce bouton. Ses points doublent.\n\nMais tu ne pourras plus rien poser sur ce lieu.	Una volta a partita: tocca una tua carta giocata, poi questo pulsante. I suoi punti raddoppiano!\n\nMa non potrai più giocare nulla in quel luogo.
 Pas besoin de gagner partout : 2 lieux suffisent. Abandonne celui où tu es trop loin derrière.\n\nPour revoir les règles et les pouvoirs, touche ce « ? ».	Non serve vincere ovunque: bastano 2 luoghi. Abbandona quello dove sei troppo indietro.\n\nPer rivedere regole e poteri, tocca questo «?».
+Compteur de la collection	Contatore della collezione
+Le « x2 » sur une carte ne mélange plus les Supernova et les Hyper Supernova. Les Hyper en double se voient dans le filtre Hyper.	Il «x2» su una carta non mescola più le Supernove e le Hyper Supernove. Le Hyper doppie si vedono nel filtro Hyper.
 Hyper Supernova en combat	Hyper Supernove in combattimento
 Un contour de flammes bleues et une étiquette : on ne les confond plus avec les cartes Lunaires.	Un contorno di fiamme blu e un'etichetta: non si confondono più con le carte Lunari.
 Nouveaux sons	Nuovi suoni

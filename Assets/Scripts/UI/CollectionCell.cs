@@ -34,6 +34,7 @@ public class CollectionCell : MonoBehaviour
         bool owned = total > 0;
         // Toujours la meilleure version possédée : la Hyper si on l'a
         bool showHyper = hyper > 0;
+        int copies = hyperAlbum ? hyper : count + prism;   // pastille « x2 » : les Hyper ne sont comptées que dans le filtre HYPER
 
         rarityStrip.gameObject.SetActive(strip);
         bool hyperStrip = hyperAlbum || showHyper;
@@ -43,7 +44,7 @@ public class CollectionCell : MonoBehaviour
         rarityText.text = hyperStrip ? "HYPER SUPERNOVA" : RarityInfo.Name(card.rarity).ToUpper();
 
         silhouette.SetActive(!owned);
-        countBadge.SetActive(total > 1);
+        countBadge.SetActive(copies > 1);
         masterFrame.SetActive(owned && Save.Mastered(card.id));
         hyperBadge.SetActive(owned && showHyper && !hyperAlbum);   // inutile dans le filtre HYPER : elles le sont toutes
         // Case réutilisée (réserve de CollectionScreen) : on garde sa carte et on la reconfigure au lieu d'en recréer une
@@ -52,7 +53,7 @@ public class CollectionCell : MonoBehaviour
         {
             if (cv == null) { cv = CardView.Spawn(cardPrefab, cardSlot, card, !showHyper && prism > 0, true, showHyper); cv.rt.localScale = Vector3.one * (W / CardView.W); }
             else { cv.Setup(card, !showHyper && prism > 0, true, showHyper); cv.name = "Card_" + card.name; }
-            countText.text = "x" + total;
+            countText.text = "x" + copies;
         }
         else
         {

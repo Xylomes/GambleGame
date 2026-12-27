@@ -85663,6 +85663,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewsPanel
   releases:
+  - version: 1.29
+    items:
+    - title: Compteur de la collection
+      text: "Le \xAB x2 \xBB sur une carte ne m\xE9lange plus les Supernova et les Hyper Supernova. Les Hyper en double se voient dans le filtre Hyper."
   - version: 1.28
     items:
     - title: Hyper Supernova en combat
