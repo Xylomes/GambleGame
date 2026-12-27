@@ -4,6 +4,9 @@ Un titre par testeur et par version : date, qui, version de l'APK ou de la build
 
 Statuts : 📋 à faire · ✅ fait · ❌ refusé
 
+## 27/12/2026 — Utilisateur — collection (capture, version pas précisée)
+- ✅ **Filtre Supernova : il montre les Hyper Supernova au lieu des Supernova.** → Version Supernova dans ce filtre et dans sa vue détaillée ; les Hyper dans leur filtre et dans « Tout ». Une carte possédée seulement en Hyper y est un « ? » (choix de l'utilisateur) (1.30).
+
 ## 25/12/2026 — Utilisateur — APK 1.28
 - ✅ **Collection : une Hyper qu'on avait déjà en Supernova affiche « x2 »** (capture : Halley). → Deux comptes séparés : les Supernova partout, les Hyper seulement dans le filtre « Hyper » (1.29).
 

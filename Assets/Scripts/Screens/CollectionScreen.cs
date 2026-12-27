@@ -137,7 +137,9 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
 
     // Filtre HYPER : les Supernova de l'album, possédées seulement si on a leur version Hyper
     bool HyperAlbum => filter == HyperFilter;
-    bool Has(CardDef c) => HyperAlbum ? Save.OwnsHyper(c.id) : Save.Owned(c.id) > 0;
+    // Filtre Supernova : la Hyper ne compte pas (elle est dans son filtre), « ? » si on n'a qu'elle
+    bool NormalOnly => filter == (int)Rarity.Supernova;
+    bool Has(CardDef c) => HyperAlbum ? Save.OwnsHyper(c.id) : NormalOnly ? Save.OwnsNormal(c.id) : Save.Owned(c.id) > 0;
 
     int KindCount(int k)
     {
@@ -192,7 +194,8 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
         foreach (var c in album)
         {
             countOfRarity[(int)c.rarity]++;
-            if (Save.Owned(c.id) > 0) { owned++; ownedOfRarity[(int)c.rarity]++; }
+            if (Save.Owned(c.id) > 0) owned++;
+            if (Save.OwnsNormal(c.id)) ownedOfRarity[(int)c.rarity]++;   // les Hyper ont leur propre compteur
             if (c.rarity == Rarity.Supernova && Save.OwnsHyper(c.id)) hyperOwned++;
         }
         setBtn.label.text = setIndex < 0 ? Lang.T("Toutes les cartes") : CardDatabase.SetTitle(CardDatabase.Sets[setIndex]);
@@ -295,7 +298,7 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
     {
         var all = list;
         if (OnShelves) { all = new List<CardDef>(); foreach (var s in shelves) all.AddRange(s.cards); }
-        detailPopup.Open(new List<CardDef>(all), all.IndexOf(card), () => RefreshAll(false), HyperAlbum);
+        detailPopup.Open(new List<CardDef>(all), all.IndexOf(card), () => RefreshAll(false), HyperAlbum, NormalOnly);
     }
 
     // ---------- Cases (réserve commune aux étagères et aux pages) ----------
@@ -309,7 +312,7 @@ public class CollectionScreen : GameScreen, IBeginDragHandler, IDragHandler, IEn
         cell.rt.anchorMin = cell.rt.anchorMax = Vector2.one * 0.5f;
         Tween.Scale(cell.rt, 1f, 0f);   // arrête les anciens tweens de la case réutilisée et remet l'échelle à 1
         Tween.Move(cell.rt, cell.rt.anchoredPosition, 0f);
-        cell.Setup(card, cardPrefab, () => OpenCard(card), HyperAlbum, strip);
+        cell.Setup(card, cardPrefab, () => OpenCard(card), HyperAlbum, strip, NormalOnly);
         return cell;
     }
 

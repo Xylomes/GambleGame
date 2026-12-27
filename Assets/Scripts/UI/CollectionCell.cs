@@ -25,15 +25,15 @@ public class CollectionCell : MonoBehaviour
     public RectTransform rt => (RectTransform)transform;
     CardView cv;
 
-    // hyperAlbum : album secret HYPER (seule la version Hyper compte)
-    public void Setup(CardDef card, CardView cardPrefab, System.Action onClick, bool hyperAlbum = false, bool strip = true)
+    // hyperAlbum : album secret HYPER (seule la version Hyper compte) ; normalOnly : filtre Supernova (la Hyper ne compte pas : « ? » si on n'a qu'elle)
+    public void Setup(CardDef card, CardView cardPrefab, System.Action onClick, bool hyperAlbum = false, bool strip = true, bool normalOnly = false)
     {
         var d = Save.Data;
         int count = d.counts[card.id], prism = d.prismCounts[card.id], hyper = d.hyperCounts[card.id];
-        int total = hyperAlbum ? hyper : count + prism + hyper;
+        int total = hyperAlbum ? hyper : normalOnly ? count + prism : count + prism + hyper;
         bool owned = total > 0;
-        // Toujours la meilleure version possédée : la Hyper si on l'a
-        bool showHyper = hyper > 0;
+        // La meilleure version possédée (la Hyper si on l'a), sauf dans le filtre Supernova
+        bool showHyper = hyper > 0 && !normalOnly;
         int copies = hyperAlbum ? hyper : count + prism;   // pastille « x2 » : les Hyper ne sont comptées que dans le filtre HYPER
 
         rarityStrip.gameObject.SetActive(strip);

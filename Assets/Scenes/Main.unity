@@ -85663,6 +85663,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewsPanel
   releases:
+  - version: 1.30
+    items:
+    - title: Filtre Supernova
+      text: "Le filtre Supernova ne montre plus les Hyper Supernova : elles sont dans le filtre Hyper. Une carte que tu as seulement en Hyper y appara\xEEt avec un \xAB ? \xBB."
   - version: 1.29
     items:
     - title: Compteur de la collection

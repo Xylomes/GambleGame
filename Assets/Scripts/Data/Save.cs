@@ -238,6 +238,7 @@ public static class Save
     public const int ShowcaseSize = 6;
 
     public static bool OwnsHyper(int id) => Data.hyperCounts[id] > 0;
+    public static bool OwnsNormal(int id) => Data.counts[id] + Data.prismCounts[id] > 0;   // normale ou prismatique, sans compter la Hyper
 
     // Nombre de cartes différentes possédées en version Hyper (0 = l'album HYPER est encore secret)
     public static int UniqueHyper

@@ -1,5 +1,6 @@
 # À faire / points ouverts
 
+- **Filtre Supernova sans les Hyper (27/12/2026)** : dans l'**APK 1.30**, normale et Android seulement (contient aussi tout depuis la 1.23). À essayer sur téléphone : le filtre Supernova, et une carte possédée seulement en Hyper (« ? », qu'on peut créer en vraie Supernova avec la poussière).
 - **Pastille « x2 » des Hyper (27/12/2026)** : dans l'**APK 1.29**, normale et Android seulement (contient aussi tout depuis la 1.23). À essayer sur téléphone : le compte des Supernova dans la collection, et celui des Hyper dans le filtre HYPER.
 - **Hyper en combat et nouveaux sons de révélation (25/12/2026)** : dans l'**APK 1.28**, normale et Android seulement (contient aussi tout depuis la 1.23). À essayer sur téléphone : les 4 nouveaux sons (Lunaire à Supernova), les Hyper en combat.
 - **Révélation spéciale des Supernova et des Hyper (25/12/2026)** : dans l'**APK 1.27**, normale et Android seulement (contient aussi tout depuis la 1.23). À essayer sur téléphone : fluidité pendant la scène, sons, durée (6 s avec les étoiles, un toucher la passe). Si ça rame : alléger `SupernovaReveal.shader`.

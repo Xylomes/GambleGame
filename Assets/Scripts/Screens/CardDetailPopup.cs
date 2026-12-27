@@ -38,10 +38,10 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
     CardView cv;
     Vector2 tilt;
 
-    // list : les cartes parmi lesquelles on peut passer ; hyper : ouverte depuis le filtre HYPER de la collection (montre la version Hyper, ne se fabrique pas)
-    public void Open(List<CardDef> list, int at, System.Action onClosedCallback, bool hyper = false)
+    // list : les cartes parmi lesquelles on peut passer ; hyper : ouverte depuis le filtre HYPER de la collection (montre la version Hyper, ne se fabrique pas) ; normal : depuis le filtre Supernova (jamais la version Hyper)
+    public void Open(List<CardDef> list, int at, System.Action onClosedCallback, bool hyper = false, bool normal = false)
     {
-        cards = list; index = at; onClosed = onClosedCallback; hyperAlbum = hyper;
+        cards = list; index = at; onClosed = onClosedCallback; hyperAlbum = hyper; normalOnly = normal;
         busy = closing = false;
         gameObject.SetActive(true);
         GameManager.I.nav.gameObject.SetActive(false);   // la carte prend tout l'écran
@@ -70,9 +70,9 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
         dragging = false;
         tilt = Vector2.zero;
         var d = Save.Data;
-        bool owned = hyperAlbum ? Save.OwnsHyper(card.id) : Save.Owned(card.id) > 0;
-        // Version montrée : la meilleure qu'on possède (la Hyper si on l'a), et toujours la Hyper dans le filtre HYPER
-        bool hyper = d.hyperCounts[card.id] > 0;
+        bool owned = Has(card.id);
+        // Version montrée : la meilleure qu'on possède (la Hyper si on l'a), toujours la Hyper dans le filtre HYPER, jamais dans le filtre Supernova
+        bool hyper = d.hyperCounts[card.id] > 0 && !normalOnly;
         showHyper = hyper || hyperAlbum;
         if (card3D != null) card3D.Detach();   // avant de détruire l'ancienne carte
         if (cv != null) Destroy(cv.gameObject);
@@ -115,6 +115,8 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
     }
 
     bool showHyper;   // la carte montrée est la version Hyper
+    bool normalOnly;  // ouverte depuis le filtre Supernova
+    bool Has(int id) => hyperAlbum ? Save.OwnsHyper(id) : normalOnly ? Save.OwnsNormal(id) : Save.Owned(id) > 0;
     Vector2? place;   // place de la carte dans la scène
 
     // Couleur et étoiles de la rareté, phrase, cartes voisines
@@ -140,7 +142,7 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
             t.button.gameObject.SetActive(k >= 0 && k < cards.Count);
             if (k < 0 || k >= cards.Count) continue;
             var c = cards[k];
-            bool has = hyperAlbum ? Save.OwnsHyper(c.id) : Save.Owned(c.id) > 0;
+            bool has = Has(c.id);
             Color tc = hyperAlbum ? RarityInfo.HyperColor : RarityInfo.GetColor(c.rarity);
             t.frame.color = has ? tc : Color.Lerp(Color.black, tc, 0.35f);
             t.photo.gameObject.SetActive(has);
@@ -153,10 +155,11 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
     {
         var d = Save.Data;
         string head = CardDatabase.SetTitle(card.set) + "   ·   " + Lang.F("n° {0} / {1}", card.setNumber, card.SetCount);
-        flavorText.text = Save.Owned(card.id) > 0 ? card.flavor : "";
+        bool known = normalOnly ? Save.OwnsNormal(card.id) : Save.Owned(card.id) > 0;
+        flavorText.text = known ? card.flavor : "";
         if (showHyper && d.hyperCounts[card.id] == 0)
             info.text = head + "\n" + Lang.T("Pas encore découverte  ·  seulement dans les boosters");
-        else if (Save.Owned(card.id) > 0)
+        else if (known)
         {
             // toutes les versions possédées (la Hyper en bleu)
             string s = d.counts[card.id] > 0 || d.prismCounts[card.id] > 0 || d.hyperCounts[card.id] == 0 ? Lang.F("Exemplaires : {0}", d.counts[card.id]) : "";
@@ -167,7 +170,7 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
         }
         else info.text = head + "\n" + Lang.T("Carte pas encore découverte");
         dustText.text = d.dust.ToString();
-        showcaseBtn.gameObject.SetActive(Save.Owned(card.id) > 0);
+        showcaseBtn.gameObject.SetActive(known);
         bool shown = d.showcase.Contains(card.key);
         showcaseBtn.label.text = Lang.T(shown ? "Retirer de l'accueil" : "Montrer sur l'accueil");
         showcaseBtn.SetColor(shown ? Gui.Grey : Gui.Surface);

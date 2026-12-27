@@ -7,6 +7,7 @@ Les versions données aux amis (sans cheat mode) sont dans [Amis](Amis/README.md
 
 | Version | Fichier | Date | Taille | Ce qui est nouveau |
 |---|---|---|---|---|
+| 1.30 | [SupernovaTCG_v1.30_2026-12-27_filtre-supernova.apk](SupernovaTCG_v1.30_2026-12-27_filtre-supernova.apk) | 27/12/2026 19:43 | 171 Mo | Collection : le filtre Supernova ne montre plus les Hyper Supernova ; une carte possédée seulement en Hyper y est un « ? » |
 | 1.29 | [SupernovaTCG_v1.29_2026-12-27_compteur-hyper.apk](SupernovaTCG_v1.29_2026-12-27_compteur-hyper.apk) | 27/12/2026 16:47 | 171 Mo | Collection : le « x2 » d'une carte ne mélange plus les Supernova et les Hyper Supernova (les Hyper en double se voient dans le filtre HYPER) |
 | 1.28 | [SupernovaTCG_v1.28_2026-12-25_hyper-et-sons.apk](SupernovaTCG_v1.28_2026-12-25_hyper-et-sons.apk) | 25/12/2026 14:40 | 171 Mo | Hyper Supernova bien reconnaissables en combat (flammes bleues, étiquette « HYPER ») ; nouveaux sons de révélation, de Lunaire à Supernova |
 | 1.27 | [SupernovaTCG_v1.27_2026-12-25_revelation-supernova.apk](SupernovaTCG_v1.27_2026-12-25_revelation-supernova.apk) | 25/12/2026 14:04 | 171 Mo | Révélation spéciale des Supernova et des Hyper dans les boosters : cercles dorés, trou noir, explosion |
