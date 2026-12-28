@@ -4,6 +4,11 @@ Un titre par testeur et par version : date, qui, version de l'APK ou de la build
 
 Statuts : 📋 à faire · ✅ fait · ❌ refusé
 
+## 28/12/2026 — Utilisateur — APK 1.31
+- ✅ **Créer une Supernova : « un bout du son est saturé », juste avant l'éclair.** → C'était l'arc électrique (`Zap`), enlevé. La scène a maintenant une seule piste de son, sans saturation, avec un vrai silence avant l'explosion (1.32). À confirmer à l'écoute.
+- ✅ **Créer une Supernova : pas assez spectaculaire**, l'animation des autres cartes est « plus stylée avec l'apparition progressive ». → « Étoile qui explose », choisie par l'utilisateur parmi 3 scènes : la poussière construit une étoile, elle s'effondre, explose, et ses débris forment la carte peu à peu (6 s) (1.32). À confirmer sur téléphone.
+- 👍 Les autres raretés : à garder comme elles sont.
+
 ## 27/12/2026 — Utilisateur — collection (capture, version pas précisée)
 - ✅ **Filtre Supernova : il montre les Hyper Supernova au lieu des Supernova.** → Version Supernova dans ce filtre et dans sa vue détaillée ; les Hyper dans leur filtre et dans « Tout ». Une carte possédée seulement en Hyper y est un « ? » (choix de l'utilisateur) (1.30).
 

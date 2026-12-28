@@ -16,7 +16,7 @@ public class Sfx : MonoBehaviour
 
     [Header("Menus et boosters (ambiance Cristal)")]
     [SerializeField] AudioClip click;
-    [SerializeField] AudioClip whoosh, ding, error, dust, slash, open, flip, riserClip, step, prism, zap, hyper;
+    [SerializeField] AudioClip whoosh, ding, error, dust, slash, open, flip, riserClip, step, prism, zap, hyper, supernova;
     [SerializeField] AudioClip[] reveals = new AudioClip[RarityInfo.Count];   // un par rareté
     [Header("Combats (ambiance Cinéma)")]
     [SerializeField] AudioClip thud;
@@ -76,6 +76,11 @@ public class Sfx : MonoBehaviour
 
     void Update()
     {
+        if (riserFade > 0f)
+        {
+            riser.volume = Mathf.MoveTowards(riser.volume, 0f, Time.unscaledDeltaTime * riserFade);
+            if (riser.volume <= 0f) { riserFade = 0f; riser.Stop(); }
+        }
         if (Mathf.Approximately(duck, duckTarget)) return;
         duck = Mathf.MoveTowards(duck, duckTarget, Time.unscaledDeltaTime * (duckTarget < duck ? 1.5f : 0.4f));
         ApplyMusicVolume();
@@ -115,10 +120,10 @@ public class Sfx : MonoBehaviour
     static float StepPitch(int i) => Mathf.Pow(2f, StepNotes[Mathf.Clamp(i, 0, StepNotes.Length - 1)] / 12f);
 
     // Son de révélation : plus c'est rare, plus c'est le jackpot
-    public static void Reveal(Rarity r, bool prismatic)
+    public static void Reveal(Rarity r, bool prismatic, float volume = 1f)
     {
         if (I == null) return;
-        Play(I.reveals[(int)r], 1f, 1f, 0f);
+        Play(I.reveals[(int)r], volume, 1f, 0f);
         if (prismatic) Play(I.prism, 1f, 1f, 0f);
     }
 
@@ -126,6 +131,7 @@ public class Sfx : MonoBehaviour
     public static void StartRiser(float duration, float volume)
     {
         if (I == null || I.riserClip == null || duration < 0.3f) return;
+        I.riserFade = 0f;
         I.riser.clip = I.riserClip;
         I.riser.volume = volume * I.volume;
         I.riser.pitch = Mathf.Clamp(I.riserClip.length / duration, 0.5f, 3f);
@@ -146,5 +152,18 @@ public class Sfx : MonoBehaviour
     public static void Victory() { if (I) Play(I.victory, 1f, 1f, 0f); }
     public static void Defeat() { if (I) Play(I.defeat, 1f, 1f, 0f); }
 
-    public static void StopRiser() { if (I) I.riser.Stop(); }
+    public static void StopRiser() { if (I) { I.riserFade = 0f; I.riser.Stop(); } }
+
+    // Création d'une Supernova : une seule piste, calée sur la vidéo (Tools/Sons/make.py, « supernova »)
+    float riserFade;   // volume perdu par seconde (0 = pas de fondu)
+    public static void StartSupernova()
+    {
+        if (I == null || I.supernova == null) return;
+        I.riserFade = 0f;
+        I.riser.clip = I.supernova;
+        I.riser.volume = I.volume;
+        I.riser.pitch = 1f;
+        I.riser.Play();
+    }
+    public static void FadeRiser(float seconds) { if (I && I.riser.isPlaying) I.riserFade = Mathf.Max(0.01f, I.riser.volume) / seconds; }   // sans coupure sèche
 }

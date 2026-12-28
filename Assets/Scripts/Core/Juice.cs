@@ -145,14 +145,15 @@ public class Juice : MonoBehaviour
     }
 
     // Effet complet quand une carte est révélée : plus la rareté est haute, plus c'est violent
-    public static void RevealFX(RectTransform card, Rarity rarity, bool prismatic)
+    // soft : le grand moment vient d'avoir lieu (création d'une Supernova) : pas d'écran blanc ni d'anneau blanc devant la carte, son un peu moins fort
+    public static void RevealFX(RectTransform card, Rarity rarity, bool prismatic, bool soft = false)
     {
         int r = (int)rarity;
         Color rc = RarityInfo.GetColor(rarity);
         Vector3 pos = card.position;
 
         Tween.Punch(card, 0.1f + r * 0.04f, 0.5f, 1f);
-        Sfx.Reveal(rarity, prismatic);
+        Sfx.Reveal(rarity, prismatic, soft ? 0.7f : 1f);
         SetVignette(0f);
         if (r >= 2 || prismatic) BloomPulse(prismatic ? 6f : 1.5f * (r - 1));
         Burst(pos, rc, 6 + r * r * 7, 650f + r * 250f, 0.7f + r * 0.12f, 30f + r * 4f, -800f);
@@ -161,12 +162,12 @@ public class Juice : MonoBehaviour
         {
             HitStop(0.03f + 0.03f * r);
             Shake(0.15f + 0.14f * r);
-            Flash(new Color(rc.r, rc.g, rc.b, 0.12f + 0.1f * r), 0.35f + 0.1f * r);
+            Flash(new Color(rc.r, rc.g, rc.b, soft ? 0.18f : 0.12f + 0.1f * r), 0.35f + 0.1f * r);
         }
-        if (r >= 3) { Vibrate(); Ring(pos, Color.white, 1300f, 0.6f, 0.12f); }
+        if (r >= 3) { Vibrate(); if (!soft) Ring(pos, Color.white, 1300f, 0.6f, 0.12f); }
         if (r >= 4)
         {
-            Flash(new Color(1f, 1f, 1f, 0.9f), 0.8f);
+            if (!soft) Flash(new Color(1f, 1f, 1f, 0.9f), 0.8f);
             Burst(pos, Color.white, 70, 2000f, 1.3f, 54f, -400f);
             Ring(pos, rc, 2000f, 0.8f, 0.25f);
             Shake(0.4f);

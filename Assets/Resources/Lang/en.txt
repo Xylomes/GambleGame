@@ -795,6 +795,8 @@ Bord du trou noir	Black hole's edge
 Deux nouveaux types de cartes, Paysages et Extrêmes, et deux nouveaux boss sur la carte du ciel.	Two new card types, Landscapes and Extremes, and two new bosses on the sky map.
 Combats plus tôt	Battles sooner
 Il suffit de 10 cartes différentes pour jouer, au lieu de 50. Tes niveaux déjà gagnés sont gardés.	You only need 10 different cards to play, instead of 50. Levels you already won are kept.
+Supernova : l'explosion	Supernova: the explosion
+Créer une Supernova est bien plus grandiose : ta poussière construit une étoile, elle explose, et ses débris forment la carte. Le son est refait aussi.	Crafting a Supernova is far grander: your stardust builds a star, it explodes, and its debris forms the card. The sound is new too.
 @star:sun	Sun
 @star:sun#	Every second, it turns 4 million tons of matter into light.
 @planet:mercury	Mercury

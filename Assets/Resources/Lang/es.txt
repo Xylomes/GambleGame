@@ -795,6 +795,8 @@ Bord du trou noir	Borde del agujero negro
 Deux nouveaux types de cartes, Paysages et Extrêmes, et deux nouveaux boss sur la carte du ciel.	Dos nuevos tipos de cartas, Paisajes y Extremos, y dos nuevos jefes en el mapa del cielo.
 Combats plus tôt	Combates antes
 Il suffit de 10 cartes différentes pour jouer, au lieu de 50. Tes niveaux déjà gagnés sont gardés.	Bastan 10 cartas diferentes para jugar, en lugar de 50. Conservas los niveles que ya ganaste.
+Supernova : l'explosion	Supernova: la explosión
+Créer une Supernova est bien plus grandiose : ta poussière construit une étoile, elle explose, et ses débris forment la carte. Le son est refait aussi.	Crear una Supernova es mucho más grandioso: tu polvo construye una estrella, explota y sus restos forman la carta. El sonido también es nuevo.
 @star:sun	Sol
 @star:sun#	Cada segundo convierte 4 millones de toneladas de materia en luz.
 @planet:mercury	Mercurio

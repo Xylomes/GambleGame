@@ -5,18 +5,16 @@ using UnityEngine.Video;
 
 // Créer une carte avec la poussière (vitrine, objet CardDetail/Creation) :
 // - Poussière à Nébuleuse : des rubans de poussière tournent autour de la carte et la construisent peu à peu ;
-// - Supernova : le nuage s'effondre, une étoile s'allume, la carte sort de l'éclair.
+// - Supernova : la poussière construit une étoile, elle s'effondre, explose, et ses débris reviennent former la carte.
 // Les images viennent de Blender (Tools/Blender), en vidéo : la poussière est sur fond noir, ajoutée par-dessus l'écran.
 // La même vidéo sert pour toutes les cartes : c'est la vraie carte 3D que CreationCarte.shader dévoile, à l'heure de la vidéo.
 // Toucher l'écran = passer. Vidéo illisible : Ready reste faux, et CardDetailPopup garde l'ancienne animation.
 public class CardCreation : MonoBehaviour, IPointerClickHandler
 {
     [SerializeField] VideoPlayer player;
-    [SerializeField] VideoClip dustClip, starClip;
+    [SerializeField] VideoClip dustClip, novaClip;
     [SerializeField] Graphic veil;                 // fond noir derrière la carte, prend aussi le toucher
-    [SerializeField] RawImage star;                // derrière la carte, l'étoile au centre de la carte
-    [SerializeField] RawImage dust;                // devant la carte
-    [SerializeField] Graphic flash;                // blanc, juste avant que la carte sorte de l'étoile
+    [SerializeField] RawImage dust, nova;          // devant la carte, le pivot de l'image est au centre de la carte (nova : image plus haute, pour les grands écrans)
     [SerializeField] Material cardMaterial;        // CreationCarte.mat
 
     [Header("Poussière (secondes de la vidéo)")]
@@ -25,9 +23,11 @@ public class CardCreation : MonoBehaviour, IPointerClickHandler
     [SerializeField] float[] speeds = { 2f, 1.7f, 1.35f, 1f };   // par rareté : une carte commune va plus vite
     [SerializeField, Range(0f, 1f)] float veilAlpha = 0.85f;
     [SerializeField] Vector2 dustSource = new Vector2(472f, 522f);   // d'où sort la poussière, depuis le centre de la carte
-    [Header("Naissance d'étoile")]
-    [SerializeField] float starReveal = 3.38f;
-    [SerializeField] float starFade = 1.1f;        // la scène s'efface derrière la carte
+    [Header("Supernova (mêmes temps que Tools/Blender/ExplosionSupernova/explosion.py et que la piste de son)")]
+    [SerializeField] float novaPaid = 1.4f;        // toute la poussière a quitté le compteur
+    [SerializeField] float novaShakeStart = 1.1f, novaCollapse = 2.3f, novaBoom = 2.8f;
+    [SerializeField] float novaFormStart = 4.15f, novaFormEnd = 5.94f, novaReveal = 6f;
+    [SerializeField] float novaFade = 0.9f;        // le reste du gaz s'efface derrière la carte
 
     RenderTexture rt;
     Material mat;
@@ -36,7 +36,8 @@ public class CardCreation : MonoBehaviour, IPointerClickHandler
     Color color;
     System.Action<float> onPaid;                   // 0..1 : la poussière quitte le compteur
     System.Action onReveal, onDone;
-    bool isStar, playing, revealed, formed, failed;
+    bool isNova, playing, revealed, formed, boom, failed;
+    Graphic[] counterParts;
     float clock, speed, stuck, popScale;
     int popIndex;
     Vector3 counterHome;
@@ -57,14 +58,14 @@ public class CardCreation : MonoBehaviour, IPointerClickHandler
         if (playing) return;
         gameObject.SetActive(true);
         SetLayers(false);
-        var clip = r == Rarity.Supernova ? starClip : dustClip;
+        var clip = r == Rarity.Supernova ? novaClip : dustClip;
         if (player.clip == clip && (player.isPrepared || failed)) return;
         failed = false;
         Free();
         player.clip = clip;
         rt = new RenderTexture((int)clip.width, (int)clip.height, 0, RenderTextureFormat.ARGB32) { name = "Creation" };
         player.targetTexture = rt;
-        star.texture = dust.texture = rt;
+        nova.texture = dust.texture = rt;
         player.Prepare();
     }
 
@@ -81,7 +82,7 @@ public class CardCreation : MonoBehaviour, IPointerClickHandler
     void Free()
     {
         player.targetTexture = null;
-        star.texture = dust.texture = null;
+        nova.texture = dust.texture = null;
         if (rt != null) { rt.Release(); Destroy(rt); rt = null; }
     }
 
@@ -90,33 +91,32 @@ public class CardCreation : MonoBehaviour, IPointerClickHandler
     void SetLayers(bool on)
     {
         veil.gameObject.SetActive(on);
-        star.gameObject.SetActive(on && isStar);
-        flash.gameObject.SetActive(on && isStar);
-        dust.gameObject.SetActive(on && !isStar);
+        nova.gameObject.SetActive(on && isNova);
+        dust.gameObject.SetActive(on && !isNova);
     }
 
     public void Play(CardDef def, RectTransform popRoot, Card3DDisplay display, RectTransform dustCounter, System.Action<float> paid, System.Action reveal, System.Action done)
     {
         pop = popRoot; card = display; counter = dustCounter; onPaid = paid; onReveal = reveal; onDone = done;
         color = RarityInfo.GetColor(def.rarity);
-        isStar = def.rarity == Rarity.Supernova;
-        speed = isStar ? 1f : speeds[Mathf.Min((int)def.rarity, speeds.Length - 1)];
+        isNova = def.rarity == Rarity.Supernova;
+        speed = isNova ? 1f : speeds[Mathf.Min((int)def.rarity, speeds.Length - 1)];
         clock = stuck = 0f;
-        revealed = formed = false;
+        revealed = formed = boom = false;
         playing = true;
 
-        // Ordre d'affichage : Voile et étoile, puis la carte, puis la poussière, puis le compteur
+        // Ordre d'affichage : voile, puis la carte, puis la poussière, puis le compteur
         popScale = pop.localScale.x;
         popIndex = pop.GetSiblingIndex();
         transform.SetAsLastSibling();
         pop.SetParent(transform, true);
-        pop.SetSiblingIndex(dust.transform.GetSiblingIndex());
+        pop.SetSiblingIndex(veil.transform.GetSiblingIndex() + 1);
         counterHome = counter.position;
+        counterParts = counter.GetComponentsInChildren<Graphic>();
         counter.SetAsLastSibling();
         Vector3 center = pop.position;
-        star.transform.position = center;
-        dust.transform.position = center;          // le pivot de l'image est au centre de la carte
-        if (!isStar) Tween.Run(counter, Tween.ChMove, 0.25f, Ease.OutCubic, k => counter.position = Vector3.Lerp(counterHome, SourceAt(), k));
+        nova.transform.position = dust.transform.position = center;
+        Tween.Run(counter, Tween.ChMove, 0.25f, Ease.OutCubic, k => counter.position = Vector3.Lerp(counterHome, SourceAt(), k));
 
         if (mat == null) mat = new Material(cardMaterial);
         mat.SetFloat(Forme, 1.2f);
@@ -129,17 +129,23 @@ public class CardCreation : MonoBehaviour, IPointerClickHandler
         veil.color = Color.black;
         veil.canvasRenderer.SetAlpha(0f);
         SetLayers(true);
-        flash.canvasRenderer.SetAlpha(0f);
         SetLayerAlpha(0f);
 
         Sfx.DuckMusic(true);
         Sfx.Dust();
-        Sfx.Whoosh(isStar ? 0.6f : 0.7f);
-        float total = (isStar ? starReveal : dustReveal) / speed;
-        Tween.Delay(this, Mathf.Max(0f, total - 2.2f), () => { if (playing && !revealed) Sfx.StartRiser(Mathf.Min(2.2f, total), 0.3f + 0.1f * (int)def.rarity); });
-        if (isStar) Tween.Delay(this, starReveal * 0.88f, () => { if (playing && !revealed) Sfx.Zap(); });
+        if (!isNova)
+        {
+            Sfx.Whoosh(0.7f);
+            float total = dustReveal / speed;
+            Tween.Delay(this, Mathf.Max(0f, total - 2.2f), () => { if (playing && !revealed) Sfx.StartRiser(Mathf.Min(2.2f, total), 0.3f + 0.1f * (int)def.rarity); });
+        }
         player.playbackSpeed = speed;
-        Tween.Delay(this, 0.06f, () => { if (playing && !revealed) player.Play(); });   // après la petite pause du 1er affichage (sinon la vidéo prend de l'avance)
+        Tween.Delay(this, 0.06f, () => 
+        {
+            if (!playing || revealed) return;
+            player.Play();
+            if (isNova) Sfx.StartSupernova();
+        });   // après la petite pause du 1er affichage (sinon la vidéo prend de l'avance)
     }
 
     // Le compteur vient se placer là où la poussière sort de la vidéo (l'écran est plus haut que la vidéo)
@@ -150,7 +156,8 @@ public class CardCreation : MonoBehaviour, IPointerClickHandler
         return parent.TransformPoint(parent.InverseTransformPoint(dust.transform.position) + (Vector3)(dustSource - icon));
     }
 
-    void SetLayerAlpha(float a) { star.canvasRenderer.SetAlpha(isStar ? a : 0f); veil.canvasRenderer.SetAlpha(a * (isStar ? 1f : veilAlpha)); }
+    void SetLayerAlpha(float a) => veil.canvasRenderer.SetAlpha(a * (isNova ? 1f : veilAlpha));
+    void SetCounterAlpha(float a) { foreach (var g in counterParts) g.canvasRenderer.SetAlpha(a); }
 
     // Toucher : tout de suite la carte
     public void OnPointerClick(PointerEventData e) => Skip();
@@ -166,62 +173,60 @@ public class CardCreation : MonoBehaviour, IPointerClickHandler
         if (stuck > 1.5f && !revealed) Reveal();             // la vidéo ne part pas : on n'attend pas
         clock = ended || revealed ? clock + dt : video < 0.02f ? 0f : Mathf.Lerp(clock + dt, video, 1f - Mathf.Exp(-12f * Time.deltaTime));
 
-        if (isStar) UpdateStar(); else UpdateDust();
-        if (!revealed) onPaid?.Invoke(Mathf.SmoothStep(0f, 1f, clock / ((isStar ? starReveal : dustReveal) * 0.75f)));
-    }
-
-    void UpdateDust()
-    {
-        if (!revealed)
-        {
-            SetLayerAlpha(Mathf.SmoothStep(0f, 1f, clock / 0.5f));
-            if (!formed)
-            {
-                mat.SetFloat(Alpha, 1f - Mathf.SmoothStep(0f, 1f, clock / backGone));
-                if (clock >= formStart) { formed = true; card.ShowFront(); mat.SetFloat(Alpha, 1f); }
-            }
-            if (formed) mat.SetFloat(Forme, Mathf.Clamp01((clock - formStart) / (formEnd - formStart)) * 1.02f);
-            if (clock >= dustReveal) Reveal();
-        }
-    }
-
-    void UpdateStar()
-    {
         if (revealed) return;
-        SetLayerAlpha(Mathf.SmoothStep(0f, 1f, clock / 0.55f));
-        float k = Mathf.SmoothStep(0f, 1f, clock / 0.7f);        // le dos de la carte est aspiré par le nuage
-        pop.localScale = Vector3.one * (popScale * (1f - 0.9f * k));
-        pop.localEulerAngles = new Vector3(0f, 0f, -63f * k);
-        mat.SetFloat(Alpha, 1f - k * k);
-        float f = Mathf.InverseLerp(starReveal * 0.92f, starReveal, clock);
-        flash.canvasRenderer.SetAlpha(f * f * f);
-        if (clock >= starReveal) Reveal();
+        if (isNova) UpdateNova();
+        UpdateCard();
+        if (!revealed) onPaid?.Invoke(Mathf.SmoothStep(0f, 1f, clock / (isNova ? novaPaid : dustReveal * 0.75f)));
+    }
+
+    // La vraie carte : le dos s'efface, puis elle apparaît là où les grains se posent
+    void UpdateCard()
+    {
+        float start = isNova ? novaFormStart : formStart, end = isNova ? novaFormEnd : formEnd;
+        SetLayerAlpha(Mathf.SmoothStep(0f, 1f, clock / 0.5f));
+        if (!formed)
+        {
+            mat.SetFloat(Alpha, 1f - Mathf.SmoothStep(0f, 1f, clock / backGone));
+            if (clock >= start) { formed = true; card.ShowFront(); mat.SetFloat(Alpha, 1f); }
+        }
+        if (formed) mat.SetFloat(Forme, Mathf.Clamp01((clock - start) / (end - start)) * 1.02f);
+        if (clock >= (isNova ? novaReveal : dustReveal)) Reveal();
+    }
+
+    // L'écran tremble de plus en plus avec l'étoile, se calme dans le noir, puis tout explose
+    void UpdateNova()
+    {
+        SetCounterAlpha(1f - Mathf.SmoothStep(0f, 1f, (clock - novaPaid) / 0.5f));
+        if (clock > novaShakeStart && clock < novaCollapse)
+        {
+            float k = Mathf.InverseLerp(novaShakeStart, novaCollapse, clock);
+            Juice.Shake(Time.deltaTime * (0.6f + 1.4f * k));
+        }
+        if (boom || clock < novaBoom) return;
+        boom = true;
+        Juice.Vibrate();
+        Juice.Shake(1f);
+        Juice.BloomPulse(5f);           // l'éclair et l'onde de choc sont déjà dans la vidéo
     }
 
     void Reveal()
     {
         revealed = true;
-        Sfx.StopRiser();
+        if (isNova) Sfx.FadeRiser(clock < novaFormEnd ? 0.12f : 1.2f); else Sfx.StopRiser();   // passée avant la fin : fondu très court
         onPaid?.Invoke(1f);
         if (!formed) card.ShowFront();
         card.SetMaterial(null);
         card.still = false;
         card.onTap = null;
         card.Studio.SetFxEnabled(true);
-        pop.localEulerAngles = Vector3.zero;
-        if (isStar)
-        {
-            pop.localScale = Vector3.one * 0.02f;
-            Tween.Scale(pop, popScale, 0.55f, Ease.OutBack);
-            card.Spin(0.75f);
-        }
-        else pop.localScale = Vector3.one * popScale;
-        flash.gameObject.SetActive(false);                       // RevealFX prend la suite avec son propre éclair
+        pop.localScale = Vector3.one * popScale;
+        if (isNova) Tween.Run(nova, Tween.ChOther, 0.35f, Ease.OutQuad, SetCounterAlpha);
         onReveal?.Invoke();
-        if (!isStar) Tween.Run(counter, Tween.ChMove, 0.35f, Ease.OutCubic, k => counter.position = Vector3.Lerp(SourceAt(), counterHome, k));
-        Tween.Run(veil, Tween.ChFade, isStar ? starFade : 0.5f, Ease.OutQuad, k => SetLayerAlpha(1f - k));
-        Tween.Run(dust, Tween.ChFade, 0.5f, Ease.Linear, k => dust.canvasRenderer.SetAlpha(1f - k));
-        Tween.Delay(this, isStar ? starFade + 0.05f : 0.55f, () => { if (playing) Finish(); });
+        Tween.Run(counter, Tween.ChMove, 0.35f, Ease.OutCubic, k => counter.position = Vector3.Lerp(SourceAt(), counterHome, k));
+        Tween.Run(veil, Tween.ChFade, isNova ? novaFade : 0.5f, Ease.OutQuad, k => SetLayerAlpha(1f - k));
+        var image = isNova ? nova : dust;
+        Tween.Run(image, Tween.ChFade, isNova ? novaFade : 0.5f, Ease.Linear, k => image.canvasRenderer.SetAlpha(1f - k));
+        Tween.Delay(this, isNova ? novaFade + 0.05f : 0.55f, () => { if (playing) Finish(); });
     }
 
     void Finish()
@@ -231,6 +236,8 @@ public class CardCreation : MonoBehaviour, IPointerClickHandler
         Sfx.DuckMusic(false);
         SetLayers(false);
         dust.canvasRenderer.SetAlpha(1f);
+        nova.canvasRenderer.SetAlpha(1f);
+        SetCounterAlpha(1f);
         counter.position = counterHome;
         pop.SetParent(transform.parent, true);
         pop.SetSiblingIndex(popIndex);

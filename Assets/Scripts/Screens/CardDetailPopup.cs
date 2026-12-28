@@ -230,7 +230,7 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
                 if (k >= 1f) left = before - cost;
                 if (left != shown) { shown = left; dustText.text = left.ToString(); }
             },
-            () => { Juice.RevealFX(cv.rt, card.rarity, false); ShowNewBadge(); },
+            () => { Juice.RevealFX(cv.rt, card.rarity, false, card.rarity == Rarity.Supernova); ShowNewBadge(); },
             () => { busy = false; card3D.tapToFlip = true; UpdateInfo(); UpdateLook(); });
             return;
         }

@@ -32423,6 +32423,7 @@ MonoBehaviour:
   prism: {fileID: 8300000, guid: cacae45a70f46834f94a23427d71395b, type: 3}
   zap: {fileID: 8300000, guid: 66cf4232222b7da41a2a20c05aa5af1a, type: 3}
   hyper: {fileID: 8300000, guid: a338116190ac7794280c0a7adc366e40, type: 3}
+  supernova: {fileID: 8300000, guid: e7e90fb4832838542a01a52b397a9c91, type: 3}
   reveals:
   - {fileID: 8300000, guid: 85f02598556dcdb43b9196b288bd6d8b, type: 3}
   - {fileID: 8300000, guid: 36ef2834d25405541a11e894d5fea734, type: 3}
@@ -35913,7 +35914,7 @@ GameObject:
   - component: {fileID: 766676699}
   - component: {fileID: 766676698}
   m_Layer: 5
-  m_Name: "Etoile (vid\xE9o)"
+  m_Name: "Explosion (vid\xE9o)"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -35937,8 +35938,8 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 390}
-  m_SizeDelta: {x: 1890, y: 3360}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_SizeDelta: {x: 1224, y: 2400}
+  m_Pivot: {x: 0.5, y: 0.6625}
 --- !u!114 &766676698
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -35951,7 +35952,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1344c3c82d62a2a41a3576d8abb8e3ea, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.RawImage
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 2100000, guid: 369b79b236955d741b7d88914b63338b, type: 2}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
@@ -67351,7 +67352,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 200, y: 200}
+  m_SizeDelta: {x: 800, y: 1000}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1499121529
 MonoBehaviour:
@@ -70197,82 +70198,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!1 &1562276081
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1562276082}
-  - component: {fileID: 1562276084}
-  - component: {fileID: 1562276083}
-  m_Layer: 5
-  m_Name: Eclair
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1562276082
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1562276081}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 2003680598}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 200, y: 200}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1562276083
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1562276081}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.96, b: 0.9, a: 1}
-  m_RaycastTarget: 0
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!222 &1562276084
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1562276081}
-  m_CullTransparentMesh: 1
 --- !u!1 &1563370934
 GameObject:
   m_ObjectHideFlags: 0
@@ -85964,6 +85889,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewsPanel
   releases:
+  - version: 1.32
+    items:
+    - title: 'Supernova : l''explosion'
+      text: "Cr\xE9er une Supernova est bien plus grandiose : ta poussi\xE8re construit une \xE9toile, elle explose, et ses d\xE9bris forment la carte. Le son est refait aussi."
   - version: 1.31
     items:
     - title: "Cr\xE9er une carte"
@@ -87923,9 +87852,8 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1499121528}
-  - {fileID: 766676697}
   - {fileID: 395710930}
-  - {fileID: 1562276082}
+  - {fileID: 766676697}
   m_Father: {fileID: 1845250316}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -87947,11 +87875,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardCreation
   player: {fileID: 2003680600}
   dustClip: {fileID: 32900000, guid: 942345e430c8f514b9fb372ea2df2f99, type: 3}
-  starClip: {fileID: 32900000, guid: 82823c836ef21ca44b72842c1047d8e5, type: 3}
+  novaClip: {fileID: 32900000, guid: 79245854303320e47a03b7202f459e56, type: 3}
   veil: {fileID: 1499121529}
-  star: {fileID: 766676698}
   dust: {fileID: 395710931}
-  flash: {fileID: 1562276083}
+  nova: {fileID: 766676698}
   cardMaterial: {fileID: 2100000, guid: d9293b81ecd76134188ba27f995019d4, type: 2}
   backGone: 0.85
   formStart: 0.8
@@ -87964,8 +87891,14 @@ MonoBehaviour:
   - 1
   veilAlpha: 0.85
   dustSource: {x: 472, y: 522}
-  starReveal: 3.38
-  starFade: 1.1
+  novaPaid: 1.4
+  novaShakeStart: 1.1
+  novaCollapse: 2.3
+  novaBoom: 2.8
+  novaFormStart: 4.15
+  novaFormEnd: 5.94
+  novaReveal: 6
+  novaFade: 0.9
 --- !u!328 &2003680600
 VideoPlayer:
   m_ObjectHideFlags: 0

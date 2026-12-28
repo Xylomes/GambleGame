@@ -293,7 +293,38 @@ def finish(x, db):
     x = np.where(p > .6, np.sign(x) * (.6 + .36 * np.tanh((p - .6) / .36)), x)   # adoucit les pointes au lieu de couper
     f = min(len(x) // 4, int(.02 * SR)); x[-f:] *= np.linspace(1, 0, f); return x
 
+# ---------- Création d'une Supernova : une seule piste, calée sur la vidéo Explosion.mp4 (mêmes temps que Tools/Blender/ExplosionSupernova/explosion.py) ----------
+def supernova():   # aucune saturation (retour d'un testeur sur la 1.31) : les graves ont de vraies harmoniques, la crête reste à 0,78
+    D = 7.4; t = T(D); lis = lambda x: np.clip(x, 0, 1) ** 2 * (3 - 2 * np.clip(x, 0, 1))
+    def grave(d, a, b, k, haut=(1, .55, .34, .2, .1)):   # basse audible sur un petit haut-parleur
+        u = T(d); p = ph(glide(u, a, b, d * .5)); return sum(g * np.sin(p * (i + 1)) for i, g in enumerate(haut)) * ad(u, .006, k) * np.minimum(1, (u[-1] - u) * 12)
+    cristal = lambda f: glass(f, 1.5, 2.5)
+    # 1. la poussière arrive, l'étoile grossit : souffle, nappe de ré qui s'ouvre et bat de plus en plus vite
+    u = T(2.62); monte = lis((u - .3) / 2.0); bat = 1 - .35 * monte * (.5 + .5 * np.sin(ph(3 + 11 * (u / 2.3).clip(0, 1) ** 2)))
+    etoile = (pad([38, 45, 50, 57], 2.62, .5, .05, 5) * 1.0 + pad([62, 66, 69], 2.62, 1.4, .05, 6) * .5 * monte) * monte * bat
+    vent = sweep(1.5, lambda k: 500 + 2200 * k, .7) * bump(T(1.5)) * .30
+    aspire = sweep(.34, lambda k: 5200 * .06 ** k, .6) * (T(.34) / .34) ** 1.5 * .55
+    avant = mix(D, (0, vent, 1), (0, etoile, 2.1), (2.28, aspire, 1.5), (0, sparkle(cristal, 2.4, 26, 86, .1, .16), 1))
+    avant *= 1 - lis((t - 2.57) / .05)                     # vrai silence jusqu'à l'explosion (2,80 s)
+    # 2. l'explosion : coup grave, souffle qui s'assombrit, accord de ré qui s'ouvre
+    d = 3.2; q = T(d); feu = sum(band(noise(d), lo, hi) * np.exp(-q * k) * g for lo, hi, k, g in ((60, 400, 1.7, 2.2), (300, 1500, 2.8, 1.0), (1200, 5000, 6.5, .55))) * np.minimum(1, q / .008)
+    boum = mix(D, (2.80, grave(3.0, 105, 36.7, 1.35), .85), (2.80, feu, .75), (2.84, choir([50, 57, 62, 66, 69, 74], 3.0, .12), .75), (2.95, sparkle(cristal, 2.2, 30, 88, 0, .13), 1))
+    boum *= 1 - .42 * np.exp(-np.maximum(t - 2.80, 0) / .16)      # adoucit le tout premier choc : le corps de l'explosion peut être plus fort, sans saturer
+    # 3. les débris reviennent, puis la carte se forme : notes qui montent dans la gamme, de plus en plus serrées
+    retour = sweep(1.0, lambda k: 350 + 2600 * k ** 2, .7) * (T(1.0) ** 2.2) * np.minimum(1, (1.0 - T(1.0)) * 14) * .34
+    gamme = [62, 66, 69, 74, 76, 78, 81, 83, 86, 88, 90, 93, 95, 98]; quand = 4.15 + 1.72 * (np.arange(14) / 13) ** .82
+    v = T(1.85); nappe = pad([50, 57, 62, 66, 69], 1.85, .9, .10, 7) * lis(v / 1.7)
+    forme = mix(D, (3.25, retour, 1), (4.12, nappe, .55), *[(s, cristal(m(n)), .20 + .012 * i) for i, (s, n) in enumerate(zip(quand, gamme))])
+    x = verb(avant, 1.2, .16)[:len(t)] * (1 - lis((t - 2.60) / .10)) + verb(boum + forme, 2.4, .22)[:len(t)]
+    x = band(x, 28, 14000) * (1 - .86 * lis((t - 5.92) / .16)) * (1 - lis((t - 6.4) / .95))   # la place est libre pour le son de révélation (6,0 s)
+    x[int(2.70 * SR):int(2.795 * SR)] = 0
+    return x / np.abs(x).max() * .78
+
 if __name__ == '__main__':
+    if sys.argv[2:] == ['supernova']:                       # python Tools/Sons/make.py Assets/Audio/Sfx supernova
+        with wave.open(os.path.join(sys.argv[1], 'Cristal_supernova.wav'), 'wb') as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((supernova() * 32767).astype('<i2').tobytes())
+        sys.exit()
     out = sys.argv[1]; which = sys.argv[2:] or ['cristal', 'cockpit', 'cinema', 'matiere', 'retro', 'actuel']; os.makedirs(out, exist_ok=True)
     for name in which:
         bank = actuel(out) if name == 'actuel' else globals()[name]()

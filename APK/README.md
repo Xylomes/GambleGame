@@ -7,6 +7,7 @@ Les versions données aux amis (sans cheat mode) sont dans [Amis](Amis/README.md
 
 | Version | Fichier | Date | Taille | Ce qui est nouveau |
 |---|---|---|---|---|
+| 1.32 | [SupernovaTCG_v1.32_2026-12-28_explosion-supernova.apk](SupernovaTCG_v1.32_2026-12-28_explosion-supernova.apk) | 28/12/2026 20:48 | 187 Mo | Créer une Supernova : la poussière construit une étoile, elle explose, et ses débris forment la carte peu à peu ; son refait, sans saturation (images d'essai) |
 | 1.31 | [SupernovaTCG_v1.31_2026-12-28_creation-carte.apk](SupernovaTCG_v1.31_2026-12-28_creation-carte.apk) | 28/12/2026 19:23 | 177 Mo | Créer une carte : la poussière d'étoile tourne autour de la carte et la construit ; pour une Supernova, une étoile naît et la carte sort de l'éclair (images d'essai) |
 | 1.30 | [SupernovaTCG_v1.30_2026-12-27_filtre-supernova.apk](SupernovaTCG_v1.30_2026-12-27_filtre-supernova.apk) | 27/12/2026 19:43 | 171 Mo | Collection : le filtre Supernova ne montre plus les Hyper Supernova ; une carte possédée seulement en Hyper y est un « ? » |
 | 1.29 | [SupernovaTCG_v1.29_2026-12-27_compteur-hyper.apk](SupernovaTCG_v1.29_2026-12-27_compteur-hyper.apk) | 27/12/2026 16:47 | 171 Mo | Collection : le « x2 » d'une carte ne mélange plus les Supernova et les Hyper Supernova (les Hyper en double se voient dans le filtre HYPER) |
