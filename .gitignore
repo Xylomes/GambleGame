@@ -91,3 +91,4 @@ Tools/Tower/out/
 # Clés de signature Android : jamais dans git
 *.keystore
 *.jks
+*.blend1

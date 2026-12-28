@@ -1,5 +1,6 @@
 # À faire / points ouverts
 
+- **Animation de création de carte (28/12/2026)** : 5 propositions à essayer dans `Tools/UI/creation/index.html` (la 5 utilise la scène Blender). Reste : choix de l'utilisateur, puis la mettre dans Unity.
 - **Filtre Supernova sans les Hyper (27/12/2026)** : dans l'**APK 1.30**, normale et Android seulement (contient aussi tout depuis la 1.23). À essayer sur téléphone : le filtre Supernova, et une carte possédée seulement en Hyper (« ? », qu'on peut créer en vraie Supernova avec la poussière).
 - **Pastille « x2 » des Hyper (27/12/2026)** : dans l'**APK 1.29**, normale et Android seulement (contient aussi tout depuis la 1.23). À essayer sur téléphone : le compte des Supernova dans la collection, et celui des Hyper dans le filtre HYPER.
 - **Hyper en combat et nouveaux sons de révélation (25/12/2026)** : dans l'**APK 1.28**, normale et Android seulement (contient aussi tout depuis la 1.23). À essayer sur téléphone : les 4 nouveaux sons (Lunaire à Supernova), les Hyper en combat.
