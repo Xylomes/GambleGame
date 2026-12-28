@@ -2,13 +2,15 @@
 #  - poussière sur fond noir, à ajouter par-dessus l'écran (mode « additif ») ;
 #  - ordre.png : pour chaque point de la carte, le moment où il se forme (noir = tôt, blanc = tard).
 # Voir la scène : l'ouvrir dans Blender (onglet Scripting) et la lancer. Calculer les images, depuis la racine du projet :
-#   blender -b --python Tools/Blender/CarteEnPoussiere/carte.py -- dossier [pourcent échantillons images(ex. 1,20,50)]
+#   blender -b --python Tools/Blender/CarteEnPoussiere/carte.py -- dossier [pourcent échantillons images(ex. 1,20,50, ou « tout ») images_par_seconde]
 # Repère : 1 unité = 100 points de l'écran 540×960 ; la carte (3 × 4,2) est au centre, z vient vers nous.
 import bpy, sys, os, math, time
 import numpy as np
 
-IPS, DUREE, QUEUE = 30, 3.0, .5            # la carte est complète à DUREE ; ensuite les derniers grains s'éteignent
+ARGS = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else []
+IPS, DUREE, QUEUE = int(ARGS[4]) if len(ARGS) > 4 else 30, 3.0, .5            # la carte est complète à DUREE ; ensuite les derniers grains s'éteignent
 FIN = round((DUREE + QUEUE) * IPS)
+HAUT = 128            # image prolongée en haut (sur 1080×1920), pour les écrans plus hauts ; 2048 = le plus haut que lisent bien les téléphones à 60 images/s
 LC, HC, SOURCE = 3.0, 4.2, np.array([2.36, 2.61, .3])      # SOURCE = le compteur de poussière, en haut à droite
 rng = np.random.default_rng(11)
 lisse = lambda v: (lambda q: q * q * (3 - 2 * q))(np.clip(v, 0, 1))
@@ -107,14 +109,14 @@ va.outputs[0].driver_add('default_value').driver.expression = f'((frame - 1) / {
 K(tx.outputs[0], cp.inputs[0]); K(va.outputs[0], cp.inputs[1]); K(cp.outputs[0], mx.inputs[0]); K(tr.outputs[0], mx.inputs[1]); K(no.outputs[0], mx.inputs[2]); K(mx.outputs[0], out.inputs[0]); carte.data.materials.append(mc)
 
 cam = bpy.data.cameras.new('Camera'); co = bpy.data.objects.new('Camera', cam); COL.objects.link(co); S.camera = co; co.location = (0, 0, 14)
-cam.sensor_fit = 'VERTICAL'; cam.sensor_height = 24; cam.lens = 12 / (4.8 / 14); cam.shift_y = -1.91 / 9.6      # la carte tombe pile à sa place dans l'écran du jeu
+cam.sensor_fit = 'VERTICAL'; HV = 9.6 + HAUT / 200; cam.sensor_height = 24 * HV / 9.6; cam.lens = 12 / (4.8 / 14); cam.shift_y = (-1.91 + HAUT / 400) / HV      # la carte tombe pile à sa place dans l'écran du jeu
 cam.dof.use_dof = True; cam.dof.focus_distance = 14; cam.dof.aperture_fstop = .16
 w = S.world or bpy.data.worlds.new('Noir'); S.world = w; w.use_nodes = True; w.node_tree.nodes['Background'].inputs[1].default_value = 0
 
 S.render.engine = 'CYCLES'; pr = bpy.context.preferences.addons['cycles'].preferences; pr.compute_device_type = 'OPTIX'; pr.get_devices()
 for d in pr.devices: d.use = d.type == 'OPTIX'
 c = S.cycles; c.device = 'GPU'; c.samples = 96; c.use_adaptive_sampling = False; c.use_denoising = False; c.max_bounces = 1; c.transparent_max_bounces = 4; c.filter_width = 1.2
-R = S.render; R.resolution_x, R.resolution_y, R.resolution_percentage, R.fps = 1080, 1920, 100, IPS; S.frame_start, S.frame_end = 1, FIN
+R = S.render; R.resolution_x, R.resolution_y, R.resolution_percentage, R.fps = 1080, 1920 + HAUT, 100, IPS; S.frame_start, S.frame_end = 1, FIN
 S.view_settings.view_transform = 'Standard'; S.view_settings.look = 'None'
 S.use_nodes = True; ct = S.node_tree; ct.nodes.clear(); rl, gl, cm = ct.nodes.new('CompositorNodeRLayers'), ct.nodes.new('CompositorNodeGlare'), ct.nodes.new('CompositorNodeComposite')
 gl.glare_type = 'BLOOM'; gl.quality = 'HIGH'
@@ -123,14 +125,14 @@ ct.links.new(rl.outputs[0], gl.inputs['Image']); ct.links.new(gl.outputs['Image'
 bpy.app.handlers.frame_change_pre[:] = [h for h in bpy.app.handlers.frame_change_pre if h.__name__ != 'pose_image'] + [pose_image]
 S.frame_set(45)
 
-if bpy.app.background and '--' in sys.argv:
-    a = sys.argv[sys.argv.index('--') + 1:]; d = os.path.abspath(a[0]); os.makedirs(d, exist_ok=True)
+if bpy.app.background and ARGS:
+    a = ARGS; d = os.path.abspath(a[0]); os.makedirs(d, exist_ok=True)
     if len(a) > 1: R.resolution_percentage = int(a[1])
     if len(a) > 2: c.samples = int(a[2])
     o8 = bpy.data.images.new('o8', GX, GY, is_data=True); o8.pixels.foreach_set(np.c_[np.repeat(ORDRE[::-1].ravel()[:, None], 3, 1), np.ones(GX * GY)].astype('f').ravel())
     o8.filepath_raw = d + '/ordre.png'; o8.file_format = 'PNG'; o8.save()
     t0 = time.time(); R.image_settings.file_format = 'PNG'
-    for f in ([int(q) for q in a[3].split(',')] if len(a) > 3 else range(1, FIN + 1)):
+    for f in ([int(q) for q in a[3].split(',')] if len(a) > 3 and a[3] != 'tout' else range(1, FIN + 1)):
         S.frame_set(f); R.filepath = f'{d}/{f:03d}.png'; bpy.ops.render.render(write_still=True)
         if f % 25 == 0 or len(a) > 3: print('TEMPS', f, round(time.time() - t0, 1), flush=True)
     print('FINI', FIN, flush=True)

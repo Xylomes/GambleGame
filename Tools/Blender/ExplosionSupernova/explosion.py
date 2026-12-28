@@ -2,12 +2,14 @@
 # Même principe que CarteEnPoussiere/carte.py : tout est sur fond noir, à ajouter par-dessus l'écran, et la même vidéo sert pour toutes les cartes.
 # L'ordre où la carte se forme est celui de Assets/Art/Creation/Ordre.png (fabriqué par carte.py) : ne pas changer l'un sans l'autre.
 # Voir la scène : l'ouvrir dans Blender (onglet Scripting) et la lancer. Calculer les images, depuis la racine du projet :
-#   blender -b --python Tools/Blender/ExplosionSupernova/explosion.py -- dossier [largeur échantillons images(ex. 1,20,50 ou 1-60)]
+#   blender -b --python Tools/Blender/ExplosionSupernova/explosion.py -- dossier [largeur échantillons images(ex. 1,20,50 ou 1-60) images_par_seconde]
 # Repère : 1 unité = 200 points de l'écran (image de 1224×2400 points : un peu plus large qu'un écran 1080×2400, pour ne pas voir ses bords) ; la carte (3 × 4,2) est à l'origine, z vient vers nous.
 import bpy, sys, os, math, time
 import numpy as np
 
-IPS, FIN = 30, 201
+ARGS = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else []
+IPS = int(ARGS[4]) if len(ARGS) > 4 else 30      # 5e réglage : images par seconde ; les images déjà calculées sont gardées
+FIN = 200 * IPS // 30 + 1
 GROSSIT, CHUTE, NOIR, BOUM, RETOUR, DEBUT, PLEIN, FINI = .70, 2.30, 2.60, 2.80, 3.30, 4.15, 5.94, 6.0      # secondes ; DEBUT / PLEIN = premier et dernier grain posé
 LC, HC, SOURCE, RE = 3.0, 4.2, np.array([2.36, 2.61, .3]), 1.6      # SOURCE = le compteur de poussière ; RE = rayon de l'étoile
 rng = np.random.default_rng(23)
@@ -209,6 +211,7 @@ if bpy.app.background and '--' in sys.argv:
     if len(a) > 3: L_ = [k for q in a[3].split(',') for k in (range(int(q.split('-')[0]), int(q.split('-')[1]) + 1) if '-' in q else [int(q)])]
     t0 = time.time(); R.image_settings.file_format = 'PNG'
     for f in L_:
+        if os.path.exists(f'{d}/{f:03d}.png'): continue
         S.frame_set(f); R.filepath = f'{d}/{f:03d}.png'; bpy.ops.render.render(write_still=True)
         if f % 25 == 0 or len(L_) < 20: print('TEMPS', f, round(time.time() - t0, 1), flush=True)
     print('FINI', len(L_), flush=True)
