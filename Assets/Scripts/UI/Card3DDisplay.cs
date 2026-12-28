@@ -23,6 +23,8 @@ public class Card3DDisplay : MonoBehaviour, IPointerDownHandler, IDragHandler, I
     [SerializeField] Material shadeMaterial;
 
     [HideInInspector] public bool tapToFlip;
+    [HideInInspector] public bool still;         // bien droite, sans balancement (création de carte)
+    float swayK = 1f;
     public System.Action onTap;
 
     RawImage image;
@@ -57,7 +59,7 @@ public class Card3DDisplay : MonoBehaviour, IPointerDownHandler, IDragHandler, I
         flipT = 1f;
         flipMid = flipDone = null;
         onTap = null;
-        tapToFlip = false;
+        tapToFlip = still = false;
         gameObject.SetActive(true);
         UpdatePose();
     }
@@ -72,6 +74,12 @@ public class Card3DDisplay : MonoBehaviour, IPointerDownHandler, IDragHandler, I
         shade.SetFloat("_Shade", k);
         image.material = shade;
     }
+
+    // Matériau spécial pour l'image de la carte (null = normal)
+    public void SetMaterial(Material m) => image.material = m;
+
+    // Recto tout de suite, sans retournement
+    public void ShowFront() { flipAngle = flipTo = 0f; flipT = 1f; flipMid = flipDone = null; UpdatePose(); }
 
     // Rend la place à la carte 2D (affichée du côté où était la carte 3D)
     public void Detach()
@@ -120,6 +128,7 @@ public class Card3DDisplay : MonoBehaviour, IPointerDownHandler, IDragHandler, I
     public void OnPointerUp(PointerEventData e) { pressing = false; }
     public void OnDrag(PointerEventData e)
     {
+        if (still) return;
         drag += new Vector2(-e.delta.x, e.delta.y) * dragSpeed;    // la carte regarde là où va le doigt (droite = regarde à droite, bas = regarde en bas)
         drag = Vector2.ClampMagnitude(drag, maxTilt);
     }
@@ -158,7 +167,8 @@ public class Card3DDisplay : MonoBehaviour, IPointerDownHandler, IDragHandler, I
     void UpdatePose()
     {
         float t = Time.time;
-        Vector2 sway = pressing ? Vector2.zero : new Vector2(Mathf.Sin(t * 0.7f), Mathf.Sin(t * 0.9f + 1f)) * idleSway;
-        studio.SetPose(drag + sway, flipAngle, Mathf.Sin(t * 1.1f) * bobHeight);
+        swayK = Mathf.MoveTowards(swayK, still ? 0f : 1f, Time.deltaTime * 2.5f);
+        Vector2 sway = pressing ? Vector2.zero : new Vector2(Mathf.Sin(t * 0.7f), Mathf.Sin(t * 0.9f + 1f)) * (idleSway * swayK);
+        studio.SetPose(drag + sway, flipAngle, Mathf.Sin(t * 1.1f) * bobHeight * swayK);
     }
 }

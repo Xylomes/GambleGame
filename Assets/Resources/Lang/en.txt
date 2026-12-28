@@ -714,6 +714,8 @@ L'anneau a pris ta couleur : tu as plus de points que l'adversaire ici.	The ring
 Ton Explosion	Your Explosion
 Une fois par partie : touche une de tes cartes posées, puis ce bouton. Ses points doublent.\n\nMais tu ne pourras plus rien poser sur ce lieu.	Once per game: tap one of your played cards, then this button. Its points double!\n\nBut you won't be able to play anything more on that place.
 Pas besoin de gagner partout : 2 lieux suffisent. Abandonne celui où tu es trop loin derrière.\n\nPour revoir les règles et les pouvoirs, touche ce « ? ».	You don't need to win everywhere: 2 places are enough. Give up the one where you're too far behind.\n\nTo see the rules and powers again, tap this “?”.
+Créer une carte	Crafting a card
+Ta poussière d'étoile tourne autour de la carte et la construit sous tes yeux. Pour une Supernova, une étoile s'allume et la carte sort de l'éclair. Touche l'écran pour passer.	Your stardust swirls around the card and builds it before your eyes. For a Supernova, a star lights up and the card bursts out of the flash. Tap the screen to skip.
 Filtre Supernova	Supernova filter
 Le filtre Supernova ne montre plus les Hyper Supernova : elles sont dans le filtre Hyper. Une carte que tu as seulement en Hyper y apparaît avec un « ? ».	The Supernova filter no longer shows Hyper Supernovas: they are in the Hyper filter. A card you only own as a Hyper appears there as a “?”.
 Compteur de la collection	Collection counter

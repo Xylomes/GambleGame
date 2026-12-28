@@ -714,6 +714,8 @@ L'anneau a pris ta couleur : tu as plus de points que l'adversaire ici.	Der Ring
 Ton Explosion	Deine Explosion
 Une fois par partie : touche une de tes cartes posées, puis ce bouton. Ses points doublent.\n\nMais tu ne pourras plus rien poser sur ce lieu.	Einmal pro Partie: Tippe auf eine deiner gelegten Karten, dann auf diesen Knopf. Ihre Punkte verdoppeln sich!\n\nAber du kannst an diesem Ort nichts mehr ablegen.
 Pas besoin de gagner partout : 2 lieux suffisent. Abandonne celui où tu es trop loin derrière.\n\nPour revoir les règles et les pouvoirs, touche ce « ? ».	Du musst nicht überall gewinnen: 2 Orte reichen. Gib den auf, an dem du zu weit zurückliegst.\n\nUm Regeln und Kräfte noch einmal zu sehen, tippe auf dieses „?“.
+Créer une carte	Eine Karte herstellen
+Ta poussière d'étoile tourne autour de la carte et la construit sous tes yeux. Pour une Supernova, une étoile s'allume et la carte sort de l'éclair. Touche l'écran pour passer.	Dein Sternenstaub wirbelt um die Karte und baut sie vor deinen Augen auf. Bei einer Supernova leuchtet ein Stern auf und die Karte kommt aus dem Blitz. Tippe auf den Bildschirm, um zu überspringen.
 Filtre Supernova	Supernova-Filter
 Le filtre Supernova ne montre plus les Hyper Supernova : elles sont dans le filtre Hyper. Une carte que tu as seulement en Hyper y apparaît avec un « ? ».	Der Supernova-Filter zeigt keine Hyper Supernovas mehr: Sie sind im Hyper-Filter. Eine Karte, die du nur als Hyper hast, erscheint dort mit einem „?“.
 Compteur de la collection	Zähler in der Sammlung

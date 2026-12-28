@@ -714,6 +714,8 @@ L'anneau a pris ta couleur : tu as plus de points que l'adversaire ici.	El anill
 Ton Explosion	Tu Explosión
 Une fois par partie : touche une de tes cartes posées, puis ce bouton. Ses points doublent.\n\nMais tu ne pourras plus rien poser sur ce lieu.	Una vez por partida: toca una de tus cartas puestas y luego este botón. ¡Sus puntos se duplican!\n\nPero ya no podrás poner nada en ese lugar.
 Pas besoin de gagner partout : 2 lieux suffisent. Abandonne celui où tu es trop loin derrière.\n\nPour revoir les règles et les pouvoirs, touche ce « ? ».	No hace falta ganar en todas partes: bastan 2 lugares. Abandona aquel donde vas muy por detrás.\n\nPara volver a ver las reglas y los poderes, toca este «?».
+Créer une carte	Crear una carta
+Ta poussière d'étoile tourne autour de la carte et la construit sous tes yeux. Pour une Supernova, une étoile s'allume et la carte sort de l'éclair. Touche l'écran pour passer.	Tu polvo de estrellas gira alrededor de la carta y la construye ante tus ojos. Para una Supernova, se enciende una estrella y la carta sale del destello. Toca la pantalla para saltar.
 Filtre Supernova	Filtro Supernova
 Le filtre Supernova ne montre plus les Hyper Supernova : elles sont dans le filtre Hyper. Une carte que tu as seulement en Hyper y apparaît avec un « ? ».	El filtro Supernova ya no muestra las Hyper Supernovas: están en el filtro Hyper. Una carta que solo tienes en Hyper aparece allí con un «?».
 Compteur de la collection	Contador de la colección

@@ -16,6 +16,8 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
     [SerializeField] CardView cardPrefab;
     [SerializeField] Card3DDisplay card3D;   // Supernova : la carte s'affiche en vraie 3D
 
+    [SerializeField] CardCreation creation;  // animation de création (poussière, naissance d'étoile)
+
     [Header("Couleur de la rareté")]
     [SerializeField] Image halo;             // grande lueur derrière la carte
     [SerializeField] Image[] stars;          // une étoile par niveau de rareté
@@ -95,6 +97,8 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
             craftBtn.SetColor(d.dust < cost ? Gui.Grey : Gui.Gold);
             craftBtn.RT.localScale = Vector3.one;
         }
+        if (!owned && !hyperAlbum && is3D && d.dust >= RarityInfo.CraftCost[(int)card.rarity]) creation.Prepare(card.rarity);
+        else creation.Release();
         UpdateInfo();
 
         UpdateLook();
@@ -200,6 +204,7 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
     {
         if (busy) return;
         int cost = RarityInfo.CraftCost[(int)card.rarity];
+        int before = Save.Data.dust;
         if (!Save.Craft(card))
         {
             craftBtn.Wiggle();
@@ -211,11 +216,26 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
         }
 
         busy = true;
-        dustText.text = Save.Data.dust.ToString();
+        bool video = is3D && creation.Ready;
+        if (!video) dustText.text = Save.Data.dust.ToString();
         Tween.Scale(craftBtn.RT, 0f, 0.25f, Ease.InBack);
         Tween.Delay(this, 0.25f, () => craftBtn.gameObject.SetActive(false)); // à part : un appui sur le bouton ne peut pas l'annuler
 
-        // Même anticipation que dans un booster, puis révélation
+        if (video)
+        {
+            int shown = -1;
+            creation.Play(card, pop, card3D, (RectTransform)dustText.transform.parent, k =>
+            {
+                int left = Mathf.RoundToInt(Mathf.Lerp(before, before - cost, k) / 5f) * 5;   // de 5 en 5 : le texte ne se refait pas à chaque image
+                if (k >= 1f) left = before - cost;
+                if (left != shown) { shown = left; dustText.text = left.ToString(); }
+            },
+            () => { Juice.RevealFX(cv.rt, card.rarity, false); ShowNewBadge(); },
+            () => { busy = false; card3D.tapToFlip = true; UpdateInfo(); UpdateLook(); });
+            return;
+        }
+
+        // Vidéo illisible sur ce téléphone : même anticipation que dans un booster, puis révélation
         int r = (int)card.rarity;
         Color rc = RarityInfo.GetColor(card.rarity);
         float antic = 0.5f + r * 0.2f;
@@ -236,13 +256,18 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
                 cv.SetBackTint(rc, 0f);
                 Sfx.StopRiser();
                 Juice.RevealFX(cv.rt, card.rarity, false);
-                cv.newBadge.SetActive(true);
-                cv.newBadge.transform.localScale = Vector3.zero;
-                Tween.Scale(cv.newBadge.transform, 1f, 0.6f, Ease.OutElastic, 0.1f);
+                ShowNewBadge();
             };
             if (is3D) card3D.Flip(0.6f, reveal, () => { busy = false; card3D.tapToFlip = true; UpdateInfo(); UpdateLook(); });
             else cv.Flip(0.34f, reveal, () => { busy = false; UpdateInfo(); UpdateLook(); });
         });
+    }
+
+    void ShowNewBadge()
+    {
+        cv.newBadge.SetActive(true);
+        cv.newBadge.transform.localScale = Vector3.zero;
+        Tween.Scale(cv.newBadge.transform, 1f, 0.6f, Ease.OutElastic, 0.1f);
     }
 
     // ---------- Faire pivoter la carte au doigt ----------
@@ -282,6 +307,7 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
         Tween.Fade(cg, 0f, 0.2f, null, 0f, () =>
         {
             onClosed?.Invoke();
+            creation.Release();
             if (card3D != null) card3D.Detach();   // avant de détruire la carte
             if (cv != null) { Destroy(cv.gameObject); cv = null; }
             gameObject.SetActive(false);
