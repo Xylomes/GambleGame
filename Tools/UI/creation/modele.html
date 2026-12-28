@@ -29,7 +29,7 @@ canvas{display:block;width:100%;max-width:440px;margin:auto;aspect-ratio:9/16;bo
 <section class="game"><canvas id="cv" width="1080" height="1920" role="img" aria-label="Écran de jeu : la carte à créer"></canvas><p id="hint" aria-live="polite"></p></section>
 </main>
 <script>{
-const CARDS=@CARDS@,BACK="@BACK@",SND=@SND@,FILM=@FILM@;
+const CARDS=@CARDS@,BACK="@BACK@",SND=@SND@,FILM=@FILM@,GRAINS=@GRAINS@,ORDRE="@ORDRE@";
 const COL=['#B8C2DB','#59CCFF','#FFCC40','#C766FF','#FF6B38'],COST=[40,100,400,1600,4000],RN=['Poussière','Lunaire','Stellaire','Nébuleuse','Supernova'],GOLD='#FFD773';
 const MODES=[
 ['Actuelle','Ce que le jeu fait aujourd’hui, pour comparer.'],
@@ -38,9 +38,10 @@ const MODES=[
 ['3. Naissance d’étoile','La poussière tourne, se tasse en un point, et la carte explose.'],
 ['4. Constellation','Des étoiles se placent, des traits les relient, la carte s’allume.'],
 ['Mélange conseillé','Pluie pour les 3 premières raretés, Naissance pour Nébuleuse et Supernova.'],
-['5. Naissance d’étoile en 3D','La scène faite dans Blender : le nuage s’effondre, l’étoile s’allume, la carte sort de l’éclair.']];
+['5. Naissance d’étoile en 3D','La scène faite dans Blender : le nuage s’effondre, l’étoile s’allume, la carte sort de l’éclair.'],
+['6. Carte en poussière 3D','Des rubans de poussière tournent autour de la carte et la construisent peu à peu.']];
 const $=i=>document.getElementById(i),cv=$('cv'),x=cv.getContext('2d'),W=540,H=960,CX=270,CY=289,CW=300,CH=420,DX=506,DY=28;
-let mode=6,r=4,film=[],ph='idle',t=0,last=0,speed=1,son=true,evs=[],front,cells,imgs=[],back;
+let mode=7,r=3,film=[],grains=[],ordre,ph='idle',t=0,last=0,speed=1,son=true,evs=[],front,cells,imgs=[],back;
 const cl=v=>v<0?0:v>1?1:v,sm=v=>{v=cl(v);return v*v*(3-2*v)},out=v=>1-(1-cl(v))**3,mix=(a,b,k)=>a+(b-a)*k,TAU=Math.PI*2;
 const R=Array.from({length:4096},(_,i)=>{const s=Math.sin(i*127.1+11.7)*43758.5453;return s-Math.floor(s)}),rd=i=>R[i&4095];
 // ---------- images de lumière
@@ -79,13 +80,14 @@ async function snd(k,v=.6,p=1,tag){if(!ac||!son||!buf[k])return;const b=await bu
 function hush(tag){live.forEach(o=>{if(!tag||o.tag==tag)o.g.gain.setTargetAtTime(0,ac.currentTime,.03)})}
 // ---------- durées : T = la carte est prête ; V = l'instant de la révélation
 const eff=()=>mode==5?(r>2?3:1):mode;
-function T(){return[.5+r*.2,[1,1.2,1.5,2,2.5][r],1.7+r*.25,1.5+r*.4,1.6+r*.25,0,3.4][eff()]}
+function T(){return[.5+r*.2,[1,1.2,1.5,2,2.5][r],1.7+r*.25,1.5+r*.4,1.6+r*.25,0,3.4,3][eff()]}
 const FL=.34,V=()=>T()+(eff()<2?FL/2:eff()==3||eff()==6?.1:0);
 function play(){audio();hush();t=0;ph='run';const m=eff(),e=T(),q=[];
  q.push([0,()=>snd('dust',.7)]);
- if(m!=4)q.push([m==2?.25*e:m==6?e-2.2:0,()=>snd('riser',.25+.07*r,1,'r')]);
+ if(m!=4)q.push([m==2?.25*e:m>5?e-2.2:0,()=>snd('riser',.25+.07*r,1,'r')]);
  if(m==1)for(let i=0;i<5+r*2;i++)q.push([.35+i*(e-.45)/(5+r*2),()=>snd('step',.22,.9+i*.06)]);
  if(m==2){q.push([.05,()=>snd('whoosh',.4,.8)]);q.push([e*.62,()=>snd('dust',.5,1.2)])}
+ if(m==7){q.push([.1,()=>snd('whoosh',.35,.7)]);for(let i=0;i<9;i++)q.push([.85+i*.23,()=>snd('step',.16,.85+i*.05)]);q.push([1.3,()=>snd('dust',.45,.8)])}
  if(m==6){q.push([.15,()=>snd('whoosh',.45,.6)]);q.push([e*.45,()=>snd('dust',.4,.7)]);q.push([e*.88,()=>snd('zap',.35,.8)]);q.push([e-.1,()=>hush('r')])}
  if(m==3){q.push([.1,()=>snd('whoosh',.35,.7)]);q.push([e-.12,()=>hush('r')])}
  if(m==4){PT.forEach((_,i)=>q.push([.28*e+i*.035*e,()=>snd('step',.3,.8+i*.07)]));q.push([e*.8,()=>snd('zap',.25)])}
@@ -133,6 +135,17 @@ function pre3d(k,s){const c=sm(k/.2);scene(k,sm(k/.16));if(c<1)card(0,{s:1-c*.9,
  for(let i=0;i<260;i++){const st=rd(i)*.5,q=(k-st)/.36;if(q<=0||q>=1)continue;const inn=sm(q/.45),D=(70+rd(i+31)*230)*(1-q**1.7*.97),an=rd(i+71)*TAU+s*.6+q*q*5;
   for(let h=0;h<4;h++){const b=an-h*.05,ex=CX+Math.cos(b)*D,ey=CY+Math.sin(b)*D*.4+Math.cos(b)*D*.25;put(h?glow(GOLD):spark(GOLD),mix(DX,ex,inn),mix(DY,ey,inn),(5+rd(i+12)*9)*(1-h*.18)*(1-q*.4),(.85-h*.2)*Math.min(1,q*8)*(1-q**4),h?0:i)}}
  const f=sm((k-.9)/.1);put(glow('#ffffff'),CX,CY,200+1500*f*f,f);x.globalCompositeOperation='source-over';if(f>0){x.globalAlpha=f**3;x.fillStyle='#fff';x.fillRect(-20,-20,W+40,H+40);x.globalAlpha=1}}
+// ---------- la carte en poussière : Blender donne les grains (fond noir, ajoutés par-dessus) et l'ordre dans lequel la carte se remplit
+const mk=()=>{const o=document.createElement('canvas');o.width=300;o.height=420;return o},cM=mk(),cL=mk(),cC=mk();
+function poudre(tt,a=1){const i=Math.round(tt*30);if(i<0||i>=grains.length)return;x.globalCompositeOperation='lighter';x.globalAlpha=a;x.drawImage(grains[i],0,0,W,H);x.globalAlpha=1;x.globalCompositeOperation='source-over'}
+function pre7(tt){const kk=(tt-.8)/2.14,C=COL[r],gm=cM.getContext('2d'),gl=cL.getContext('2d'),M=gm.createImageData(300,420),L=gl.createImageData(300,420),c=[1,3,5].map(i=>parseInt(C.substr(i,2),16));
+ x.fillStyle='rgba(5,4,10,'+.8*sm(tt/.5)+')';x.fillRect(-20,-20,W+40,H+40);halo(.04+.16*cl(kk));
+ if(tt<.9)card(0,{a:1-sm(tt/.85),s:1-.03*sm(tt/.85)});
+ x.save();x.globalAlpha=.30*sm(tt/.7);rr(x,CX-150,CY-210,CW,CH,24);x.fillStyle='#05060c';x.fill();x.strokeStyle=C;x.lineWidth=1.5;x.stroke();x.restore();
+ if(kk>0){for(let i=0,j=0;i<ordre.length;i++,j+=4){const d=kk-ordre[i];if(d<=0)continue;M.data[j+3]=d>.03?255:d*8500;const h=1-d/.13;if(h>0){const w=h*h;L.data[j]=c[0]+(255-c[0])*w;L.data[j+1]=c[1]+(235-c[1])*w;L.data[j+2]=c[2]+(200-c[2])*w;L.data[j+3]=h*h*215}}
+  gm.putImageData(M,0,0);gl.putImageData(L,0,0);const g=cC.getContext('2d');cC.width=600;cC.height=840;g.drawImage(front,0,0);g.globalCompositeOperation='destination-in';g.drawImage(cM,0,0,600,840);g.globalCompositeOperation='source-atop';g.drawImage(cL,0,0,600,840);
+  x.drawImage(cC,CX-150,CY-210,CW,CH)}
+ poudre(tt)}
 // ---------- la révélation, avec la même force que RevealFX du jeu
 function fx(q,big){const C=COL[r];x.globalCompositeOperation='lighter';
  const b=(n,sp,L,sz,c,o)=>{for(let i=0;i<n;i++){const l=L*mix(.6,1.2,rd(i+o)),k=q/l;if(k>=1)continue;const v=sp*mix(.3,1,rd(i+o+50)),d=v*(1-Math.exp(-2.5*q))/2.5,a=rd(i+o+100)*TAU;put(rd(i+o)<.6?spark(c):glow(c),CX+Math.cos(a)*d,CY+Math.sin(a)*d+190*q*q,sz*mix(.5,1.3,rd(i+o+150))*(1-k*.6),1-k*k,rd(i+o+9)*6+q*4)}};
@@ -159,7 +172,7 @@ function draw(s){
  B(btn,btn,'#F2BE3A','#2b1f00','Créer  ·  '+COST[r]+' poussière');B(inf,1,'#2a2d38','#f0ebdc',"Montrer sur l'accueil");
  // la carte
  if(ph=='idle'){card(0,{dy:Math.sin(s*1.6)*3})}
- else if(t<e)m==6?pre3d(t/e,s):pre(m,t/e,s);
+ else if(t<e)m==7?pre7(t):m==6?pre3d(t/e,s):pre(m,t/e,s);
  else{const u=t-e;if(m==6)scene(1,1-sm((q-.2)/1.1));halo(.45+.3*Math.max(0,1-Math.max(q,0)));
   if(m==3&&q<0){x.fillStyle='rgba(3,3,8,.75)';x.fillRect(-20,-20,W+40,H+40);put(glow('#ffffff'),CX,CY,22,1)}
   if(m==6&&q<0){x.fillStyle='#fff4e6';x.fillRect(-20,-20,W+40,H+40)}
@@ -168,11 +181,12 @@ function draw(s){
   if(m<2){const f=Math.cos(cl(u/FL)*Math.PI);card(f<0?1:0,{sx:f,s:(1+.12*Math.sin(cl(u/FL)*Math.PI))*pop})}
   else if(big){if(q>=0){const z=cl(q/.55),bk=1+2.2*(z-1)**3+1.2*(z-1)**2,sp=(1-out(q/.75))*Math.PI*2,f=Math.cos(sp);card(f>0?1:0,{sx:f,s:Math.max(.02,bk)})}}
   else card(1,{s:pop});
+  if(m==7)poudre(t);
   if(q>0&&!big)fx(q,big);
   if(q>=0){flash(q,big);const n=cl((q-.1)/.45),w=n<1?1-Math.exp(-6*n)*Math.cos(n*14):1;if(q>.1){x.save();x.translate(CX+128,CY-196);x.rotate(.12);x.scale(w,w);rr(x,-42,-14,84,28,8);x.fillStyle='#ff4d6d';x.fill();x.fillStyle='#fff';x.font=F(15,1);x.fillText('NOUVEAU',0,5);x.restore()}}}
  // compteur de poussière : il descend pendant que la poussière part
  const sp=ph=='idle'?0:sm(t/(e*.75)),left=Math.round(5200-COST[r]*sp),pu=sp>0&&sp<1?1+.06*Math.sin(s*40):1;
- x.textAlign='right';x.fillStyle=sp>0&&sp<1?GOLD:'#e9e4d8';x.font=F(20*pu,1);x.fillText(left,488,35);put(spark(GOLD),DX,DY,26*pu,1);
+ x.textAlign='right';x.fillStyle=sp>0&&sp<1?GOLD:'#e9e4d8';x.font=F(20*pu,1);if(m==7){x.lineJoin='round';x.lineWidth=7;x.strokeStyle='#08080cd0';x.strokeText(left,488,35)}x.fillText(left,488,35);put(spark(GOLD),DX,DY,26*pu,1);
  if(ph!='idle'&&t<1.2){x.globalAlpha=cl(1.2-t)*cl(t*8);x.fillStyle='#ff9d7a';x.font=F(16,1);x.fillText('−'+COST[r],488,58+t*8);x.globalAlpha=1}
 }
 function loop(n){const d=Math.min(.05,(n-last)/1000)*speed;last=n;if(ph=='run'){t+=d;while(evs.length&&evs[0][0]<=t)evs.shift()[1]();if(t>V()+2.2){ph='end';ui()}}draw(n/1000);requestAnimationFrame(loop)}
@@ -184,5 +198,5 @@ const voir=()=>{if(innerWidth<681)scrollTo({top:0,behavior:'smooth'})};$('go').o
 cv.onclick=()=>ph=='idle'?play():ph=='run'&&t<m2()?skip():ph=='end'?reset():0;
 window.essai=(m,k,at)=>{mode=m;r=k;makeFront();ph='run';evs=[];t=at<0?V()-at:at*T();speed=0;ui();draw(at*3+9)};
 const ld=s=>{const i=new Image();i.src=s;return i.decode().then(()=>i)};
-Promise.all([ld(BACK),...CARDS.map(c=>ld(c.img)),...FILM.map(ld),document.fonts.load('700 20px Chakra'),document.fonts.load('400 20px Chakra')]).then(a=>{back=a[0];imgs=a.slice(1,6);film=a.slice(6,6+FILM.length);makeFront();ui();requestAnimationFrame(loop)});
+Promise.all([ld(BACK),...CARDS.map(c=>ld(c.img)),...FILM.map(ld),...GRAINS.map(ld),ld(ORDRE),document.fonts.load('700 20px Chakra'),document.fonts.load('400 20px Chakra')]).then(a=>{back=a[0];imgs=a.slice(1,6);film=a.slice(6,6+FILM.length);const z=6+FILM.length+GRAINS.length;grains=a.slice(6+FILM.length,z);{const g=mk().getContext('2d');g.drawImage(a[z],0,0);ordre=Float32Array.from({length:126000},(q,i)=>0);const d=g.getImageData(0,0,300,420).data;for(let i=0;i<126000;i++)ordre[i]=d[i*4]/255}makeFront();ui();requestAnimationFrame(loop)});
 }</script></body></html>

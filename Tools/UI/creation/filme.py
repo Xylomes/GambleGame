@@ -1,8 +1,8 @@
-# filme la page image par image : filme.py index.html dossier
+# filme la page image par image : filme.py index.html dossier animation rareté durée_avant_carte
 import http.server,sys,subprocess,threading,os,tempfile
-page,out=sys.argv[1:3]; os.makedirs(out,exist_ok=True); fini=threading.Event()
+page,out,mode,rar,T=sys.argv[1:6]; os.makedirs(out,exist_ok=True); fini=threading.Event()
 JS='''<script>addEventListener('load',async()=>{const w=m=>new Promise(r=>setTimeout(r,m));await w(4000);const cv=document.querySelector('canvas');
-for(let n=0;n<195;n++){essai(6,4,Math.max(0,n/30)/3.4);const b=await new Promise(r=>cv.toBlob(r,'image/jpeg',.95));await fetch('/f'+n,{method:'POST',body:b})}await fetch('/fini',{method:'POST',body:'x'})})</script>'''
+for(let n=0;n<195;n++){essai(MODE,RAR,n/30/DUREE);const b=await new Promise(r=>cv.toBlob(r,'image/jpeg',.95));await fetch('/f'+n,{method:'POST',body:b})}await fetch('/fini',{method:'POST',body:'x'})})</script>'''.replace('MODE',mode).replace('RAR',rar).replace('DUREE',T)
 class H(http.server.BaseHTTPRequestHandler):
     def log_message(s,*a): pass
     def do_GET(s):

@@ -24,8 +24,10 @@ for k in ['moon:rhea', 'moon:europa', 'dwarf:pluto', 'planet:saturn', 'star:sun'
         'img': img([p for p in glob.glob(f"Assets/Resources/Cards/Photos/**/{c['photo']}.*", recursive=True) if not p.endswith('.meta')][0], 640)})
 # les 40 images de la naissance d'étoile (Tools/Blender/NaissanceEtoile), en WebP dans film/
 film = [b64(raw(p), 'image/webp') for p in sorted(glob.glob(D + 'film/*.webp'))]
+# la carte en poussière (Tools/Blender/CarteEnPoussiere)
+grains = [b64(raw(p), 'image/webp') for p in sorted(glob.glob(D + 'grains/*.webp'))]
 h = open(D + 'modele.html', encoding='utf-8').read()
 for a, b in {'@FONT_R@': b64(raw('Assets/Art/UI/ChakraPetch-Regular.ttf'), 'font/ttf'), '@FONT_B@': b64(raw('Assets/Art/UI/ChakraPetch-Bold.ttf'), 'font/ttf'),
              '@CARDS@': json.dumps(cards, ensure_ascii=False), '@BACK@': img('Assets/Art/CardBacks/Back_solar.png', 716),
-             '@FILM@': json.dumps(film), '@SND@': json.dumps({n: son(n) for n in ['dust', 'riser', 'flip', 'step', 'whoosh', 'zap'] + [f'reveal{i}' for i in range(5)]})}.items(): h = h.replace(a, b)
+             '@FILM@': json.dumps(film), '@GRAINS@': json.dumps(grains), '@ORDRE@': b64(raw(D + 'grains/ordre.png'), 'image/png'), '@SND@': json.dumps({n: son(n) for n in ['dust', 'riser', 'flip', 'step', 'whoosh', 'zap'] + [f'reveal{i}' for i in range(5)]})}.items(): h = h.replace(a, b)
 open(D + 'index.html', 'w', encoding='utf-8', newline='\n').write(h); print(len(h) // 1024, 'Ko')
