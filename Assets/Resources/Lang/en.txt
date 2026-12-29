@@ -797,6 +797,8 @@ Combats plus tôt	Battles sooner
 Il suffit de 10 cartes différentes pour jouer, au lieu de 50. Tes niveaux déjà gagnés sont gardés.	You only need 10 different cards to play, instead of 50. Levels you already won are kept.
 Supernova : l'explosion	Supernova: the explosion
 Créer une Supernova est bien plus grandiose : ta poussière construit une étoile, elle explose, et ses débris forment la carte. Le son est refait aussi.	Crafting a Supernova is far grander: your stardust builds a star, it explodes, and its debris forms the card. The sound is new too.
+Créer une carte : images finales	Crafting a card: final visuals
+La poussière qui construit la carte et l'explosion des Supernova sont plus nettes, avec deux fois plus d'images par seconde.	The stardust that builds the card and the Supernova explosion are sharper, with twice as many frames per second.
 @star:sun	Sun
 @star:sun#	Every second, it turns 4 million tons of matter into light.
 @planet:mercury	Mercury

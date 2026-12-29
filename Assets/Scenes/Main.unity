@@ -85889,6 +85889,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewsPanel
   releases:
+  - version: 1.33
+    items:
+    - title: "Cr\xE9er une carte : images finales"
+      text: "La poussi\xE8re qui construit la carte et l'explosion des Supernova sont plus nettes, avec deux fois plus d'images par seconde."
   - version: 1.32
     items:
     - title: 'Supernova : l''explosion'
