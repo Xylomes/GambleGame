@@ -799,6 +799,10 @@ Supernova : l'explosion	Supernova: la explosión
 Créer une Supernova est bien plus grandiose : ta poussière construit une étoile, elle explose, et ses débris forment la carte. Le son est refait aussi.	Crear una Supernova es mucho más grandioso: tu polvo construye una estrella, explota y sus restos forman la carta. El sonido también es nuevo.
 Créer une carte : images finales	Crear una carta: imágenes finales
 La poussière qui construit la carte et l'explosion des Supernova sont plus nettes, avec deux fois plus d'images par seconde.	El polvo que construye la carta y la explosión de las Supernova se ven más nítidos, con el doble de imágenes por segundo.
+Un décor pour chaque album	Un fondo para cada álbum
+Dans la collection, touche une carte : elle s'affiche maintenant devant une photo de l'espace, différente pour chacun des 10 albums.	En la colección, toca una carta: ahora aparece delante de una foto del espacio, distinta para cada uno de los 10 álbumes.
+Boosters rares et événements	Sobres raros y de evento
+Ils ont enfin leur propre sachet : violet pour le booster rare, bleu pour celui d'un événement du ciel.	Por fin tienen su propio envoltorio: violeta para el sobre raro, azul para el de un evento del cielo.
 @star:sun	Sol
 @star:sun#	Cada segundo convierte 4 millones de toneladas de materia en luz.
 @planet:mercury	Mercurio

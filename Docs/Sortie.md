@@ -9,7 +9,7 @@ Audit du 24/12/2026 (remplace la décision du 10/12/2026 « le jeu ne sera pas p
 | Police Chakra Petch | ✅ SIL OFL 1.1 (`Assets/Art/UI/ChakraPetch-OFL.txt`), citée dans les crédits |
 | Bahnschrift (logo, sachets) | ✅ dans des images seulement : Microsoft permet les logos ; ne jamais mettre le fichier de police dans le jeu |
 | Icônes, drapeaux, tour, booster, effets | ✅ dessinés par nos scripts ou dans Blender |
-| Photos des sachets, de l'icône, des fonds | ✅ domaine public ou CC BY, sauf le fond Constellations (CC BY-SA) ; le sachet Astronautes (McCandless) n'est plus dans le jeu |
+| Photos des sachets, de l'icône, des fonds | ✅ domaine public ou CC BY, sauf le fond Constellations de l'accueil et le fond Caldwell de la fiche d'une carte (C33) (CC BY-SA) ; le sachet Astronautes (McCandless) n'est plus dans le jeu |
 | 768 photos de cartes | ✅ aucune licence « non commercial » ou « sans modification » ; 24 remplacées le 24/12/2026 |
 
 Licences relues une par une sur Wikimedia Commons (API) le 24/12/2026.

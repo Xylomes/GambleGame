@@ -22,12 +22,18 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
     [SerializeField] Image halo;             // grande lueur derrière la carte
     [SerializeField] Image[] stars;          // une étoile par niveau de rareté
     [SerializeField] float starSpacing = 62f, cardScale = 1.2f;
+    [Header("Fond : une photo par album (images de Tools/UI/fiche/make.py)")]
+    [SerializeField] RawImage albumBack;
+    [SerializeField] AlbumBack[] albumBacks;
     [Header("Cartes voisines")]
     [SerializeField] JuicyButton prevBtn, nextBtn;
     [SerializeField] Thumb[] thumbs;         // celle du milieu = la carte montrée (On Pressed → Step)
 
     [System.Serializable]
     class Thumb { public JuicyButton button; public Image frame; public RawImage photo; public AspectRatioFitter fitter; public GameObject missing; }
+
+    [System.Serializable]
+    class AlbumBack { public string set; public Texture image; }
 
     List<CardDef> cards;
     int index;
@@ -127,7 +133,14 @@ public class CardDetailPopup : MonoBehaviour, IPointerClickHandler, IBeginDragHa
     void UpdateLook()
     {
         Color rc = showHyper ? RarityInfo.HyperColor : RarityInfo.GetColor(card.rarity);
-        halo.color = new Color(rc.r, rc.g, rc.b, card.rarity == Rarity.Supernova ? 0.3f : 0.25f + 0.09f * (int)card.rarity);   // Supernova : sa nébuleuse éclaire déjà, le fond reste noir
+        halo.color = new Color(rc.r, rc.g, rc.b, card.rarity == Rarity.Supernova ? 0.08f : 0.1f + 0.04f * (int)card.rarity);   // légère : elle ternissait le fond de l'album
+        var back = System.Array.Find(albumBacks, b => b.set == card.set);
+        albumBack.gameObject.SetActive(back != null);   // album sans fond : reste noir
+        if (back != null && albumBack.texture != back.image)
+        {
+            albumBack.texture = back.image;
+            Tween.Run(albumBack, Tween.ChOther, 0.3f, Ease.OutQuad, k => albumBack.canvasRenderer.SetAlpha(k));
+        }
         rarityText.text = showHyper ? "Hyper Supernova" : RarityInfo.Name(card.rarity);
         rarityText.color = rc;
         int n = (int)card.rarity + 1;

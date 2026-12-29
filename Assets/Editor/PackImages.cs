@@ -26,6 +26,7 @@ public static class PackImages
         for (int i = -1; i < looks.arraySize; i++)
         {
             var look = i < 0 ? null : looks.GetArrayElementAtIndex(i);
+            if (look != null && !CardDatabase.Sets.Contains(look.FindPropertyRelative("set").stringValue)) continue;   // rare et événement : pas dans le carrousel
             Lang.Use(code);
             studio.SetAlbum(look == null ? "" : look.FindPropertyRelative("set").stringValue);
             string name = look == null ? "Pack_tous" : look.FindPropertyRelative("front").objectReferenceValue.name;

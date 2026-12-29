@@ -799,6 +799,10 @@ Supernova : l'explosion	Supernova: the explosion
 Créer une Supernova est bien plus grandiose : ta poussière construit une étoile, elle explose, et ses débris forment la carte. Le son est refait aussi.	Crafting a Supernova is far grander: your stardust builds a star, it explodes, and its debris forms the card. The sound is new too.
 Créer une carte : images finales	Crafting a card: final visuals
 La poussière qui construit la carte et l'explosion des Supernova sont plus nettes, avec deux fois plus d'images par seconde.	The stardust that builds the card and the Supernova explosion are sharper, with twice as many frames per second.
+Un décor pour chaque album	A backdrop for every album
+Dans la collection, touche une carte : elle s'affiche maintenant devant une photo de l'espace, différente pour chacun des 10 albums.	In the collection, tap a card: it now appears in front of a space photo, different for each of the 10 albums.
+Boosters rares et événements	Rare and event packs
+Ils ont enfin leur propre sachet : violet pour le booster rare, bleu pour celui d'un événement du ciel.	They finally have their own wrapper: purple for the rare pack, blue for a sky event pack.
 @star:sun	Sun
 @star:sun#	Every second, it turns 4 million tons of matter into light.
 @planet:mercury	Mercury

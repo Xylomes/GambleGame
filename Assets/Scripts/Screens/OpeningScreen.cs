@@ -88,7 +88,7 @@ public class OpeningScreen : GameScreen, IPointerClickHandler, IInitializePotent
 
         bool special = pendingSpecial >= 0 && pendingSpecial < Save.Data.specialPacks.Count;
         string album = special ? Booster.SpecialSet(Save.Data.specialPacks[pendingSpecial]) : Save.Data.boosterSet;
-        Pack3DStudio.I.SetAlbum(album);
+        Pack3DStudio.I.SetAlbum(special ? Booster.SpecialLook(Save.Data.specialPacks[pendingSpecial]) : album);
         if (special)
         {
             SetHint(Booster.SpecialName(Save.Data.specialPacks[pendingSpecial]) + "\n" + Lang.T("Tranche-le d'un geste"));

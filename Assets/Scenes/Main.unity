@@ -39974,7 +39974,8 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1030268082}
   m_Father: {fileID: 1845250316}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -47273,6 +47274,94 @@ RectTransform:
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: -205, y: -365}
   m_SizeDelta: {x: 390, y: 116}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &1030268078
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1030268082}
+  - component: {fileID: 1030268081}
+  - component: {fileID: 1030268079}
+  - component: {fileID: 1030268080}
+  m_Layer: 5
+  m_Name: Fond_album
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1030268079
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1030268078}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1344c3c82d62a2a41a3576d8abb8e3ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.RawImage
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Texture: {fileID: 0}
+  m_UVRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+--- !u!114 &1030268080
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1030268078}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86710e43de46f6f4bac7c8e50813a599, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.AspectRatioFitter
+  m_AspectMode: 4
+  m_AspectRatio: 0.5
+--- !u!222 &1030268081
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1030268078}
+  m_CullTransparentMesh: 1
+--- !u!224 &1030268082
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1030268078}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 851967400}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1033067767
 GameObject:
@@ -66598,6 +66687,10 @@ MonoBehaviour:
     front: {fileID: 2100000, guid: 8d8b6e33fda450c438f8c2afc5ab40cc, type: 2}
   - set: "UNIVERS EXTR\xCAME"
     front: {fileID: 2100000, guid: 3c2e8224f098f0c498134a49583fb4d0, type: 2}
+  - set: rare
+    front: {fileID: 2100000, guid: bf7055362524f4a4fbcbd9db5c3576d2, type: 2}
+  - set: event
+    front: {fileID: 2100000, guid: 6384a88e6e653154fa43f3139216e689, type: 2}
   calm: 0
 --- !u!4 &1482128432
 Transform:
@@ -81650,6 +81743,28 @@ MonoBehaviour:
   - {fileID: 664101735}
   starSpacing: 62
   cardScale: 1.2
+  albumBack: {fileID: 1030268079}
+  albumBacks:
+  - set: "SYST\xC8ME SOLAIRE"
+    image: {fileID: 2800000, guid: ad233cd295afb1c43a507d1f081d6f84, type: 3}
+  - set: CONSTELLATIONS
+    image: {fileID: 2800000, guid: c6b2d5604a54d6f46a20ce0db8b6d179, type: 3}
+  - set: "\xC9TOILES C\xC9L\xC8BRES"
+    image: {fileID: 2800000, guid: 8e361fb726a0a86408ffb0518cba3961, type: 3}
+  - set: CIEL PROFOND
+    image: {fileID: 2800000, guid: 4cd17a1fbb34bc74e87f1b82e5f5f5b2, type: 3}
+  - set: CALDWELL
+    image: {fileID: 2800000, guid: 4ce4b1063a5e3bd498a3bc1a11b9bdcc, type: 3}
+  - set: NGC
+    image: {fileID: 2800000, guid: 4e49419db85a6b94d93b0ed2dea69b37, type: 3}
+  - set: EXPLORATION
+    image: {fileID: 2800000, guid: a7a8bfc91a3e5614caf9e1bc404005eb, type: 3}
+  - set: MERVEILLES DU CIEL
+    image: {fileID: 2800000, guid: aa7cdf5b0ce16dc49a9f9743ba76e9d7, type: 3}
+  - set: LA TERRE VUE DE L'ESPACE
+    image: {fileID: 2800000, guid: 40f9e77cb12b1754c83c0cdf0ba3d190, type: 3}
+  - set: "UNIVERS EXTR\xCAME"
+    image: {fileID: 2800000, guid: 0442377097e5ced4c8739e3279e97ec6, type: 3}
   prevBtn: {fileID: 657634155}
   nextBtn: {fileID: 979408382}
   thumbs:
@@ -85889,6 +86004,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewsPanel
   releases:
+  - version: 1.34
+    items:
+    - title: "Un d\xE9cor pour chaque album"
+      text: "Dans la collection, touche une carte : elle s'affiche maintenant devant une photo de l'espace, diff\xE9rente pour chacun des 10 albums."
+    - title: "Boosters rares et \xE9v\xE9nements"
+      text: "Ils ont enfin leur propre sachet : violet pour le booster rare, bleu pour celui d'un \xE9v\xE9nement du ciel."
   - version: 1.33
     items:
     - title: "Cr\xE9er une carte : images finales"

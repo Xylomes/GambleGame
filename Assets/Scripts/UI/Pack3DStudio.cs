@@ -39,13 +39,13 @@ public class Pack3DStudio : MonoBehaviour
     [System.Serializable]
     class PackLook { public string set; public Material front; }
 
-    [Header("Un recto par album (même sachet, seul le matériau change)")]
+    [Header("Un recto par album, plus « rare » et « event » (même sachet, seul le matériau change)")]
     [SerializeField] Renderer[] parts;            // PackBody et PackTop
-    [SerializeField] Material defaultFront;       // tous les albums, boosters rares et événements
+    [SerializeField] Material defaultFront;       // tous les albums
     [SerializeField] PackLook[] looks;
     Material front;
 
-    // set : nom de l'album (CardDatabase.Sets) ; null, "" ou album sans booster à lui = « Tous les albums »
+    // set : nom de l'album (CardDatabase.Sets), « rare » ou « event » (Booster.SpecialLook) ; null, "" ou album sans booster à lui = « Tous les albums »
     public void SetAlbum(string set)
     {
         if (front == null) front = defaultFront;

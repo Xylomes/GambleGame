@@ -123,10 +123,11 @@ def langues():
     for lang, cards in CARTES.items():
         words = {a.upper(): b for a, b in (l.rstrip("\n").split("\t") for l in open(os.path.join(res, "Lang", lang + ".txt"), encoding="utf-8"))}
         out = os.path.join(res, "Packs", lang); os.makedirs(out, exist_ok=True)
-        for key in ["tous", *SETS]:
+        for key in ["tous", *(k for k in SETS if k != "astro")]:   # album Astronautes supprimé
             fr = SETS[key][0] if key in SETS else "TOUS LES ALBUMS"
             img = fond_or(); noms_or(img, words.get(fr, fr).upper(), cards)
             img.crop(BANDE).convert("RGB").save(os.path.join(out, key + ".png"))
+        for key, w in SPECIAUX_LANGUES[lang].items(): special_couleur(key, w)[0].crop(BANDE).convert("RGB").save(os.path.join(out, key + ".png"))
         print("ok", lang, flush=True)
 
 
@@ -279,9 +280,85 @@ def style_metal(key, count):
     return img, glow
 
 
+# ---------------------------------------------------------------- 4. Boosters spéciaux : 3 idées pour le rare et l'événement (python ... speciaux)
+SPECIAUX = {  # nom, sous-titre, photo, centre x, centre y, largeur gardée (hublot), couleur du métal (idées 1 et 2)
+    "rare": ("BOOSTER RARE", "NÉBULEUSE OU SUPERNOVA GARANTIE", "caldwell_c49", .53, .47, .84, (238, 186, 92), (168, 92, 236)),
+    "event": ("ÉVÉNEMENT", "1 CARTE CHOISIE GARANTIE", "sky_star-trails", .62, .36, .62, (176, 196, 224), (62, 138, 246))}
+
+SPECIAUX_LANGUES = {
+    "en": {"rare": ("RARE PACK", "GUARANTEED NEBULA OR SUPERNOVA"), "event": ("EVENT", "1 SELECTED CARD GUARANTEED")},
+    "es": {"rare": ("SOBRE RARO", "NEBULOSA O SUPERNOVA GARANTIZADA"), "event": ("EVENTO", "1 CARTA ELEGIDA GARANTIZADA")},
+    "de": {"rare": ("SELTENER BOOSTER", "NEBEL ODER SUPERNOVA GARANTIERT"), "event": ("EVENT", "1 AUSGEWÄHLTE KARTE GARANTIERT")},
+    "it": {"rare": ("BUSTINA RARA", "NEBULOSA O SUPERNOVA GARANTITA"), "event": ("EVENTO", "1 CARTA SCELTA GARANTITA")},
+    "pt": {"rare": ("PACOTE RARO", "NEBULOSA OU SUPERNOVA GARANTIDA"), "event": ("EVENTO", "1 CARTA ESCOLHIDA GARANTIDA")}}
+
+
+def special_hublot(img, glow, key, col, rays, cy=CY):
+    """Photo ronde, anneau gradué et étoiles, dans la couleur donnée ; rays : rayons gravés derrière"""
+    _, _, f, px, py, z, *_ = SPECIAUX[key]; ph = photo(f); n = int(ph.height * z); x0, y0 = int(ph.width * px - n / 2), int(ph.height * py - n / 2)
+    x0, y0 = min(max(x0, 0), ph.width - n), min(max(y0, 0), ph.height - n)
+    src = ph.crop((x0, y0, x0 + n, y0 + n)).resize((2 * R, 2 * R), Image.LANCZOS); mask = m.disc_mask(2 * R, R - 2)
+    def eng(d):
+        if rays:
+            for i in range(72):
+                a = i / 72 * math.tau; r1 = R + (330 if i % 2 else 200)
+                d.line([(CX + math.cos(a) * (R + 72)) * S, (cy + math.sin(a) * (R + 72)) * S, (CX + math.cos(a) * r1) * S, (cy + math.sin(a) * r1) * S], fill=col + (rays,), width=3 * S)
+        for r, w, a in ((R + 5, 11, 255), (R + 25, 2, 210), (R + 62, 3, 220)): d.ellipse([(CX - r) * S, (cy - r) * S, (CX + r) * S, (cy + r) * S], outline=col + (a,), width=w * S)
+        for i in range(120):
+            a = i / 120 * math.tau; r0 = R + (30 if i % 5 else 26); r1 = R + (44 if i % 5 else 60)
+            d.line([(CX + math.cos(a) * r0) * S, (cy + math.sin(a) * r0) * S, (CX + math.cos(a) * r1) * S, (cy + math.sin(a) * r1) * S], fill=col + (200 if i % 5 else 255,), width=(2 if i % 5 else 4) * S)
+    e = lines_layer(eng); img.alpha_composite(e); img.paste(src, (int(CX - R), int(cy - R)), mask)
+    glow.paste(bright(src, .4, 120), (int(CX - R), int(cy - R)), mask)
+    return e
+
+
+def special_metal(key):       # 1. feuille de métal, gravures noires
+    name, sub, *_, metal, _ = SPECIAUX[key]; t = np.array(metal, np.float32); ink = (24, 18, 14) if key == "rare" else (12, 18, 32)
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); u = (xx + yy * .55) / 900
+    lum = .74 + .20 * np.sin(u * 5.2) + .10 * np.sin(u * 11 + 1.3) + np.random.default_rng(3).normal(0, .012, (H, 1)) + np.random.default_rng(4).normal(0, .008, (H, W))
+    img = Image.fromarray(np.clip(t * lum[..., None] + 38 * np.clip(lum - .85, 0, 1)[..., None] * 3, 0, 255).astype(np.uint8)).convert("RGBA"); glow = none()
+    special_hublot(img, glow, key, ink, 90)
+    d = ImageDraw.Draw(img); d.rounded_rectangle([W * .17, TOP + 14, W * .83, TOP + 176], 30, fill=ink + (255,)); logo(img, W * .50, TOP + 24)
+    text(img, H * .815, name, fit(name, 140, W * .86), ink + (255,)); text(img, H * .872, sub, fit(sub, 46, W * .84), ink + (255,))
+    img.alpha_composite(rounded_frame((W, H), [26, TOP + 18, W - 26, BOT - 18], 30, 4, ink)); seal(img, ink if key == "event" else (70, 54, 34))
+    return img, glow
+
+
+def special_couleur(key, words=None):     # 2. (choisi, dans le jeu) words : nom et sous-titre dans une autre langue ; le sachet noir des albums, avec un métal de couleur et un ciel derrière
+    *_, col = SPECIAUX[key]; name, sub = words or SPECIAUX[key][:2]; dark = tuple(int(c * .10) for c in col); mid = tuple(int(c * .34) for c in col)
+    img = m.sky(61 if key == "rare" else 23, dark, mid, dark, tuple(int(c * .8) for c in col), tuple(int(c * .5) for c in col), 1.6).convert("RGBA"); glow = none()
+    shadow_grad(img, int(H * .60), int(H * .78), 0, 200, dark); shadow_grad(img, int(H * .78), H, 200, 230, dark)
+    light = tuple(int(c * .55 + 255 * .45) for c in col); e = special_hublot(img, glow, key, light, 120)
+    glow.alpha_composite(Image.blend(Image.new("RGBA", (W, H), (0, 0, 0, 0)), e, .5))
+    for a in (210, 330):
+        for t in (img, glow): paste_center(t, star(96, light), CX + math.cos(math.radians(a)) * (R + 43), CY - math.sin(math.radians(a)) * (R + 43))
+    logo(img, W * .50, TOP + 24); f = fit(name, 112, W * .84)   # 112 : les accents restent dans BANDE
+    text(img, H * .815, name, f, (255, 255, 255, 255), glow=col + (255,)); text(glow, H * .815, name, f, tuple(int(c * .5) for c in col) + (255,))
+    text(img, H * .872, sub, fit(sub, 46, W * .84), light + (255,))
+    img.alpha_composite(rounded_frame((W, H), [26, TOP + 18, W - 26, BOT - 18], 30, 4, light)); seal(img, col)
+    return img, glow
+
+
+def special_plein(key):       # 3. la photo sur tout le sachet, filet et soudures dorés
+    name, sub, f, px, py, *_ = SPECIAUX[key]; img = cover(photo(f), W, H, px, py, 1.0).convert("RGBA"); glow = bright(img, .3, 150)
+    shadow_grad(img, 0, int(H * .24), 210, 0); shadow_grad(img, int(H * .58), int(H * .78), 0, 225); shadow_grad(img, int(H * .78), H, 225, 245)
+    logo(img, W * .56, TOP + 28); ft = fit(name, 146, W * .86)
+    text(img, H * .815, name, ft, (250, 214, 136, 255), glow=(0, 0, 0, 230)); text(glow, H * .815, name, ft, (110, 88, 48, 255))
+    text(img, H * .872, sub, fit(sub, 46, W * .84), (240, 236, 228, 255))
+    img.alpha_composite(rounded_frame((W, H), [26, TOP + 18, W - 26, BOT - 18], 30, 4, GOLD)); seal(img, (232, 186, 104))
+    return img, glow
+
+
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True); st = {"or": style_or, "plein": style_plein, "metal": style_metal}
     if sys.argv[1:] == ["langues"]: langues(); sys.exit()   # après Tools/Lang/build_lang.py ; puis menu Unity « Refaire les images des boosters »
+    if sys.argv[1:] == ["speciaux"]:
+        for n, fn in (("special1", special_metal), ("special2", special_couleur), ("special3", special_plein)):
+            for k in SPECIAUX:
+                a, g = fn(k); d = ImageDraw.Draw(g)
+                for r in ([0, 0, W, CH], [0, H - CH, W, H]): d.rectangle(r, fill=(0, 0, 0, 255))
+                a.convert("RGB").save(os.path.join(OUT, f"{n}_{k}_Front.png")); g.convert("RGB").save(os.path.join(OUT, f"{n}_{k}_Glow.png"))
+        sys.exit()
     for s in sys.argv[1:] or st:      # « tous » : seulement les 3 idées pour « Tous les albums »
         keys = TOUS if s == "tous" else SETS; s = "or" if s == "tous" else s
         for k in keys:

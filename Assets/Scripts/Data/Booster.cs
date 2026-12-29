@@ -32,6 +32,8 @@ public static class Booster
     public static string SpecialAlbum(string set) => AlbumPrefix + set;
     // Album d'un booster spécial (null s'il n'est pas lié à un album)
     public static string SpecialSet(string special) => special.StartsWith(AlbumPrefix) ? special.Substring(AlbumPrefix.Length) : null;
+    // Dessin du sachet (Pack3DStudio.looks) : celui de l'album, sinon « rare » ou « event »
+    public static string SpecialLook(string special) => SpecialSet(special) ?? (special == SpecialRare ? "rare" : "event");
     public static string SpecialName(string special) =>
         EventCard(special) != null ? Lang.F("BOOSTER ÉVÉNEMENT\nCarte garantie : {0}", EventCard(special).name) :
         special == SpecialRare ? Lang.T("BOOSTER RARE") : SpecialSet(special) != null ? Lang.F("BOOSTER {0}", CardDatabase.SetUpper(SpecialSet(special))) : special;

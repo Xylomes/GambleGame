@@ -7,6 +7,7 @@ Les versions données aux amis (sans cheat mode) sont dans [Amis](Amis/README.md
 
 | Version | Fichier | Date | Taille | Ce qui est nouveau |
 |---|---|---|---|---|
+| 1.34 | [SupernovaTCG_v1.34_2026-12-29_fonds-et-boosters.apk](SupernovaTCG_v1.34_2026-12-29_fonds-et-boosters.apk) | 29/12/2026 10:02 | 216 Mo | Un décor par album derrière la carte ouverte dans la collection ; sachet violet pour le booster rare, bleu pour l'événement |
 | 1.33 | [SupernovaTCG_v1.33_2026-12-29_videos-finales.apk](SupernovaTCG_v1.33_2026-12-29_videos-finales.apk) | 29/12/2026 09:14 | 209 Mo | Créer une carte : vidéos finales de la poussière et de l'explosion Supernova, plus nettes et à 60 images/s |
 | 1.32 | [SupernovaTCG_v1.32_2026-12-28_explosion-supernova.apk](SupernovaTCG_v1.32_2026-12-28_explosion-supernova.apk) | 28/12/2026 20:48 | 187 Mo | Créer une Supernova : la poussière construit une étoile, elle explose, et ses débris forment la carte peu à peu ; son refait, sans saturation (images d'essai) |
 | 1.31 | [SupernovaTCG_v1.31_2026-12-28_creation-carte.apk](SupernovaTCG_v1.31_2026-12-28_creation-carte.apk) | 28/12/2026 19:23 | 177 Mo | Créer une carte : la poussière d'étoile tourne autour de la carte et la construit ; pour une Supernova, une étoile naît et la carte sort de l'éclair (images d'essai) |
